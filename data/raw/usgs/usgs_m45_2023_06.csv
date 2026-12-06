@@ -1,0 +1,615 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2023-06-30T23:37:52.475Z,-34.0581,58.137,10,5,mb,25,66,13.012,0.39,us,us6000kqrj,2023-09-08T14:18:38.040Z,"South Indian Ocean",earthquake,11.7,1.9,0.126,20,reviewed,us,us
+2023-06-30T18:58:56.031Z,-16.3426,-173.3848,55.326,5,mb,20,86,2.872,0.81,us,us6000kqre,2023-09-08T14:18:37.040Z,"61 km SE of Hihifo, Tonga",earthquake,8.28,8.74,0.15,17,reviewed,us,us
+2023-06-30T18:46:23.851Z,45.0814,-27.9625,10,4.6,mb,166,48,7.537,0.75,us,us6000kp9u,2023-09-08T14:18:31.040Z,"northern Mid-Atlantic Ridge",earthquake,5.08,1.786,0.044,159,reviewed,us,us
+2023-06-30T17:57:18.344Z,24.3561,124.9122,41.434,4.6,mb,81,94,0.618,0.67,us,us6000kp94,2023-09-08T14:18:30.040Z,"40 km SSE of Tarama, Japan",earthquake,7.66,6.712,0.058,93,reviewed,us,us
+2023-06-30T17:27:56.456Z,-11.706,166.2274,77.481,4.5,mb,56,105,6.572,0.98,us,us6000kqrc,2023-09-08T14:18:37.040Z,"118 km SSE of Lata, Solomon Islands",earthquake,10.12,4.79,0.084,50,reviewed,us,us
+2023-06-30T16:46:53.102Z,21.0899,99.5285,10,4.5,mb,39,109,0.203,0.5,us,us6000kp8f,2023-09-08T14:18:30.040Z,"72 km SW of Kēng Tung, Myanmar",earthquake,11.88,1.892,0.097,31,reviewed,us,us
+2023-06-30T15:14:36.125Z,-6.3952,146.3959,73.206,4.5,mb,19,63,3.084,1.2,us,us6000kqr9,2023-09-08T14:18:37.040Z,"59 km ESE of Kainantu, Papua New Guinea",earthquake,10.46,8.68,0.156,15,reviewed,us,us
+2023-06-30T12:57:42.414Z,-8.6478,110.0229,76.421,5.9,mww,159,41,1.641,0.84,us,us6000kp2e,2023-09-08T14:18:30.040Z,"82 km SSW of Bambanglipuro, Indonesia",earthquake,5.48,3.285,0.061,26,reviewed,us,us
+2023-06-30T10:37:30.715Z,-0.5743,122.4631,10,4.9,mb,78,61,2.373,0.54,us,us6000kp1y,2023-09-08T14:18:29.040Z,"55 km NW of Luwuk, Indonesia",earthquake,6.79,1.476,0.078,54,reviewed,us,us
+2023-06-30T10:29:49.017Z,3.3941,127.9104,102.912,4.7,mb,95,58,4.327,0.75,us,us6000kp1x,2023-09-08T14:18:29.040Z,"184 km N of Tobelo, Indonesia",earthquake,7.73,6.494,0.046,140,reviewed,us,us
+2023-06-30T10:17:24.626Z,-7.0055,124.899,552.869,4.6,mb,100,41,2.803,0.55,us,us6000kp1u,2023-09-08T14:18:29.040Z,"180 km N of Maubara, Timor Leste",earthquake,10.85,7.929,0.053,107,reviewed,us,us
+2023-06-30T09:34:55.442Z,11.4597,57.8606,10,4.5,mb,18,72,23.712,0.46,us,us6000kqr3,2023-09-08T14:18:37.040Z,"Owen Fracture Zone region",earthquake,11.35,1.871,0.172,10,reviewed,us,us
+2023-06-30T05:16:37.482Z,-60.3188,-24.9232,10,4.6,mb,18,124,20.253,0.63,us,us6000kqr5,2023-09-08T14:18:37.040Z,"South Sandwich Islands region",earthquake,12.55,1.905,0.128,18,reviewed,us,us
+2023-06-30T04:23:10.650Z,12.9502,-70.6809,27.654,4.5,mb,37,87,1.784,0.72,us,us6000kp10,2023-09-08T14:18:29.040Z,"132 km NNW of Santa Cruz de los Taques, Venezuela",earthquake,6.65,7.507,0.135,16,reviewed,us,us
+2023-06-30T02:00:38.549Z,-6.9487,129.4659,178.298,4.7,mb,47,54,2.45,0.74,us,us6000kp0n,2023-09-08T14:18:29.040Z,"Banda Sea",earthquake,8.82,5.701,0.1,31,reviewed,us,us
+2023-06-30T01:52:28.221Z,2.9948,-73.6029,10,4.7,mb,51,61,1.973,0.97,us,us6000kp0m,2023-09-08T14:18:29.040Z,"21 km SE of Vistahermosa, Colombia",earthquake,7.49,1.856,0.052,115,reviewed,us,us
+2023-06-29T23:43:39.818Z,-0.4824,-28.7033,10,4.7,mb,39,71,16.097,0.64,us,us6000kqqb,2023-09-08T14:18:37.040Z,"central Mid-Atlantic Ridge",earthquake,11.79,1.88,0.092,36,reviewed,us,us
+2023-06-29T20:10:38.266Z,-6.0106,148.1295,94.75,4.5,mb,87,57,3.506,0.76,us,us6000knyt,2023-09-08T14:18:28.040Z,"68 km NNE of Finschhafen, Papua New Guinea",earthquake,9.86,6.114,0.061,79,reviewed,us,us
+2023-06-29T18:04:41.094Z,-23.2482,171.0209,10,4.8,mb,41,111,3.355,0.73,us,us6000knxm,2023-09-08T14:18:28.040Z,"southeast of the Loyalty Islands",earthquake,8.99,1.834,0.098,32,reviewed,us,us
+2023-06-29T16:15:21.354Z,-23.7921,-176.8962,121.039,4.6,mb,117,69,3.043,0.86,us,us6000knwm,2023-09-08T14:18:28.040Z,"south of the Fiji Islands",earthquake,10.56,4.89,0.051,122,reviewed,us,us
+2023-06-29T13:52:38.833Z,5.6935,125.8156,120.851,4.6,mb,50,106,1.387,0.75,us,us6000knvp,2023-09-08T14:18:27.040Z,"31 km SE of Caburan, Philippines",earthquake,7.45,6.139,0.056,96,reviewed,us,us
+2023-06-29T12:04:32.624Z,-24.7814,-175.4132,10,4.6,mb,28,121,3.6,0.94,us,us6000kqpz,2023-09-08T14:18:37.040Z,"south of Tonga",earthquake,6.85,1.834,0.146,14,reviewed,us,us
+2023-06-29T11:30:18.334Z,10.1859,126.9028,22.001,5.2,mww,107,64,3.362,0.89,us,us6000knv0,2023-09-08T14:18:27.040Z,"Philippine Islands region",earthquake,2.82,3.953,0.093,11,reviewed,us,us
+2023-06-29T10:08:38.923Z,-17.3749,-178.7736,556.051,4.5,mb,54,44,3.05,0.9,us,us6000knun,2023-09-08T14:18:27.040Z,"216 km ENE of Levuka, Fiji",earthquake,10.9,6.868,0.087,39,reviewed,us,us
+2023-06-29T08:09:00.089Z,2.1059,126.5527,44.571,4.7,mb,72,99,5.853,0.61,us,us6000knub,2023-09-08T14:18:27.040Z,"167 km WNW of Tobelo, Indonesia",earthquake,7.66,7.204,0.05,136,reviewed,us,us
+2023-06-29T06:56:54.497Z,-6.1366,154.9372,175.87,4.6,mb,72,69,3.371,0.53,us,us6000kntu,2023-09-08T14:18:27.040Z,"63 km WNW of Panguna, Papua New Guinea",earthquake,4.86,7.184,0.052,110,reviewed,us,us
+2023-06-29T05:15:50.086Z,-20.3689,-178.1323,524.239,4.9,mb,93,52,2.854,0.64,us,us6000kntf,2023-09-08T14:18:27.040Z,"Fiji region",earthquake,12.09,4.924,0.025,508,reviewed,us,us
+2023-06-29T05:15:39.734Z,8.2949,126.5507,64.118,4.5,mb,30,119,1.552,0.53,us,us6000kqps,2023-09-08T14:18:37.040Z,"19 km NE of Barcelona, Philippines",earthquake,10.88,8.504,0.115,23,reviewed,us,us
+2023-06-29T04:57:58.964Z,37.2073,71.798,129.867,5,mww,87,59,2.267,0.56,us,us6000kntb,2023-09-08T14:18:27.040Z,"38 km SE of Khorugh, Tajikistan",earthquake,6.46,5.408,0.073,18,reviewed,us,us
+2023-06-29T01:04:16.337Z,37.4017,73.1129,65.627,4.5,mb,69,51,2.315,0.56,us,us6000knsh,2023-09-08T14:18:26.040Z,"86 km NE of Khandūd, Afghanistan",earthquake,6.97,6.891,0.081,44,reviewed,us,us
+2023-06-29T00:35:53.686Z,-23.5466,-175.4668,16.767,4.6,mb,27,115,2.378,0.72,us,us6000kqpq,2023-09-08T14:18:37.040Z,"249 km SSW of ‘Ohonua, Tonga",earthquake,11.4,4.795,0.14,15,reviewed,us,us
+2023-06-28T22:48:24.047Z,46.7943,154.009,10,4.6,mb,62,117,6.753,0.65,us,us6000knry,2023-09-08T14:18:26.040Z,"east of the Kuril Islands",earthquake,10.04,1.893,0.082,44,reviewed,us,us
+2023-06-28T22:41:54.339Z,-59.0079,-26.1043,127.402,5.1,mb,149,22,7.425,0.48,us,us6000knrs,2023-09-08T14:18:26.040Z,"South Sandwich Islands region",earthquake,10.88,4.446,0.055,105,reviewed,us,us
+2023-06-28T21:41:02.988Z,-4.4648,145.1046,10,4.5,mb,31,62,4.801,0.78,us,us6000kqip,2023-09-08T14:18:36.040Z,"112 km NW of Madang, Papua New Guinea",earthquake,9.04,1.876,0.122,20,reviewed,us,us
+2023-06-28T21:30:03.212Z,-7.0931,155.3829,10,4.6,mb,34,98,4.31,0.47,us,us6000kqin,2023-09-08T14:18:36.040Z,"86 km S of Panguna, Papua New Guinea",earthquake,8.34,1.686,0.116,22,reviewed,us,us
+2023-06-28T19:08:37.604Z,32.5094,47.3286,13.948,4.6,mb,86,86,5.687,0.78,us,us6000knqa,2023-09-08T14:18:25.040Z,"Iran-Iraq border region",earthquake,7.73,4.59,0.053,106,reviewed,us,us
+2023-06-28T17:08:10.541Z,39.961,143.7065,10,4.5,mb,67,134,2.094,0.98,us,us6000knpb,2024-01-18T20:22:20.110Z,"155 km ENE of Miyako, Japan",earthquake,7.76,1.877,0.077,49,reviewed,us,us
+2023-06-28T16:43:33.554Z,34.367,88.9465,10,4.5,mb,91,38,5.005,0.4,us,us6000knp8,2023-09-08T14:18:25.040Z,"western Xizang",earthquake,8.79,1.823,0.065,70,reviewed,us,us
+2023-06-28T15:20:09.345Z,-23.7905,-175.2886,10,4.7,mb,55,115,2.61,1.06,us,us6000kqig,2023-09-08T14:18:36.040Z,"Tonga region",earthquake,11.41,1.849,0.084,43,reviewed,us,us
+2023-06-28T14:42:03.570Z,-12.9567,166.6647,10,4.5,mb,22,87,7.887,0.72,us,us6000kqif,2023-09-08T14:18:36.040Z,"139 km NW of Sola, Vanuatu",earthquake,11.44,1.873,0.156,13,reviewed,us,us
+2023-06-28T11:40:13.412Z,-49.8404,163.4828,10,4.6,mb,16,131,4.257,0.98,us,us6000knlv,2023-09-08T14:18:25.040Z,"Auckland Islands, New Zealand region",earthquake,11.68,1.958,0.192,8,reviewed,us,us
+2023-06-28T10:54:13.629Z,-19.2514,-174.969,117.667,5.4,mww,196,67,1.921,0.58,us,us6000knle,2023-09-08T14:18:25.040Z,"87 km NW of Fangale’ounga, Tonga",earthquake,10.07,6.467,0.08,15,reviewed,us,us
+2023-06-28T10:34:03.677Z,-24.0764,-175.9448,22.952,4.6,mb,24,127,2.973,0.66,us,us6000knll,2023-09-08T14:18:25.040Z,"south of Tonga",earthquake,12.2,5.874,0.123,20,reviewed,us,us
+2023-06-28T07:20:33.892Z,-23.649,-175.8305,10,4.7,mb,29,135,2.535,0.8,us,us6000kqi3,2024-01-18T20:22:10.100Z,"270 km SSW of ?Ohonua, Tonga",earthquake,10.57,1.412,0.129,18,reviewed,us,us
+2023-06-28T07:15:30.354Z,-23.8242,179.5591,548.099,4.6,mb,33,110,5.516,1.03,us,us6000kqi4,2023-09-08T14:18:36.040Z,"south of the Fiji Islands",earthquake,11.99,6.953,0.117,22,reviewed,us,us
+2023-06-28T04:45:30.389Z,-23.2282,-179.7531,548.081,4.5,mb,20,112,4.687,0.8,us,us6000kqi0,2023-09-08T14:18:36.040Z,"south of the Fiji Islands",earthquake,16.06,12.727,0.156,12,reviewed,us,us
+2023-06-28T04:26:30.223Z,-56.3939,-26.7771,64.693,4.9,mb,41,69,5.931,0.54,us,us6000knk5,2024-01-18T20:22:08.602Z,"South Sandwich Islands region",earthquake,11.79,3.892,0.099,32,reviewed,us,us
+2023-06-28T04:21:28.983Z,-16.2722,178.5024,10,5.5,mww,73,52,1.526,0.53,us,us6000knjz,2023-09-08T14:18:24.040Z,"93 km W of Labasa, Fiji",earthquake,6.61,1.773,0.065,23,reviewed,us,us
+2023-06-28T03:54:04.747Z,13.0597,144.5925,54.377,4.9,mb,60,91,2.459,0.35,us,us6000knjq,2023-09-08T14:18:24.040Z,"Guam region",earthquake,12.09,5.866,0.035,256,reviewed,us,us
+2023-06-28T03:49:55.518Z,-12.3784,167.5853,10,4.6,mb,20,153,8.049,0.24,us,us6000kqi8,2023-09-08T14:18:36.040Z,"Santa Cruz Islands",earthquake,13.13,1.917,0.136,19,reviewed,us,us
+2023-06-28T03:08:11.986Z,35.728,141.4123,35,4.6,mb,89,126,2.717,0.68,us,us6000knjk,2023-09-08T14:18:24.040Z,"near the east coast of Honshu, Japan",earthquake,5.37,1.783,0.075,53,reviewed,us,us
+2023-06-28T01:25:23.151Z,-23.7819,-175.7806,10,4.6,mb,33,131,2.654,0.81,us,us6000kqhv,2023-09-08T14:18:36.040Z,"Tonga region",earthquake,13.19,1.832,0.123,20,reviewed,us,us
+2023-06-27T23:38:21.428Z,42.0836,133.9943,442,5.8,mww,281,37,2.575,0.8,us,us6000knj0,2023-09-08T14:18:24.040Z,"Primor'ye, Russia",earthquake,5.72,1.819,0.044,49,reviewed,us,us
+2023-06-27T21:43:48.006Z,-23.4508,170.9981,10,4.6,mb,20,129,3.376,0.47,us,us6000kni9,2023-09-08T14:18:24.040Z,"southeast of the Loyalty Islands",earthquake,9.91,1.925,0.164,11,reviewed,us,us
+2023-06-27T18:58:16.469Z,-11.3915,116.2307,10,4.8,mb,63,80,2.968,0.77,us,us6000knh6,2023-09-08T14:18:23.040Z,"295 km S of Lembar, Indonesia",earthquake,8.28,1.843,0.081,58,reviewed,us,us
+2023-06-27T17:44:00.897Z,-21.8562,-179.4565,590.1,4.5,mb,82,53,4.018,0.96,us,us6000kqhq,2023-09-08T14:18:36.040Z,"Fiji region",earthquake,10.58,6.969,0.062,84,reviewed,us,us
+2023-06-27T17:43:39.249Z,-21.819,-179.3824,589.35,4.5,mb,125,52,3.945,0.84,us,us6000kngq,2023-09-08T14:18:23.040Z,"Fiji region",earthquake,2.99,6.564,0.047,145,reviewed,us,us
+2023-06-27T16:55:19.240Z,-7.0553,129.9077,133.046,4.9,mb,96,31,2.516,0.65,us,us6000kngi,2023-09-08T14:18:23.040Z,"Kepulauan Babar, Indonesia",earthquake,7.71,3.663,0.051,124,reviewed,us,us
+2023-06-27T16:36:03.429Z,-5.6669,152.042,10,4.5,mb,26,177,1.471,0.72,us,us6000kqhk,2023-09-08T14:18:35.040Z,"148 km S of Kokopo, Papua New Guinea",earthquake,12.91,1.965,0.124,19,reviewed,us,us
+2023-06-27T15:18:14.923Z,-4.3447,144.0735,135.076,4.8,mb,54,94,3.823,0.66,us,us6000kneq,2023-09-08T14:18:23.040Z,"31 km S of Angoram, Papua New Guinea",earthquake,9.13,6.855,0.088,40,reviewed,us,us
+2023-06-27T14:07:27.441Z,0.5974,-79.9871,35,5,mww,129,92,0.959,0.67,us,us6000knee,2023-09-08T14:18:23.040Z,"3 km ESE of Muisne, Ecuador",earthquake,2.51,1.84,0.08,15,reviewed,us,us
+2023-06-27T13:32:55.741Z,-7.0095,105.1986,21.034,4.5,mb,24,87,2.473,0.84,us,us6000kqhe,2023-09-08T14:18:35.040Z,"98 km SW of Labuan, Indonesia",earthquake,9.96,5.523,0.15,14,reviewed,us,us
+2023-06-27T11:22:40.153Z,-3.9071,152.5904,10,4.7,mb,28,122,0.511,0.86,us,us6000kqhb,2023-09-08T14:18:35.040Z,"57 km NE of Rabaul, Papua New Guinea",earthquake,5.81,1.774,0.126,20,reviewed,us,us
+2023-06-27T10:55:56.610Z,6.7328,-73.0596,161.999,4.5,mb,107,53,0.835,0.7,us,us6000kndk,2023-09-08T14:18:23.040Z,"4 km E of Jordán, Colombia",earthquake,7.81,7.163,0.038,200,reviewed,us,us
+2023-06-27T10:05:50.542Z,22.7566,143.1667,80.728,4.5,mb,73,68,7.876,0.73,us,us6000kndi,2023-09-08T14:18:23.040Z,"Volcano Islands, Japan region",earthquake,9.22,6.119,0.078,49,reviewed,us,us
+2023-06-27T10:02:21.736Z,-30.1306,-71.2607,65.536,4.6,mwr,97,118,0.212,0.65,us,us6000knd9,2023-09-08T14:18:23.040Z,"21 km SSE of Coquimbo, Chile",earthquake,4.07,4.203,,,reviewed,us,guc
+2023-06-27T05:15:53.912Z,36.4892,71.2895,127.013,4.5,mb,68,70,2.672,0.75,us,us6000knce,2023-09-08T14:18:23.040Z,"30 km SW of Ashkāsham, Afghanistan",earthquake,6.53,7.12,0.075,52,reviewed,us,us
+2023-06-26T23:44:30.980Z,-23.8225,-175.4815,10,4.7,mb,19,155,2.653,0.43,us,us6000knbk,2023-09-08T14:18:22.040Z,"280 km S of ‘Ohonua, Tonga",earthquake,5.46,1.906,0.133,17,reviewed,us,us
+2023-06-26T20:32:18.510Z,10.0133,122.1553,10,4.5,mb,51,103,4.474,0.83,us,us6000knan,2024-01-18T20:21:41.479Z,"31 km WNW of Bulata, Philippines",earthquake,11.55,1.822,0.068,64,reviewed,us,us
+2023-06-26T19:15:55.826Z,-33.5492,-179.8674,88.348,4.7,mb,23,89,4.272,0.84,us,us6000kna9,2023-09-08T14:18:22.040Z,"south of the Kermadec Islands",earthquake,11.36,6.717,0.13,18,reviewed,us,us
+2023-06-26T18:05:37.303Z,9.3365,93.7769,10,4.6,mb,42,95,5.152,0.78,us,us6000kq95,2023-09-08T14:18:35.040Z,"281 km SSE of Port Blair, India",earthquake,4.19,1.882,0.101,29,reviewed,us,us
+2023-06-26T17:54:31.314Z,-15.1508,-174.2865,171.421,4.8,mb,93,43,2.721,1,us,us6000kn9k,2023-09-08T14:18:22.040Z,"103 km NNW of Hihifo, Tonga",earthquake,7.3,4.782,0.029,353,reviewed,us,us
+2023-06-26T16:04:03.810Z,-20.1039,-66.8171,244.425,4.7,mb,77,39,2.196,0.83,us,us6000kn7t,2023-09-08T14:18:22.040Z,"24 km NNE of Colchani, Bolivia",earthquake,7.64,5.708,0.034,266,reviewed,us,us
+2023-06-26T13:32:03.058Z,9.2868,93.5555,10,4.9,mb,86,62,5.251,0.59,us,us7000kb4v,2023-09-08T14:18:42.040Z,"277 km SSE of Port Blair, India",earthquake,4.17,1.802,0.072,61,reviewed,us,us
+2023-06-26T12:52:59.977Z,13.7408,92.7235,10,4.7,mb,53,92,7.597,0.43,us,us7000kb4r,2023-09-08T14:18:42.040Z,"225 km N of Bamboo Flat, India",earthquake,9.43,1.863,0.073,56,reviewed,us,us
+2023-06-26T12:36:07.848Z,-23.8874,-175.9695,35,5.2,mww,63,102,2.796,0.69,us,us7000kb4m,2023-09-08T14:18:42.040Z,"Tonga region",earthquake,9.58,1.891,0.073,18,reviewed,us,us
+2023-06-26T10:12:36.013Z,2.1413,98.479,91.467,5.2,mb,109,44,0.707,0.74,us,us7000kb3y,2023-09-08T14:18:42.040Z,"55 km NW of Sibolga, Indonesia",earthquake,6.14,4.438,0.043,178,reviewed,us,us
+2023-06-26T08:39:20.288Z,0.5158,126.3366,46.588,4.9,mb,80,71,3.886,0.52,us,us7000kb3n,2023-09-08T14:18:42.040Z,"120 km WSW of Ternate, Indonesia",earthquake,8.09,7.124,0.068,67,reviewed,us,us
+2023-06-26T07:35:18.165Z,51.6048,-176.8931,55.134,4.5,mwr,185,137,0.265,0.45,us,us7000kb3f,2023-09-08T14:18:41.040Z,"34 km SSW of Adak, Alaska",earthquake,4.96,4.57,0.098,10,reviewed,us,us
+2023-06-26T07:34:07.817Z,-24.0194,-175.8788,35,4.7,mb,26,125,2.904,0.53,us,us6000kq8j,2023-09-08T14:18:34.040Z,"south of Tonga",earthquake,8,1.802,0.13,18,reviewed,us,us
+2023-06-26T07:26:55.182Z,31.269,141.8725,10,4.5,mb,46,128,2.537,0.5,us,us6000kq8t,2023-09-08T14:18:34.040Z,"Izu Islands, Japan region",earthquake,4.87,1.856,0.115,22,reviewed,us,us
+2023-06-26T03:36:02.433Z,-23.7703,-175.8236,10,4.9,mb,55,115,2.651,0.85,us,us7000kb2u,2023-09-08T14:18:41.040Z,"283 km SSW of ‘Ohonua, Tonga",earthquake,9.51,1.819,0.082,47,reviewed,us,us
+2023-06-26T03:12:16.356Z,-30.1137,-176.3804,35,4.7,mb,40,73,1.586,0.57,us,us7000kb2w,2024-01-18T20:21:16.617Z,"Kermadec Islands region",earthquake,11.93,1.837,0.142,15,reviewed,us,us
+2023-06-26T00:36:42.421Z,-28.7291,-176.7005,10,4.9,mb,82,44,1.193,0.51,us,us7000kb26,2023-09-08T14:18:41.040Z,"Kermadec Islands region",earthquake,11.08,1.76,0.071,62,reviewed,us,us
+2023-06-25T19:21:30.311Z,1.6379,126.6483,47.793,4.5,mb,27,96,4.702,0.75,us,us6000kq3e,2023-09-08T14:18:34.040Z,"124 km NW of Ternate, Indonesia",earthquake,4.4,7.774,0.11,24,reviewed,us,us
+2023-06-25T16:26:22.022Z,-23.8082,-175.519,22.095,4.5,mb,24,121,2.642,0.86,us,us6000kq3c,2023-09-08T14:18:34.040Z,"279 km SSW of ‘Ohonua, Tonga",earthquake,10.36,5.21,0.14,15,reviewed,us,us
+2023-06-25T15:49:58.299Z,34.449,69.5154,14.775,4.5,mb,32,95,0.401,1.39,us,us7000kb05,2023-09-08T14:18:40.040Z,"32 km ESE of Kabul, Afghanistan",earthquake,6.36,5.421,0.09,36,reviewed,us,us
+2023-06-25T15:45:59.066Z,-23.6865,-175.4782,18.498,4.5,mb,28,121,2.518,1.17,us,us6000kq3d,2023-09-08T14:18:34.040Z,"265 km SSW of ‘Ohonua, Tonga",earthquake,11.95,4.856,0.101,29,reviewed,us,us
+2023-06-25T15:30:03.189Z,-11.5358,166.3443,49.035,5,mww,39,127,6.627,0.32,us,us7000kazy,2023-09-08T14:18:40.040Z,"107 km SSE of Lata, Solomon Islands",earthquake,11.06,6.666,0.089,12,reviewed,us,us
+2023-06-25T11:37:23.833Z,-23.3503,-179.9059,511.537,4.5,mb,44,66,4.866,0.74,us,us7000kaz8,2023-09-08T14:18:40.040Z,"south of the Fiji Islands",earthquake,12.34,7.811,0.103,28,reviewed,us,us
+2023-06-25T11:34:57.677Z,-21.6024,-68.4688,133.666,4.8,mwr,65,40,1.101,0.71,us,us7000kaz5,2023-09-08T14:18:40.040Z,"47 km SSW of Ollagüe, Chile",earthquake,5.79,6.038,,,reviewed,us,guc
+2023-06-25T11:25:21.117Z,-24.4586,-175.1902,10,4.7,mb,44,91,3.273,0.59,us,us7000kaz6,2024-01-18T20:21:06.194Z,"south of Tonga",earthquake,5.39,1.872,0.099,31,reviewed,us,us
+2023-06-25T10:53:13.985Z,85.0001,96.9327,10,4.5,mb,47,66,11.82,0.35,us,us7000kaz0,2024-01-18T20:21:04.555Z,"north of Severnaya Zemlya",earthquake,7.95,1.855,0.086,39,reviewed,us,us
+2023-06-25T10:46:53.041Z,85.0816,93.9178,10,4.8,mb,85,61,11.545,0.57,us,us7000kayx,2023-09-08T14:18:40.040Z,"north of Severnaya Zemlya",earthquake,9.17,1.883,0.053,108,reviewed,us,us
+2023-06-25T09:19:12.267Z,-24.1022,-175.7879,10,4.7,mb,44,121,2.968,0.51,us,us6000kq36,2023-09-08T14:18:34.040Z,"south of Tonga",earthquake,4.67,1.872,0.062,78,reviewed,us,us
+2023-06-25T08:57:15.831Z,-24.1066,-175.5636,10,4.6,mb,25,165,2.942,0.79,us,us7000kayp,2024-01-18T20:21:02.830Z,"south of Tonga",earthquake,8.25,1.827,0.122,24,reviewed,us,us
+2023-06-25T08:26:32.470Z,-24.0746,-175.7088,10,5.4,mww,65,67,2.929,0.53,us,us7000kayl,2023-09-08T14:18:39.040Z,"south of Tonga",earthquake,10.11,1.846,0.098,10,reviewed,us,us
+2023-06-25T07:20:34.154Z,-24.2749,-175.8006,10,4.6,mb,29,115,3.139,0.79,us,us6000kq37,2023-09-08T14:18:34.040Z,"south of Tonga",earthquake,10.36,1.881,0.136,24,reviewed,us,us
+2023-06-25T07:16:58.830Z,-24.0818,-175.576,9,6.2,mww,102,37,2.919,0.5,us,us7000kayb,2023-09-08T14:18:39.040Z,"south of Tonga",earthquake,9.12,1.84,0.041,56,reviewed,us,us
+2023-06-25T04:39:48.481Z,-15.2545,-177.5115,10,4.5,mb,18,91,1.111,1.07,us,us6000kq33,2023-09-08T14:18:34.040Z,"122 km SSE of Alo, Wallis and Futuna",earthquake,7.82,1.868,0.191,10,reviewed,us,us
+2023-06-25T04:31:01.444Z,-4.7795,144.7865,100.56,4.5,mb,38,127,4.654,0.87,us,us7000kaxu,2023-09-08T14:18:39.040Z,"112 km SE of Angoram, Papua New Guinea",earthquake,9.15,7.684,0.11,27,reviewed,us,us
+2023-06-25T04:01:05.609Z,-24.0643,-175.9429,10,4.7,mb,30,121,2.961,0.94,us,us7000kaxs,2023-09-08T14:18:39.040Z,"south of Tonga",earthquake,11.24,1.866,0.072,58,reviewed,us,us
+2023-06-25T03:43:26.845Z,-17.5011,-173.3231,36.179,4.7,mb,13,87,1.311,0.73,us,us6000kq2r,2023-09-08T14:18:33.040Z,"Tonga",earthquake,6.28,8.449,0.183,9,reviewed,us,us
+2023-06-25T03:33:01.383Z,-24.1066,-175.8341,10,4.8,mb,30,121,2.98,0.88,us,us6000kq2p,2023-09-08T14:18:33.040Z,"south of Tonga",earthquake,10.89,1.87,0.07,65,reviewed,us,us
+2023-06-25T03:06:26.158Z,-24.1652,-175.7184,10,4.9,mb,42,121,3.019,1.29,us,us7000kaxn,2023-09-08T14:18:39.040Z,"south of Tonga",earthquake,10.17,1.232,0.053,110,reviewed,us,us
+2023-06-25T02:24:11.047Z,29.9905,139.9122,10,4.5,mb,44,95,3.116,0.81,us,us7000kaxi,2024-01-18T20:20:59.827Z,"Izu Islands, Japan region",earthquake,9.41,1.871,0.084,42,reviewed,us,us
+2023-06-25T01:17:22.771Z,29.9143,139.937,12.482,5.2,mww,101,71,3.193,0.81,us,us7000kax2,2023-09-08T14:18:39.040Z,"Izu Islands, Japan region",earthquake,8.9,3.657,0.055,32,reviewed,us,us
+2023-06-25T01:12:51.675Z,29.8978,139.8845,10,4.7,mww,67,125,3.208,0.77,us,us7000kawy,2023-09-08T14:18:39.040Z,"Izu Islands, Japan region",earthquake,9.73,1.866,0.098,10,reviewed,us,us
+2023-06-25T00:58:35.418Z,-24.2319,-175.4991,10,5.4,mww,95,53,3.06,0.51,us,us7000kaww,2023-09-08T14:18:39.040Z,"south of Tonga",earthquake,7.09,1.664,0.086,13,reviewed,us,us
+2023-06-25T00:14:32.169Z,29.8569,140.1393,10,4.5,mb,69,65,3.26,0.57,us,us6000kq2n,2023-09-08T14:18:33.040Z,"Izu Islands, Japan region",earthquake,9.35,1.848,0.067,65,reviewed,us,us
+2023-06-24T22:54:08.250Z,12.1894,-88.1253,35,4.5,mb,63,82,1.191,0.57,us,us7000kawm,2023-08-26T20:54:28.040Z,"95 km SW of Jiquilillo, Nicaragua",earthquake,6.28,1.918,0.046,136,reviewed,us,us
+2023-06-24T22:12:11.732Z,-23.0901,-66.4745,217.805,4.5,mb,51,67,1.576,0.75,us,us7000kawh,2023-08-26T20:54:08.040Z,"82 km W of El Aguilar, Argentina",earthquake,7.46,7.337,0.118,22,reviewed,us,us
+2023-06-24T21:35:51.758Z,-29.2661,60.8846,10,4.6,mb,16,81,9.307,0.58,us,us6000kpwc,2023-08-26T20:54:21.040Z,"Southwest Indian Ridge",earthquake,13.48,1.904,0.164,11,reviewed,us,us
+2023-06-24T20:51:24.364Z,47.0148,80.1465,19.838,4.5,mb,57,46,1.272,0.77,us,us7000kaw0,2023-08-26T20:54:28.040Z,"36 km E of Aqtoghay, Kazakhstan",earthquake,2.9,4.721,0.086,40,reviewed,us,us
+2023-06-24T15:17:52.438Z,32.4905,142.4815,10,4.7,mb,53,100,2.331,0.67,us,us7000kaut,2023-08-26T20:54:28.040Z,"Izu Islands, Japan region",earthquake,9.66,1.875,0.037,216,reviewed,us,us
+2023-06-24T14:55:40.150Z,-12.65,66.0925,10,4.8,mb,45,64,7.533,0.62,us,us7000kaup,2023-08-26T20:54:28.040Z,"Mid-Indian Ridge",earthquake,11.55,1.855,0.079,50,reviewed,us,us
+2023-06-24T10:05:58.253Z,-6.3554,130.1497,164.01,4.6,mb,67,50,1.837,0.69,us,us7000katd,2023-08-26T20:54:28.040Z,"299 km WSW of Tual, Indonesia",earthquake,8.72,7.389,0.067,68,reviewed,us,us
+2023-06-24T07:31:35.085Z,-23.8487,-175.8353,3.867,4.5,mb,19,133,2.729,0.99,us,us6000kpvz,2023-08-26T20:54:21.040Z,"291 km SSW of ‘Ohonua, Tonga",earthquake,12.6,5.414,0.15,13,reviewed,us,us
+2023-06-24T04:31:10.829Z,14.8953,147.4039,10,4.6,mb,22,73,1.597,0.76,us,us6000kpvq,2023-08-26T20:54:21.040Z,"180 km ESE of Saipan, Northern Mariana Islands",earthquake,11.38,1.927,0.173,11,reviewed,us,us
+2023-06-24T03:31:32.906Z,-8.0469,-74.4956,157.92,4.9,mb,93,57,1.802,1.03,us,us7000kart,2023-08-26T20:54:28.040Z,"37 km N of Pucallpa, Peru",earthquake,7.5,5.504,0.026,452,reviewed,us,us
+2023-06-24T01:35:10.036Z,44.956,-28.0455,10,4.9,mb,90,38,7.431,0.51,us,us7000kare,2023-08-26T20:54:28.040Z,"northern Mid-Atlantic Ridge",earthquake,9.88,1.814,0.03,342,reviewed,us,us
+2023-06-24T00:58:30.728Z,37.2583,142.0024,39.803,4.7,mwr,193,119,3.124,0.48,us,us7000kard,2023-08-26T20:54:28.040Z,"87 km E of Tomioka, Japan",earthquake,7.72,5.168,0.061,26,reviewed,us,us
+2023-06-23T23:34:18.673Z,-22.9826,170.6279,10,4.5,mb,18,69,2.959,0.59,us,us6000kp7p,2023-08-26T20:54:21.040Z,"southeast of the Loyalty Islands",earthquake,6.3,1.888,0.205,7,reviewed,us,us
+2023-06-23T23:05:52.281Z,-15.3499,-177.3496,10,5.6,mww,68,43,1.277,0.69,us,us7000kar4,2023-08-26T20:54:28.040Z,"141 km SE of Alo, Wallis and Futuna",earthquake,6.93,1.785,0.098,10,reviewed,us,us
+2023-06-23T21:50:55.318Z,45.0134,-27.9769,10,4.8,mb,62,53,7.474,0.56,us,us6000kp7s,2023-08-26T20:54:21.040Z,"northern Mid-Atlantic Ridge",earthquake,9.74,1.823,0.084,43,reviewed,us,us
+2023-06-23T21:48:25.388Z,44.9547,-28.0502,10,5.6,mww,146,46,7.431,0.41,us,us7000kaqm,2023-08-26T20:54:28.040Z,"northern Mid-Atlantic Ridge",earthquake,9.02,1.781,0.03,105,reviewed,us,us
+2023-06-23T21:01:51.234Z,45.0874,-28.0033,10,4.5,mb,82,55,7.55,0.43,us,us7000kaqn,2023-08-26T20:54:28.040Z,"northern Mid-Atlantic Ridge",earthquake,9.62,1.756,0.059,84,reviewed,us,us
+2023-06-23T19:12:00.691Z,13.6877,120.6296,148.544,4.5,mb,102,98,9.091,0.79,us,us7000kapj,2023-08-26T20:54:28.040Z,"15 km S of Calatagan, Philippines",earthquake,10.82,7.092,0.059,90,reviewed,us,us
+2023-06-23T19:11:19.148Z,44.9921,-27.9487,10,4.8,mb,126,23,7.448,0.49,us,us7000kapm,2023-08-26T20:54:28.040Z,"northern Mid-Atlantic Ridge",earthquake,9.84,1.802,0.055,102,reviewed,us,us
+2023-06-23T19:08:49.740Z,44.9723,-27.9893,10,5.4,mww,112,56,7.436,0.8,us,us7000kape,2023-08-26T20:54:28.040Z,"northern Mid-Atlantic Ridge",earthquake,7.54,1.772,0.039,63,reviewed,us,us
+2023-06-23T19:07:38.257Z,20.8887,108.9702,13.775,4.6,mb,101,44,2.025,0.67,us,us7000kapb,2023-08-26T20:54:28.040Z,"southeastern China",earthquake,5.82,2.98,0.07,67,reviewed,us,us
+2023-06-23T19:06:16.025Z,-15.1566,-172.9883,35,5.4,mww,135,42,2.514,1.18,us,us7000kap9,2023-10-12T18:26:49.712Z,"123 km NE of Hihifo, Tonga",earthquake,7.48,1.811,0.098,10,reviewed,us,us
+2023-06-23T17:39:13.135Z,45.8109,143.1203,314,5.6,mww,153,52,1.175,0.78,us,us7000kane,2023-08-26T20:54:27.040Z,"94 km NE of Hamatonbetsu, Japan",earthquake,8.2,1.829,0.038,65,reviewed,us,us
+2023-06-23T16:06:52.613Z,-33.4292,77.8077,10,4.6,mb,20,81,38.872,0.37,us,us6000kp7c,2023-08-26T20:54:20.040Z,"Mid-Indian Ridge",earthquake,15.06,1.9,0.141,15,reviewed,us,us
+2023-06-23T15:43:30.278Z,25.3645,141.317,140.621,4.5,mb,51,107,7.834,0.78,us,us7000kamr,2023-08-26T20:54:27.040Z,"Volcano Islands, Japan region",earthquake,11.85,7.019,0.065,70,reviewed,us,us
+2023-06-23T15:14:02.807Z,44.9892,-28.1638,10,4.5,mb,20,78,7.486,1.09,us,us6000kp7a,2023-08-26T20:54:20.040Z,"northern Mid-Atlantic Ridge",earthquake,9.75,1.915,0.145,14,reviewed,us,us
+2023-06-23T15:13:08.466Z,44.8104,-27.9149,10,5.3,mww,67,73,7.266,0.84,us,us7000kamk,2023-08-26T20:54:27.040Z,"northern Mid-Atlantic Ridge",earthquake,10.82,1.87,0.041,57,reviewed,us,us
+2023-06-23T15:12:06.511Z,44.8034,-28.1394,10,4.6,mb,34,61,7.303,0.57,us,us6000kp79,2023-08-26T20:54:20.040Z,"northern Mid-Atlantic Ridge",earthquake,6.63,1.852,0.078,49,reviewed,us,us
+2023-06-23T13:42:21.569Z,44.9118,-28.0536,10,4.5,mb,75,61,7.39,0.37,us,us7000kakh,2023-08-26T20:54:27.040Z,"northern Mid-Atlantic Ridge",earthquake,10.76,1.874,0.058,88,reviewed,us,us
+2023-06-23T13:27:53.913Z,44.8921,-28.0466,10,5.2,mww,106,52,7.37,0.56,us,us7000kakb,2023-08-26T20:54:27.040Z,"northern Mid-Atlantic Ridge",earthquake,8.07,1.348,0.053,34,reviewed,us,us
+2023-06-23T11:30:55.228Z,-9.0684,112.6486,120.514,4.6,mb,57,106,1.601,0.57,us,us7000kaip,2023-08-26T20:54:27.040Z,"95 km S of Dampit, Indonesia",earthquake,4.66,7.816,0.085,41,reviewed,us,us
+2023-06-23T07:26:28.156Z,-27.0949,-176.6428,22.953,5.1,mww,46,120,2.424,0.61,us,us7000kai7,2023-08-26T20:54:27.040Z,"Kermadec Islands region",earthquake,9.93,5.43,0.089,12,reviewed,us,us
+2023-06-23T06:42:56.359Z,2.6571,95.878,28.14,4.8,mb,47,185,2.164,0.52,us,us7000kai5,2023-08-26T20:54:27.040Z,"59 km WNW of Sinabang, Indonesia",earthquake,7.46,5.535,0.098,32,reviewed,us,us
+2023-06-23T00:58:07.701Z,-15.7591,-173.547,20.916,4.5,mb,22,64,2.906,0.48,us,us7000kahb,2023-08-26T20:54:27.040Z,"34 km NE of Hihifo, Tonga",earthquake,8.32,5.605,0.145,14,reviewed,us,us
+2023-06-22T20:10:28.579Z,-22.7597,172.6548,10,4.6,mb,45,93,4.812,0.98,us,us7000kafg,2023-08-26T20:54:27.040Z,"southeast of the Loyalty Islands",earthquake,5.98,1.837,0.089,39,reviewed,us,us
+2023-06-22T19:33:44.142Z,-28.6819,-176.4541,10,5.1,mb,38,73,1.409,1.39,us,us7000kaf3,2023-08-26T20:54:27.040Z,"Kermadec Islands region",earthquake,10.08,1.796,0.091,39,reviewed,us,us
+2023-06-22T19:27:57.696Z,12.3267,-88.151,35,4.8,mb,86,156,1.577,1.02,us,us7000kaf1,2023-08-26T20:54:27.040Z,"89 km WSW of Jiquilillo, Nicaragua",earthquake,5.11,1.881,0.034,267,reviewed,us,us
+2023-06-22T18:59:03.187Z,-4.0001,100.697,10,4.5,mb,42,177,2.281,0.97,us,us7000kaen,2023-08-26T20:54:27.040Z,"southwest of Sumatra, Indonesia",earthquake,8.82,1.916,0.108,25,reviewed,us,us
+2023-06-22T17:43:57.648Z,-31.5395,-177.9009,33.435,4.6,mb,30,172,2.27,1.03,us,us6000kp6b,2023-08-26T20:54:20.040Z,"Kermadec Islands region",earthquake,11.35,2.219,0.152,13,reviewed,us,us
+2023-06-22T17:33:46.493Z,34.3441,141.4584,21.292,4.6,mb,91,116,1.839,0.87,us,us7000kae2,2023-08-26T20:54:26.040Z,"137 km SE of Katsuura, Japan",earthquake,8.97,4.625,0.051,115,reviewed,us,us
+2023-06-22T16:37:40.630Z,-15.6237,167.6405,126.125,4.6,mb,77,100,5.847,0.88,us,us7000kadr,2023-08-26T20:54:26.040Z,"52 km ESE of Luganville, Vanuatu",earthquake,9.35,4.572,0.076,58,reviewed,us,us
+2023-06-22T16:12:30.515Z,-54.7429,-28.8836,10,4.7,mb,42,80,4.456,0.93,us,us6000kp67,2023-08-26T20:54:20.040Z,"South Sandwich Islands region",earthquake,12.06,1.829,0.106,30,reviewed,us,us
+2023-06-22T14:51:14.848Z,-24.4662,-175.9166,10,4.9,mb,26,82,3.346,0.84,us,us7000kad4,2023-08-26T20:54:26.040Z,"south of Tonga",earthquake,6.62,1.776,0.068,67,reviewed,us,us
+2023-06-22T10:30:38.663Z,43.1273,141.8538,159.916,4.6,mb,95,83,1.127,0.75,us,us7000kaar,2023-08-26T20:54:26.040Z,"Hokkaido, Japan region",earthquake,6.76,5.533,0.033,275,reviewed,us,us
+2023-06-22T09:53:09.576Z,-6.336,131.1564,60.901,4.6,mb,32,102,2.191,0.66,us,us7000kaai,2023-08-26T20:54:26.040Z,"193 km WSW of Tual, Indonesia",earthquake,7.91,7.135,0.112,24,reviewed,us,us
+2023-06-22T08:35:40.744Z,-59.7447,-24.6883,10,4.6,mb,36,178,14.824,0.46,us,us6000kp63,2023-08-26T20:54:20.040Z,"South Sandwich Islands region",earthquake,12.45,1.936,0.098,35,reviewed,us,us
+2023-06-22T07:36:53.979Z,-24.5361,-175.7791,10,5.2,mb,85,117,3.392,0.4,us,us7000ka9z,2023-08-26T20:54:26.040Z,"south of Tonga",earthquake,4.29,1.861,0.031,337,reviewed,us,us
+2023-06-22T05:49:04.210Z,-24.1261,-175.9739,10,4.9,mb,55,85,3.027,0.53,us,us7000ka9r,2023-08-26T20:54:26.040Z,"south of Tonga",earthquake,9.87,1.806,0.051,122,reviewed,us,us
+2023-06-22T04:23:13.436Z,32.5711,142.4948,10,4.6,mb,51,63,2.321,0.45,us,us7000ka97,2024-01-18T20:19:41.831Z,"Izu Islands, Japan region",earthquake,9.47,1.642,0.055,98,reviewed,us,us
+2023-06-22T02:42:27.345Z,44.0179,33.4058,23.472,4.7,mww,114,25,2.103,0.54,us,us7000ka91,2024-04-05T12:56:57.082Z,"51 km SW of Foros, Ukraine",earthquake,6.18,4.378,0.06,27,reviewed,us,us
+2023-06-22T02:23:43.956Z,-16.1622,178.5934,10,4.5,mb,17,50,1.657,0.72,us,us6000kp5n,2023-08-26T20:54:19.040Z,"Fiji",earthquake,9.19,1.866,0.191,9,reviewed,us,us
+2023-06-22T02:13:28.479Z,-23.6369,-175.7688,35,4.8,mww,32,156,2.51,0.74,us,us7000ka8y,2023-08-26T20:54:26.040Z,"267 km SSW of ‘Ohonua, Tonga",earthquake,11.43,1.891,0.098,10,reviewed,us,us
+2023-06-22T01:24:16.349Z,26.3496,127.8415,37.098,5,mww,81,64,0.619,0.73,us,us7000ka8v,2023-08-26T20:54:26.040Z,"2 km WSW of Gushikawa, Japan",earthquake,2.66,6.265,0.08,15,reviewed,us,us
+2023-06-22T00:26:16.313Z,-10.0688,160.8802,48.446,4.9,mb,80,100,1.112,0.42,us,us7000ka8n,2023-08-26T20:54:26.040Z,"121 km WNW of Kirakira, Solomon Islands",earthquake,8.16,6.895,0.07,63,reviewed,us,us
+2023-06-22T00:12:56.808Z,15.4378,96.2622,13.561,4.9,mb,99,63,3.949,0.5,us,us7000ka8l,2023-08-26T20:54:26.040Z,"112 km SSE of Pyapon, Myanmar",earthquake,8.81,4.372,0.063,80,reviewed,us,us
+2023-06-21T23:57:02.272Z,-15.339,-177.4629,9.515,4.5,mb,10,122,1.207,0.22,us,us6000kp5g,2023-08-26T20:54:19.040Z,"133 km SSE of Alo, Wallis and Futuna",earthquake,9.86,4.212,0.382,2,reviewed,us,us
+2023-06-21T21:00:29.075Z,-29.7493,-177.4104,55.225,4.5,mb,19,190,0.658,0.42,us,us6000kp58,2023-08-26T20:54:19.040Z,"Kermadec Islands, New Zealand",earthquake,11.1,7.967,0.18,9,reviewed,us,us
+2023-06-21T18:02:19.937Z,-23.9835,-175.7336,10,4.6,mb,31,72,2.843,1.02,us,us7000ka67,2023-08-26T20:54:25.040Z,"Tonga region",earthquake,10.72,1.839,0.08,46,reviewed,us,us
+2023-06-21T15:24:43.550Z,-60.4494,-27.0376,10,5.2,mb,90,97,17.686,0.53,us,us7000ka4s,2023-08-26T20:54:25.040Z,"South Sandwich Islands region",earthquake,5.84,1.775,0.071,65,reviewed,us,us
+2023-06-21T14:19:25.493Z,46.4045,152.8687,31.016,4.5,mb,35,143,7.402,0.41,us,us6000kp57,2023-08-26T20:54:19.040Z,"Kuril Islands",earthquake,8.66,4.794,0.122,20,reviewed,us,us
+2023-06-21T13:54:37.707Z,-11.6513,166.3832,60.11,4.7,mb,78,42,6.699,0.45,us,us7000ka47,2023-08-26T20:54:25.040Z,"120 km SSE of Lata, Solomon Islands",earthquake,3.78,6.534,0.055,102,reviewed,us,us
+2023-06-21T12:34:27.218Z,-6.4355,143.5496,11.095,4.6,mb,40,101,4.636,0.45,us,us7000ka34,2023-08-26T20:54:25.040Z,"33 km SSW of Mendi, Papua New Guinea",earthquake,9.45,4.441,0.105,27,reviewed,us,us
+2023-06-21T10:08:03.077Z,-28.6843,-176.0106,10,4.8,mb,23,121,1.77,1.04,us,us7000ka2k,2023-08-26T20:54:25.040Z,"Kermadec Islands region",earthquake,10.14,1.896,0.131,18,reviewed,us,us
+2023-06-21T09:25:32.473Z,-4.1337,142.0009,108.538,4.5,mb,32,108,2.065,0.47,us,us7000ka25,2023-08-26T20:54:25.040Z,"91 km W of Ambunti, Papua New Guinea",earthquake,10.86,6.151,0.111,24,reviewed,us,us
+2023-06-21T08:54:05.246Z,47.942,151.1729,237.348,4.5,mb,83,112,5.791,0.89,us,us7000ka1z,2023-08-26T20:54:25.040Z,"Kuril Islands",earthquake,8.15,6.164,0.029,337,reviewed,us,us
+2023-06-21T08:18:23.061Z,-22.0224,-179.6254,579.808,4.5,mb,68,38,4.201,0.58,us,us7000ka1q,2024-01-18T20:19:28.177Z,"south of the Fiji Islands",earthquake,11.78,6.375,0.045,144,reviewed,us,us
+2023-06-21T05:43:33.453Z,-29.4452,-176.4698,10,4.9,mb,58,60,1.279,1.31,us,us7000ka18,2024-01-18T20:19:23.564Z,"Kermadec Islands region",earthquake,8.27,1.8,0.072,61,reviewed,us,us
+2023-06-21T05:12:22.112Z,28.0017,56.0478,10,4.9,mww,95,49,3.047,0.73,us,us7000ka13,2023-08-26T20:54:25.040Z,"36 km SSE of Ḩājjīābād, Iran",earthquake,5.09,1.721,0.089,12,reviewed,us,us
+2023-06-21T04:10:53.045Z,-12.7671,-14.7485,10,5.5,mww,95,42,4.819,0.62,us,us7000ka0y,2023-08-26T20:54:25.040Z,"southern Mid-Atlantic Ridge",earthquake,9.16,1.773,0.059,28,reviewed,us,us
+2023-06-21T04:02:53.248Z,-12.8249,-14.9883,10,4.6,mb,40,80,4.901,0.64,us,us7000ka0x,2023-08-26T20:54:25.040Z,"southern Mid-Atlantic Ridge",earthquake,5.91,1.879,0.102,30,reviewed,us,us
+2023-06-21T03:58:22.423Z,-12.8068,-14.6775,10,4.6,mb,29,132,32.419,0.68,us,us7000ka1v,2023-08-26T20:54:25.040Z,"southern Mid-Atlantic Ridge",earthquake,7.01,1.893,0.107,26,reviewed,us,us
+2023-06-21T03:38:31.123Z,-24.1926,-175.4003,10,4.7,mb,31,96,3.014,0.62,us,us6000kp4l,2023-08-26T20:54:19.040Z,"south of Tonga",earthquake,5.34,1.874,0.127,19,reviewed,us,us
+2023-06-21T03:37:20.174Z,-12.6995,-14.3575,10,4.5,mb,18,72,4.737,0.98,us,us6000kp4k,2023-08-26T20:54:19.040Z,"southern Mid-Atlantic Ridge",earthquake,11.2,1.861,0.144,14,reviewed,us,us
+2023-06-21T03:34:52.277Z,-12.8448,-14.6734,10,4.6,mb,19,81,4.891,0.73,us,us6000kp4m,2023-08-26T20:54:19.040Z,"southern Mid-Atlantic Ridge",earthquake,13.61,1.902,0.146,14,reviewed,us,us
+2023-06-21T02:47:18.225Z,15.4201,96.1549,10,4.6,mb,66,69,4.03,0.83,us,us7000ka0g,2024-01-18T20:19:17.343Z,"108 km SSE of Pyapon, Myanmar",earthquake,9.34,1.88,0.082,45,reviewed,us,us
+2023-06-21T02:20:39.823Z,-6.081,151.1438,10,4.9,mb,71,66,2.135,0.42,us,us7000ka0d,2023-08-26T20:54:25.040Z,"125 km ESE of Kimbe, Papua New Guinea",earthquake,8.05,1.856,0.074,58,reviewed,us,us
+2023-06-21T02:10:42.233Z,9.1371,93.367,10,4.5,mb,22,111,8.455,0.89,us,us6000kp4j,2023-08-26T20:54:19.040Z,"287 km SSE of Port Blair, India",earthquake,11.11,1.92,0.171,10,reviewed,us,us
+2023-06-20T23:33:47.635Z,33.7277,136.0713,410.377,5,mww,125,72,1.801,0.57,us,us7000k9zd,2023-08-26T20:54:25.040Z,"8 km E of Shingū, Japan",earthquake,9.84,6.203,0.093,11,reviewed,us,us
+2023-06-20T23:07:14.497Z,29.8792,-42.7924,10,4.5,mb,54,146,22.355,0.59,us,us7000k9z7,2024-01-18T20:19:09.407Z,"northern Mid-Atlantic Ridge",earthquake,11.51,1.91,0.084,42,reviewed,us,us
+2023-06-20T23:02:01.499Z,-23.2966,170.7936,10,4.9,mb,49,59,3.159,0.75,us,us7000ka2s,2023-08-26T20:54:25.040Z,"southeast of the Loyalty Islands",earthquake,9.16,1.826,0.104,29,reviewed,us,us
+2023-06-20T20:50:46.451Z,-37.1099,-96.094,10,4.6,mb,99,110,19.053,0.55,us,us6000knnt,2023-08-26T20:54:19.040Z,"southeast of Easter Island",earthquake,11.11,1.736,0.057,94,reviewed,us,us
+2023-06-20T19:59:16.163Z,-17.4349,-178.8012,553.432,5.7,mww,248,22,3.178,0.75,us,us7000k9xm,2023-08-26T20:54:24.040Z,"211 km ENE of Levuka, Fiji",earthquake,8.53,3.165,0.083,14,reviewed,us,us
+2023-06-20T17:07:57.298Z,-23.7361,-175.8594,10,5,mb,70,99,2.625,0.72,us,us7000k9wu,2023-08-26T20:54:24.040Z,"Tonga region",earthquake,9.19,1.716,0.074,63,reviewed,us,us
+2023-06-20T17:02:51.492Z,0.9148,-28.3025,10,5.3,mww,161,32,14.716,0.53,us,us7000k9wt,2023-08-26T20:54:24.040Z,"central Mid-Atlantic Ridge",earthquake,8.92,1.683,0.073,18,reviewed,us,us
+2023-06-20T15:41:46.337Z,-23.8496,-175.64,22.055,5.2,mww,109,70,2.698,0.62,us,us7000k9wi,2023-08-26T20:54:24.040Z,"286 km SSW of ‘Ohonua, Tonga",earthquake,7.99,3.467,0.089,12,reviewed,us,us
+2023-06-20T15:01:24.970Z,29.8116,-42.7504,10,4.5,mb,59,120,37.943,0.58,us,us6000knnk,2023-08-26T20:54:18.040Z,"northern Mid-Atlantic Ridge",earthquake,3.87,1.897,0.081,45,reviewed,us,us
+2023-06-20T14:38:49.627Z,-4.4815,145.0043,10,4.5,mb,47,68,4.716,0.62,us,us7000k9w2,2023-08-26T20:54:24.040Z,"113 km ESE of Angoram, Papua New Guinea",earthquake,8.86,1.902,0.088,40,reviewed,us,us
+2023-06-20T10:21:02.523Z,-24.3099,-175.8812,10,4.7,mb,25,135,3.187,0.29,us,us6000knnb,2023-08-26T20:54:18.040Z,"south of Tonga",earthquake,6.61,1.81,0.138,16,reviewed,us,us
+2023-06-20T09:42:02.497Z,-23.6924,-175.7628,10,4.6,mb,17,121,2.563,0.35,us,us6000knne,2023-08-26T20:54:18.040Z,"273 km SSW of ‘Ohonua, Tonga",earthquake,9.86,1.832,0.183,9,reviewed,us,us
+2023-06-20T09:38:24.658Z,-23.8198,-175.673,10,4.7,mb,21,121,2.673,0.55,us,us6000knn9,2023-08-26T20:54:18.040Z,"Tonga region",earthquake,11.19,1.758,0.166,11,reviewed,us,us
+2023-06-20T09:04:30.291Z,-22.3167,-67.7945,179.433,4.6,mb,39,43,0.725,0.35,us,us7000k9tr,2023-08-26T20:54:14.040Z,"77 km NNE of San Pedro de Atacama, Chile",earthquake,7.7,5.44,0.112,24,reviewed,us,us
+2023-06-20T08:56:39.756Z,-5.6173,131.0552,90.612,4.6,mb,27,111,1.58,0.81,us,us7000k9tq,2023-08-26T20:54:24.040Z,"Banda Sea",earthquake,8.82,6.864,0.128,18,reviewed,us,us
+2023-06-20T08:39:17.895Z,-0.9713,98.6027,19.993,5.5,mww,142,40,2.482,0.77,us,us7000k9ti,2023-08-26T20:54:24.040Z,"160 km NW of Tuapejat, Indonesia",earthquake,6.81,3.356,0.093,11,reviewed,us,us
+2023-06-20T07:44:51.362Z,-0.9601,98.4763,18.664,4.6,mb,46,93,2.423,0.56,us,us7000k9te,2023-08-26T20:54:24.040Z,"171 km NW of Tuapejat, Indonesia",earthquake,10.23,4.171,0.102,29,reviewed,us,us
+2023-06-20T04:08:58.773Z,9.7527,125.8107,10,4.5,mb,18,134,27.674,0.38,us,us6000knn7,2024-01-18T20:18:45.871Z,"21 km NE of Gigaquit, Philippines",earthquake,11.01,1.897,0.15,13,reviewed,us,us
+2023-06-20T03:45:38.092Z,-23.809,-175.6816,10,5.1,mww,53,115,2.664,0.74,us,us7000k9sj,2023-08-26T20:54:24.040Z,"283 km SSW of ‘Ohonua, Tonga",earthquake,9.55,1.564,0.098,10,reviewed,us,us
+2023-06-20T01:45:41.630Z,5.8912,126.3995,92.963,4.5,mb,49,110,1.427,0.74,us,us7000k9s2,2023-08-26T20:54:24.040Z,"57 km SSE of Pondaguitan, Philippines",earthquake,9.82,6.367,0.097,31,reviewed,us,us
+2023-06-19T22:40:09.189Z,-4.4717,144.8664,10,5.1,mb,135,57,4.588,0.58,us,us7000k9qk,2023-08-26T20:54:24.040Z,"99 km ESE of Angoram, Papua New Guinea",earthquake,8.29,1.819,0.053,114,reviewed,us,us
+2023-06-19T22:32:12.579Z,-20.4409,-177.6266,480.873,4.6,mb,55,71,2.38,0.63,us,us7000k9q7,2023-08-26T20:54:24.040Z,"255 km WNW of Houma, Tonga",earthquake,12.57,6.738,0.096,32,reviewed,us,us
+2023-06-19T21:16:29.285Z,2.071,128.3152,92.57,4.8,mww,159,65,1.601,0.71,us,us7000k9pt,2023-08-26T20:54:24.040Z,"50 km NE of Tobelo, Indonesia",earthquake,6.65,4.56,0.098,10,reviewed,us,us
+2023-06-19T20:44:10.771Z,46.2735,152.97,24.686,4.5,mb,57,102,7.066,0.75,us,us7000k9pj,2023-08-26T20:54:24.040Z,"Kuril Islands",earthquake,10.05,5.159,0.089,37,reviewed,us,us
+2023-06-19T17:47:00.824Z,-23.9487,-175.0544,10,4.5,mb,16,120,2.769,0.4,us,us6000knfz,2023-08-26T20:54:18.040Z,"Tonga region",earthquake,6.18,1.919,0.18,9,reviewed,us,us
+2023-06-19T17:45:43.460Z,46.2079,153.1051,10,4.7,mb,145,117,7.169,0.61,us,us7000k9n3,2023-08-26T20:54:23.040Z,"Kuril Islands",earthquake,9.3,1.849,0.037,224,reviewed,us,us
+2023-06-19T16:45:49.113Z,-4.5419,144.8563,10,4.5,mb,29,134,4.609,0.48,us,us7000k9ms,2023-08-26T20:54:23.040Z,"102 km ESE of Angoram, Papua New Guinea",earthquake,12.73,1.913,0.106,26,reviewed,us,us
+2023-06-19T16:17:50.341Z,5.4391,126.9515,11.668,4.6,mb,49,91,2.118,0.73,us,us7000k9mm,2023-08-26T20:54:23.040Z,"133 km SE of Pondaguitan, Philippines",earthquake,7.79,4.192,0.093,37,reviewed,us,us
+2023-06-19T16:14:11.201Z,-4.4773,144.8507,11.036,4.7,mb,75,120,4.576,0.78,us,us7000k9mj,2023-08-26T20:54:23.040Z,"98 km ESE of Angoram, Papua New Guinea",earthquake,7.9,4.166,0.063,82,reviewed,us,us
+2023-06-19T14:43:46.998Z,-4.4697,144.7088,13.142,4.9,mb,85,65,4.445,0.76,us,us7000k9l2,2023-08-26T20:54:23.040Z,"84 km ESE of Angoram, Papua New Guinea",earthquake,8.74,4.2,0.054,111,reviewed,us,us
+2023-06-19T14:18:09.195Z,46.2022,153.1355,10,4.8,mb,172,117,7.191,0.62,us,us7000k9ks,2023-08-26T20:54:23.040Z,"Kuril Islands",earthquake,9.07,1.829,0.04,196,reviewed,us,us
+2023-06-19T13:42:12.795Z,-23.2554,170.8916,10,4.6,mb,18,116,3.24,1.03,us,us6000knfs,2023-08-26T20:54:18.040Z,"southeast of the Loyalty Islands",earthquake,7.37,1.878,0.245,7,reviewed,us,us
+2023-06-19T13:34:18.513Z,-23.8528,-175.8118,16.664,4.7,mb,22,158,2.729,0.57,us,us6000knfr,2023-08-26T20:54:17.040Z,"291 km SSW of ‘Ohonua, Tonga",earthquake,8.4,4.848,0.137,16,reviewed,us,us
+2023-06-19T12:46:55.054Z,24.0438,142.7916,27.544,4.5,mb,62,110,9.201,0.51,us,us6000knfq,2023-08-26T20:54:17.040Z,"Volcano Islands, Japan region",earthquake,9.64,5.484,0.081,44,reviewed,us,us
+2023-06-19T11:36:50.653Z,15.4018,96.2849,10,4.7,mb,36,101,3.963,0.45,us,us7000k9jy,2024-01-18T20:18:35.523Z,"117 km SSE of Pyapon, Myanmar",earthquake,9.96,1.916,0.114,23,reviewed,us,us
+2023-06-19T11:18:11.960Z,-4.4729,144.8345,23.844,6.2,mww,108,22,4.56,0.61,us,us7000k9jv,2023-08-26T20:54:23.040Z,"96 km ESE of Angoram, Papua New Guinea",earthquake,7.71,3.418,0.049,40,reviewed,us,us
+2023-06-19T11:10:28.581Z,-18.9939,169.3418,249.603,4.5,mb,48,97,4.014,0.63,us,us7000k9ju,2023-08-26T20:54:23.040Z,"Vanuatu",earthquake,10.86,8.435,0.087,39,reviewed,us,us
+2023-06-19T08:55:08.984Z,23.1118,-108.5169,10,5.2,mww,277,84,1.43,0.68,us,us7000k9ja,2023-08-26T20:54:14.040Z,"118 km E of La Playa, Mexico",earthquake,6.16,1.846,0.045,48,reviewed,us,us
+2023-06-19T08:03:18.335Z,-0.171,125.0959,60.603,4.6,mb,43,90,2.456,0.43,us,us7000k9j3,2023-08-26T20:54:23.040Z,"Molucca Sea",earthquake,4.71,8.196,0.089,38,reviewed,us,us
+2023-06-19T07:45:16.796Z,-3.6837,142.9791,10,4.5,mb,25,116,2.552,0.46,us,us6000knfe,2023-08-26T20:54:17.040Z,"61 km NNE of Ambunti, Papua New Guinea",earthquake,10.74,1.886,0.156,12,reviewed,us,us
+2023-06-19T05:19:11.429Z,5.9842,-82.3534,10,5.3,mww,267,76,2.595,0.48,us,us7000k9il,2023-08-26T20:54:23.040Z,"222 km SSW of Río Grande, Panama",earthquake,6.76,1.867,0.066,22,reviewed,us,us
+2023-06-19T05:14:08.669Z,-27.8174,172.1769,10,5.2,mww,51,65,3.927,0.45,us,us7000k9ik,2023-08-26T20:54:23.040Z,"Norfolk Island, Australia region",earthquake,7.97,1.896,0.06,27,reviewed,us,us
+2023-06-19T04:50:45.744Z,42.5016,142.8235,72.622,5,mww,121,69,0.546,0.55,us,us7000k9ic,2023-08-26T20:54:23.040Z,"Hokkaido, Japan region",earthquake,5.88,4.554,0.078,16,reviewed,us,us
+2023-06-19T04:37:39.662Z,9.5029,138.1877,10,4.6,mb,32,81,12.199,0.71,us,us6000knf8,2023-08-26T20:54:17.040Z,"State of Yap, Federated States of Micronesia",earthquake,14.75,1.872,0.125,19,reviewed,us,us
+2023-06-19T04:33:59.272Z,-23.1844,170.6625,10,4.5,mb,17,163,3.02,0.85,us,us6000knf7,2023-08-26T20:54:17.040Z,"southeast of the Loyalty Islands",earthquake,6.38,1.943,0.22,11,reviewed,us,us
+2023-06-19T04:15:44.609Z,-15.6835,-74.5364,42.436,4.8,mb,80,101,4.303,0.79,us,us7000k9i2,2023-08-26T20:54:23.040Z,"22 km NW of Atiquipa, Peru",earthquake,8.42,5.34,0.047,143,reviewed,us,us
+2023-06-19T04:13:49.633Z,15.235,96.2152,10,4.6,mb,31,101,2.932,0.48,us,us6000knf6,2023-08-26T20:54:17.040Z,"129 km SSE of Pyapon, Myanmar",earthquake,8.86,1.885,0.151,13,reviewed,us,us
+2023-06-19T03:21:04.521Z,-44.3182,-81.7822,10,4.6,mb,44,152,7.064,0.59,us,us7000k9hw,2023-08-26T20:54:23.040Z,"West Chile Rise",earthquake,11.43,1.888,0.105,27,reviewed,us,us
+2023-06-19T02:23:08.998Z,-22.6306,-68.7492,112.469,4.8,mwr,58,47,0.616,0.67,us,us7000k9hk,2023-08-26T20:54:15.040Z,"26 km SE of Calama, Chile",earthquake,4.71,3.709,0.058,29,reviewed,us,us
+2023-06-19T01:49:57.034Z,-0.1794,125.208,54.48,4.8,mb,67,39,2.356,0.82,us,us7000k9hf,2023-08-26T20:54:23.040Z,"110 km SE of Modisi, Indonesia",earthquake,6.87,7.093,0.065,74,reviewed,us,us
+2023-06-19T01:40:24.074Z,15.2546,96.2895,13.518,5.6,mww,132,34,2.869,0.76,us,us7000k9he,2023-08-26T20:54:23.040Z,"131 km SSE of Pyapon, Myanmar",earthquake,7.19,3.447,0.078,16,reviewed,us,us
+2023-06-18T21:59:17.213Z,-48.6733,31.1318,8,6,mww,203,18,18.039,0.62,us,us7000k9fi,2023-08-26T20:54:22.040Z,"south of Africa",earthquake,10.38,1.762,0.089,12,reviewed,us,us
+2023-06-18T20:30:21.227Z,23.1671,-108.6922,4,6.4,mww,101,100,1.261,0.73,us,us7000k9f0,2023-08-26T20:54:15.040Z,"Gulf of California",earthquake,5.68,1.597,0.033,88,reviewed,us,us
+2023-06-18T17:57:44.521Z,-7.5792,127.6638,143.953,4.5,mb,71,50,3.766,0.66,us,us7000k9eg,2023-08-26T20:54:22.040Z,"Kepulauan Barat Daya, Indonesia",earthquake,8.16,5.56,0.082,43,reviewed,us,us
+2023-06-18T17:34:00.248Z,10.2332,126.2476,41.736,5.1,mww,172,34,3.212,0.6,us,us7000k9eb,2023-08-26T20:54:22.040Z,"32 km NE of Santa Monica, Philippines",earthquake,7.39,4.753,0.083,14,reviewed,us,us
+2023-06-18T17:16:28.353Z,-23.8042,-175.8024,10,5.2,mww,100,115,2.68,0.79,us,us7000k9e9,2023-08-26T20:54:22.040Z,"286 km SSW of ‘Ohonua, Tonga",earthquake,9.63,1.773,0.098,10,reviewed,us,us
+2023-06-18T17:02:50.074Z,-23.8003,-175.8614,10,4.6,mb,25,115,2.688,1.03,us,us6000kn8v,2023-08-26T20:54:17.040Z,"287 km SSW of ‘Ohonua, Tonga",earthquake,11.7,1.857,0.137,17,reviewed,us,us
+2023-06-18T16:58:44.114Z,31.1917,131.559,35,4.8,mb,48,80,0.998,1.1,us,us7000k9e7,2023-08-26T20:54:22.040Z,"44 km SE of Kushima, Japan",earthquake,4.14,1.91,0.073,58,reviewed,us,us
+2023-06-18T16:34:26.587Z,14.7568,144.2585,10,4.9,mb,53,98,1.555,0.79,us,us7000k9e4,2023-08-26T20:54:22.040Z,"148 km W of San Jose Village, Northern Mariana Islands",earthquake,10.9,1.885,0.077,54,reviewed,us,us
+2023-06-18T15:57:29.073Z,14.842,144.1918,10,4.6,mb,25,101,1.593,0.78,us,us6000kn8s,2023-08-26T20:54:17.040Z,"154 km W of San Jose Village, Northern Mariana Islands",earthquake,7.47,1.906,0.132,17,reviewed,us,us
+2023-06-18T15:53:56.042Z,-23.7375,-175.7243,10,4.6,mb,32,115,2.601,1,us,us7000k9dw,2023-08-26T20:54:22.040Z,"276 km SSW of ‘Ohonua, Tonga",earthquake,6.96,1.75,0.103,28,reviewed,us,us
+2023-06-18T15:41:18.727Z,-23.572,-176.0394,10,4.5,mb,22,131,2.513,0.74,us,us6000kn9b,2023-08-26T20:54:17.040Z,"south of the Fiji Islands",earthquake,7.73,1.757,0.131,20,reviewed,us,us
+2023-06-18T15:35:02.920Z,-23.8663,-175.8529,10,4.8,mb,23,115,2.75,0.76,us,us6000kn92,2023-08-26T20:54:17.040Z,"294 km SSW of ‘Ohonua, Tonga",earthquake,9.89,1.853,0.161,13,reviewed,us,us
+2023-06-18T15:10:16.825Z,-23.7473,-175.92,10,5,mb,33,121,2.649,0.76,us,us6000kn90,2023-08-26T20:54:17.040Z,"284 km SSW of ‘Ohonua, Tonga",earthquake,11.02,1.856,0.07,64,reviewed,us,us
+2023-06-18T15:04:50.814Z,-23.8159,-175.9282,10,5.9,mww,65,70,2.718,0.68,us,us7000k9dk,2023-08-26T20:54:22.040Z,"291 km SSW of ‘Ohonua, Tonga",earthquake,8.24,1.747,0.05,39,reviewed,us,us
+2023-06-18T14:33:58.353Z,-23.8696,-176.0418,10,4.7,mb,20,161,2.797,0.91,us,us6000kn8y,2023-08-26T20:54:17.040Z,"south of the Fiji Islands",earthquake,9.08,1.88,0.153,13,reviewed,us,us
+2023-06-18T14:29:36.581Z,-23.9629,-175.8514,10,5.7,mww,53,72,2.844,0.82,us,us7000k9d8,2023-08-26T20:54:22.040Z,"Tonga region",earthquake,5.18,1.822,0.05,38,reviewed,us,us
+2023-06-18T14:28:45.288Z,-23.9165,-175.977,10,5.1,mb,39,69,2.826,0.65,us,us7000k9d9,2023-08-26T20:54:22.040Z,"Tonga region",earthquake,12.77,1.828,0.041,192,reviewed,us,us
+2023-06-18T14:25:39.146Z,-23.8469,-175.9568,10,5.1,mb,46,121,2.754,0.71,us,us7000k9d7,2023-08-26T20:54:22.040Z,"295 km SSW of ‘Ohonua, Tonga",earthquake,8.67,1.694,0.054,111,reviewed,us,us
+2023-06-18T13:22:19.918Z,-23.8466,-175.5957,10,4.9,mb,42,75,2.689,0.64,us,us7000k9cz,2023-08-26T20:54:22.040Z,"285 km SSW of ‘Ohonua, Tonga",earthquake,10.33,1.829,0.049,130,reviewed,us,us
+2023-06-18T09:59:28.532Z,-15.3895,167.5081,118.51,5.3,mww,96,60,5.979,0.61,us,us7000k9ce,2023-08-26T20:54:22.040Z,"40 km ENE of Luganville, Vanuatu",earthquake,9.69,4.935,0.061,26,reviewed,us,us
+2023-06-18T09:54:45.171Z,15.6691,-95.9744,10,4.5,mb,75,148,0.163,0.75,us,us7000k9cd,2023-08-26T20:54:16.040Z,"20 km ESE of Crucecita, Mexico",earthquake,6.52,1.911,0.043,160,reviewed,us,us
+2023-06-18T09:14:31.656Z,58.1016,-154.6028,84.2,5,mww,,,,0.78,ak,ak0237rn9mb0,2025-06-02T15:40:11.078Z,"59 km N of Karluk, Alaska",earthquake,,0.4,,,reviewed,ak,ak
+2023-06-18T09:10:28.964Z,-0.6767,-77.5799,26.6,5.1,mww,84,121,6.378,0.49,us,us7000k9bu,2023-08-26T20:54:22.040Z,"36 km NE of Archidona, Ecuador",earthquake,3.46,4.951,0.086,13,reviewed,us,us
+2023-06-18T06:56:16.243Z,-33.0507,-179.2808,61.01,4.8,mb,30,96,3.952,0.52,us,us7000k9be,2023-08-26T20:54:22.040Z,"south of the Kermadec Islands",earthquake,9.2,6,0.103,30,reviewed,us,us
+2023-06-18T04:29:34.195Z,1.8842,128.2345,116.374,4.5,mb,37,98,1.405,0.56,us,us6000kn8c,2023-08-26T20:54:16.040Z,"30 km NE of Tobelo, Indonesia",earthquake,8.69,2.856,0.11,24,reviewed,us,us
+2023-06-18T03:58:39.205Z,-23.1548,-66.3098,222.105,4.5,mwr,73,43,1.733,0.9,us,us7000k9al,2023-08-26T20:54:16.040Z,"64 km W of El Aguilar, Argentina",earthquake,7.78,6.192,,,reviewed,us,guc
+2023-06-18T02:58:22.953Z,35.614,79.772,13.774,4.5,mb,40,57,5.595,0.97,us,us7000k9ab,2023-08-26T20:54:21.040Z,"77 km S of Kashitashi, China",earthquake,8.55,4.268,0.094,33,reviewed,us,us
+2023-06-17T23:21:33.393Z,-24.0263,-176.0265,10,4.6,mb,15,158,2.943,0.38,us,us7000kama,2023-08-21T04:19:47.040Z,"south of the Fiji Islands",earthquake,13.27,1.574,0.207,7,reviewed,us,us
+2023-06-17T23:16:21.479Z,-23.8866,-175.6426,10.047,5.4,mww,90,89,2.734,0.57,us,us7000k99n,2023-08-21T04:19:23.040Z,"290 km SSW of ‘Ohonua, Tonga",earthquake,8.81,3.521,0.071,19,reviewed,us,us
+2023-06-17T23:14:02.461Z,-23.7875,-175.473,10,5.1,mb,45,52,2.617,0.44,us,us7000k99p,2023-08-21T04:19:23.040Z,"276 km S of ‘Ohonua, Tonga",earthquake,5.34,1.717,0.119,23,reviewed,us,us
+2023-06-17T23:11:28.583Z,2.6182,126.1509,55.789,4.6,mb,74,82,2.2,0.51,us,us7000k99m,2023-08-21T04:19:23.040Z,"172 km NE of Bitung, Indonesia",earthquake,7.44,2.52,0.071,60,reviewed,us,us
+2023-06-17T22:31:37.479Z,-34.8682,-70.9831,105.16,4.8,mwr,179,55,0.483,0.54,us,us7000k99e,2023-08-21T04:19:22.040Z,"16 km E of Teno, Chile",earthquake,4.88,3.912,0.045,48,reviewed,us,us
+2023-06-17T21:21:58.876Z,-5.2255,150.658,188.318,4.5,mb,39,59,1.819,0.58,us,us7000k995,2023-08-21T04:19:22.040Z,"67 km ENE of Kimbe, Papua New Guinea",earthquake,8.74,7.327,0.105,27,reviewed,us,us
+2023-06-17T21:15:17.815Z,-49.1748,124.807,10,4.7,mb,30,79,16.808,0.42,us,us7000kam6,2023-08-21T04:19:47.040Z,"western Indian-Antarctic Ridge",earthquake,8.74,1.883,0.104,28,reviewed,us,us
+2023-06-17T18:44:57.573Z,-14.9328,-173.2694,8,5.7,mww,87,34,1.764,0.9,us,us7000k98q,2023-08-21T04:19:21.040Z,"126 km NNE of Hihifo, Tonga",earthquake,6.63,1.734,0.093,11,reviewed,us,us
+2023-06-17T17:20:20.862Z,-23.6705,-175.8633,10,4.8,mb,199,69,2.563,0.56,us,us7000k98h,2023-08-21T04:19:21.040Z,"274 km SSW of ‘Ohonua, Tonga",earthquake,9.27,1.764,0.042,182,reviewed,us,us
+2023-06-17T16:17:48.052Z,-4.369,-81.9976,10,4.7,mb,51,63,9.056,0.53,us,us7000k984,2023-08-21T04:19:20.040Z,"83 km WNW of Talara, Peru",earthquake,10.08,1.84,0.072,58,reviewed,us,us
+2023-06-17T16:14:26.397Z,35.6797,79.7754,10,4.6,mb,50,86,5.53,1,us,us7000k983,2023-08-21T04:19:20.040Z,"70 km S of Kashitashi, China",earthquake,8.91,1.88,0.074,55,reviewed,us,us
+2023-06-17T15:35:34.194Z,-15.309,168.1988,10,4.6,mb,19,69,6.406,1.18,us,us7000kam5,2023-08-21T04:19:46.040Z,"113 km ENE of Luganville, Vanuatu",earthquake,10.01,1.885,0.224,8,reviewed,us,us
+2023-06-17T14:29:49.250Z,-14.9586,-173.0206,10,4.5,mb,15,101,2.481,1.11,us,us7000kall,2023-08-21T04:19:45.040Z,"138 km NE of Hihifo, Tonga",earthquake,8.62,1.802,0.205,7,reviewed,us,us
+2023-06-17T13:58:26.807Z,-55.894,-27.1303,87.422,4.6,mb,17,188,5.611,1.12,us,us7000kalw,2023-08-21T04:19:46.040Z,"South Sandwich Islands region",earthquake,15.7,11.764,0.141,19,reviewed,us,us
+2023-06-17T13:37:47.168Z,-23.4687,-175.5378,10,4.6,mb,19,164,2.309,0.53,us,us7000k97k,2023-08-21T04:19:20.040Z,"243 km SSW of ‘Ohonua, Tonga",earthquake,9.51,1.501,0.164,13,reviewed,us,us
+2023-06-17T13:27:46.737Z,-23.8279,-175.9791,10,4.8,mb,25,115,2.741,0.53,us,us7000kalj,2023-08-21T04:19:45.040Z,"294 km SSW of ‘Ohonua, Tonga",earthquake,11.24,1.867,0.103,29,reviewed,us,us
+2023-06-17T13:20:04.222Z,-23.9141,-175.5442,10,4.7,mb,30,123,2.749,1.19,us,us7000kam0,2023-08-21T04:19:46.040Z,"291 km SSW of ‘Ohonua, Tonga",earthquake,6.81,1.869,0.11,25,reviewed,us,us
+2023-06-17T12:30:44.731Z,38.4669,44.9405,10,4.5,mb,101,57,1.487,0.76,us,us7000k970,2023-08-21T04:19:19.040Z,"9 km S of Khowy, Iran",earthquake,6.54,1.879,0.064,71,reviewed,us,us
+2023-06-17T12:09:39.024Z,-23.5294,-175.7246,22.942,4.6,mb,38,115,2.397,0.38,us,us7000kalc,2023-08-21T04:19:44.040Z,"254 km SSW of ‘Ohonua, Tonga",earthquake,9.91,5.194,0.1,33,reviewed,us,us
+2023-06-17T11:42:40.455Z,41.3973,142.6033,53.22,5,mb,124,118,0.744,0.41,us,us7000k96r,2023-08-21T04:19:19.040Z,"85 km SSW of Honchō, Japan",earthquake,6.25,6.581,0.031,333,reviewed,us,us
+2023-06-17T11:36:00.958Z,47.9724,147.3699,417.083,5.6,mww,159,33,3.287,0.6,us,us7000k96n,2023-08-21T04:19:18.040Z,"northwest of the Kuril Islands",earthquake,8.76,5.017,0.056,31,reviewed,us,us
+2023-06-17T11:30:21.965Z,-23.2651,-175.8247,10,5,mb,45,108,6.261,0.5,us,us7000k9bk,2023-08-21T04:19:24.040Z,"231 km SSW of ‘Ohonua, Tonga",earthquake,13.51,1.892,0.081,54,reviewed,us,us
+2023-06-17T11:29:37.410Z,-23.5647,-175.8688,10,4.6,mb,19,165,2.462,0.48,us,us7000kalb,2023-08-21T04:19:44.040Z,"263 km SSW of ‘Ohonua, Tonga",earthquake,6.28,1.954,0.151,18,reviewed,us,us
+2023-06-17T11:26:20.456Z,-23.4652,-175.472,22,6.1,mww,54,60,2.298,0.35,us,us7000k96l,2023-08-21T04:19:18.040Z,"241 km SSW of ‘Ohonua, Tonga",earthquake,5.6,1.9,0.049,40,reviewed,us,us
+2023-06-17T10:15:20.647Z,19.1623,121.2038,36.349,5.5,mww,127,39,3.639,0.49,us,us7000k96f,2023-08-21T04:19:18.040Z,"61 km N of Namuac, Philippines",earthquake,7.95,7.081,0.041,57,reviewed,us,us
+2023-06-17T06:27:45.727Z,-25.9848,70.7644,10,4.6,mb,26,85,14.582,0.75,us,us7000kal1,2023-08-21T04:19:43.040Z,"Mid-Indian Ridge",earthquake,9.89,1.851,0.133,17,reviewed,us,us
+2023-06-17T04:58:16.693Z,7.6011,-82.3225,16.833,5.3,mww,85,128,1.239,1.17,us,us7000k95g,2023-08-21T04:19:16.040Z,"69 km S of Boca Chica, Panama",earthquake,7.41,3.465,0.038,66,reviewed,us,us
+2023-06-17T04:57:42.015Z,40.257,143.7456,10,4.8,mb,48,124,1.812,0.85,us,us7000k95h,2023-08-21T04:19:17.040Z,"165 km E of Noda, Japan",earthquake,8.05,1.875,0.093,36,reviewed,us,us
+2023-06-17T01:55:26.159Z,12.5438,48.224,10,4.7,mb,50,101,5.356,0.95,us,us7000k955,2023-08-21T04:19:16.040Z,"153 km N of Las Khorey, Somalia",earthquake,11.3,1.91,0.094,34,reviewed,us,us
+2023-06-17T00:26:15.154Z,41.1421,142.7329,34,5.6,mww,145,55,0.928,0.7,us,us7000k94b,2023-08-21T04:19:16.040Z,"110 km S of Honchō, Japan",earthquake,7.3,1.791,0.086,13,reviewed,us,us
+2023-06-16T23:53:22.261Z,46.1831,152.7344,10,4.8,mb,102,135,6.92,0.54,us,us7000k942,2023-08-21T04:19:15.040Z,"Kuril Islands",earthquake,4.04,1.829,0.047,141,reviewed,us,us
+2023-06-16T20:59:48.212Z,-23.5275,-175.9471,35.815,4.6,mb,23,115,2.445,0.75,us,us7000kaju,2024-01-18T20:17:41.080Z,"262 km SSW of ?Ohonua, Tonga",earthquake,10.47,6.018,0.151,16,reviewed,us,us
+2023-06-16T20:55:47.944Z,-23.5514,-175.6836,4.179,4.7,mb,17,123,2.412,1.17,us,us7000kajt,2023-08-21T04:19:42.040Z,"Tonga region",earthquake,9.96,5.128,0.209,7,reviewed,us,us
+2023-06-16T20:30:44.730Z,-23.5832,-175.8992,13.985,5.5,mww,186,54,2.487,0.58,us,us7000k92j,2024-01-18T20:17:39.448Z,"266 km SSW of ?Ohonua, Tonga",earthquake,8.45,3.17,0.093,11,reviewed,us,us
+2023-06-16T20:01:58.505Z,-23.7906,-175.7011,28.073,4.7,mb,17,121,2.649,0.67,us,us7000kajw,2024-01-18T20:17:37.697Z,"281 km SSW of ?Ohonua, Tonga",earthquake,5.55,4.964,0.194,8,reviewed,us,us
+2023-06-16T19:24:30.272Z,-23.6273,-175.6507,10,4.5,mb,15,170,2.481,0.91,us,us7000kajq,2023-08-21T04:19:41.040Z,"263 km SSW of ‘Ohonua, Tonga",earthquake,11.85,1.944,0.164,12,reviewed,us,us
+2023-06-16T19:10:51.064Z,-23.5577,-175.6208,16,6.2,mww,120,24,2.408,0.94,us,us7000k91w,2023-08-21T04:19:13.040Z,"254 km SSW of ‘Ohonua, Tonga",earthquake,7.97,1.704,0.041,56,reviewed,us,us
+2023-06-16T18:56:40.798Z,20.0353,121.32,10,4.9,mb,145,55,2.778,0.68,us,us7000k91u,2023-08-21T04:19:12.040Z,"81 km SW of Basco, Philippines",earthquake,7.99,1.838,0.045,158,reviewed,us,us
+2023-06-16T18:19:36.689Z,-23.4698,-175.8593,10,4.7,mb,46,115,2.368,1.02,us,us7000kajm,2023-08-21T04:19:41.040Z,"253 km SSW of ‘Ohonua, Tonga",earthquake,10.04,1.781,0.1,33,reviewed,us,us
+2023-06-16T18:11:52.633Z,-24.1279,-176.636,10,4.8,mb,39,76,3.228,0.6,us,us7000k91e,2023-08-21T04:19:12.040Z,"south of the Fiji Islands",earthquake,6.03,1.797,0.101,32,reviewed,us,us
+2023-06-16T17:43:32.227Z,-6.5498,154.8638,35,4.8,mb,63,68,5.795,0.69,us,us7000k912,2023-08-21T04:19:12.040Z,"73 km WSW of Panguna, Papua New Guinea",earthquake,4.15,1.873,0.083,50,reviewed,us,us
+2023-06-16T17:32:54.596Z,-20.8357,-178.6366,554.243,4.7,mb,151,42,3.225,0.82,us,us7000k910,2023-08-21T04:19:12.040Z,"Fiji region",earthquake,10.93,5.612,0.032,307,reviewed,us,us
+2023-06-16T17:04:33.395Z,-23.4576,-175.8382,10,5,mb,150,45,2.352,0.62,us,us7000k90u,2023-08-21T04:19:11.040Z,"251 km SSW of ‘Ohonua, Tonga",earthquake,8.65,1.736,0.049,142,reviewed,us,us
+2023-06-16T17:01:10.208Z,-23.8276,-175.3838,24.929,4.5,mb,13,131,2.651,1.1,us,us7000kajj,2023-08-21T04:19:41.040Z,"278 km S of ‘Ohonua, Tonga",earthquake,9.18,5.821,0.221,7,reviewed,us,us
+2023-06-16T16:38:28.069Z,46.2145,-0.7295,5,4.8,mww,71,70,3.884,0.94,us,us7000k90p,2026-03-26T16:42:09.910Z,"5 km WNW of Mauzé-sur-le-Mignon, France",earthquake,6.97,1.854,0.051,37,reviewed,us,us
+2023-06-16T16:19:42.285Z,-1.2685,-24.3991,10,4.5,mb,10,175,11.994,0.69,us,us7000kajh,2023-08-21T04:19:41.040Z,"central Mid-Atlantic Ridge",earthquake,15.23,1.953,0.312,4,reviewed,us,us
+2023-06-16T12:58:24.470Z,-24.1627,-67.1137,178.856,4.7,mwr,64,43,1.552,0.69,us,us7000k8x2,2023-08-21T04:19:07.040Z,"80 km W of San Antonio de los Cobres, Argentina",earthquake,7.34,5.784,,,reviewed,us,guc
+2023-06-16T12:24:09.390Z,35.6288,140.7607,44.782,4.9,mwr,98,113,2.259,0.74,us,us7000k8ws,2023-08-21T04:19:07.040Z,"13 km SSW of Hasaki, Japan",earthquake,4.14,5.948,0.068,21,reviewed,us,us
+2023-06-16T11:54:28.365Z,-23.652,-175.6909,10,4.7,mb,30,115,2.511,0.46,us,us7000kajc,2023-08-21T04:19:41.040Z,"266 km SSW of ‘Ohonua, Tonga",earthquake,9.93,1.882,0.117,22,reviewed,us,us
+2023-06-16T11:48:09.720Z,-23.6714,-175.72,31.74,4.5,mb,28,121,2.535,0.59,us,us7000k8wn,2023-08-21T04:19:07.040Z,"Tonga region",earthquake,10.65,5.62,0.135,16,reviewed,us,us
+2023-06-16T10:48:36.251Z,-23.6541,-175.7926,27.504,4.7,mb,27,115,2.532,0.5,us,us7000kak2,2023-08-21T04:19:42.040Z,"270 km SSW of ‘Ohonua, Tonga",earthquake,9.99,3.842,0.123,20,reviewed,us,us
+2023-06-16T10:45:25.568Z,-23.5603,-175.602,20,5.8,mww,102,81,2.408,0.42,us,us7000k8we,2023-08-21T04:19:06.040Z,"254 km SSW of ‘Ohonua, Tonga",earthquake,7.46,1.119,0.068,21,reviewed,us,us
+2023-06-16T10:18:24.936Z,-23.6011,-175.8668,10,4.8,mb,38,121,2.496,0.48,us,us7000k8wb,2024-01-18T20:17:34.549Z,"267 km SSW of ?Ohonua, Tonga",earthquake,5.52,1.87,0.112,25,reviewed,us,us
+2023-06-16T09:25:20.868Z,-23.6744,-175.3652,10,4.9,mb,42,94,2.497,0.76,us,us7000kaj2,2023-08-21T04:19:40.040Z,"261 km S of ‘Ohonua, Tonga",earthquake,6.73,1.674,0.114,24,reviewed,us,us
+2023-06-16T09:06:39.341Z,-8.0178,122.9059,204.616,4.5,mb,15,130,0.902,0.2,us,us7000k8w2,2023-08-21T04:19:06.040Z,"101 km NE of Maumere, Indonesia",earthquake,10.85,6.674,0.156,12,reviewed,us,us
+2023-06-16T08:51:03.519Z,-23.5509,-175.8147,8.709,4.9,mb,36,120,2.436,0.72,us,us7000k8vy,2023-08-21T04:19:06.040Z,"260 km SSW of ‘Ohonua, Tonga",earthquake,11.47,4.846,0.106,28,reviewed,us,us
+2023-06-16T08:41:34.974Z,-23.4104,-175.9564,17.595,5.1,mb,65,120,2.336,0.62,us,us7000k8vx,2023-08-21T04:19:05.040Z,"251 km SSW of ‘Ohonua, Tonga",earthquake,10.94,4.627,0.079,52,reviewed,us,us
+2023-06-16T08:20:26.948Z,-23.4916,-175.8448,31.837,4.5,mb,12,165,2.386,0.64,us,us7000kaiz,2023-08-21T04:19:40.040Z,"255 km SSW of ‘Ohonua, Tonga",earthquake,10.02,7.672,0.181,9,reviewed,us,us
+2023-06-16T08:11:34.184Z,-23.5201,-175.9259,20,6,mww,178,62,2.433,0.46,us,us7000k8vq,2023-08-21T04:19:05.040Z,"261 km SSW of ‘Ohonua, Tonga",earthquake,5.52,1.745,0.063,24,reviewed,us,us
+2023-06-16T07:04:13.395Z,55.3247,-156.7323,9.8,4.7,mb,,,,0.59,ak,ak0237oaxvrl,2023-08-21T04:19:04.040Z,"150 km SE of Chignik, Alaska",earthquake,,1.1,,,reviewed,ak,ak
+2023-06-16T04:46:11.360Z,24.7339,92.0224,10,5,mb,79,60,5.014,0.91,us,us7000k8uw,2023-08-21T04:19:04.040Z,"India-Bangladesh border region",earthquake,6.71,1.839,0.061,86,reviewed,us,us
+2023-06-16T02:39:24.047Z,-5.3971,147.1353,190.872,4.5,mb,28,62,3.982,0.69,us,us7000k8uq,2024-01-18T20:17:31.412Z,"147 km N of Lae, Papua New Guinea",earthquake,9.43,6.508,0.121,20,reviewed,us,us
+2023-06-16T02:03:39.352Z,15.6953,-96.5222,12.649,4.8,mb,93,119,0.405,0.89,us,us7000k8uk,2023-08-21T04:19:03.040Z,"4 km NW of Puerto Ángel, Mexico",earthquake,3.57,4.459,0.029,370,reviewed,us,us
+2023-06-16T00:55:13.465Z,-23.7401,-175.5835,10,4.8,mb,51,121,2.582,0.47,us,us7000k8uf,2023-08-21T04:19:03.040Z,"273 km SSW of ‘Ohonua, Tonga",earthquake,6.37,1.8,0.094,35,reviewed,us,us
+2023-06-15T22:27:23.994Z,-22.0541,169.7722,10,4.5,mb,20,117,2.224,0.38,us,us7000kaca,2023-08-21T04:19:39.040Z,"203 km ESE of Tadine, New Caledonia",earthquake,5.05,1.845,0.18,9,reviewed,us,us
+2023-06-15T21:40:46.721Z,-10.8625,161.2446,10,4.5,mb,46,36,1.906,0.65,us,us7000kac9,2023-08-21T04:19:39.040Z,"86 km WSW of Kirakira, Solomon Islands",earthquake,6.66,1.877,0.095,33,reviewed,us,us
+2023-06-15T19:07:34.544Z,-34.5251,-71.882,41.754,5.4,mww,110,71,0.672,0.93,us,us7000k8rm,2023-08-21T04:19:01.040Z,"49 km WNW of Santa Cruz, Chile",earthquake,3.97,6.05,,,reviewed,us,guc
+2023-06-15T19:03:37.174Z,-12.6047,167.0168,215.637,4.5,mb,84,55,7.619,0.7,us,us7000k8rn,2023-08-21T04:19:01.040Z,"152 km NNW of Sola, Vanuatu",earthquake,8.38,5.089,0.049,125,reviewed,us,us
+2023-06-15T18:06:28.572Z,-22.9936,-177.1067,179,7.2,mww,146,21,2.532,0.89,us,us7000k8qh,2023-08-21T04:19:00.040Z,"274 km SW of Houma, Tonga",earthquake,8.63,1.854,0.054,33,reviewed,us,us
+2023-06-15T17:52:54.600Z,-31.4297,-179.0705,143.156,4.5,mb,43,84,2.378,0.72,us,us7000kace,2023-08-21T04:19:39.040Z,"Kermadec Islands region",earthquake,10.2,5.535,0.119,21,reviewed,us,us
+2023-06-15T16:33:32.971Z,-28.9592,-176.5873,29.051,4.5,mb,16,170,1.205,0.58,us,us7000kac3,2023-08-21T04:19:39.040Z,"Kermadec Islands region",earthquake,7.23,5.435,0.181,10,reviewed,us,us
+2023-06-15T15:40:13.135Z,12.8066,47.9474,10,4.9,mb,141,72,5.146,0.63,us,us7000k8nx,2023-08-21T04:18:59.040Z,"184 km N of Las Khorey, Somalia",earthquake,8.63,1.769,0.051,127,reviewed,us,us
+2023-06-15T09:04:04.318Z,-1.0046,29.254,10,4.6,mb,37,71,1.537,0.77,us,us7000k8m5,2023-08-21T04:18:58.040Z,"46 km WSW of Ntungamo, Uganda",earthquake,9.79,1.88,0.116,22,reviewed,us,us
+2023-06-15T05:54:53.040Z,12.4594,47.9566,10,4.5,mb,45,130,5.084,0.48,us,us7000k8lq,2023-08-21T04:18:58.040Z,"146 km N of Las Khorey, Somalia",earthquake,12.71,1.935,0.096,34,reviewed,us,us
+2023-06-15T05:46:57.626Z,-23.1157,170.3896,10,4.8,mb,40,104,2.76,0.46,us,us7000k8lp,2023-08-21T04:18:58.040Z,"southeast of the Loyalty Islands",earthquake,4.13,1.874,0.109,31,reviewed,us,us
+2023-06-15T04:30:47.350Z,11.6476,142.1874,10,4.9,mb,49,111,5.003,0.59,us,us7000k8lf,2023-08-21T04:18:58.040Z,"276 km NE of Fais, Micronesia",earthquake,9.88,1.602,0.054,107,reviewed,us,us
+2023-06-15T02:19:23.272Z,13.7629,120.7203,112,6.2,mww,146,22,8.189,0.64,us,us7000k8jz,2024-05-13T02:01:00.086Z,"Mindoro, Philippines",earthquake,7.51,1.81,0.034,84,reviewed,us,us
+2023-06-15T01:46:28.063Z,-29.3252,-176.9084,10,5.3,mww,86,57,0.886,0.58,us,us7000k8ju,2023-08-21T04:18:57.040Z,"Kermadec Islands region",earthquake,2.87,1.778,0.083,14,reviewed,us,us
+2023-06-15T01:09:55.814Z,-9.1792,123.9135,35,4.6,mb,60,49,8.008,0.7,us,us7000k8jp,2023-08-21T04:18:57.040Z,"48 km NNE of Naisano Dua, Indonesia",earthquake,9.34,1.847,0.094,34,reviewed,us,us
+2023-06-15T00:01:58.184Z,-29.2585,-177.145,48.209,5.2,mww,72,121,0.678,0.8,us,us7000k8jh,2023-08-21T04:18:56.040Z,"Kermadec Islands, New Zealand",earthquake,10.11,4.835,0.078,16,reviewed,us,us
+2023-06-14T21:40:14.273Z,12.0199,-86.8188,90.04,4.8,mb,134,133,0.573,0.93,us,us7000k8iy,2023-08-21T04:18:56.040Z,"34 km W of Villa El Carmen, Nicaragua",earthquake,6.85,5.209,0.037,223,reviewed,us,us
+2023-06-14T19:56:02.399Z,-29.4731,-176.8014,10,4.6,mb,31,214,0.999,0.93,us,us7000ka42,2023-08-21T04:19:37.040Z,"Kermadec Islands region",earthquake,8.86,1.845,0.146,14,reviewed,us,us
+2023-06-14T18:08:51.141Z,3.5269,126.5868,49.776,4.5,mb,37,105,2.845,0.61,us,us7000k8gx,2023-08-21T04:18:55.040Z,"242 km SSE of Sarangani, Philippines",earthquake,12.56,7.606,0.108,25,reviewed,us,us
+2023-06-14T16:53:53.050Z,-29.1869,-176.778,18.201,5.5,mww,173,57,1.001,0.54,us,us7000k8gg,2024-01-18T20:17:19.502Z,"Kermadec Islands region",earthquake,9.22,3.371,0.08,15,reviewed,us,us
+2023-06-14T14:25:25.117Z,29.1261,130.4176,27.835,4.6,mb,102,99,2.376,0.38,us,us7000k8e1,2023-08-21T04:18:54.040Z,"109 km NE of Tatsugō, Japan",earthquake,5.64,5.128,0.069,64,reviewed,us,us
+2023-06-14T09:09:39.834Z,-6.5253,131.2612,31.595,4.5,mb,23,139,2.405,0.85,us,us7000k8d3,2023-08-21T04:18:53.040Z,"192 km WSW of Tual, Indonesia",earthquake,8.47,2.065,0.14,15,reviewed,us,us
+2023-06-14T05:10:37.959Z,-3.109,142.0729,33.049,4.7,mb,37,111,1.49,0.69,us,us7000k8cd,2023-08-21T04:18:53.040Z,"30 km W of Aitape, Papua New Guinea",earthquake,7.93,4.24,0.072,70,reviewed,us,us
+2023-06-14T04:09:42.329Z,-29.2571,-176.7942,10,4.6,mb,13,187,0.984,0.68,us,us7000ka3g,2023-08-21T04:19:36.040Z,"Kermadec Islands region",earthquake,3.97,1.886,0.272,5,reviewed,us,us
+2023-06-13T23:39:11.063Z,-30.0505,-177.767,47.068,4.9,mb,40,119,0.797,1.05,us,us7000k8a8,2023-08-21T04:18:51.040Z,"Kermadec Islands, New Zealand",earthquake,11.04,5.501,0.114,24,reviewed,us,us
+2023-06-13T23:16:00.501Z,-23.0784,179.1947,559.577,4.8,mb,56,67,5.413,0.97,us,us7000k8a1,2023-08-21T04:18:51.040Z,"south of the Fiji Islands",earthquake,11.45,6.966,0.091,37,reviewed,us,us
+2023-06-13T21:43:53.977Z,-23.2125,-179.86,535.114,4.7,mb,94,57,4.77,0.84,us,us7000k89j,2023-08-21T04:18:51.040Z,"south of the Fiji Islands",earthquake,9.47,6.311,0.037,224,reviewed,us,us
+2023-06-13T21:34:31.028Z,-12.1146,167.082,260.797,4.6,mb,63,57,8.807,0.32,us,us7000k9vr,2023-08-21T04:19:32.040Z,"201 km NNW of Sola, Vanuatu",earthquake,12.08,6.875,0.084,42,reviewed,us,us
+2023-06-13T20:50:56.444Z,33.0446,75.948,14.274,4.6,mb,145,46,2.323,0.87,us,us7000k89b,2023-08-21T04:18:50.040Z,"22 km ENE of Bhadarwāh, India",earthquake,8.05,3.773,0.048,138,reviewed,us,us
+2023-06-13T20:17:56.282Z,41.6983,80.8615,10,4.7,mb,132,33,1.333,0.53,us,us7000k88z,2023-08-21T04:18:50.040Z,"southern Xinjiang, China",earthquake,6.6,1.827,0.05,126,reviewed,us,us
+2023-06-13T19:22:06.134Z,-29.3534,-176.9094,35,4.8,mb,113,98,0.888,0.73,us,us7000k88g,2023-08-21T04:18:50.040Z,"Kermadec Islands region",earthquake,7.55,1.587,0.056,98,reviewed,us,us
+2023-06-13T19:20:54.946Z,-29.415,-176.8817,40.276,4.5,mb,37,137,0.92,0.59,us,us7000k9vw,2023-08-21T04:19:33.040Z,"Kermadec Islands region",earthquake,7,5.192,0.121,25,reviewed,us,us
+2023-06-13T19:01:11.563Z,-29.1166,-177.0415,35,4.9,mb,94,75,0.782,0.7,us,us7000k88d,2023-08-21T04:18:50.040Z,"Kermadec Islands, New Zealand",earthquake,9.13,1.61,0.062,86,reviewed,us,us
+2023-06-13T18:35:54.149Z,-29.2012,-177.0261,35,5.3,mww,108,75,0.784,0.97,us,us7000k883,2024-01-18T20:16:56.791Z,"Kermadec Islands, New Zealand",earthquake,8.59,1.601,0.073,18,reviewed,us,us
+2023-06-13T17:51:42.042Z,-10.2371,161.0975,82.312,4.6,mb,49,103,1.383,0.54,us,us7000k9vl,2023-08-21T04:19:32.040Z,"93 km WNW of Kirakira, Solomon Islands",earthquake,9.87,6.467,0.096,36,reviewed,us,us
+2023-06-13T17:38:18.642Z,-29.346,-177.1333,45.095,5.2,mww,154,53,0.692,0.65,us,us7000k87x,2023-08-21T04:18:49.040Z,"Kermadec Islands, New Zealand",earthquake,8.33,3.257,0.068,21,reviewed,us,us
+2023-06-13T17:03:21.821Z,-29.199,-177.2744,62.415,5.2,mb,120,74,0.568,0.73,us,us7000k87z,2023-08-21T04:18:49.040Z,"Kermadec Islands, New Zealand",earthquake,8.55,4.426,0.056,109,reviewed,us,us
+2023-06-13T17:01:39.340Z,-29.3404,-176.9828,43.863,5.4,mww,134,69,0.823,0.66,us,us7000k87y,2023-08-21T04:18:49.040Z,"Kermadec Islands region",earthquake,9.24,4.793,0.068,21,reviewed,us,us
+2023-06-13T17:00:22.595Z,-29.2435,-177.0723,50.032,5.2,mb,106,56,0.741,0.7,us,us7000k87n,2023-08-21T04:18:49.040Z,"Kermadec Islands, New Zealand",earthquake,9.43,4.725,0.052,121,reviewed,us,us
+2023-06-13T16:16:02.706Z,51.5094,-178.5094,19.214,5.3,mww,151,78,0.195,0.56,us,us7000k86m,2025-05-29T15:40:21.929Z,"135 km WSW of Adak, Alaska",earthquake,2.98,3.135,0.038,68,reviewed,us,us
+2023-06-13T12:57:51.547Z,13.9338,119.9211,35,4.8,mb,130,76,8.801,0.51,us,us7000k85s,2024-01-18T20:16:48.435Z,"14 km WNW of Cabra, Philippines",earthquake,7.69,1.878,0.047,144,reviewed,us,us
+2023-06-13T12:47:43.952Z,-6.2598,142.5893,10,4.6,mb,17,153,4.169,0.29,us,us7000k9va,2023-08-21T04:19:31.040Z,"60 km SW of Tari, Papua New Guinea",earthquake,9.07,1.869,0.193,8,reviewed,us,us
+2023-06-13T12:30:14.663Z,-3.172,147.506,10,5.1,mb,84,49,4.757,0.36,us,us7000k85q,2023-08-21T04:18:48.040Z,"128 km SSE of Lorengau, Papua New Guinea",earthquake,7.15,1.572,0.059,94,reviewed,us,us
+2023-06-13T10:06:45.544Z,-15.4286,-173.7319,78.526,4.5,mb,25,80,2.417,0.47,us,us7000k9v8,2023-08-21T04:19:31.040Z,"58 km N of Hihifo, Tonga",earthquake,10.76,6.321,0.14,15,reviewed,us,us
+2023-06-13T09:31:53.165Z,12.886,-90.9752,38.077,4.6,mb,128,175,1.541,0.46,us,us7000k857,2023-08-21T04:18:47.040Z,"116 km S of Puerto San José, Guatemala",earthquake,8.62,8.233,0.033,265,reviewed,us,us
+2023-06-13T08:03:40.348Z,33.1191,75.9074,10,5.2,mww,121,23,2.271,0.79,us,us7000k850,2023-08-21T04:18:46.040Z,"23 km NE of Bhadarwāh, India",earthquake,7.16,1.72,0.069,20,reviewed,us,us
+2023-06-13T07:51:01.763Z,24.1096,142.8745,33.314,4.5,mb,44,74,12.403,0.67,us,us7000k9v7,2023-08-21T04:19:31.040Z,"Volcano Islands, Japan region",earthquake,10.1,3.941,0.096,32,reviewed,us,us
+2023-06-13T07:45:56.988Z,24.1056,142.869,21.137,4.6,mb,55,57,12.297,0.89,us,us7000k853,2023-08-21T04:18:47.040Z,"Volcano Islands, Japan region",earthquake,12.22,4.912,0.071,60,reviewed,us,us
+2023-06-13T07:36:14.133Z,12.6113,-88.7563,50.419,4.5,mb,51,110,1.109,0.74,us,us7000k84v,2023-08-21T04:18:46.040Z,"77 km SSW of Puerto El Triunfo, El Salvador",earthquake,7.32,6.877,0.042,167,reviewed,us,us
+2023-06-13T07:35:18.465Z,-28.0144,-66.5792,162.732,4.5,mb,43,43,2.553,1.04,us,us7000k84u,2023-08-21T04:18:46.040Z,"54 km SSW of Andalgalá, Argentina",earthquake,5.48,6.295,0.156,12,reviewed,us,us
+2023-06-13T07:01:36.036Z,-23.2722,-179.6043,546.725,4.5,mb,34,102,4.583,0.62,us,us7000k9v9,2023-08-21T04:19:31.040Z,"south of the Fiji Islands",earthquake,13.33,7.036,0.121,20,reviewed,us,us
+2023-06-13T05:50:21.086Z,4.4702,-118.1921,10,4.6,mb,71,84,22.385,0.39,us,us7000k84b,2023-08-21T04:18:46.040Z,"east central Pacific Ocean",earthquake,15,1.9,0.067,65,reviewed,us,us
+2023-06-13T04:40:23.964Z,24.5605,-46.3334,10,4.6,mb,40,118,33.84,0.33,us,us7000k9v4,2023-08-21T04:19:30.040Z,"northern Mid-Atlantic Ridge",earthquake,13.65,1.896,0.068,65,reviewed,us,us
+2023-06-12T23:46:56.731Z,-59.9732,-24.4773,10,4.7,mb,32,90,14.572,0.57,us,us7000k9m1,2023-08-21T04:19:26.040Z,"South Sandwich Islands region",earthquake,15.04,1.891,0.106,27,reviewed,us,us
+2023-06-12T17:38:24.138Z,-16.1512,178.2607,10,4.8,mb,83,121,1.597,0.61,us,us7000k9lw,2023-08-21T04:19:26.040Z,"122 km WNW of Labasa, Fiji",earthquake,11.37,1.812,0.062,79,reviewed,us,us
+2023-06-12T13:51:21.462Z,-20.7968,-178.7354,605.425,4.5,mb,93,78,3.321,0.77,us,us7000k7z4,2023-08-21T04:18:44.040Z,"Fiji region",earthquake,11.94,6.853,0.039,195,reviewed,us,us
+2023-06-12T12:37:19.911Z,-18.9474,-67.8824,10,4.8,mb,49,71,1.432,0.71,us,us7000k7yi,2023-08-21T04:18:44.040Z,"87 km ENE of Colchane, Chile",earthquake,5.49,1.855,0.066,70,reviewed,us,us
+2023-06-12T09:08:40.639Z,-5.5934,104.1733,80.011,4.9,mb,86,64,1.724,0.52,us,us7000k7y6,2023-08-21T04:18:44.040Z,"115 km SW of Kotabumi, Indonesia",earthquake,7.8,2.548,0.066,73,reviewed,us,us
+2023-06-12T06:11:47.580Z,-8.5207,157.2361,10,4.9,mb,52,57,2.83,0.36,us,us7000k7xr,2023-08-21T04:18:43.040Z,"63 km SE of Gizo, Solomon Islands",earthquake,4.87,1.801,0.099,32,reviewed,us,us
+2023-06-12T03:17:03.935Z,-7.3151,130.1386,93.778,4.5,mb,45,71,2.784,0.79,us,us7000k7xe,2023-08-21T04:18:43.040Z,"Pulau Pulau Tanimbar, Indonesia",earthquake,7.78,5.847,0.099,30,reviewed,us,us
+2023-06-12T01:23:43.822Z,24.1082,143.0146,10,5,mww,132,83,12.347,0.83,us,us7000k7x0,2023-08-21T04:18:42.040Z,"Volcano Islands, Japan region",earthquake,9.66,1.809,0.075,17,reviewed,us,us
+2023-06-11T21:26:34.288Z,5.6506,126.7573,10,4.5,mb,16,141,1.833,0.39,us,us7000k903,2023-08-21T04:19:10.040Z,"101 km SE of Pondaguitan, Philippines",earthquake,6.63,1.929,0.171,10,reviewed,us,us
+2023-06-11T21:17:15.046Z,-32.0084,-178.2174,10,4.5,mb,27,129,2.749,0.45,us,us7000k902,2023-08-21T04:19:10.040Z,"south of the Kermadec Islands",earthquake,11.13,1.259,0.14,15,reviewed,us,us
+2023-06-11T20:35:23.417Z,-22.0191,-68.7801,105.622,4.6,mwr,116,41,0.483,0.53,us,us7000k7w6,2023-08-21T04:18:42.040Z,"50 km NNE of Calama, Chile",earthquake,5.03,1.115,0.065,23,reviewed,us,us
+2023-06-11T16:11:39.525Z,-29.7693,-176.832,10,4.5,mb,22,193,1.075,0.99,us,us7000k900,2023-08-21T04:19:10.040Z,"Kermadec Islands region",earthquake,11.98,1.921,0.151,16,reviewed,us,us
+2023-06-11T15:55:14.095Z,-29.8067,-176.8291,10,4.5,mb,18,195,1.095,0.81,us,us7000k8zu,2023-08-21T04:19:10.040Z,"Kermadec Islands region",earthquake,8.51,1.907,0.163,13,reviewed,us,us
+2023-06-11T14:32:20.434Z,65.5752,-144.4827,15.2,4.8,mb,,,,0.79,ak,ak0237g5l70e,2023-08-21T04:18:41.040Z,"14 km E of Central, Alaska",earthquake,,0.5,,,reviewed,ak,ak
+2023-06-11T13:08:47.379Z,-56.9169,147.6805,10,5.8,mww,58,52,6.809,0.98,us,us7000k7u0,2023-08-21T04:18:41.040Z,"west of Macquarie Island",earthquake,10.96,1.81,0.05,38,reviewed,us,us
+2023-06-11T12:52:27.659Z,-29.6836,-177.0665,10,4.7,mb,26,115,0.855,0.54,us,us7000k8zp,2023-08-21T04:19:09.040Z,"Kermadec Islands, New Zealand",earthquake,9.45,1.795,0.13,18,reviewed,us,us
+2023-06-11T12:25:38.578Z,24.201,122.4809,52.449,4.7,mwr,73,74,0.552,0.59,us,us7000k7tt,2023-08-21T04:18:40.040Z,"60 km WSW of Yonakuni, Japan",earthquake,3.56,5.596,0.065,23,reviewed,us,us
+2023-06-11T11:36:59.467Z,42.2535,104.7159,10,4.6,mb,54,41,5.706,0.56,us,us7000k7tj,2023-08-21T04:18:40.040Z,"148 km S of Dalandzadgad, Mongolia",earthquake,8.14,1.879,0.073,56,reviewed,us,us
+2023-06-11T11:34:53.408Z,-6.2358,150.6449,10,5.2,mb,49,67,2.532,0.78,us,us7000k7ti,2023-08-21T04:18:40.040Z,"94 km SE of Kimbe, Papua New Guinea",earthquake,7.65,1.86,0.042,188,reviewed,us,us
+2023-06-11T10:23:22.496Z,-18.4786,-135.8387,10,4.8,mb,196,54,10.441,0.32,us,us7000k8zl,2023-08-21T04:19:09.040Z,"Tuamotu Archipelago, French Polynesia region",earthquake,11.81,1.848,0.041,186,reviewed,us,us
+2023-06-11T09:54:44.886Z,42.5268,141.9005,121,6.2,mww,143,31,1.064,0.53,us,us7000k7su,2023-08-21T04:18:40.040Z,"20 km WSW of Biratori, Japan",earthquake,5.62,1.905,0.032,94,reviewed,us,us
+2023-06-11T09:09:58.471Z,-6.6253,-11.2688,10,4.5,mb,35,66,3.33,0.36,us,us7000k90f,2023-08-21T04:19:11.040Z,"Ascension Island region",earthquake,7.57,1.863,0.105,27,reviewed,us,us
+2023-06-11T06:51:47.136Z,-2.9534,136.6526,42.782,5.2,mb,115,54,4.069,0.53,us,us7000k7s6,2023-08-21T04:18:39.040Z,"135 km ENE of Nabire, Indonesia",earthquake,5.47,5.885,0.047,148,reviewed,us,us
+2023-06-11T06:36:19.506Z,-5.6791,102.9252,33.357,4.8,mb,69,68,1.31,0.49,us,us7000k7s1,2023-08-21T04:18:39.040Z,"186 km S of Pagar Alam, Indonesia",earthquake,7.19,5.273,0.082,51,reviewed,us,us
+2023-06-11T03:56:59.168Z,-5.7258,152.048,10,4.8,mb,38,88,1.529,0.75,us,us7000k7rd,2023-08-21T04:18:38.040Z,"154 km S of Kokopo, Papua New Guinea",earthquake,5.79,1.853,0.066,73,reviewed,us,us
+2023-06-11T02:58:01.595Z,46.1872,153.1618,10,5.2,mww,99,108,7.212,0.86,us,us7000k7qx,2023-08-21T04:18:38.040Z,"Kuril Islands",earthquake,9.38,1.85,0.068,21,reviewed,us,us
+2023-06-11T01:42:28.899Z,-0.0302,123.0761,153.835,4.8,mb,71,52,1.05,1.01,us,us7000k7qq,2023-08-21T04:18:37.040Z,"62 km S of Gorontalo, Indonesia",earthquake,5.47,4.985,0.06,87,reviewed,us,us
+2023-06-11T00:57:14.762Z,-23.2764,170.864,10,4.5,mb,16,176,3.219,0.74,us,us7000k8z2,2023-08-21T04:19:08.040Z,"southeast of the Loyalty Islands",earthquake,6.76,1.912,0.181,9,reviewed,us,us
+2023-06-11T00:38:51.603Z,-26.3274,28.1581,5,4.9,mb,89,38,2.655,0.5,us,us7000k7q8,2025-09-07T20:30:14.185Z,"Gauteng, South Africa",earthquake,7.88,1.787,0.065,75,reviewed,us,us
+2023-06-10T23:32:58.909Z,-6.6353,129.8513,153.318,4.5,mb,43,47,2.1,0.47,us,us7000k7pz,2023-08-12T17:15:17.040Z,"Banda Sea",earthquake,7.03,5.692,0.104,27,reviewed,us,us
+2023-06-10T23:23:23.977Z,10.5161,126.3657,35,4.6,mb,36,98,3.512,0.95,us,us7000k8y6,2023-08-12T17:15:27.040Z,"65 km NNE of Santa Monica, Philippines",earthquake,6.12,1.917,0.109,25,reviewed,us,us
+2023-06-10T23:18:41.646Z,-5.8975,151.8312,10,4.6,mb,42,69,1.727,0.62,us,us7000k8y5,2023-08-12T17:15:27.040Z,"178 km SSW of Kokopo, Papua New Guinea",earthquake,5.22,1.71,0.088,38,reviewed,us,us
+2023-06-10T22:42:54.661Z,-23.5672,-178.6414,10,4.5,mb,11,147,6.536,0.66,us,us7000k8y7,2023-08-12T17:15:27.040Z,"south of the Fiji Islands",earthquake,15.43,1.984,0.192,8,reviewed,us,us
+2023-06-10T22:21:44.938Z,-23.5551,-179.8963,519.769,4.5,mb,60,96,4.95,0.49,us,us7000k7pp,2023-08-12T17:15:16.040Z,"south of the Fiji Islands",earthquake,12.42,7.973,0.04,187,reviewed,us,us
+2023-06-10T22:17:07.448Z,-60.6035,159.5042,10,4.7,mb,21,150,15.829,0.49,us,us7000k8y0,2023-08-12T17:15:27.040Z,"Macquarie Island region",earthquake,14.05,1.865,0.142,15,reviewed,us,us
+2023-06-10T20:26:02.447Z,10.5892,126.2096,35,4.5,mb,38,132,3.552,0.36,us,us7000k7pd,2023-08-12T17:15:16.040Z,"56 km SE of Sulangan, Philippines",earthquake,12.88,1.908,0.106,28,reviewed,us,us
+2023-06-10T19:55:33.200Z,-55.912,-27.8955,101.418,4.6,mb,23,67,5.197,0.74,us,us7000k7pb,2023-08-12T17:15:16.040Z,"South Sandwich Islands region",earthquake,11.39,3.866,0.126,19,reviewed,us,us
+2023-06-10T16:20:53.839Z,33.8345,135.1922,47.279,4.5,mb,35,74,1.101,0.61,us,us7000k7nk,2023-08-12T17:15:16.040Z,"near the south coast of western Honshu, Japan",earthquake,6.43,7.427,0.145,14,reviewed,us,us
+2023-06-10T15:07:45.124Z,-5.5068,104.2986,78.3,4.6,mb,35,112,1.757,0.69,us,us7000k7n9,2023-08-12T17:15:16.040Z,"99 km SW of Kotabumi, Indonesia",earthquake,5.99,7.589,0.102,32,reviewed,us,us
+2023-06-10T14:50:38.116Z,11.8124,125.9285,33.922,4.9,mb,59,122,4.725,0.85,us,us7000k7n5,2023-08-12T17:15:16.040Z,"51 km E of Sulat, Philippines",earthquake,9.64,4.997,0.054,113,reviewed,us,us
+2023-06-10T09:12:50.137Z,-15.954,-179.0523,10,5.7,mww,119,49,1.868,0.59,us,us7000k7m3,2023-08-12T17:15:15.040Z,"177 km ENE of Labasa, Fiji",earthquake,7.12,1.752,0.046,45,reviewed,us,us
+2023-06-10T09:12:34.074Z,22.8318,120.6059,21.189,4.7,mwr,65,80,0.438,0.67,us,us7000k7ly,2024-01-18T20:15:45.349Z,"35 km SSE of Yujing, Taiwan",earthquake,4.61,4.902,0.059,28,reviewed,us,us
+2023-06-10T05:31:54.874Z,22.8409,120.6558,26.564,4.9,mwr,143,70,0.392,0.72,us,us7000k7l7,2023-08-12T17:15:15.040Z,"37 km SSE of Yujing, Taiwan",earthquake,5.17,5.144,0.061,26,reviewed,us,us
+2023-06-10T04:04:45.341Z,-20.0935,-174.9132,105.321,4.6,mb,21,98,1.105,0.97,us,us7000k7kv,2023-08-12T17:15:14.040Z,"66 km WSW of Pangai, Tonga",earthquake,6.68,4.576,0.207,7,reviewed,us,us
+2023-06-10T00:27:48.466Z,-23.2804,171.6299,10,4.5,mb,12,213,3.913,0.19,us,us7000k8xg,2023-08-12T17:15:26.040Z,"southeast of the Loyalty Islands",earthquake,11.04,1.903,0.221,6,reviewed,us,us
+2023-06-09T23:32:02.844Z,-23.6738,-177.1376,9.812,4.6,mb,48,73,3.068,0.67,us,us7000k8pl,2023-08-12T17:15:24.040Z,"south of the Fiji Islands",earthquake,5.28,3.94,0.085,41,reviewed,us,us
+2023-06-09T22:46:20.695Z,16.4579,145.732,143.856,4.5,mb,57,80,1.211,0.49,us,us7000k7jw,2023-08-12T17:15:14.040Z,"137 km N of Saipan, Northern Mariana Islands",earthquake,10.48,7.394,0.059,85,reviewed,us,us
+2023-06-09T22:25:00.787Z,-2.8089,129.2529,10,4.6,mb,59,31,1.822,0.66,us,us7000k7je,2023-08-12T17:15:14.040Z,"62 km NNE of Masohi, Indonesia",earthquake,4.42,1.819,0.091,36,reviewed,us,us
+2023-06-09T21:43:03.309Z,-60.4115,159.6411,10,4.5,mb,20,139,5.942,0.79,us,us7000k8pg,2023-08-12T17:15:24.040Z,"Macquarie Island region",earthquake,13.86,1.951,0.14,15,reviewed,us,us
+2023-06-09T21:33:05.776Z,-16.8578,-173.9434,102.593,4.8,mb,67,50,3.597,0.46,us,us7000k7j3,2023-08-12T17:15:14.040Z,"Tonga",earthquake,5.1,6.656,0.038,214,reviewed,us,us
+2023-06-09T21:21:42.613Z,-60.5065,160.2974,10,5.9,mww,68,56,6.069,0.37,us,us7000k7iz,2023-08-12T17:15:14.040Z,"Macquarie Island region",earthquake,8,1.778,0.056,31,reviewed,us,us
+2023-06-09T21:04:10.337Z,-23.2568,170.6096,10,4.7,mb,41,52,2.985,0.42,us,us7000k7iw,2024-01-18T20:15:25.888Z,"southeast of the Loyalty Islands",earthquake,8.27,1.842,0.104,28,reviewed,us,us
+2023-06-09T20:43:28.532Z,-47.3188,-12.6236,10,5.7,mww,143,40,16.566,0.68,us,us7000k7id,2023-08-12T17:15:14.040Z,"southern Mid-Atlantic Ridge",earthquake,9.99,1.697,0.066,22,reviewed,us,us
+2023-06-09T18:28:45.450Z,-23.652,-177.1714,10.538,4.7,mb,21,115,3.069,0.88,us,us7000k8pm,2023-08-12T17:15:24.040Z,"south of the Fiji Islands",earthquake,12.5,4.129,0.12,21,reviewed,us,us
+2023-06-09T17:17:29.906Z,-1.2003,98.2138,10,4.6,mb,86,108,2.568,0.57,us,us7000k7gk,2023-08-12T17:15:13.040Z,"178 km WNW of Tuapejat, Indonesia",earthquake,7.92,1.837,0.072,64,reviewed,us,us
+2023-06-09T11:33:35.865Z,7.1882,-34.015,10,5.3,mww,79,45,12.805,0.62,us,us7000k7bx,2023-08-12T17:15:12.040Z,"central Mid-Atlantic Ridge",earthquake,10.48,1.862,0.052,36,reviewed,us,us
+2023-06-09T10:47:58.168Z,2.6326,128.2532,100.834,4.5,mb,63,78,2.05,0.49,us,us7000k7bs,2023-08-12T17:15:12.040Z,"103 km NNE of Tobelo, Indonesia",earthquake,5.28,7.05,0.073,56,reviewed,us,us
+2023-06-09T10:34:04.723Z,-2.8026,129.2057,10,4.9,mb,84,41,1.845,0.35,us,us7000k7bn,2023-08-12T17:15:11.040Z,"60 km NNE of Masohi, Indonesia",earthquake,5.97,1.866,0.064,77,reviewed,us,us
+2023-06-09T09:44:25.401Z,-12.2417,65.6629,10,4.6,mb,35,79,7.789,0.52,us,us7000k8p6,2023-08-12T17:15:24.040Z,"Mid-Indian Ridge",earthquake,6.65,1.854,0.119,22,reviewed,us,us
+2023-06-09T09:24:39.502Z,44.2807,149.2866,56.078,4.6,mb,111,135,4.816,0.49,us,us7000k7bd,2023-08-12T17:15:11.040Z,"153 km SE of Kuril’sk, Russia",earthquake,11.28,3.16,0.04,189,reviewed,us,us
+2023-06-09T06:09:07.728Z,-13.2274,66.2284,10,4.9,mb,63,43,26.475,0.46,us,us7000k7ax,2023-08-12T17:15:11.040Z,"Mid-Indian Ridge",earthquake,11.85,1.843,0.078,52,reviewed,us,us
+2023-06-09T02:24:15.285Z,-1.9529,125.687,10,4.7,mb,34,52,3.052,0.82,us,us7000k7a5,2023-08-12T17:15:11.040Z,"Pulau-Pulau Sula, Indonesia",earthquake,6.53,1.519,0.102,30,reviewed,us,us
+2023-06-09T01:04:53.365Z,55.3836,162.9908,44.35,4.5,mb,65,95,3.477,0.9,us,us7000k79u,2023-08-12T17:15:11.040Z,"near the east coast of the Kamchatka Peninsula, Russia",earthquake,9.38,6.627,0.044,150,reviewed,us,us
+2023-06-09T00:30:42.285Z,7.4716,126.0338,89.105,4.6,mb,33,169,6.787,0.55,us,us7000k79m,2023-08-12T17:15:11.040Z,"4 km SE of San Mariano, Philippines",earthquake,13.63,8.689,0.101,29,reviewed,us,us
+2023-06-08T21:20:55.904Z,31.2018,130.2253,189.852,4.9,mb,109,117,0.363,0.39,us,us7000k78h,2023-08-12T17:15:10.040Z,"11 km SW of Makurazaki, Japan",earthquake,7.43,4.855,0.037,232,reviewed,us,us
+2023-06-08T21:18:21.676Z,55.3229,163.0302,10,4.8,mb,77,132,3.455,0.53,us,us7000k78g,2023-08-12T17:15:10.040Z,"106 km SSE of Ust’-Kamchatsk Staryy, Russia",earthquake,8.52,1.864,0.034,272,reviewed,us,us
+2023-06-08T20:34:53.912Z,51.7299,177.7629,9.527,4.6,mb,50,156,0.513,0.84,us,us7000k78d,2023-08-12T17:15:10.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,3.17,4.521,0.104,28,reviewed,us,us
+2023-06-08T20:33:15.476Z,51.8886,177.6974,10.814,4.5,mb,17,157,0.508,0.55,us,us7000k788,2023-08-12T17:15:10.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,2.51,4.975,0.272,4,reviewed,us,us
+2023-06-08T20:31:45.814Z,52.1605,177.7846,7.234,5.7,mww,129,69,0.497,0.88,us,us7000k782,2025-05-24T15:40:12.035Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.05,2.877,0.034,82,reviewed,us,us
+2023-06-08T19:13:05.282Z,-23.4539,170.9949,10,4.6,mb,29,116,3.374,0.83,us,us7000k781,2023-08-12T17:15:10.040Z,"southeast of the Loyalty Islands",earthquake,6.3,1.819,0.151,13,reviewed,us,us
+2023-06-08T18:34:41.265Z,33.039,84.756,12.384,4.6,mb,64,49,9.267,0.9,us,us7000k76x,2023-08-12T17:15:10.040Z,"western Xizang",earthquake,7.84,4.048,0.063,75,reviewed,us,us
+2023-06-08T16:46:59.309Z,-19.4602,-173.0183,10.384,4.6,mb,24,86,2.664,0.6,us,us7000k8fz,2023-08-12T17:15:22.040Z,"135 km SE of Neiafu, Tonga",earthquake,8.47,3.48,0.158,16,reviewed,us,us
+2023-06-08T14:32:01.255Z,13.355,145.577,65.844,4.9,mb,164,75,1.886,0.79,us,us7000k754,2023-08-12T17:15:09.040Z,"77 km ESE of Yigo Village, Guam",earthquake,5.05,5.793,0.034,273,reviewed,us,us
+2023-06-08T12:33:53.310Z,38.6013,22.9574,10,4.8,mb,122,35,1.543,0.51,us,us7000k74e,2023-08-12T17:15:09.040Z,"6 km SSW of Atalánti, Greece",earthquake,4.51,1.783,0.043,167,reviewed,us,us
+2023-06-08T12:00:25.014Z,-40.5423,176.9972,10,4.7,mb,50,160,1.087,0.67,us,us7000k745,2023-08-12T17:15:09.040Z,"76 km ENE of Castlepoint, New Zealand",earthquake,5.96,1.859,0.12,22,reviewed,us,us
+2023-06-08T10:18:22.785Z,-22.3688,170.3715,10,4.6,mb,31,108,2.716,0.88,us,us7000k8fu,2023-08-12T17:15:21.040Z,"272 km ESE of Tadine, New Caledonia",earthquake,5.89,1.816,0.136,16,reviewed,us,us
+2023-06-08T09:30:22.889Z,-5.7761,152.1021,10,4.6,mb,25,151,1.576,0.6,us,us7000k8fr,2023-08-12T17:15:21.040Z,"159 km S of Kokopo, Papua New Guinea",earthquake,6.59,1.922,0.111,24,reviewed,us,us
+2023-06-08T09:19:27.447Z,-22.3497,170.28,11,5.7,mww,119,57,2.634,1.02,us,us7000k73m,2023-08-12T17:15:09.040Z,"263 km ESE of Tadine, New Caledonia",earthquake,7.04,1.816,0.063,24,reviewed,us,us
+2023-06-08T07:49:10.925Z,-29.1496,-178.5529,210.724,4.7,mb,21,77,0.554,0.72,us,us7000k72k,2024-01-18T20:14:32.897Z,"Kermadec Islands, New Zealand",earthquake,9.67,6.001,0.129,18,reviewed,us,us
+2023-06-08T07:32:51.356Z,-5.6982,151.9814,10,5,mww,86,69,1.508,0.57,us,us7000k72g,2023-08-12T17:15:09.040Z,"153 km SSW of Kokopo, Papua New Guinea",earthquake,7.12,1.848,0.098,10,reviewed,us,us
+2023-06-08T06:23:05.428Z,-53.7701,140.4478,10,4.7,mb,26,130,16.572,0.18,us,us7000k72a,2023-08-12T17:15:08.040Z,"west of Macquarie Island",earthquake,14.84,1.879,0.12,25,reviewed,us,us
+2023-06-08T04:02:32.597Z,-55.4402,-1.7995,10,5.2,mww,55,59,16.301,0.61,us,us7000k71w,2023-08-12T17:15:08.040Z,"Bouvet Island region",earthquake,10.59,1.808,0.098,10,reviewed,us,us
+2023-06-08T01:42:04.404Z,-21.307,-67.1878,203.822,4.5,mb,37,54,1.877,0.73,us,us7000k71i,2023-08-12T17:15:08.040Z,"101 km SSW of Uyuni, Bolivia",earthquake,7.81,8.311,0.163,11,reviewed,us,us
+2023-06-07T23:18:37.306Z,-8.0929,120.6452,10.365,4.7,mb,31,49,1.665,0.52,us,us7000k8f4,2023-08-12T17:15:21.040Z,"60 km NNE of Ruteng, Indonesia",earthquake,5.53,4.416,0.138,16,reviewed,us,us
+2023-06-07T23:08:20.237Z,-16.3575,-74.242,26.147,4.6,mb,49,141,4.228,0.93,us,us7000k70z,2023-08-12T17:15:08.040Z,"63 km SSE of Atiquipa, Peru",earthquake,9.57,4.875,0.083,43,reviewed,us,us
+2023-06-07T22:52:06.398Z,-16.2807,-74.1425,35,4.9,mb,68,92,4.183,0.69,us,us7000k70x,2023-08-12T17:15:08.040Z,"55 km SSW of Achanizo, Peru",earthquake,9.04,1.838,0.053,111,reviewed,us,us
+2023-06-07T22:49:42.656Z,-27.8561,-66.9578,160.08,4.5,mb,44,43,2.183,0.74,us,us7000k70w,2023-08-12T17:15:08.040Z,"23 km SE of Londres, Argentina",earthquake,8.56,2.839,0.085,40,reviewed,us,us
+2023-06-07T20:02:32.394Z,-22.8824,170.4931,10,4.7,mb,56,70,2.825,0.91,us,us7000k6zn,2023-08-12T17:15:08.040Z,"southeast of the Loyalty Islands",earthquake,10.15,1.804,0.071,60,reviewed,us,us
+2023-06-07T19:46:33.073Z,-28.717,-175.703,10,4.6,mb,31,111,2.017,0.94,us,us7000k6zg,2023-08-12T17:15:07.040Z,"Kermadec Islands region",earthquake,4.93,1.909,0.136,21,reviewed,us,us
+2023-06-07T17:39:23.875Z,6.0189,-77.8504,10,5.1,mww,109,39,3.702,0.88,us,us7000k6yf,2023-08-12T17:15:07.040Z,"54 km WSW of Bahía Solano, Colombia",earthquake,6.66,1.783,0.062,25,reviewed,us,us
+2023-06-07T17:04:55.412Z,-8.8517,110.7921,18,5.6,mww,105,27,3.344,1.01,us,us7000k6xu,2023-08-12T17:15:07.040Z,"146 km S of Wonosari, Indonesia",earthquake,8.06,1.68,0.089,12,reviewed,us,us
+2023-06-07T16:31:34.779Z,-5.5204,132.4481,28.685,4.6,mb,31,74,2.592,0.68,us,us7000k6xl,2023-08-12T17:15:07.040Z,"35 km WNW of Tual, Indonesia",earthquake,7.59,5.978,0.114,23,reviewed,us,us
+2023-06-07T15:51:24.344Z,-55.9036,-27.171,35,4.9,mb,36,76,5.591,0.67,us,us7000k6xd,2023-08-12T17:15:07.040Z,"South Sandwich Islands region",earthquake,15.68,1.894,0.115,25,reviewed,us,us
+2023-06-07T12:26:38.692Z,42.0428,24.8423,10,4.6,mb,106,26,1.037,0.78,us,us7000k6vb,2023-08-12T17:15:07.040Z,"Bulgaria",earthquake,5.29,1.872,0.082,45,reviewed,us,us
+2023-06-07T12:13:05.439Z,-16.7731,147.0246,10.451,4.5,mb,16,149,1.266,0.36,us,us7000k8eq,2023-08-12T17:15:20.040Z,"122 km ENE of Yarrabah, Australia",earthquake,6.61,4.685,0.18,9,reviewed,us,us
+2023-06-07T10:16:59.791Z,13.8062,122.8763,21.012,4.5,mb,42,122,9.124,0.79,us,us7000k8em,2023-08-12T17:15:20.040Z,"Luzon, Philippines",earthquake,12.68,6.608,0.101,29,reviewed,us,us
+2023-06-07T09:53:50.779Z,16.8861,95.5462,10,4.8,mb,77,100,2.931,0.55,us,us7000k6tu,2023-08-12T17:15:06.040Z,"20 km SSW of Nyaungdon, Myanmar",earthquake,6.95,1.838,0.075,54,reviewed,us,us
+2023-06-07T02:25:26.647Z,-38.7601,46.6302,10,4.5,mb,18,78,20.42,0.34,us,us7000k8eg,2023-08-12T17:15:20.040Z,"Southwest Indian Ridge",earthquake,15.62,1.9,0.171,10,reviewed,us,us
+2023-06-07T02:17:22.271Z,-20.9807,-178.6341,572.002,4.5,mb,39,86,3.209,0.53,us,us7000k6s4,2023-08-12T17:15:06.040Z,"Fiji region",earthquake,14.9,7.575,0.139,15,reviewed,us,us
+2023-06-07T01:43:51.041Z,-5.71,145.6352,74.032,4.5,mb,15,87,3.97,0.42,us,us7000k8ec,2023-08-12T17:15:20.040Z,"49 km NNE of Goroka, Papua New Guinea",earthquake,7.55,9.658,0.222,6,reviewed,us,us
+2023-06-07T00:56:36.622Z,57.0081,-155.9271,1.7,4.5,mwr,,,,0.53,ak,ak02379b8wum,2023-08-12T17:15:28.040Z,"105 km ESE of Ugashik, Alaska",earthquake,,0.4,,,reviewed,ak,ak
+2023-06-07T00:00:52.726Z,-60.3214,-26.6702,17.163,4.9,mb,42,57,14.795,0.67,us,us7000k8fa,2023-08-12T17:15:21.040Z,"South Sandwich Islands region",earthquake,13.17,1.66,0.101,31,reviewed,us,us
+2023-06-07T00:00:25.748Z,-60.3542,-26.9678,35,5.1,mb,65,44,17.461,0.46,us,us7000k6rl,2023-08-12T17:15:06.040Z,"South Sandwich Islands region",earthquake,11.65,1.817,0.077,55,reviewed,us,us
+2023-06-06T23:38:10.066Z,-23.053,170.4734,17.452,5.2,mww,115,105,2.827,0.47,us,us7000k6rg,2023-08-12T17:15:06.040Z,"southeast of the Loyalty Islands",earthquake,9.89,1.642,0.078,16,reviewed,us,us
+2023-06-06T21:54:18.883Z,38.0228,73.2367,23.282,4.5,mb,75,49,1.837,0.73,us,us7000k6qr,2023-08-12T17:15:05.040Z,"Tajikistan-Xinjiang border region",earthquake,6.85,2.86,0.069,62,reviewed,us,us
+2023-06-06T21:53:53.387Z,-23.1251,170.1138,10,4.6,mb,30,84,2.512,0.53,us,us7000k879,2023-08-12T17:15:19.040Z,"273 km E of Vao, New Caledonia",earthquake,7.66,1.858,0.129,18,reviewed,us,us
+2023-06-06T21:48:02.492Z,-23.0558,170.2262,10,5.1,mww,99,105,2.602,0.58,us,us7000k6qq,2023-08-12T17:15:05.040Z,"283 km E of Vao, New Caledonia",earthquake,7.67,1.814,0.08,15,reviewed,us,us
+2023-06-06T21:43:48.579Z,-23.0942,170.0901,10,4.9,mb,45,116,2.485,0.71,us,usd000jtzp,2023-08-12T17:15:27.040Z,"270 km E of Vao, New Caledonia",earthquake,8.51,1.839,0.094,36,reviewed,us,us
+2023-06-06T17:41:52.679Z,-21.3184,-69.8923,54.307,4.5,mb,26,73,0.004,0.79,us,us7000k6nz,2023-08-12T17:15:05.040Z,"91 km NNE of Tocopilla, Chile",earthquake,2.63,4.697,0.17,10,reviewed,us,us
+2023-06-06T17:26:52.623Z,46.0645,21.4014,10.222,4.7,mwr,100,22,0.476,0.67,us,us7000k6nx,2024-09-23T19:44:16.196Z,"6 km SW of Frumu?eni, Romania",earthquake,4.27,3.851,0.078,16,reviewed,us,us
+2023-06-06T17:10:44.599Z,-4.8096,133.75,10,4.5,mb,19,70,2.402,1.1,us,us7000k87a,2023-08-12T17:15:19.040Z,"Near the south coast of Papua, Indonesia",earthquake,4.16,1.92,0.163,13,reviewed,us,us
+2023-06-06T17:08:04.335Z,36.3117,141.7519,33.878,4.5,mb,73,115,2.866,0.5,us,us7000k6nv,2023-08-12T17:15:05.040Z,"103 km ESE of Takahagi, Japan",earthquake,7.7,4.965,0.075,56,reviewed,us,us
+2023-06-06T16:10:37.730Z,36.2453,142.0593,27.696,4.5,mb,28,135,3.12,0.46,us,us7000k6nh,2023-08-12T17:15:05.040Z,"124 km ENE of Hasaki, Japan",earthquake,9.35,4.322,0.181,9,reviewed,us,us
+2023-06-06T16:06:50.959Z,53.5032,-163.1656,17.032,4.7,mb,106,64,1.266,0.78,us,us7000k6n9,2023-08-12T17:15:05.040Z,"151 km S of False Pass, Alaska",earthquake,4.7,1.737,0.041,180,reviewed,us,us
+2023-06-06T14:17:39.019Z,0.7602,126.3698,34.244,4.7,mb,78,55,0.997,0.74,us,us7000k6m9,2023-08-12T17:15:04.040Z,"112 km W of Ternate, Indonesia",earthquake,6.57,2.58,0.067,68,reviewed,us,us
+2023-06-06T13:16:22.500Z,-17.9904,-174.493,123.476,4.6,mb,34,80,1.83,0.98,us,us7000k6m2,2023-08-12T17:15:04.040Z,"90 km NW of Neiafu, Tonga",earthquake,6.68,6.941,0.109,25,reviewed,us,us
+2023-06-06T09:11:23.321Z,18.699,-74.2301,10,4.9,mww,178,43,1.469,0.51,us,us7000k6lb,2023-08-12T17:15:04.040Z,"Haiti region",earthquake,4.05,1.846,0.06,27,reviewed,us,us
+2023-06-06T08:42:30.822Z,14.5303,147.0205,10,4.7,mb,34,101,1.384,0.98,us,us7000k86t,2023-08-12T17:15:18.040Z,"155 km ESE of Saipan, Northern Mariana Islands",earthquake,11.67,1.895,0.12,21,reviewed,us,us
+2023-06-06T07:23:06.974Z,-7.651,107.0857,55.528,4.8,mb,59,44,0.59,0.7,us,us7000k6kz,2023-08-12T17:15:04.040Z,"63 km SW of Banjar, Indonesia",earthquake,6.14,4.579,0.079,49,reviewed,us,us
+2023-06-05T23:15:47.336Z,-20.89,-173.8294,10,4.5,mb,16,86,1.167,0.79,us,us7000k80c,2023-08-12T17:15:18.040Z,"127 km ENE of ‘Ohonua, Tonga",earthquake,6.33,1.791,0.313,3,reviewed,us,us
+2023-06-05T19:19:04.933Z,-23.3585,-179.5156,479.909,4.5,mb,24,114,4.549,0.88,us,us7000k806,2023-08-12T17:15:18.040Z,"south of the Fiji Islands",earthquake,11.84,9.359,0.116,22,reviewed,us,us
+2023-06-05T18:01:04.651Z,23.0196,-100.1513,10,4.6,mb,152,39,0.906,0.68,us,us7000k6gw,2023-08-12T17:15:03.040Z,"11 km WNW of Lázaro Cárdenas, Mexico",earthquake,5.66,1.846,0.032,294,reviewed,us,us
+2023-06-05T16:40:47.905Z,37.9672,36.5784,10.496,4.5,mwr,92,26,0.428,0.54,us,us7000k6ge,2023-08-12T17:15:03.040Z,"Central Turkey",earthquake,3.77,4.322,0.071,19,reviewed,us,us
+2023-06-05T15:49:08.826Z,-5.743,151.9962,10,4.8,mb,42,125,1.551,1.05,us,us7000k6fx,2023-08-12T17:15:03.040Z,"New Britain region, Papua New Guinea",earthquake,13.28,1.881,0.065,74,reviewed,us,us
+2023-06-05T15:41:40.969Z,-5.7319,151.9904,10,5.2,mww,93,34,1.54,0.84,us,us7000k6fw,2023-08-12T17:15:03.040Z,"156 km SSW of Kokopo, Papua New Guinea",earthquake,8.26,1.771,0.069,20,reviewed,us,us
+2023-06-05T13:08:49.180Z,-10.0963,118.7098,37.76,4.7,mb,51,99,1.561,0.77,us,us7000k6eg,2023-08-12T17:15:03.040Z,"93 km SW of Tambolaka, Indonesia",earthquake,7.54,6.182,0.096,33,reviewed,us,us
+2023-06-05T12:43:38.669Z,-15.8336,-72.0772,10.24,4.8,mb,44,140,3.02,0.75,us,us7000k6e9,2023-08-12T17:15:03.040Z,"11 km SSE of Huambo, Peru",earthquake,10.09,4.704,0.075,55,reviewed,us,us
+2023-06-05T11:55:30.521Z,-15.8993,-72.0405,10,5,mb,67,125,2.946,0.68,us,us7000k6du,2023-08-12T17:15:03.040Z,"southern Peru",earthquake,8.47,1.863,0.048,138,reviewed,us,us
+2023-06-05T09:41:34.895Z,-15.1019,-173.5114,10,4.7,mb,56,64,2.052,0.58,us,us7000k6df,2023-08-12T17:15:03.040Z,"99 km NNE of Hihifo, Tonga",earthquake,8.96,1.803,0.054,102,reviewed,us,us
+2023-06-05T07:59:57.239Z,-19.0793,23.503,10.164,4.6,mb,51,65,1.304,0.51,us,us7000k7zx,2023-08-12T17:15:17.040Z,"100 km N of Maun, Botswana",earthquake,6.34,3.883,0.099,31,reviewed,us,us
+2023-06-05T05:19:22.598Z,-23.0091,170.2339,10,4.6,mb,28,119,2.602,0.48,us,us7000k7zq,2023-08-12T17:15:17.040Z,"283 km E of Vao, New Caledonia",earthquake,6.75,1.826,0.126,19,reviewed,us,us
+2023-06-05T03:14:13.612Z,-62.0422,156.5427,10,4.6,mb,25,105,17.469,0.87,us,us7000k7zl,2023-08-12T17:15:17.040Z,"Balleny Islands region",earthquake,15.83,1.862,0.129,18,reviewed,us,us
+2023-06-05T02:45:59.297Z,-62.2765,155.4298,10,5.8,mww,111,38,17.924,0.82,us,us7000k6bx,2023-08-12T17:15:03.040Z,"Balleny Islands region",earthquake,11.59,1.743,0.093,11,reviewed,us,us
+2023-06-05T02:17:29.662Z,-40.0867,-16.7374,10,4.8,mb,29,115,29.954,0.49,us,us7000k6cm,2023-08-12T17:15:03.040Z,"southern Mid-Atlantic Ridge",earthquake,14.23,1.869,0.116,23,reviewed,us,us
+2023-06-05T02:09:45.778Z,12.8765,95.4751,10,4.6,mb,43,69,3.853,0.96,us,us7000k6bt,2023-08-12T17:15:02.040Z,"Andaman Islands, India region",earthquake,9.92,1.888,0.096,32,reviewed,us,us
+2023-06-05T01:50:16.495Z,-40.2515,-16.8345,10,4.6,mb,16,87,32.274,0.52,us,us7000k7zk,2023-08-12T17:15:17.040Z,"southern Mid-Atlantic Ridge",earthquake,11.64,1.717,0.136,16,reviewed,us,us
+2023-06-05T01:43:55.410Z,12.6288,47.9576,10,4.6,mb,106,80,5.117,0.45,us,us7000k6bp,2023-08-12T17:15:02.040Z,"164 km N of Las Khorey, Somalia",earthquake,10.41,1.873,0.057,91,reviewed,us,us
+2023-06-05T01:12:27.578Z,13.6457,144.8566,139.576,4.6,mb,82,62,1.825,0.55,us,us7000k6bk,2023-08-12T17:15:02.040Z,"12 km NNW of Yigo Village, Guam",earthquake,10.96,6.496,0.063,75,reviewed,us,us
+2023-06-05T00:53:05.312Z,-56.7448,147.3689,10,4.6,mb,29,88,6.929,0.52,us,us7000k6bg,2023-08-12T17:15:02.040Z,"west of Macquarie Island",earthquake,6.75,1.862,0.119,21,reviewed,us,us
+2023-06-05T00:37:53.735Z,-56.6991,147.6358,10,5.3,mww,81,45,13.806,0.7,us,us7000k6bc,2023-08-12T17:15:02.040Z,"west of Macquarie Island",earthquake,4.5,1.739,0.093,11,reviewed,us,us
+2023-06-04T22:10:32.071Z,25.1816,128.2919,10,5,mww,84,67,1.648,0.44,us,us7000k6at,2023-08-12T17:15:02.040Z,"121 km SSE of Itoman, Japan",earthquake,6.91,1.83,0.055,32,reviewed,us,us
+2023-06-04T14:55:27.476Z,1.6786,125.6479,104.227,4.9,mb,99,59,1.94,0.82,us,us7000k69i,2023-08-12T17:15:02.040Z,"Molucca Sea",earthquake,7,5.095,0.063,79,reviewed,us,us
+2023-06-04T13:59:13.808Z,37.2183,142.2694,35,4.5,mb,51,138,3.325,0.86,us,us7000k69f,2023-08-12T17:15:02.040Z,"off the east coast of Honshu, Japan",earthquake,8.32,1.922,0.093,34,reviewed,us,us
+2023-06-04T12:14:23.023Z,-25.2145,179.7446,497.807,4.6,mb,63,54,4.536,0.68,us,us7000k691,2024-01-18T20:12:49.084Z,"south of the Fiji Islands",earthquake,11.12,6.831,0.035,250,reviewed,us,us
+2023-06-04T07:13:18.176Z,12.5989,48.0296,10,4.6,mb,44,182,5.18,0.47,us,us7000k67w,2023-08-12T17:15:02.040Z,"160 km N of Las Khorey, Somalia",earthquake,8.08,1.936,0.092,35,reviewed,us,us
+2023-06-04T06:05:26.335Z,-23.518,-67.7179,123.571,4.6,mwr,113,69,0.705,0.56,us,us7000k67l,2023-08-12T17:15:01.040Z,"83 km SE of San Pedro de Atacama, Chile",earthquake,7.06,2.923,,,reviewed,us,guc
+2023-06-04T05:52:04.205Z,-3.0827,137.3178,52.249,5.1,mb,116,49,3.428,0.68,us,us7000k67k,2023-08-12T17:15:01.040Z,"Papua, Indonesia",earthquake,7.96,6.585,0.043,174,reviewed,us,us
+2023-06-04T04:14:47.646Z,14.5343,39.8828,10,4.7,mb,72,93,4.154,0.55,us,us7000k679,2023-08-12T17:15:01.040Z,"53 km ENE of Ādīgrat, Ethiopia",earthquake,4.5,1.872,0.062,79,reviewed,us,us
+2023-06-04T03:27:21.128Z,8.8554,126.261,64.397,4.5,mb,20,96,1.898,0.6,us,us7000k7ey,2023-08-12T17:15:12.040Z,"6 km WSW of Aras-asan, Philippines",earthquake,11.27,7.906,0.135,18,reviewed,us,us
+2023-06-04T03:16:57.133Z,-15.2113,-173.1804,35,5.3,mb,75,66,1.873,1.28,us,us7000k676,2023-08-12T17:15:01.040Z,"105 km NE of Hihifo, Tonga",earthquake,8.52,1.851,0.027,457,reviewed,us,us
+2023-06-04T02:09:52.903Z,16.0055,144.979,10,4.5,mb,37,82,1.09,0.63,us,us7000k7ex,2023-08-12T17:15:12.040Z,"120 km NW of Saipan, Northern Mariana Islands",earthquake,8.93,1.88,0.119,22,reviewed,us,us
+2023-06-04T01:58:33.077Z,35.7132,140.0502,73.864,4.8,mwr,88,126,1.704,0.6,us,us7000k66v,2023-08-12T17:15:01.040Z,"5 km ENE of Honchō, Japan",earthquake,6.9,5.783,0.071,19,reviewed,us,us
+2023-06-04T01:46:32.880Z,23.0467,143.0093,79.027,4.6,mb,61,99,10.419,0.92,us,us7000k66t,2023-08-12T17:15:01.040Z,"Volcano Islands, Japan region",earthquake,11.06,6.772,0.074,56,reviewed,us,us
+2023-06-04T00:54:50.821Z,53.5582,-163.4572,13.538,4.6,mwr,129,95,1.179,0.63,us,us7000k66h,2023-08-12T17:15:01.040Z,"144 km S of False Pass, Alaska",earthquake,5.23,3.944,0.052,35,reviewed,us,us
+2023-06-04T00:25:10.260Z,-6.8207,130.3819,114.92,5.2,mww,106,32,2.332,0.53,us,us7000k66c,2023-08-12T17:15:01.040Z,"293 km WSW of Tual, Indonesia",earthquake,7.79,5.094,0.093,11,reviewed,us,us
+2023-06-03T23:01:48.458Z,-18.3273,168.0768,35,4.8,mb,40,72,4.206,0.54,us,us7000k664,2023-08-05T22:07:56.040Z,"70 km SSW of Port-Vila, Vanuatu",earthquake,5.01,1.841,0.091,37,reviewed,us,us
+2023-06-03T22:49:23.118Z,53.5034,-163.2913,10,4.6,mwr,141,168,1.249,0.75,us,us7000k661,2023-08-05T22:07:56.040Z,"150 km S of False Pass, Alaska",earthquake,5.23,1.456,0.068,21,reviewed,us,us
+2023-06-03T22:39:43.558Z,15.894,144.9009,10,4.9,mb,76,47,1.074,0.42,us,us7000k65z,2023-08-05T22:07:56.040Z,"Saipan region, Northern Mariana Islands",earthquake,7.45,1.823,0.062,83,reviewed,us,us
+2023-06-03T19:22:07.233Z,-14.9758,166.8602,35,4.7,mb,51,61,6.062,0.85,us,us7000k659,2023-08-05T22:07:55.040Z,"23 km WNW of Port-Olry, Vanuatu",earthquake,4.15,1.882,0.071,59,reviewed,us,us
+2023-06-03T17:06:26.803Z,-6.3651,130.3349,133.431,4.7,mb,82,67,1.88,0.88,us,us7000k64k,2023-08-05T22:07:54.040Z,"279 km WSW of Tual, Indonesia",earthquake,7.45,5.503,0.067,73,reviewed,us,us
+2023-06-03T15:24:57.785Z,53.6328,-163.3091,20.963,4.6,mww,127,100,1.12,0.6,us,us7000k642,2023-08-05T22:07:54.040Z,"136 km S of False Pass, Alaska",earthquake,4.39,4.961,0.089,12,reviewed,us,us
+2023-06-03T14:29:26.727Z,12.3326,121.915,35.691,4.5,mb,23,103,6.355,0.74,us,us7000k7dy,2023-08-05T22:08:02.040Z,"11 km SW of Odiongan, Philippines",earthquake,11.17,6.802,0.131,17,reviewed,us,us
+2023-06-03T14:10:35.418Z,12.4312,48.2633,10,4.8,mb,129,41,5.375,0.81,us,us7000k63r,2023-08-05T22:07:53.040Z,"140 km N of Las Khorey, Somalia",earthquake,8.03,1.782,0.052,117,reviewed,us,us
+2023-06-03T13:58:03.320Z,12.5626,48.0922,10,5.5,mww,194,26,5.233,0.55,us,us7000k63p,2024-01-18T20:12:25.220Z,"155 km N of Las Khorey, Somalia",earthquake,8.94,1.815,0.086,13,reviewed,us,us
+2023-06-03T10:57:34.245Z,18.3588,145.6768,108.575,4.6,mb,57,110,3.102,0.49,us,us7000k62u,2023-08-05T22:07:53.040Z,"Pagan region, Northern Mariana Islands",earthquake,6.14,7.67,0.04,192,reviewed,us,us
+2023-06-03T10:35:40.433Z,41.978,142.5738,61.61,5,mww,142,103,0.436,0.49,us,us7000k62j,2023-08-05T22:07:52.040Z,"26 km SW of Urakawa, Japan",earthquake,6.46,5.733,0.086,13,reviewed,us,us
+2023-06-03T10:35:34.850Z,12.6289,48.1236,10,4.6,mb,46,84,5.276,0.51,us,us7000k7dj,2023-08-05T22:08:02.040Z,"162 km N of Las Khorey, Somalia",earthquake,12.55,1.903,0.089,38,reviewed,us,us
+2023-06-03T10:32:06.948Z,12.5875,48.0291,10,4.9,mb,75,57,5.177,0.55,us,us7000k62k,2023-08-05T22:07:52.040Z,"159 km N of Las Khorey, Somalia",earthquake,10.66,1.895,0.071,72,reviewed,us,us
+2023-06-03T10:15:55.032Z,12.4621,47.9835,10,5.6,mww,80,42,5.111,0.51,us,us7000k62h,2023-08-05T22:07:52.040Z,"145 km N of Las Khorey, Somalia",earthquake,10.24,1.875,0.086,13,reviewed,us,us
+2023-06-03T10:08:33.954Z,-20.6949,-68.7311,100.084,5,mww,97,43,0.788,0.7,us,us7000k62d,2023-08-05T22:07:52.040Z,"76 km NW of Ollagüe, Chile",earthquake,7.26,5.286,0.073,18,reviewed,us,us
+2023-06-03T09:43:35.100Z,12.7078,47.9368,10,4.6,mb,60,68,5.114,0.4,us,us7000k62c,2023-08-05T22:07:52.040Z,"173 km N of Las Khorey, Somalia",earthquake,11.94,1.92,0.069,62,reviewed,us,us
+2023-06-03T08:56:03.580Z,12.558,47.9369,10,4.5,mb,36,131,5.083,0.48,us,us7000k622,2023-08-05T22:07:52.040Z,"157 km N of Las Khorey, Somalia",earthquake,8.31,1.891,0.106,26,reviewed,us,us
+2023-06-03T08:39:51.082Z,6.421,124.7491,10.533,4.6,mb,48,94,1.046,0.48,us,us7000k61z,2023-08-05T22:07:52.040Z,"3 km W of Bañga, Philippines",earthquake,6.71,4.749,0.091,36,reviewed,us,us
+2023-06-03T07:48:45.208Z,36.7948,61.6165,10.12,4.5,mb,80,153,3.009,0.61,us,us7000k61n,2023-08-05T22:07:52.040Z,"49 km NE of Sarakhs, Iran",earthquake,7.16,3.508,0.072,56,reviewed,us,us
+2023-06-03T07:17:46.330Z,12.6434,48.1757,10,5.8,mww,206,29,5.328,0.57,us,us7000k61e,2023-08-05T22:07:52.040Z,"164 km N of Las Khorey, Somalia",earthquake,9.18,1.848,0.042,54,reviewed,us,us
+2023-06-03T07:17:43.482Z,-15.9097,-72.0234,10,4.7,mb,47,142,2.928,1.03,us,us7000k61d,2023-08-05T22:07:52.040Z,"11 km N of Lluta, Peru",earthquake,6.23,1.917,0.081,46,reviewed,us,us
+2023-06-03T07:08:36.446Z,12.6663,48.1101,10,4.5,mb,32,120,5.27,0.65,us,us7000k7dt,2023-08-05T22:08:02.040Z,"166 km N of Las Khorey, Somalia",earthquake,6.57,1.865,0.11,24,reviewed,us,us
+2023-06-03T07:04:25.789Z,12.3849,48.1537,10,4.8,mb,90,80,5.262,0.4,us,us7000k61b,2023-08-05T22:07:52.040Z,"135 km N of Las Khorey, Somalia",earthquake,5.81,1.858,0.064,75,reviewed,us,us
+2023-06-03T06:49:03.993Z,12.1785,48.1589,10,4.6,mb,73,157,5.24,0.46,us,us7000k618,2023-08-05T22:07:52.040Z,"112 km N of Las Khorey, Somalia",earthquake,9.57,1.718,0.07,61,reviewed,us,us
+2023-06-03T06:37:53.535Z,12.5434,48.2403,10,4.9,mb,87,58,5.372,0.48,us,us7000k615,2023-08-05T22:07:51.040Z,"Gulf of Aden",earthquake,10.41,1.862,0.066,73,reviewed,us,us
+2023-06-03T06:30:10.404Z,12.4693,48.188,10,4.9,mb,48,120,5.309,0.6,us,us7000k7dp,2023-08-05T22:08:02.040Z,"Gulf of Aden",earthquake,12.7,1.939,0.088,40,reviewed,us,us
+2023-06-03T06:29:06.228Z,12.4315,48.3762,10,4.9,mb,60,48,5.484,0.43,us,us7000k613,2023-08-05T22:07:51.040Z,"142 km N of Las Khorey, Somalia",earthquake,8.85,1.71,0.078,51,reviewed,us,us
+2023-06-03T06:23:27.578Z,12.4599,48.2599,10,5.2,mww,116,99,5.376,0.41,us,us7000k612,2023-08-05T22:07:51.040Z,"144 km N of Las Khorey, Somalia",earthquake,10.22,1.884,0.098,10,reviewed,us,us
+2023-06-03T06:18:27.080Z,12.3626,48.3064,10,4.5,mb,24,158,5.406,0.69,us,us7000k7dd,2023-08-05T22:08:02.040Z,"133 km N of Las Khorey, Somalia",earthquake,12.38,1.965,0.14,15,reviewed,us,us
+2023-06-03T04:18:23.272Z,-5.4068,151.2056,96.385,4.7,mb,20,113,1.539,0.79,us,us7000k60k,2024-01-18T20:12:11.946Z,"119 km E of Kimbe, Papua New Guinea",earthquake,9.46,9.653,0.147,17,reviewed,us,us
+2023-06-03T03:47:17.278Z,-5.1364,-11.593,10,4.6,mb,34,108,3.908,0.92,us,us7000k60j,2023-08-05T22:07:51.040Z,"Ascension Island region",earthquake,11.91,1.903,0.101,29,reviewed,us,us
+2023-06-03T02:48:12.487Z,-15.8418,-71.9907,10,5,mb,50,146,2.968,1.11,us,us7000k609,2023-08-05T22:07:51.040Z,"17 km SE of Huambo, Peru",earthquake,6.71,1.88,0.068,69,reviewed,us,us
+2023-06-03T02:27:39.252Z,-15.8595,-71.7954,10,5.1,mww,68,96,2.858,0.9,us,us7000k603,2023-08-05T22:07:51.040Z,"Arequipa, Peru",earthquake,8.39,1.773,0.068,21,reviewed,us,us
+2023-06-03T01:49:15.167Z,-15.6647,-71.5943,10,5.4,mww,72,96,2.946,0.88,us,us7000k5zj,2023-08-05T22:07:50.040Z,"3 km SSE of Chivay, Peru",earthquake,5.17,1.719,0.045,47,reviewed,us,us
+2023-06-03T01:44:28.193Z,-18.4392,168.1268,35,5,mb,43,72,3.944,0.61,us,us7000k5zk,2023-08-05T22:07:51.040Z,"Vanuatu",earthquake,8.89,1.857,0.081,49,reviewed,us,us
+2023-06-03T01:42:58.050Z,-18.3138,168.3253,13.214,4.5,mb,24,129,4.135,0.8,us,us7000k7cs,2023-08-05T22:08:02.040Z,"63 km S of Port-Vila, Vanuatu",earthquake,12.75,4.258,0.163,11,reviewed,us,us
+2023-06-03T01:06:51.657Z,-18.4357,168.0986,37.26,4.9,mb,30,122,3.937,0.72,us,us7000k5zb,2024-01-18T20:12:07.445Z,"80 km SSW of Port-Vila, Vanuatu",earthquake,11.89,7.256,0.119,22,reviewed,us,us
+2023-06-03T00:11:44.990Z,-27.4475,-66.5322,10,5,mb,85,43,2.393,0.69,us,us7000k5yb,2023-08-05T22:07:50.040Z,"Catamarca, Argentina",earthquake,6.34,1.795,0.057,98,reviewed,us,us
+2023-06-02T22:08:22.040Z,-20.6179,-178.0979,531.555,4.5,mb,60,76,2.761,0.55,us,us7000k5xj,2023-08-05T22:07:49.040Z,"297 km WNW of Houma, Tonga",earthquake,14.93,10.515,0.088,38,reviewed,us,us
+2023-06-02T21:57:15.480Z,-6.517,127.7706,360.798,4.5,mb,63,55,2.905,0.61,us,us7000k5xa,2023-08-05T22:07:49.040Z,"237 km NNE of Lospalos, Timor Leste",earthquake,8.73,7.086,0.076,51,reviewed,us,us
+2023-06-02T21:40:14.029Z,4.809,125.4626,10,4.6,mb,52,87,2.249,0.5,us,us7000k5x7,2023-08-05T22:07:49.040Z,"65 km S of Sarangani, Philippines",earthquake,7.04,1.901,0.071,59,reviewed,us,us
+2023-06-02T18:58:51.326Z,-23.4288,-66.8171,204.184,4.6,mb,27,43,1.34,1.08,us,us7000k5vc,2023-08-05T22:07:49.040Z,"Jujuy, Argentina",earthquake,9,7.275,0.151,15,reviewed,us,us
+2023-06-02T17:40:04.655Z,6.1356,120.9311,10,4.6,mb,86,42,4.71,0.59,us,us7000k5uy,2023-08-05T22:07:49.040Z,"11 km N of Bato Bato, Philippines",earthquake,4.9,1.813,0.062,80,reviewed,us,us
+2023-06-02T17:39:19.640Z,-22.7789,-176.1183,80.485,5.1,mb,206,33,1.812,0.7,us,us7000k5ux,2024-01-18T20:11:55.436Z,"197 km SSW of Houma, Tonga",earthquake,8.27,4.392,0.028,435,reviewed,us,us
+2023-06-02T16:22:04.608Z,12.2724,123.6621,35,4.5,mb,30,124,17.608,0.74,us,us7000k5um,2024-01-18T20:11:48.152Z,"4 km SSW of Umabay, Philippines",earthquake,12.29,1.94,0.066,68,reviewed,us,us
+2023-06-02T16:00:54.053Z,-17.6785,-178.5074,530.902,4.5,mb,61,99,3.372,0.82,us,us7000k5ub,2024-01-18T20:11:44.826Z,"234 km E of Levuka, Fiji",earthquake,10.56,7.861,0.079,47,reviewed,us,us
+2023-06-02T15:53:54.328Z,-23.2995,171.6886,10,4.9,mb,36,73,3.969,0.68,us,us7000k5u3,2024-01-18T20:11:43.394Z,"southeast of the Loyalty Islands",earthquake,10.58,1.857,0.064,78,reviewed,us,us
+2023-06-02T15:42:36.189Z,-60.9422,-25.4991,10,5.3,mww,91,54,8.897,0.74,us,us7000k5u2,2024-01-18T20:11:41.936Z,"South Sandwich Islands region",earthquake,10.81,1.794,0.093,11,reviewed,us,us
+2023-06-02T14:16:31.599Z,1.8388,99.4829,157.081,4.9,mb,113,48,1.979,0.61,us,us7000k5si,2023-08-05T22:07:47.040Z,"37 km SW of Bandar, Indonesia",earthquake,7.05,5.577,0.045,158,reviewed,us,us
+2023-06-02T14:06:40.466Z,-16.1509,-75.5507,10,4.6,mb,41,144,4.324,0.41,us,us7000k5sh,2023-08-05T22:07:47.040Z,"96 km SSW of San Juan, Peru",earthquake,10.75,1.904,0.105,27,reviewed,us,us
+2023-06-02T13:53:31.479Z,-18.3848,168.0706,31.116,4.9,mb,44,73,4.17,0.81,us,us7000k5sd,2023-08-05T22:07:47.040Z,"Vanuatu",earthquake,7.41,4.967,0.086,42,reviewed,us,us
+2023-06-02T11:46:33.285Z,-23.4547,171.3006,28.382,4.9,mb,38,114,3.648,0.42,us,us7000k5qy,2023-08-05T22:07:47.040Z,"southeast of the Loyalty Islands",earthquake,8.61,5.499,0.081,48,reviewed,us,us
+2023-06-02T10:44:52.782Z,-24.615,-175.4328,10,4.6,mb,17,167,3.436,0.46,us,us7000k7c8,2024-01-18T20:04:14.705Z,"south of Tonga",earthquake,9.45,1.926,0.172,13,reviewed,us,us
+2023-06-02T10:26:55.244Z,-5.9536,152.2496,10,4.8,mb,52,86,1.661,0.36,us,us7000k5qj,2023-08-05T22:07:47.040Z,"178 km S of Kokopo, Papua New Guinea",earthquake,8.14,1.882,0.061,84,reviewed,us,us
+2023-06-02T05:25:36.841Z,12.4233,144.7323,10,5.1,mww,119,119,2.983,0.46,us,us7000k5p3,2025-05-17T15:40:20.777Z,"93 km S of Merizo Village, Guam",earthquake,10.61,1.895,0.071,19,reviewed,us,us
+2023-06-02T04:31:31.862Z,-23.7819,171.8772,10,5.1,mww,50,103,4.239,0.98,us,us7000k5nz,2024-01-18T20:04:08.091Z,"southeast of the Loyalty Islands",earthquake,9.41,1.512,0.08,15,reviewed,us,us
+2023-06-02T00:07:47.257Z,-12.243,167.3336,10,4.5,mb,18,120,18.92,0.85,us,us7000k7by,2023-08-05T22:08:01.040Z,"182 km N of Sola, Vanuatu",earthquake,9.3,1.898,0.145,14,reviewed,us,us
+2023-06-01T22:52:43.629Z,-11.693,166.357,70.892,5.4,mww,106,24,6.688,0.68,us,us7000k5md,2023-08-05T22:07:46.040Z,"123 km SSE of Lata, Solomon Islands",earthquake,7.55,5.646,0.069,20,reviewed,us,us
+2023-06-01T22:51:26.490Z,18.1832,146.6852,64.989,4.6,mb,67,52,3.049,0.54,us,us7000k5mc,2023-08-05T22:07:46.040Z,"Pagan region, Northern Mariana Islands",earthquake,11.21,6.048,0.055,100,reviewed,us,us
+2023-06-01T22:32:53.205Z,-23.9591,-66.718,208.939,4.5,mb,30,82,1.675,0.27,us,us7000k5m8,2023-08-05T22:07:45.040Z,"49 km NW of San Antonio de los Cobres, Argentina",earthquake,9.42,9.864,0.243,5,reviewed,us,us
+2023-06-01T22:19:13.576Z,-5.7425,151.8234,10,4.5,mb,27,153,1.578,0.55,us,us7000k5m5,2023-08-05T22:07:45.040Z,"162 km SSW of Kokopo, Papua New Guinea",earthquake,9.75,1.952,0.096,32,reviewed,us,us
+2023-06-01T21:38:56.071Z,5.2849,125.979,138.988,4.5,mb,69,66,1.817,0.52,us,us7000k5ly,2023-08-05T22:07:45.040Z,"58 km ESE of Sarangani, Philippines",earthquake,8.86,5.778,0.074,54,reviewed,us,us
+2023-06-01T20:55:25.955Z,-5.7125,151.8582,10,4.6,mb,31,89,1.542,0.91,us,us7000k5ld,2023-08-05T22:07:45.040Z,"158 km SSW of Kokopo, Papua New Guinea",earthquake,8.59,1.882,0.073,56,reviewed,us,us
+2023-06-01T20:43:37.427Z,-23.3001,171.3695,17.826,4.5,mb,28,124,3.68,0.67,us,us7000k73b,2023-08-05T22:08:00.040Z,"southeast of the Loyalty Islands",earthquake,9.96,4.385,0.151,16,reviewed,us,us
+2023-06-01T19:43:42.518Z,-5.3034,142.3807,9.915,4.6,mb,33,104,3.237,0.55,us,us7000k73a,2023-08-05T22:08:00.040Z,"86 km NW of Tari, Papua New Guinea",earthquake,6.81,3.999,0.08,47,reviewed,us,us
+2023-06-01T15:27:27.950Z,-5.8356,152.0623,10,4.5,mb,37,123,1.637,0.42,us,us7000k5iz,2023-08-05T22:07:44.040Z,"166 km S of Kokopo, Papua New Guinea",earthquake,6.04,1.805,0.102,32,reviewed,us,us
+2023-06-01T13:28:54.061Z,29.2837,142.278,10,4.5,mb,44,74,4.364,0.66,us,us7000k5hl,2023-08-05T22:07:44.040Z,"Izu Islands, Japan region",earthquake,11.47,1.861,0.07,60,reviewed,us,us
+2023-06-01T11:47:15.613Z,51.247,-178.4496,35,4.5,mb,81,127,0.382,1.03,us,us7000k5h3,2024-01-18T20:03:38.735Z,"143 km WSW of Adak, Alaska",earthquake,5.68,1.896,0.036,230,reviewed,us,us
+2023-06-01T11:00:59.003Z,-5.8096,152.0634,10,4.8,mb,55,67,1.611,1.13,us,us7000k5gr,2023-08-05T22:07:44.040Z,"163 km S of Kokopo, Papua New Guinea",earthquake,7.32,1.564,0.063,79,reviewed,us,us
+2023-06-01T10:02:08.943Z,14.6587,-90.6804,211.792,4.6,mb,71,113,1.152,0.99,us,us7000k5gi,2023-08-05T22:07:44.040Z,"Guatemala",earthquake,6.18,6.371,0.045,148,reviewed,us,us
+2023-06-01T10:00:06.440Z,-5.6959,151.9258,10,4.9,mb,54,63,1.513,0.76,us,us7000k5gj,2023-08-05T22:07:44.040Z,"154 km SSW of Kokopo, Papua New Guinea",earthquake,5.81,1.801,0.06,128,reviewed,us,us
+2023-06-01T09:42:15.010Z,-5.7253,151.9958,10,4.6,mb,28,130,1.533,0.83,us,us7000k5gg,2023-08-05T22:07:44.040Z,"155 km S of Kokopo, Papua New Guinea",earthquake,10.35,1.932,0.074,55,reviewed,us,us
+2023-06-01T08:49:06.034Z,-5.6476,151.842,10,4.8,mb,74,109,1.482,0.47,us,us7000k5g9,2023-08-05T22:07:44.040Z,"151 km SSW of Kokopo, Papua New Guinea",earthquake,9.22,1.794,0.066,112,reviewed,us,us
+2023-06-01T08:40:42.733Z,-5.8377,152.1526,10,4.6,mb,39,145,1.636,0.51,us,us7000k5g7,2023-08-05T22:07:44.040Z,"165 km S of Kokopo, Papua New Guinea",earthquake,10.14,1.902,0.069,70,reviewed,us,us
+2023-06-01T04:01:38.165Z,-5.6589,152.0163,10,4.5,mb,28,125,1.465,0.52,us,us7000k72w,2024-01-18T20:03:30.126Z,"148 km S of Kokopo, Papua New Guinea",earthquake,5.62,1.915,0.119,21,reviewed,us,us
+2023-06-01T03:51:08.803Z,-5.6947,151.9319,10,4.9,mb,41,79,1.511,0.63,us,us7000k5f5,2023-08-05T22:07:43.040Z,"154 km SSW of Kokopo, Papua New Guinea",earthquake,9.6,1.813,0.056,101,reviewed,us,us
+2023-06-01T00:05:17.320Z,-5.7635,151.9878,35,5.1,mb,121,65,1.572,0.56,us,us7000k5eb,2023-08-05T22:07:43.040Z,"160 km S of Kokopo, Papua New Guinea",earthquake,8.16,1.832,0.057,99,reviewed,us,us

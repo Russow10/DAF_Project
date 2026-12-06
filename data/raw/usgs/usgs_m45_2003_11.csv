@@ -1,0 +1,518 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2003-11-30T23:47:48.360Z,-28.481,-72.523,33,4.6,mb,25,89.5,,1.12,us,usp000ce8a,2014-11-07T01:20:35.083Z,"172 km W of Vallenar, Chile",earthquake,,,,4,reviewed,us,us
+2003-11-30T23:47:32.860Z,-13.66,-178.046,33,4.9,mb,24,122.2,,0.81,us,usp000ce89,2014-11-07T01:20:35.080Z,"71 km N of Leava, Wallis and Futuna",earthquake,,,,3,reviewed,us,us
+2003-11-30T22:48:09.990Z,5.764,93.594,100,4.6,mb,10,177.2,,1.35,us,usp000ce83,2014-11-07T01:20:35.072Z,"191 km W of Sabang, Indonesia",earthquake,,,,1,reviewed,us,us
+2003-11-30T21:58:46.790Z,-39.233,-92.026,10,5.5,mwc,36,62.3,,1.35,us,usp000ce82,2022-05-02T16:54:53.639Z,"southeast of Easter Island",earthquake,,,,,reviewed,us,hrv
+2003-11-30T13:36:20.930Z,-9.231,124.324,158.8,4.5,mb,11,137.6,,1.38,us,usp000ce78,2014-11-07T01:20:34.682Z,"7 km WSW of Pante Makasar, Timor Leste",earthquake,,59.6,,4,reviewed,us,us
+2003-11-30T12:13:44.090Z,-17.595,167.73,33,4.9,mb,37,72.3,,1.04,us,usp000ce72,2014-11-07T01:20:34.666Z,"63 km WNW of Port-Vila, Vanuatu",earthquake,,,,2,reviewed,us,us
+2003-11-30T12:12:49.180Z,-17.686,167.725,33,5.4,mwc,51,84.9,,1.08,us,usp000ce71,2022-05-02T16:54:52.500Z,"62 km W of Port-Vila, Vanuatu",earthquake,,,,,reviewed,us,hrv
+2003-11-30T10:15:37.680Z,-13.308,167.018,149.7,4.5,mb,47,128.8,,1.02,us,usp000ce6w,2014-11-07T01:20:34.642Z,"85 km NW of Sola, Vanuatu",earthquake,,,,5,reviewed,us,us
+2003-11-30T08:10:04.450Z,-24.373,179.861,496.4,4.7,mb,66,94.6,,0.86,us,usp000ce6m,2014-11-07T01:20:34.622Z,"south of the Fiji Islands",earthquake,,14.7,,26,reviewed,us,us
+2003-11-30T03:45:37.830Z,32.08,130.177,10,4.5,mb,43,115.3,,1.24,us,usp000ce64,2014-11-07T01:20:34.591Z,"7 km NNW of Akune, Japan",earthquake,,,,11,reviewed,us,us
+2003-11-30T00:10:04.150Z,51.197,178.663,33,5.4,mwc,177,118.1,,1.03,us,usp000ce5u,2022-05-02T16:54:51.359Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-29T23:01:26.800Z,26.145,127.068,33,4.6,mb,12,132.1,,0.9,us,usp000ce5p,2014-11-07T01:20:34.549Z,"60 km W of Itoman, Japan",earthquake,,,,2,reviewed,us,us
+2003-11-29T20:22:57.210Z,-9.014,123.625,93.2,5.5,mwb,167,52.8,,1.08,us,usp000ce5e,2025-12-19T23:09:42.722Z,"66 km NNW of Naisano Dua, Indonesia",earthquake,,3,,,reviewed,us,us
+2003-11-29T20:17:11.170Z,4.033,126.432,33,5.2,mwc,64,71.1,,0.99,us,usp000ce5d,2022-05-02T16:54:50.280Z,"185 km SE of Sarangani, Philippines",earthquake,,,,,reviewed,us,hrv
+2003-11-29T16:48:04.380Z,-41.709,-84.155,10,5.3,mwc,67,59.7,,1.23,us,usp000ce57,2025-12-19T23:09:41.999Z,"West Chile Rise",earthquake,,,,,reviewed,us,hrv
+2003-11-29T15:26:41.680Z,-51.879,140.672,33,4.5,mb,10,106.2,,1.51,us,usp000ce4z,2014-11-07T01:20:34.472Z,"western Indian-Antarctic Ridge",earthquake,,,,4,reviewed,us,us
+2003-11-29T14:54:15.590Z,33.301,137.486,340.8,4.5,mb,96,102.4,,0.79,us,usp000ce4x,2014-11-07T01:20:34.463Z,"144 km SSE of Toba, Japan",earthquake,,4.9,,42,reviewed,us,us
+2003-11-29T09:30:48.700Z,-37.88,177.54,48,4.7,mb,70,71,,,us,usp000ce4k,2014-11-07T01:20:34.436Z,"26 km ENE of Opotiki, New Zealand",earthquake,,,,9,reviewed,wel,us
+2003-11-29T08:59:19.860Z,-15.288,-173.606,33,4.8,mb,12,123.8,,1.47,us,usp000ce4j,2014-11-07T01:20:34.433Z,"76 km NNE of Hihifo, Tonga",earthquake,,,,5,reviewed,us,us
+2003-11-29T08:16:27.630Z,-7.587,127.495,115.6,4.5,mb,15,161.9,,1.49,us,usp000ce4f,2014-11-07T01:20:34.426Z,"116 km NNE of Lospalos, Timor Leste",earthquake,,28.3,,5,reviewed,us,us
+2003-11-29T04:59:24.170Z,-15.994,-175.496,33,4.8,mb,25,128.6,,1.14,us,usp000ce40,2014-11-07T01:20:34.388Z,"182 km W of Hihifo, Tonga",earthquake,,,,8,reviewed,us,us
+2003-11-29T03:39:21.310Z,47.951,97.396,33,4.6,mb,12,109.9,,0.62,us,usp000ce3u,2014-11-07T01:20:34.379Z,"47 km ENE of Uliastay, Mongolia",earthquake,,,,1,reviewed,us,us
+2003-11-29T03:17:35.620Z,-0.445,96.91,33,4.7,mb,12,193.4,,0.84,us,usp000ce3t,2014-11-07T01:20:34.377Z,"southwest of Sumatra, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-29T01:08:23.920Z,-7.271,128.997,120.3,4.5,mb,21,107,,1.49,us,usp000ce3k,2014-11-07T01:20:34.362Z,"260 km ENE of Lospalos, Timor Leste",earthquake,,24.6,,8,reviewed,us,us
+2003-11-28T23:19:49.880Z,28.41,54.079,33,5,mwc,343,93,,0.83,us,usp000ce3d,2022-05-02T16:54:49.151Z,"59 km SW of D?r?b, Iran",earthquake,,,,,reviewed,us,hrv
+2003-11-28T19:00:03.320Z,-19.846,-178.198,575,5.5,mwc,127,79,,0.9,us,usp000ce34,2025-12-19T23:09:41.362Z,"Fiji region",earthquake,,,,,reviewed,us,hrv
+2003-11-28T12:45:13.920Z,-7.717,109.62,33,4.7,mb,10,97.3,,1.32,us,usp000ce2j,2014-11-07T01:20:34.259Z,"16 km SE of Gombong, Indonesia",earthquake,,,,4,reviewed,us,us
+2003-11-28T12:38:35.050Z,51.571,178.776,33,5.1,mwc,151,97.9,,1.02,us,usp000ce2h,2022-05-02T15:54:41.559Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-28T11:58:42.730Z,-47.544,32.573,10,4.5,mb,18,98.1,,1.34,us,usp000ce2f,2014-11-07T01:20:34.239Z,"Prince Edward Islands region",earthquake,,,,8,reviewed,us,us
+2003-11-28T07:14:15.600Z,-39.65,175.97,45,4.8,mb,49,86.1,,,us,usp000ce28,2014-11-07T01:20:34.225Z,"32 km SE of Waiouru, New Zealand",earthquake,,,,1,reviewed,wel,us
+2003-11-28T06:48:38.170Z,-17.103,66.863,10,4.5,mb,9,119.7,,0.39,us,usp000ce24,2014-11-07T01:20:34.220Z,"Mauritius - Reunion region",earthquake,,,,2,reviewed,us,us
+2003-11-28T06:24:54.590Z,37.036,68.573,33,4.9,mb,92,67,,1,us,usp000ce23,2022-05-02T16:54:47.974Z,"27 km SW of Qar?wul, Afghanistan",earthquake,,,,51,reviewed,us,us
+2003-11-28T00:17:53.840Z,51.041,178.049,33,4.8,mb,98,137.4,,0.83,us,usp000ce1s,2019-02-12T23:35:33.214Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,38,reviewed,us,us
+2003-11-27T19:20:07.510Z,-19.775,-174.089,33,4.5,mb,17,218.9,,0.88,us,usp000ce1b,2014-11-07T01:20:34.164Z,"Tonga",earthquake,,,,10,reviewed,us,us
+2003-11-27T18:50:51.100Z,-5.74,102.082,33,4.7,mb,37,73.9,,0.89,us,usp000ce18,2014-11-07T01:20:34.156Z,"215 km S of Bengkulu, Indonesia",earthquake,,,,15,reviewed,us,us
+2003-11-27T16:53:13.170Z,0.732,126.848,33,4.5,mb,27,128.3,,0.97,us,usp000ce14,2014-11-07T01:20:34.149Z,"60 km W of Ternate, Indonesia",earthquake,,,,12,reviewed,us,us
+2003-11-27T14:24:27.020Z,10.721,123.19,88.1,4.5,mb,25,131.1,,1.12,us,usp000ce0s,2014-11-07T01:20:34.117Z,"9 km ESE of Capitan Ramon, Philippines",earthquake,,16.6,,11,reviewed,us,us
+2003-11-27T14:14:57.450Z,29.538,100.977,33,4.6,mb,13,83.5,,0.94,us,usp000ce0q,2014-11-07T01:20:34.112Z,"107 km WSW of Kangding, China",earthquake,,,,3,reviewed,us,us
+2003-11-27T11:39:55.780Z,-7.652,127.569,125.9,4.5,mb,14,138.2,,1.44,us,usp000ce0e,2014-11-07T01:20:34.097Z,"Kepulauan Barat Daya, Indonesia",earthquake,,25.1,,7,reviewed,us,us
+2003-11-27T11:23:06.530Z,-3.068,127.555,33,4.8,mb,30,100.3,,1.12,us,usp000ce0c,2014-11-07T01:20:34.092Z,"98 km NW of Ambon, Indonesia",earthquake,,,,16,reviewed,us,us
+2003-11-27T10:45:16.150Z,53.537,-163.348,33,4.5,mb,52,173.2,,1.04,us,usp000ce09,2019-02-12T23:34:55.217Z,"146 km S of False Pass, Alaska",earthquake,,,,10,reviewed,us,us
+2003-11-27T10:34:56.220Z,-3.119,127.39,33,5.6,mwb,133,42.2,,1.17,us,usp000ce07,2022-05-02T16:54:46.892Z,"108 km NW of Ambon, Indonesia",earthquake,,,,,reviewed,us,us
+2003-11-27T06:18:36.730Z,0.653,67.085,10,5.1,mb,63,50.8,,1.04,us,usp000cdzj,2014-11-07T01:20:34.007Z,"Carlsberg Ridge",earthquake,,,,36,reviewed,us,us
+2003-11-27T06:07:04.670Z,53.607,-163.259,33,5.7,mwb,389,55.8,,1.15,us,usp000cdzf,2022-05-02T16:54:45.539Z,"139 km S of False Pass, Alaska",earthquake,,,,,reviewed,us,us
+2003-11-27T03:33:11.020Z,37.079,68.551,33,4.5,mb,49,65.2,,1.15,us,usp000cdza,2014-11-07T01:20:33.942Z,"25 km SW of Qar?wul, Afghanistan",earthquake,,,,26,reviewed,us,us
+2003-11-27T02:11:25.600Z,13.961,144.867,151.5,4.8,mb,87,93.2,,0.86,us,usp000cdz2,2014-11-07T01:20:33.924Z,"47 km N of Yigo Village, Guam",earthquake,,,,33,reviewed,us,us
+2003-11-27T00:32:44.890Z,52.475,-174.673,69.9,4.8,mb,138,93,,0.92,us,usp000cdyx,2019-02-12T23:34:49.461Z,"44 km NW of Atka, Alaska",earthquake,,,,43,reviewed,us,us
+2003-11-27T00:01:57.860Z,-2.665,141.056,33,4.5,mb,10,148.7,,0.84,us,usp000cdyv,2014-11-07T01:20:33.900Z,"27 km W of Vanimo, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+2003-11-26T22:32:50.680Z,-17.572,167.575,33,4.5,mb,10,216.1,,0.89,us,usp000cdyp,2014-11-07T01:20:33.887Z,"80 km WNW of Port-Vila, Vanuatu",earthquake,,,,5,reviewed,us,us
+2003-11-26T20:34:15.960Z,49.222,155.436,51.3,5.2,mwc,163,135.2,,0.84,us,usp000cdyk,2025-12-19T23:09:40.605Z,"169 km SSW of Severo-Kuril’sk, Russia",earthquake,,7.2,,,reviewed,us,hrv
+2003-11-26T20:34:01.970Z,-6.709,106.406,33,4.6,mb,9,163.8,,1.2,us,usp000cdyj,2014-11-07T01:20:33.869Z,"34 km NNW of Pelabuhanratu, Indonesia",earthquake,,,,3,reviewed,us,us
+2003-11-26T19:25:07.350Z,28.524,-43.732,10,5.6,mwc,357,66.2,,0.92,us,usp000cdyg,2022-05-02T16:54:44.419Z,"northern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,hrv
+2003-11-26T17:32:51.660Z,-4.129,-104.243,10,5.4,mwc,40,65,,1.09,us,usp000cdyb,2025-12-19T23:09:39.898Z,"central East Pacific Rise",earthquake,,,,,reviewed,us,hrv
+2003-11-26T16:41:35.270Z,41.907,144.979,33,4.6,mb,40,135,,1.06,us,usp000cdy8,2014-11-07T01:20:33.815Z,"128 km SSE of Kushiro, Japan",earthquake,,,,14,reviewed,us,us
+2003-11-26T13:49:53.280Z,41.998,82.133,18.3,4.7,mb,13,148.3,,1.13,us,usp000cdy0,2014-11-07T01:20:33.801Z,"73 km WNW of Kuqa, China",earthquake,,,,1,reviewed,us,us
+2003-11-26T13:38:57.830Z,27.283,103.753,33,4.7,mb,60,86.4,,1.06,us,usp000cdxz,2020-09-18T19:43:04.768Z,"5 km SE of Zhaotong, China",earthquake,,,,22,reviewed,us,us
+2003-11-26T12:55:06.640Z,-9.494,-79.506,57.5,4.7,mb,21,147.1,,1.18,us,usp000cdxt,2014-11-07T01:20:33.784Z,"109 km WSW of Puerto Santa, Peru",earthquake,,18.3,,11,reviewed,us,us
+2003-11-26T12:16:46.010Z,21.3,-45.795,10,4.8,mb,79,83.7,,0.84,us,usp000cdxp,2014-11-07T01:20:33.772Z,"northern Mid-Atlantic Ridge",earthquake,,,,33,reviewed,us,us
+2003-11-26T11:34:49.840Z,37.295,143.171,33,4.5,mb,7,157.2,,1.18,us,usp000cdxk,2014-11-07T01:20:33.766Z,"193 km E of Namie, Japan",earthquake,,,,1,reviewed,us,us
+2003-11-26T10:57:52.290Z,-29.824,-71.054,63.1,5.2,mwc,130,70.4,,0.88,us,usp000cdxh,2025-12-19T23:09:39.254Z,"20 km ENE of La Serena, Chile",earthquake,,,,,reviewed,us,hrv
+2003-11-26T10:34:10.010Z,51.15,177.237,33,5,mwc,122,133.2,,0.98,us,usp000cdxg,2019-02-12T23:34:21.038Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-26T08:41:13.650Z,-34.175,-179.709,33,4.7,mb,12,121.2,,1.21,us,usp000cdxb,2014-11-07T01:20:33.705Z,"south of the Kermadec Islands",earthquake,,,,5,reviewed,us,us
+2003-11-26T07:42:52.400Z,-45.25,166.71,12,4.8,ml,12,109,,,us,usp000cdx8,2014-11-07T01:20:33.695Z,"81 km WNW of Te Anau, New Zealand",earthquake,,,,,reviewed,wel,wel
+2003-11-26T07:42:31.100Z,-1.908,-75.723,183.5,5.5,mwc,420,37.8,,0.73,us,usp000cdx7,2022-05-02T16:54:43.306Z,"120 km SSW of Pantoja, Peru",earthquake,,,,,reviewed,us,hrv
+2003-11-26T07:13:21.650Z,-17.85,-178.722,569.5,4.9,mb,101,72.8,,0.83,us,usp000cdx4,2014-11-07T01:20:33.633Z,"209 km E of Levuka, Fiji",earthquake,,,,37,reviewed,us,us
+2003-11-26T07:11:17.770Z,1.838,126.389,33,4.5,mb,21,132.3,,0.66,us,usp000cdx3,2014-11-07T01:20:33.631Z,"160 km NW of Ternate, Indonesia",earthquake,,,,8,reviewed,us,us
+2003-11-26T07:02:01.400Z,-45.24,166.77,12,4.7,ml,14,108.9,,,us,usp000cdx2,2014-11-07T01:20:33.629Z,"76 km WNW of Te Anau, New Zealand",earthquake,,,,,reviewed,wel,wel
+2003-11-26T05:48:11.060Z,28.06,54.195,33,4.5,mb,36,181.4,,0.74,us,usp000cdx0,2014-11-07T01:20:33.624Z,"43 km N of Ger?sh, Iran",earthquake,,,,9,reviewed,us,us
+2003-11-26T04:29:16.790Z,-34.217,-179.695,33,4.6,mb,8,224.8,,1.12,us,usp000cdwu,2014-11-07T01:20:33.615Z,"south of the Kermadec Islands",earthquake,,,,3,reviewed,us,us
+2003-11-26T03:04:07.970Z,36.85,68.44,33,5.1,mb,216,40.5,,1.15,us,usp000cdwp,2022-05-02T16:54:42.077Z,"39 km WNW of Kunduz, Afghanistan",earthquake,,,,116,reviewed,us,us
+2003-11-26T00:34:33.650Z,-16.167,167.943,180.1,4.9,mb,90,100.2,,1.13,us,usp000cdwf,2014-11-07T01:20:33.552Z,"56 km E of Lakatoro, Vanuatu",earthquake,,17.3,,23,reviewed,us,us
+2003-11-25T23:38:05.600Z,17.598,121.09,33,4.5,mb,16,136.3,,1.13,us,usp000cdwa,2014-11-07T01:20:33.540Z,"21 km NW of Balbalan, Philippines",earthquake,,,,2,reviewed,us,us
+2003-11-25T20:19:46.290Z,-5.581,150.88,35,6.6,mwb,384,25.1,,0.9,us,usp000cdw2,2022-05-02T16:54:40.809Z,"82 km E of Kimbe, Papua New Guinea",earthquake,,,,,reviewed,us,us
+2003-11-25T19:49:15.730Z,31.288,70.071,33,5,mb,177,40.4,,1.2,us,usp000cdvy,2022-05-02T16:54:39.657Z,"59 km E of Zhob, Pakistan",earthquake,,,,76,reviewed,us,us
+2003-11-25T18:54:16.370Z,38.071,74.168,155.3,4.6,mb,17,182.3,,0.62,us,usp000cdvw,2014-11-07T01:20:33.457Z,"20 km ESE of Murghob, Tajikistan",earthquake,,13.5,,5,reviewed,us,us
+2003-11-25T17:45:28.350Z,-17.69,-174.217,33,4.5,mb,20,123.9,,1.34,us,usp000cdvu,2014-11-07T01:20:33.453Z,"109 km NNW of Neiafu, Tonga",earthquake,,,,6,reviewed,us,us
+2003-11-25T13:24:04.910Z,47.718,153.55,60.9,4.7,mb,36,135.7,,0.86,us,usp000cdvd,2014-11-07T01:20:33.428Z,"Kuril Islands",earthquake,,,,8,reviewed,us,us
+2003-11-25T08:01:44.140Z,7.886,137.227,33,4.6,mb,14,160.5,,0.86,us,usp000cdv8,2014-11-07T01:20:33.416Z,"205 km SSW of Colonia, Micronesia",earthquake,,,,1,reviewed,us,us
+2003-11-25T07:23:43.860Z,51.057,179.125,33,4.8,mb,104,95.9,,0.96,us,usp000cdv5,2019-02-12T23:33:54.889Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,40,reviewed,us,us
+2003-11-25T05:40:30.340Z,36.195,111.644,10,4.9,mb,63,78.2,,1.36,us,usp000cdv1,2014-11-07T01:20:33.388Z,"16 km NE of Linfen, China",earthquake,,,,26,reviewed,us,us
+2003-11-25T05:40:07.940Z,3.874,63.378,10,5.1,mb,55,136,,0.94,us,usp000cdv0,2014-11-07T01:20:33.383Z,"Carlsberg Ridge",earthquake,,,,30,reviewed,us,us
+2003-11-25T04:43:36.860Z,-23.367,-67.547,160.3,5.6,mwc,330,98.4,,1.04,us,usp000cduz,2022-05-02T16:54:38.482Z,"83 km SE of San Pedro de Atacama, Chile",earthquake,,,,,reviewed,us,hrv
+2003-11-24T23:53:57.320Z,-7.56,106.203,33,5.4,mwc,144,45.1,,1.09,us,usp000cdud,2022-05-02T16:54:37.206Z,"74 km SSW of Pelabuhanratu, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-24T19:41:27.840Z,-3.83,131.292,33,5.2,mwc,50,56.4,,1.01,us,usp000cdu2,2022-05-02T16:54:31.152Z,"256 km NW of Tual, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-24T15:51:06.720Z,34.525,24.944,33,4.7,mb,246,114.4,,1.24,us,usp000cdtt,2014-11-07T01:20:33.173Z,"56 km SSW of Pýrgos, Greece",earthquake,,,,89,reviewed,us,us
+2003-11-24T14:54:17.400Z,-4.265,152.71,33,5.8,mwc,263,51.2,,0.84,us,usp000cdts,2022-05-02T16:54:29.909Z,"49 km E of Kokopo, Papua New Guinea",earthquake,,,,,reviewed,us,hrv
+2003-11-24T12:18:12.780Z,42.346,143.007,33,5.3,mwc,226,116.7,,0.91,us,usp000cdte,2022-05-02T16:54:24.255Z,"52 km E of Shizunai-furukawach?, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-24T10:09:52.480Z,-7.449,127.674,100,4.6,mb,15,170.7,,1.41,us,usp000cdt9,2014-11-07T01:20:33.081Z,"140 km NNE of Lospalos, Timor Leste",earthquake,,,,4,reviewed,us,us
+2003-11-24T10:05:25.710Z,-10.138,160.915,33,4.9,mb,41,73.3,,0.96,us,usp000cdt8,2014-11-07T01:20:33.077Z,"115 km WNW of Kirakira, Solomon Islands",earthquake,,,,19,reviewed,us,us
+2003-11-24T09:48:09.780Z,42.325,142.891,58.5,4.7,mb,68,132.4,,0.98,us,usp000cdt7,2014-11-07T01:20:33.068Z,"43 km E of Shizunai-furukawach?, Japan",earthquake,,,,25,reviewed,us,us
+2003-11-24T09:05:45.430Z,51.205,177.032,33,5,mb,221,96.1,,1.11,us,usp000cdt5,2019-02-12T23:33:43.331Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,93,reviewed,us,us
+2003-11-24T07:45:47.090Z,49.042,156.412,33,4.6,mb,13,231.6,,1.04,us,usp000cdt1,2014-11-07T01:20:33.040Z,"182 km S of Severo-Kuril’sk, Russia",earthquake,,,,1,reviewed,us,us
+2003-11-24T07:43:48.100Z,-37.51,176.68,197,4.5,mb,75,109.7,,,us,usp000cdt0,2014-11-07T01:20:33.035Z,"34 km NE of Maketu, New Zealand",earthquake,,,,8,reviewed,wel,us
+2003-11-24T06:11:18.300Z,31.4,59.336,33,4.8,mb,47,89.7,,1.13,us,usp000cdsu,2014-11-07T01:20:33.023Z,"162 km S of B?rjand, Iran",earthquake,,,,19,reviewed,us,us
+2003-11-24T05:46:48.850Z,-18.197,-173.949,33,4.6,mb,12,138.2,,0.58,us,usp000cdss,2014-11-07T01:20:33.018Z,"50 km N of Neiafu, Tonga",earthquake,,,,2,reviewed,us,us
+2003-11-24T00:21:45.250Z,-19.761,-177.663,600,4.6,mb,77,118.9,,0.83,us,usp000cdsd,2014-11-07T01:20:32.982Z,"298 km WNW of Haveluloto, Tonga",earthquake,,,,29,reviewed,us,us
+2003-11-23T23:40:28.180Z,-17.339,167.766,33,4.6,mb,29,175.3,,0.97,us,usp000cdsa,2014-11-07T01:20:32.967Z,"72 km NW of Port-Vila, Vanuatu",earthquake,,,,10,reviewed,us,us
+2003-11-23T18:43:21.430Z,-5.273,102.278,33,5,mb,55,107.7,,0.98,us,usp000cds0,2014-11-07T01:20:32.942Z,"162 km S of Bengkulu, Indonesia",earthquake,,,,26,reviewed,us,us
+2003-11-23T18:31:08.330Z,-30.363,-177.87,33,4.9,mb,18,137.3,,1.18,us,usp000cdry,2014-11-07T01:20:32.937Z,"Kermadec Islands, New Zealand",earthquake,,,,3,reviewed,us,us
+2003-11-23T18:06:04.640Z,-15.883,-173.851,97.6,5.7,mwb,147,61.5,,0.81,us,usp000cdrw,2022-05-02T16:54:23.133Z,"9 km NW of Hihifo, Tonga",earthquake,,,,,reviewed,us,us
+2003-11-23T16:38:52.470Z,-6.137,130.359,143.6,5.3,mwc,72,55,,0.77,us,usp000cdru,2025-12-19T23:09:38.552Z,"270 km WSW of Tual, Indonesia",earthquake,,8.4,,,reviewed,us,hrv
+2003-11-23T15:08:13.450Z,20.531,101.033,37,4.6,mb,34,69,,1.09,us,usp000cdrn,2014-11-07T01:20:32.886Z,"60 km SW of Luang Namtha, Laos",earthquake,,9,,6,reviewed,us,us
+2003-11-23T13:41:33.420Z,-17.162,66.802,10,4.7,mb,15,162.7,,0.7,us,usp000cdrk,2014-11-07T01:20:32.883Z,"Mauritius - Reunion region",earthquake,,,,3,reviewed,us,us
+2003-11-23T13:34:31.870Z,-30.426,-179.218,33,4.7,mb,16,133.6,,1.08,us,usp000cdrj,2014-11-07T01:20:32.880Z,"Kermadec Islands region",earthquake,,,,5,reviewed,us,us
+2003-11-23T12:19:59.750Z,40.729,-115.148,10,4.5,mb,30,60.2,,0.57,us,usp000cdrc,2020-06-27T04:07:28.259Z,"27 km E of Lamoille, Nevada",earthquake,,,,4,reviewed,us,us
+2003-11-23T11:38:08.990Z,17.013,-94.314,112.4,4.5,mb,91,112.7,,1.09,us,usp000cdra,2014-11-07T01:20:32.856Z,"24 km SSW of La Horqueta (Poblado Doce), Mexico",earthquake,,14.6,,42,reviewed,us,us
+2003-11-23T08:56:53.680Z,37.698,143.24,10,5.1,mb,150,92.8,,0.86,us,usp000cdr2,2014-11-07T01:20:32.824Z,"188 km ESE of Ishinomaki, Japan",earthquake,,,,72,reviewed,us,us
+2003-11-23T05:52:15.780Z,4.886,126.997,33,4.6,mb,28,134.7,,0.98,us,usp000cdqv,2014-11-07T01:20:32.811Z,"179 km ESE of Sarangani, Philippines",earthquake,,,,11,reviewed,us,us
+2003-11-23T04:44:39.270Z,-23.24,-68.051,121.9,4.6,mb,51,110.8,,0.95,us,usp000cdqq,2014-11-07T01:20:32.790Z,"39 km SSE of San Pedro de Atacama, Chile",earthquake,,13.3,,23,reviewed,us,us
+2003-11-23T03:47:18.780Z,0.443,126.131,33,4.5,mb,10,189.5,,0.6,us,usp000cdqk,2014-11-07T01:20:32.784Z,"144 km WSW of Ternate, Indonesia",earthquake,,,,4,reviewed,us,us
+2003-11-23T00:16:01.400Z,41.965,82.095,17.4,4.7,mb,97,84.6,,0.88,us,usp000cdq5,2014-11-07T01:20:32.682Z,"74 km WNW of Kuqa, China",earthquake,,,,39,reviewed,us,us
+2003-11-22T22:00:20.780Z,35.434,140.912,38.7,5.2,mwc,135,117.3,,0.96,us,usp000cdpu,2022-05-02T16:54:21.970Z,"33 km SSE of Hasaki, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-22T21:05:02.980Z,36.435,141.314,35.4,4.7,mb,34,142.5,,1.06,us,usp000cdpr,2014-11-07T01:20:32.645Z,"61 km ESE of Takahagi, Japan",earthquake,,,,12,reviewed,us,us
+2003-11-22T19:29:23.690Z,41.192,144.51,33,4.5,mb,20,136.3,,0.86,us,usp000cdpn,2014-11-07T01:20:32.640Z,"198 km S of Kushiro, Japan",earthquake,,,,1,reviewed,us,us
+2003-11-22T14:34:17.780Z,-4.308,152.705,51.6,4.6,mb,30,40.7,,0.92,us,usp000cdp2,2014-11-07T01:20:32.601Z,"48 km E of Kokopo, Papua New Guinea",earthquake,,10.6,,6,reviewed,us,us
+2003-11-22T14:22:31.700Z,22.802,144.081,33,4.7,mb,26,122.4,,1.24,us,usp000cdp1,2014-11-07T01:20:32.599Z,"Volcano Islands, Japan region",earthquake,,,,8,reviewed,us,us
+2003-11-22T12:20:13.110Z,51.215,177.174,33,4.5,mb,57,138.3,,1.04,us,usp000cdnt,2019-02-12T23:32:35.257Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,16,reviewed,us,us
+2003-11-22T11:24:33.400Z,13.292,57.248,10,5,mwc,76,61.7,,1.2,us,usp000cdnq,2016-11-10T00:01:18.358Z,"Owen Fracture Zone region",earthquake,,,,,reviewed,us,hrv
+2003-11-22T10:27:08.830Z,34.986,140.827,33,4.6,mb,64,90.1,,1.06,us,usp000cdnm,2014-11-07T01:20:32.553Z,"49 km SE of ?hara, Japan",earthquake,,,,25,reviewed,us,us
+2003-11-22T10:17:29.190Z,13.273,57.34,10,4.7,mb,14,72.5,,1.33,us,usp000cdnk,2014-11-07T01:20:32.551Z,"Owen Fracture Zone region",earthquake,,,,3,reviewed,us,us
+2003-11-22T09:30:03.510Z,13.281,57.466,10,5.1,mwc,70,61.7,,1.13,us,usp000cdng,2025-12-19T22:37:30.992Z,"Owen Fracture Zone region",earthquake,,,,,reviewed,us,hrv
+2003-11-22T09:18:23.020Z,-15.635,-174.29,33,4.6,mb,14,140.6,,1.01,us,usp000cdnf,2014-11-07T01:20:32.540Z,"63 km NW of Hihifo, Tonga",earthquake,,,,3,reviewed,us,us
+2003-11-22T02:29:05.830Z,19.6,-78.152,10,5.1,mwc,207,105.4,,0.82,us,usp000cdmj,2025-12-19T23:09:37.792Z,"77 km SW of Niquero, Cuba",earthquake,,,,,reviewed,us,hrv
+2003-11-22T02:16:32.840Z,-5.578,128.354,325.6,4.5,mb,8,183.6,,0.87,us,usp000cdmg,2014-11-07T01:20:32.383Z,"208 km S of Ambon, Indonesia",earthquake,,25.8,,3,reviewed,us,us
+2003-11-21T23:07:57.810Z,-7.603,119.505,295.6,4.8,mb,63,70.1,,0.95,us,usp000cdm9,2014-11-07T01:20:32.345Z,"107 km NNW of Labuan Bajo, Indonesia",earthquake,,5.4,,17,reviewed,us,us
+2003-11-21T22:17:32.740Z,51.158,177.578,33,4.6,mb,28,137,,0.82,us,usp000cdm7,2019-02-12T23:32:27.306Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,5,reviewed,us,us
+2003-11-21T21:36:13.346Z,63.1631,-150.9897,135,4.5,mw,,,,0.52,ak,ak003exudn06,2019-02-12T23:31:49.616Z,"55 km SE of Denali National Park, Alaska",earthquake,,0.3,,,reviewed,ak,ak
+2003-11-21T19:15:29.470Z,42.377,144.614,44.7,4.6,mb,35,134.6,,1.02,us,usp000cdkx,2014-11-07T01:20:32.295Z,"69 km SSE of Kushiro, Japan",earthquake,,11.9,,8,reviewed,us,us
+2003-11-21T16:24:11.110Z,-4.895,102.852,96.8,4.9,mb,63,63.9,,0.83,us,usp000cdkg,2014-11-07T01:20:32.267Z,"105 km SSW of Pagar Alam, Indonesia",earthquake,,13.6,,26,reviewed,us,us
+2003-11-21T13:17:58.580Z,-9.984,111.227,10,4.7,mb,27,126.9,,0.97,us,usp000cdk4,2014-11-07T01:20:32.245Z,"217 km SSW of Trenggalek, Indonesia",earthquake,,,,12,reviewed,us,us
+2003-11-21T12:39:32.390Z,1.485,128.317,77.5,4.8,mb,44,106.4,,0.85,us,usp000cdk3,2014-11-07T01:20:32.241Z,"43 km SE of Tobelo, Indonesia",earthquake,,,,24,reviewed,us,us
+2003-11-21T10:59:22.750Z,22.104,120.558,33,4.8,mb,47,95.8,,0.89,us,usp000cdjy,2014-11-07T01:20:32.228Z,"22 km WNW of Hengchun, Taiwan",earthquake,,,,18,reviewed,us,us
+2003-11-21T10:34:36.980Z,31.401,59.427,33,5,mwc,69,55.6,,0.86,us,usp000cdjw,2022-05-02T16:54:20.670Z,"163 km S of B?rjand, Iran",earthquake,,,,,reviewed,us,hrv
+2003-11-21T08:46:55.780Z,-21.057,-178.737,574.8,4.7,mb,92,66,,0.94,us,usp000cdjn,2014-11-07T01:20:32.193Z,"Fiji region",earthquake,,,,39,reviewed,us,us
+2003-11-21T06:26:05.370Z,45.45,-28.068,10,4.7,mb,143,54.8,,1.01,us,usp000cdjj,2014-11-07T01:20:32.163Z,"northern Mid-Atlantic Ridge",earthquake,,,,72,reviewed,us,us
+2003-11-21T06:22:04.570Z,52.735,158.689,92.6,4.5,mb,68,131.7,,0.66,us,usp000cdjh,2014-11-07T01:20:32.157Z,"29 km SE of Vilyuchinsk, Russia",earthquake,,5.1,,28,reviewed,us,us
+2003-11-21T06:10:16.060Z,80.814,-1.596,10,4.7,mb,55,60.5,,0.84,us,usp000cdjg,2014-11-07T01:20:32.152Z,"north of Svalbard",earthquake,,,,20,reviewed,us,us
+2003-11-21T05:41:20.350Z,51.033,177.794,33,4.5,mb,39,136.9,,0.85,us,usp000cdjb,2019-02-12T23:32:01.668Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-21T04:39:24.080Z,-8.442,124.141,150.1,4.5,mb,25,137.7,,1.04,us,usp000cdj9,2014-11-07T01:20:32.098Z,"87 km NNW of Pante Makasar, Timor Leste",earthquake,,20,,11,reviewed,us,us
+2003-11-21T04:09:09.520Z,45.219,-28.035,10,5.4,mwb,279,39.4,,1.04,us,usp000cdj7,2025-12-19T23:09:36.954Z,"northern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,us
+2003-11-21T01:12:43.640Z,45.256,-27.998,10,4.5,mb,103,50.8,,0.91,us,usp000cdhx,2014-11-07T01:20:31.970Z,"northern Mid-Atlantic Ridge",earthquake,,,,54,reviewed,us,us
+2003-11-21T00:56:31.350Z,51.214,178.053,33,4.7,mb,130,133.8,,1.02,us,usp000cdht,2019-02-12T23:31:44.352Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,57,reviewed,us,us
+2003-11-21T00:52:54.160Z,1.236,126.411,10,5.5,mwc,168,30.7,,0.98,us,usp000cdhs,2022-05-02T15:54:40.199Z,"118 km WNW of Ternate, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-20T21:23:55.400Z,51.099,178.468,33,4.6,mb,69,139.5,,1.18,us,usp000cdhe,2019-02-12T23:31:39.595Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,30,reviewed,us,us
+2003-11-20T21:21:03.320Z,36.324,141.775,33,4.6,mb,38,127.4,,1.29,us,usp000cdhd,2014-11-07T01:20:31.901Z,"104 km ESE of Takahagi, Japan",earthquake,,,,15,reviewed,us,us
+2003-11-20T21:06:44.060Z,51.019,177.193,33,4.5,mb,18,226.5,,1.15,us,usp000cdhb,2019-02-12T23:31:38.979Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,4,reviewed,us,us
+2003-11-20T20:29:36.150Z,-29.17,-178.338,100,4.5,mb,11,199.7,,0.93,us,usp000cdh8,2014-11-07T01:20:31.892Z,"Kermadec Islands, New Zealand",earthquake,,,,6,reviewed,us,us
+2003-11-20T19:12:09.070Z,-25.216,179.574,500,4.5,mb,16,113.6,,1.01,us,usp000cdh4,2014-11-07T01:20:31.886Z,"south of the Fiji Islands",earthquake,,,,7,reviewed,us,us
+2003-11-20T18:35:34.110Z,-8.36,156.359,33,4.6,mb,14,128.5,,0.7,us,usp000cdgz,2014-11-07T01:20:31.876Z,"60 km WSW of Gizo, Solomon Islands",earthquake,,,,7,reviewed,us,us
+2003-11-20T17:52:04.980Z,51.808,178.565,33,4.6,mb,37,128.6,,1.02,us,usp000cdgv,2019-02-12T23:31:34.509Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,12,reviewed,us,us
+2003-11-20T14:57:23.850Z,-10.874,170.12,33,4.6,mb,13,174.7,,1.19,us,usp000cdgh,2014-11-07T01:20:31.847Z,"Santa Cruz Islands region",earthquake,,,,6,reviewed,us,us
+2003-11-20T14:29:05.250Z,51.333,177.852,33,4.8,mb,118,119,,1.07,us,usp000cdge,2019-02-12T23:31:30.278Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,55,reviewed,us,us
+2003-11-20T14:05:01.950Z,13.037,93.245,33,5.4,mwc,212,54.5,,0.88,us,usp000cdgb,2022-05-02T16:54:14.903Z,"158 km NNE of Bamboo Flat, India",earthquake,,,,,reviewed,us,hrv
+2003-11-20T12:24:32.630Z,-10.024,111.028,10,5.9,mwc,52,42,,1.22,us,usp000cdg7,2022-05-02T16:54:13.717Z,"227 km SSW of Trenggalek, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-20T11:47:08.220Z,-7.557,156.492,33,4.6,mb,14,157.6,,1.09,us,usp000cdg6,2014-11-07T01:20:31.758Z,"71 km NNW of Gizo, Solomon Islands",earthquake,,,,5,reviewed,us,us
+2003-11-20T11:43:03.210Z,1.816,127.233,100,4.8,mb,31,143.2,,0.83,us,usp000cdg5,2014-11-07T01:20:31.754Z,"86 km W of Tobelo, Indonesia",earthquake,,,,21,reviewed,us,us
+2003-11-20T11:14:11.370Z,4.749,127.074,33,4.9,mb,39,91.4,,1.1,us,usp000cdg1,2014-11-07T01:20:31.743Z,"192 km ESE of Sarangani, Philippines",earthquake,,,,20,reviewed,us,us
+2003-11-20T08:05:47.300Z,2.859,126.576,33,4.7,mb,8,136.5,,0.81,us,usp000cdfu,2014-11-07T01:20:31.707Z,"202 km NW of Tobelo, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-20T06:07:07.260Z,51.286,177.566,33,4.6,mb,37,99.7,,1.16,us,usp000cdfq,2019-02-12T23:31:13.642Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,8,reviewed,us,us
+2003-11-20T03:17:04.020Z,41.599,144.088,33,5,mb,129,132.3,,0.93,us,usp000cdfe,2014-11-07T01:20:31.651Z,"154 km S of Kushiro, Japan",earthquake,,,,69,reviewed,us,us
+2003-11-20T02:51:24.980Z,-33.033,-179.298,33,4.9,mb,15,190.1,,1,us,usp000cdfc,2014-11-07T01:20:31.647Z,"south of the Kermadec Islands",earthquake,,,,5,reviewed,us,us
+2003-11-20T02:01:25.220Z,-24.369,-179.713,480.5,5.6,mwb,304,38.9,,0.86,us,usp000cdf7,2022-05-02T16:54:12.408Z,"south of the Fiji Islands",earthquake,,,,,reviewed,us,us
+2003-11-19T19:25:48.710Z,50.912,177.983,33,4.7,mb,86,135.1,,0.95,us,usp000cdej,2019-02-12T23:30:44.743Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,37,reviewed,us,us
+2003-11-19T18:21:13.310Z,4.035,125.116,33,5,mb,66,71.2,,1.07,us,usp000cdec,2014-11-07T01:20:31.522Z,"156 km SSW of Sarangani, Philippines",earthquake,,,,30,reviewed,us,us
+2003-11-19T14:56:30.990Z,2.392,126.964,33,4.8,mb,42,101.8,,0.78,us,usp000cde4,2014-11-07T01:20:31.493Z,"137 km WNW of Tobelo, Indonesia",earthquake,,,,18,reviewed,us,us
+2003-11-19T14:32:18.000Z,-31.56,-179.45,200,4.5,mb,10,200.5,,0.73,us,usp000cde3,2014-11-07T01:20:31.492Z,"Kermadec Islands region",earthquake,,,,3,reviewed,us,us
+2003-11-19T13:50:30.760Z,18.167,-99.305,90.1,5.3,mwc,148,110.4,,1,us,usp000cde1,2025-12-19T23:09:36.209Z,"11 km WSW of Paso Morelos, Mexico",earthquake,,,,,reviewed,us,hrv
+2003-11-19T10:40:12.530Z,-21.948,-176.545,100,4.8,mb,19,119.4,,0.93,us,usp000cddp,2014-11-07T01:20:31.454Z,"163 km WSW of Haveluloto, Tonga",earthquake,,,,5,reviewed,us,us
+2003-11-19T10:34:55.820Z,-22.409,-175.418,33,4.6,mb,25,119.2,,1.07,us,usp000cddm,2014-11-07T01:20:31.450Z,"128 km SSW of ‘Ohonua, Tonga",earthquake,,,,9,reviewed,us,us
+2003-11-19T06:57:30.020Z,-14.406,167.615,33,4.6,mb,21,193.2,,0.84,us,usp000cdd6,2014-11-07T01:20:31.425Z,"59 km S of Sola, Vanuatu",earthquake,,,,2,reviewed,us,us
+2003-11-19T02:27:35.570Z,51.609,-179.401,76,4.6,mb,65,138,,0.9,us,usp000cdcc,2019-02-12T23:29:55.420Z,"Andreanof Islands, Aleutian Islands, Alaska",earthquake,,4.1,,18,reviewed,us,us
+2003-11-18T23:39:26.350Z,-17.125,-173.069,33,4.8,mb,19,119.2,,1.51,us,usp000cdc4,2014-11-07T01:20:31.344Z,"151 km SSE of Hihifo, Tonga",earthquake,,,,2,reviewed,us,us
+2003-11-18T23:38:26.730Z,30.836,51.286,33,4.6,mb,51,242.5,,0.89,us,usp000cdc2,2014-11-07T01:20:31.338Z,"Southern Iran",earthquake,,,,22,reviewed,us,us
+2003-11-18T23:21:14.400Z,31.02,51.287,33,5.1,mb,300,89.9,,0.95,us,usp000cdc0,2022-05-02T16:54:11.083Z,"48 km NW of Yasuj, Iran",earthquake,,,,94,reviewed,us,us
+2003-11-18T20:27:46.410Z,51.054,177.446,33,4.6,mb,87,135,,1.02,us,usp000cdbq,2019-02-12T23:29:49.274Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,37,reviewed,us,us
+2003-11-18T20:01:35.550Z,50.983,178.136,33,4.6,mb,68,135.8,,0.88,us,usp000cdbn,2019-02-12T23:29:47.626Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,23,reviewed,us,us
+2003-11-18T19:40:05.040Z,40.29,51.369,56.9,4.7,mb,72,147.9,,0.78,us,usp000cdbj,2014-11-07T01:20:31.264Z,"90 km ESE of Pirallah?, Azerbaijan",earthquake,,,,29,reviewed,us,us
+2003-11-18T19:39:35.080Z,-17.828,-178.953,600,4.7,mb,25,118.7,,1.04,us,usp000cdbh,2014-11-07T01:20:31.260Z,"185 km E of Levuka, Fiji",earthquake,,,,8,reviewed,us,us
+2003-11-18T18:36:19.400Z,36.65,26.84,146,4.5,mb,201,49.5,,,us,usp000cdbd,2014-11-07T01:20:31.229Z,"15 km SW of Kéfalos, Greece",earthquake,,,,64,reviewed,ath,us
+2003-11-18T18:32:16.400Z,38.41,22,13,4.5,mb,131,41.5,,,us,usp000cdbc,2014-11-07T01:20:31.218Z,"12 km N of Kamárai, Greece",earthquake,,,,6,reviewed,ath,us
+2003-11-18T18:01:37.460Z,-35.441,-67.289,33,4.8,mb,15,118.4,,1.06,us,usp000cdb8,2014-11-07T01:20:31.207Z,"92 km NNW of Santa Isabel, Argentina",earthquake,,,,3,reviewed,us,us
+2003-11-18T17:53:59.880Z,11.898,125.304,66.3,4.9,mb,41,68.6,,0.73,us,usp000cdb7,2014-11-07T01:20:31.202Z,"12 km W of Taft, Philippines",earthquake,,14.2,,16,reviewed,us,us
+2003-11-18T17:14:22.620Z,12.025,125.416,35,6.5,mwb,487,45.9,,0.94,us,usp000cdb4,2022-05-02T16:54:09.827Z,"4 km NW of Can-Avid, Philippines",earthquake,,,,,reviewed,us,us
+2003-11-18T16:22:34.130Z,50.945,178.526,33,4.5,mb,36,139.6,,1.06,us,usp000cdax,2019-02-12T23:29:41.555Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,9,reviewed,us,us
+2003-11-18T15:40:51.590Z,51.193,177.865,33,4.6,mb,31,139.3,,1.09,us,usp000cdav,2019-02-12T23:29:39.774Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-18T12:22:39.660Z,-5.414,130.547,46.3,4.7,mb,35,85.6,,1.38,us,usp000cdab,2014-11-07T01:20:31.091Z,"245 km W of Tual, Indonesia",earthquake,,,,13,reviewed,us,us
+2003-11-18T11:55:01.210Z,51.171,178.188,33,5.2,mwc,345,66,,1.11,us,usp000cda7,2025-12-19T23:09:35.590Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-18T11:34:29.280Z,51.299,177.655,33,4.8,mb,149,89.1,,0.97,us,usp000cda4,2019-02-12T23:29:28.816Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,67,reviewed,us,us
+2003-11-18T09:47:37.520Z,51.311,177.989,33,4.6,mb,37,139.2,,1.17,us,usp000cd9w,2019-02-12T23:29:23.649Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,8,reviewed,us,us
+2003-11-18T09:21:40.920Z,51.066,178.88,33,5,mb,55,138.4,,1.02,us,usp000cd9t,2019-02-12T23:29:22.605Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,19,reviewed,us,us
+2003-11-18T07:50:10.660Z,51.045,178.888,33,5.8,mwc,324,34.5,,1.04,us,usp000cd9f,2022-05-02T16:54:08.648Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-18T07:48:27.930Z,51.292,177.621,33,4.5,mb,32,139.2,,0.97,us,usp000cd9e,2019-02-12T23:29:17.895Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,4,reviewed,us,us
+2003-11-18T05:37:40.060Z,37.619,57.3,33,4.6,mb,45,158.4,,0.99,us,usp000cd8u,2014-11-07T01:20:30.905Z,"16 km N of Bojn?rd, Iran",earthquake,,,,24,reviewed,us,us
+2003-11-18T05:13:44.230Z,51.236,177.75,33,4.7,mb,115,91.7,,1,us,usp000cd8s,2019-02-12T23:28:54.391Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,44,reviewed,us,us
+2003-11-18T04:11:55.520Z,-3.47,102.145,24.8,4.8,mb,25,133.1,,1.2,us,usp000cd8f,2014-11-07T01:20:30.867Z,"38 km NNW of Bengkulu, Indonesia",earthquake,,,,10,reviewed,us,us
+2003-11-18T02:29:01.412Z,52.0738,179.0436,8.3,4.8,mb,,,,0.48,ak,ak003eskeu3h,2019-02-12T23:29:04.765Z,"297 km W of Adak, Alaska",earthquake,,3.1,,,reviewed,ak,ak
+2003-11-18T02:28:56.960Z,51.076,178.777,33,4.8,mb,54,139.5,,1.09,us,usp000cd87,2014-11-07T01:20:30.825Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,13,reviewed,us,us
+2003-11-18T02:12:22.570Z,51.105,178.124,33,5.5,mwc,407,51.5,,1.06,us,usp000cd85,2025-12-19T23:09:34.605Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-18T01:36:37.850Z,28.172,129.563,33,4.5,mb,19,130.4,,1.23,us,usp000cd81,2014-11-07T01:20:30.783Z,"22 km SSE of Naze, Japan",earthquake,,,,6,reviewed,us,us
+2003-11-18T00:57:56.420Z,-16.998,172.336,10,4.9,mb,18,118.9,,0.7,us,usp000cd7x,2014-11-07T01:20:30.774Z,"Vanuatu region",earthquake,,,,4,reviewed,us,us
+2003-11-17T23:41:42.960Z,51.404,177.654,33,4.6,mb,63,138,,1.27,us,usp000cd7n,2019-02-12T23:28:51.766Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,22,reviewed,us,us
+2003-11-17T23:37:10.880Z,50.938,178.778,33,4.8,mb,118,94.5,,1.22,us,usp000cd7m,2019-02-12T23:27:28.155Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,45,reviewed,us,us
+2003-11-17T23:15:53.390Z,-7.164,126.562,150,4.8,mb,7,170.9,,0.43,us,usp000cd7f,2014-11-07T01:20:30.731Z,"145 km N of Baukau, Timor Leste",earthquake,,,,1,reviewed,us,us
+2003-11-17T23:00:56.680Z,-31.315,-68.501,108,4.7,mb,44,86.3,,0.78,us,usp000cd7c,2014-11-07T01:20:30.722Z,"12 km N of San Martín, Argentina",earthquake,,4.8,,5,reviewed,us,us
+2003-11-17T20:05:40.450Z,51.383,177.686,33,4.5,mb,39,136.3,,0.93,us,usp000cd6x,2019-02-12T23:28:42.819Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,10,reviewed,us,us
+2003-11-17T18:52:59.790Z,51.017,177.462,33,4.6,mb,42,137.1,,1.25,us,usp000cd6k,2019-02-12T23:28:39.665Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,13,reviewed,us,us
+2003-11-17T18:48:28.920Z,51.087,178.788,33,4.7,mb,60,135.1,,1.16,us,usp000cd6j,2019-02-12T23:27:25.148Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,20,reviewed,us,us
+2003-11-17T18:46:28.980Z,51.016,178.794,33,4.7,mb,44,139.6,,1.04,us,usp000cd6h,2019-02-12T23:28:39.009Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,12,reviewed,us,us
+2003-11-17T18:34:32.380Z,51.246,177.907,33,4.5,mb,41,139.2,,1.07,us,usp000cd6g,2019-02-12T23:28:38.677Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-17T18:28:43.220Z,51.213,177.319,33,4.9,mb,108,132.6,,0.96,us,usp000cd6f,2019-02-12T23:28:38.371Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,55,reviewed,us,us
+2003-11-17T16:53:04.100Z,51.273,177.075,33,4.8,mb,81,135.2,,0.9,us,usp000cd5x,2014-11-07T01:20:30.599Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,26,reviewed,us,us
+2003-11-17T16:52:29.850Z,52.508,-178.692,221.9,4.7,mb,174,46.8,,0.96,us,usp000cd5w,2019-02-12T23:28:33.126Z,"157 km WNW of Adak, Alaska",earthquake,,2.6,,58,reviewed,us,us
+2003-11-17T14:05:44.050Z,51.228,177.61,33,4.5,mb,26,137,,0.89,us,usp000cd59,2019-02-12T23:28:24.911Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,us,us
+2003-11-17T13:48:55.800Z,51.294,177.609,33,4.5,mb,44,134.9,,0.84,us,usp000cd53,2019-02-12T23:28:23.232Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,7,reviewed,us,us
+2003-11-17T13:30:28.810Z,51.175,177.425,33,4.5,mb,38,137.1,,0.93,us,usp000cd50,2019-02-12T23:28:21.573Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-17T13:22:58.680Z,51.384,177.864,33,4.5,mb,24,137.9,,0.77,us,usp000cd4y,2019-02-12T23:28:20.204Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,4,reviewed,us,us
+2003-11-17T13:03:16.810Z,51.235,177.415,33,4.6,mb,42,135,,0.9,us,usp000cd4v,2019-02-12T23:28:19.249Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,8,reviewed,us,us
+2003-11-17T12:05:59.420Z,51.054,177.263,33,4.6,mb,32,135.1,,1.1,us,usp000cd4k,2019-02-12T23:28:14.809Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,5,reviewed,us,us
+2003-11-17T11:53:14.640Z,51.073,178.644,33,4.7,mb,108,95,,0.96,us,usp000cd4f,2019-02-12T23:28:13.108Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,40,reviewed,us,us
+2003-11-17T11:44:34.020Z,51.114,178.654,33,4.9,mb,149,95,,0.99,us,usp000cd4c,2019-02-12T23:27:22.658Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,55,reviewed,us,us
+2003-11-17T11:22:01.840Z,51.434,177.156,33,4.7,mb,42,136.6,,0.87,us,usp000cd46,2019-02-12T23:28:10.746Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,11,reviewed,us,us
+2003-11-17T11:12:35.490Z,51.022,178.164,33,5,mb,166,94.9,,0.9,us,usp000cd42,2014-11-07T01:20:30.413Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,71,reviewed,us,us
+2003-11-17T11:12:16.230Z,51.851,178.009,24.2,4.6,mb,29,133.1,,,us,usp000cd41,2019-02-12T23:28:09.735Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,8,reviewed,aeic,us
+2003-11-17T11:04:25.730Z,51.198,177.381,33,5.1,mb,174,127,,0.91,us,usp000cd3z,2019-02-12T23:27:22.300Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,61,reviewed,us,us
+2003-11-17T10:50:38.040Z,51.181,178.964,33,4.9,mb,127,92.5,,1.02,us,usp000cd3v,2019-02-12T23:28:07.646Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,45,reviewed,us,us
+2003-11-17T10:49:30.531Z,51.5275,177.9668,40.5,5,ml,,,,0.56,ak,ak003er1rb0d,2019-02-12T23:28:07.298Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,1091.9,,,reviewed,ak,ak
+2003-11-17T10:32:50.130Z,-5.625,150.259,106,4.9,mb,55,49.6,,0.92,us,usp000cd3r,2014-11-07T01:20:30.374Z,"15 km ESE of Kimbe, Papua New Guinea",earthquake,,7.3,,21,reviewed,us,us
+2003-11-17T10:28:34.730Z,51.25,178.094,33,4.7,mb,56,135.5,,1.08,us,usp000cd3p,2019-02-12T23:27:21.934Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,20,reviewed,us,us
+2003-11-17T10:20:31.170Z,51.152,177.965,33,4.6,mb,52,135.6,,0.88,us,usp000cd3n,2019-02-12T23:27:21.575Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-17T09:54:38.540Z,51.118,177.868,33,4.6,mb,27,224.5,,1.33,us,usp000cd3d,2019-02-12T23:28:02.059Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-17T09:37:13.130Z,51.095,178.537,33,5.1,mb,149,97.1,,0.9,us,usp000cd3c,2019-02-12T23:27:20.856Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,49,reviewed,us,us
+2003-11-17T09:35:49.112Z,51.4998,178.4399,11.9,4.5,ml,,,,0.54,ak,ak003er12wtb,2019-02-12T23:27:59.328Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,121.2,,,reviewed,ak,ak
+2003-11-17T09:25:10.450Z,51.398,177.555,33,4.7,mb,40,128.5,,0.79,us,usp000cd39,2019-02-12T23:27:57.958Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,6,reviewed,us,us
+2003-11-17T09:23:57.710Z,51.242,177.477,33,4.6,mb,48,129.8,,0.89,us,usp000cd38,2019-02-12T23:27:57.588Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,11,reviewed,us,us
+2003-11-17T09:05:48.430Z,51.154,178.179,33,4.6,mb,51,135.5,,0.84,us,usp000cd35,2019-02-12T23:27:20.128Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,10,reviewed,us,us
+2003-11-17T08:55:47.480Z,-25.884,179.974,500,4.5,mb,10,199.7,,0.71,us,usp000cd33,2014-11-07T01:20:30.310Z,"south of the Fiji Islands",earthquake,,,,1,reviewed,us,us
+2003-11-17T08:51:42.230Z,51.334,178.667,33,5.1,mb,154,97.4,,1.01,us,usp000cd32,2019-02-12T23:27:54.209Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,48,reviewed,us,us
+2003-11-17T08:51:02.020Z,51.265,176.848,33,4.7,mb,58,135.4,,0.85,us,usp000cd31,2019-02-12T23:27:53.558Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,14,reviewed,us,us
+2003-11-17T08:40:40.560Z,51.258,177.35,33,4.6,mb,79,134.3,,0.89,us,usp000cd2w,2019-02-12T23:27:52.150Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,25,reviewed,us,us
+2003-11-17T08:06:33.750Z,51.323,177.656,33,4.7,mb,40,129.8,,1.41,us,usp000cd2j,2019-02-12T23:27:46.500Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,5,reviewed,us,us
+2003-11-17T08:05:23.340Z,51.196,177.099,33,4.8,mb,97,125.3,,0.91,us,usp000cd2h,2019-02-12T23:27:46.168Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,27,reviewed,us,us
+2003-11-17T07:56:37.440Z,51.171,178.233,33,5.1,mb,235,93.7,,1.09,us,usp000cd2g,2019-02-12T23:27:45.095Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,80,reviewed,us,us
+2003-11-17T07:38:12.340Z,51.137,178.35,33,5,mb,140,125.7,,0.78,us,usp000cd29,2019-02-12T23:27:19.362Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,54,reviewed,us,us
+2003-11-17T07:35:32.850Z,51.177,177.433,33,5,mb,127,135.2,,0.85,us,usp000cd28,2019-02-12T23:27:42.652Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,48,reviewed,us,us
+2003-11-17T07:18:34.320Z,50.704,178.341,33,4.7,mb,24,226.7,,1.04,us,usp000cd21,2019-02-12T23:27:40.549Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,us,us
+2003-11-17T07:17:09.060Z,51.159,177.055,33,5.1,mb,54,137.1,,0.91,us,usp000cd20,2014-11-07T01:20:30.178Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,24,reviewed,us,us
+2003-11-17T07:16:42.830Z,51.488,177.767,34.9,4.5,mb,18,217.2,,,us,usp000cd1z,2019-02-12T23:27:40.184Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,1,reviewed,aeic,us
+2003-11-17T07:12:42.550Z,51.275,177.611,33,5.5,mb,296,89.2,,0.9,us,usp000cd1y,2022-05-02T16:54:07.479Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,101,reviewed,us,us
+2003-11-17T07:09:56.980Z,51.223,177.922,15.7,4.5,mb,27,104.4,,,us,usp000cd1x,2019-02-12T23:27:39.112Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,aeic,us
+2003-11-17T07:05:26.660Z,51.241,177.021,33,4.8,mb,18,137.3,,0.7,us,usp000cd1v,2014-11-07T01:20:30.149Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,us,us
+2003-11-17T07:03:37.920Z,51.121,178.293,33,4.9,mb,62,137.3,,0.85,us,usp000cd1u,2019-02-12T23:27:38.415Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,17,reviewed,us,us
+2003-11-17T07:00:13.990Z,51.003,178.334,33,5.1,mb,162,132.4,,0.74,us,usp000cd1t,2019-02-12T23:27:38.061Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,60,reviewed,us,us
+2003-11-17T06:54:16.960Z,50.817,177.027,33,5.2,mb,19,140.8,,0.94,us,usp000cd1s,2014-11-07T01:20:30.131Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,3,reviewed,us,us
+2003-11-17T06:51:00.790Z,51.458,178.704,33,5.4,mb,17,136.3,,0.84,us,usp000cd1q,2014-11-07T01:20:30.127Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,4,reviewed,us,us
+2003-11-17T06:43:06.800Z,51.146,178.65,33,7.8,mwc,604,24,,1.11,us,usp000cd1n,2022-05-02T16:54:06.367Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-17T05:18:43.330Z,37.825,143.219,10,4.7,mb,15,143.3,,1.15,us,usp000cd1j,2014-11-07T01:20:30.060Z,"180 km ESE of Ishinomaki, Japan",earthquake,,,,1,reviewed,us,us
+2003-11-17T01:35:47.510Z,50.188,87.652,10,5.2,mwc,374,29.8,,0.99,us,usp000cd16,2022-05-02T16:54:05.162Z,"13 km SSW of Aktash, Russia",earthquake,,,,,reviewed,us,hrv
+2003-11-16T23:15:32.240Z,-55.607,-27.535,100,4.6,mb,11,125.3,,0.93,us,usp000cd0v,2014-11-07T01:20:29.949Z,"South Sandwich Islands region",earthquake,,,,3,reviewed,us,us
+2003-11-16T22:51:37.480Z,33.276,60.122,33,4.8,mb,112,87.7,,0.72,us,usp000cd0p,2014-11-07T01:20:29.931Z,"95 km ENE of B?rjand, Iran",earthquake,,,,60,reviewed,us,us
+2003-11-16T21:36:13.150Z,37.571,-2.712,0,4.5,mb,101,57.1,,,us,usp000cd0c,2014-11-07T01:20:29.902Z,"4 km SSW of Benamaurel, Spain",earthquake,,,,2,reviewed,mdd,us
+2003-11-16T20:59:21.530Z,11.49,-87.149,33,5.1,mwc,55,94.1,,1.36,us,usp000cd07,2025-12-19T23:09:33.992Z,"76 km WSW of Masachapa, Nicaragua",earthquake,,,,,reviewed,us,hrv
+2003-11-16T20:53:30.410Z,18.588,145.68,156.8,5.3,mwc,125,68.9,,0.78,us,usp000cd05,2025-12-19T23:09:33.345Z,"Pagan region, Northern Mariana Islands",earthquake,,,,,reviewed,us,hrv
+2003-11-16T19:45:42.890Z,-10.308,161.433,40.5,4.7,mb,22,129.3,,0.5,us,usp000cd02,2014-11-07T01:20:29.872Z,"55 km WNW of Kirakira, Solomon Islands",earthquake,,,,7,reviewed,us,us
+2003-11-16T15:53:18.830Z,28.524,130.186,33,4.5,mb,42,133.6,,1.1,us,usp000cczj,2014-11-07T01:20:29.824Z,"71 km ENE of Naze, Japan",earthquake,,,,13,reviewed,us,us
+2003-11-16T15:20:06.480Z,-23.607,-176.009,33,4.5,mb,13,123.6,,0.91,us,usp000cczf,2014-11-07T01:20:29.819Z,"274 km SSW of ‘Ohonua, Tonga",earthquake,,,,1,reviewed,us,us
+2003-11-16T14:59:29.390Z,-23.599,-175.968,33,4.8,mb,24,76.1,,1.02,us,usp000cczd,2014-11-07T01:20:29.815Z,"271 km SSW of ‘Ohonua, Tonga",earthquake,,,,7,reviewed,us,us
+2003-11-16T14:45:45.120Z,78.416,7.582,10,4.7,mb,24,101.6,,0.84,us,usp000ccza,2014-11-07T01:20:29.808Z,"183 km W of Longyearbyen, Svalbard and Jan Mayen",earthquake,,,,7,reviewed,us,us
+2003-11-16T13:51:42.580Z,9.143,126.996,33,4.5,mb,9,173.3,,1.26,us,usp000ccz8,2014-11-07T01:20:29.805Z,"80 km ENE of Aras-asan, Philippines",earthquake,,,,1,reviewed,us,us
+2003-11-16T07:58:26.520Z,-16.808,172.363,10,4.7,mb,16,118.9,,0.84,us,usp000ccyy,2014-11-07T01:20:29.395Z,"Vanuatu region",earthquake,,,,1,reviewed,us,us
+2003-11-16T07:44:48.250Z,37.932,142.879,10,5.1,mb,94,119.8,,0.84,us,usp000ccyx,2014-11-07T01:20:29.386Z,"148 km ESE of Ishinomaki, Japan",earthquake,,,,44,reviewed,us,us
+2003-11-16T07:22:49.700Z,38.27,20.34,8,5.2,mwc,343,51.4,,,us,usp000ccyv,2022-05-02T16:54:03.937Z,"11 km NW of Lixoúri, Greece",earthquake,,,,,reviewed,ath,hrv
+2003-11-16T07:22:46.970Z,12.924,-68,33,4.8,mb,84,81.7,,0.8,us,usp000ccyu,2014-11-07T01:20:29.353Z,"84 km NNE of Dorp Rincón, Bonaire, Saint Eustatius and Saba ",earthquake,,,,24,reviewed,us,us
+2003-11-16T07:19:41.180Z,-10.962,-75.77,126,4.7,mb,38,99.4,,0.92,us,usp000ccys,2014-11-07T01:20:29.348Z,"21 km SSE of Paucartambo, Peru",earthquake,,15.6,,6,reviewed,us,us
+2003-11-16T03:48:23.720Z,32.468,141.451,33,4.7,mb,56,127.3,,0.96,us,usp000ccyh,2014-11-07T01:20:29.314Z,"Izu Islands, Japan region",earthquake,,,,13,reviewed,us,us
+2003-11-16T00:39:50.320Z,52.996,171.097,33,5,mwc,352,84.5,,0.94,us,usp000ccy6,2025-12-19T23:09:32.673Z,"141 km W of Attu Station, Alaska",earthquake,,,,,reviewed,us,hrv
+2003-11-15T13:58:43.260Z,-8.267,121.379,33,5.2,mwc,45,114.6,,1.34,us,usp000ccx4,2022-05-02T16:54:02.743Z,"70 km NNW of Ende, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-15T10:13:06.670Z,-30.542,-179.114,33,5.1,mwc,26,118.7,,1.06,us,usp000ccww,2022-05-02T16:54:01.444Z,"Kermadec Islands region",earthquake,,,,,reviewed,us,hrv
+2003-11-15T09:16:24.060Z,-8.316,121.374,33,5.5,mwb,50,73.8,,1.23,us,usp000ccwu,2022-05-02T16:53:56.052Z,"66 km NNW of Ende, Indonesia",earthquake,,,,,reviewed,us,us
+2003-11-15T07:10:30.990Z,-17.256,-172.324,10,5.8,mwb,287,33.3,,0.91,us,usp000ccws,2022-05-02T15:54:34.698Z,"213 km SE of Hihifo, Tonga",earthquake,,,,,reviewed,us,us
+2003-11-15T06:23:17.410Z,-2.871,129.578,33,4.5,mb,12,190.9,,1.76,us,usp000ccwq,2014-11-07T01:20:28.824Z,"89 km NE of Amahai, Indonesia",earthquake,,,,4,reviewed,us,us
+2003-11-15T01:19:56.640Z,5.556,125.331,10,4.8,mb,18,107.2,,0.96,us,usp000ccwb,2014-11-07T01:20:28.792Z,"3 km SW of Balangonan, Philippines",earthquake,,,,9,reviewed,us,us
+2003-11-15T00:53:40.970Z,-17.11,172.221,10,4.6,mb,11,121.9,,1.17,us,usp000ccw9,2014-11-07T01:20:28.789Z,"Vanuatu region",earthquake,,,,3,reviewed,us,us
+2003-11-15T00:24:14.290Z,1.731,127.243,100,4.9,mb,44,91.1,,0.81,us,usp000ccw6,2014-11-07T01:20:28.773Z,"85 km W of Tobelo, Indonesia",earthquake,,,,26,reviewed,us,us
+2003-11-14T19:09:57.170Z,-10.468,118.738,33,4.9,mb,34,144,,1.04,us,usp000ccvs,2014-11-07T01:20:28.743Z,"189 km WSW of Waingapu, Indonesia",earthquake,,,,14,reviewed,us,us
+2003-11-14T18:49:46.500Z,27.372,103.971,33,5.6,mwc,97,78.4,,1.33,us,usp000ccvr,2022-05-02T16:53:54.905Z,"25 km ENE of Zhaotong, China",earthquake,,,,,reviewed,us,hrv
+2003-11-14T18:43:51.140Z,36.396,141.072,41.1,5.7,mwc,504,97.4,,0.76,us,usp000ccvq,2022-05-02T16:53:53.676Z,"44 km ESE of Hitachi, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-14T18:11:21.060Z,22.982,120.319,33,4.7,ml,7,133,,1.18,us,usp000ccvn,2014-11-07T01:20:28.686Z,"10 km E of Tainan, Taiwan",earthquake,,,,,reviewed,us,tap
+2003-11-14T17:05:25.830Z,42.074,144.161,33,4.8,mb,63,134.5,,1.13,us,usp000ccve,2014-11-07T01:20:28.669Z,"101 km S of Kushiro, Japan",earthquake,,,,27,reviewed,us,us
+2003-11-14T16:42:12.640Z,-8.762,124.028,104.2,4.8,mb,34,112.9,,1.34,us,usp000ccvd,2014-11-07T01:20:28.664Z,"62 km NW of Pante Makasar, Timor Leste",earthquake,,,,15,reviewed,us,us
+2003-11-14T15:53:59.910Z,24.019,121.876,33,4.7,mb,37,133.1,,0.95,us,usp000ccv7,2014-11-07T01:20:28.643Z,"28 km E of Hualien City, Taiwan",earthquake,,,,12,reviewed,us,us
+2003-11-14T13:23:27.120Z,9.659,126.398,33,4.8,mb,52,91.9,,1.09,us,usp000ccv2,2014-11-07T01:20:28.631Z,"33 km ESE of Union, Philippines",earthquake,,,,23,reviewed,us,us
+2003-11-14T10:20:36.770Z,-5.028,151.452,121.1,4.5,mb,17,96.5,,0.98,us,usp000ccut,2014-11-07T01:20:28.618Z,"118 km SW of Kokopo, Papua New Guinea",earthquake,,8.8,,3,reviewed,us,us
+2003-11-14T10:12:45.830Z,22.99,120.728,33,4.8,mb,9,134.6,,1.47,us,usp000ccus,2014-11-07T01:20:28.616Z,"31 km ESE of Yujing, Taiwan",earthquake,,,,1,reviewed,us,us
+2003-11-14T07:33:06.270Z,-3.605,102.035,33,5.4,mwc,116,58.4,,0.95,us,usp000ccuk,2022-05-02T16:53:48.290Z,"33 km NW of Bengkulu, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-14T06:00:29.960Z,-30.351,-176.722,33,4.9,mb,13,121.4,,1.22,us,usp000ccuf,2014-11-07T01:20:28.579Z,"Kermadec Islands region",earthquake,,,,4,reviewed,us,us
+2003-11-14T05:16:07.360Z,-13.199,66.609,10,4.7,mb,25,113.6,,0.83,us,usp000ccud,2014-11-07T01:20:28.573Z,"Mid-Indian Ridge",earthquake,,,,3,reviewed,us,us
+2003-11-14T04:28:33.300Z,-16.737,172.331,10,6.1,mwc,231,98.7,,0.87,us,usp000ccua,2022-05-02T16:53:47.239Z,"Vanuatu region",earthquake,,,,,reviewed,us,hrv
+2003-11-14T03:55:12.490Z,42.531,138.997,221.1,4.7,mb,53,126.8,,0.77,us,usp000ccu6,2014-11-07T01:20:28.523Z,"133 km WSW of Iwanai, Japan",earthquake,,6,,21,reviewed,us,us
+2003-11-14T02:24:08.620Z,40.229,-29.72,10,5.1,mwc,329,40.3,,0.79,us,usp000ccu1,2025-12-19T23:09:32.048Z,"147 km NE of Santa Cruz das Flores, Portugal",earthquake,,,,,reviewed,us,hrv
+2003-11-14T00:22:00.990Z,40.388,14.331,365.8,4.6,mb,269,44.1,,1.04,us,usp000cctv,2014-11-07T01:20:28.451Z,"19 km SSE of Capri, Italy",earthquake,,1.8,,64,reviewed,us,us
+2003-11-13T22:54:59.580Z,-6.43,154.433,33,4.5,mb,10,150.9,,0.79,us,usp000cctr,2014-11-07T01:20:28.411Z,"Bougainville region, Papua New Guinea",earthquake,,,,3,reviewed,us,us
+2003-11-13T22:39:20.580Z,41.857,142.117,74.4,5,mwc,222,123,,0.92,us,usp000cctn,2025-12-19T23:09:31.383Z,"56 km SSW of Shizunai-furukawach?, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-13T21:18:11.350Z,-14.958,31.278,5,4.9,mb,12,141.3,,1.18,us,usp000ccth,2014-11-07T01:20:28.237Z,"66 km SE of Nyimba, Zambia",earthquake,,,,3,reviewed,us,us
+2003-11-13T21:15:31.590Z,36.619,71.013,224.8,4.5,mb,19,195.7,,0.43,us,usp000cctg,2014-11-07T01:20:28.234Z,"31 km SSE of Jurm, Afghanistan",earthquake,,13,,6,reviewed,us,us
+2003-11-13T18:06:17.070Z,28.554,130.055,33,4.7,mb,59,121.9,,1.09,us,usp000cct6,2014-11-07T01:20:28.201Z,"59 km ENE of Naze, Japan",earthquake,,,,31,reviewed,us,us
+2003-11-13T17:25:19.230Z,28.549,130.134,33,4.7,mb,67,121.9,,0.98,us,usp000cct3,2014-11-07T01:20:28.191Z,"66 km ENE of Naze, Japan",earthquake,,,,34,reviewed,us,us
+2003-11-13T17:16:55.390Z,28.526,130.147,33,4.8,mb,70,121.6,,1,us,usp000cct2,2014-11-07T01:20:28.185Z,"67 km ENE of Naze, Japan",earthquake,,,,35,reviewed,us,us
+2003-11-13T15:45:36.260Z,41.982,144.028,33,4.5,mb,25,134.5,,0.93,us,usp000ccsx,2014-11-07T01:20:28.170Z,"113 km SSW of Kushiro, Japan",earthquake,,,,5,reviewed,us,us
+2003-11-13T12:32:11.240Z,22.419,143.385,77.5,4.7,mb,36,140.4,,0.85,us,usp000ccsm,2014-11-07T01:20:28.148Z,"Volcano Islands, Japan region",earthquake,,18.3,,13,reviewed,us,us
+2003-11-13T12:23:10.160Z,0.285,99.945,33,4.5,mb,32,99.7,,1.18,us,usp000ccsj,2014-11-07T01:20:28.143Z,"80 km NW of Bukittinggi, Indonesia",earthquake,,,,14,reviewed,us,us
+2003-11-13T11:22:16.070Z,-4.858,102.259,61.4,4.8,mb,37,152,,1.18,us,usp000ccse,2014-11-07T01:20:28.135Z,"116 km S of Bengkulu, Indonesia",earthquake,,20.8,,18,reviewed,us,us
+2003-11-13T11:20:05.170Z,-11.618,166.34,33,5.1,mwc,43,111.9,,0.84,us,usp000ccsd,2022-05-02T16:53:45.947Z,"Santa Cruz Islands",earthquake,,,,,reviewed,us,hrv
+2003-11-13T06:35:45.770Z,-4.641,144.623,33,4.7,mb,32,142.1,,0.71,us,usp000ccs0,2014-11-07T01:20:28.045Z,"88 km SE of Angoram, Papua New Guinea",earthquake,,,,16,reviewed,us,us
+2003-11-13T05:58:42.810Z,27.664,142.815,33,4.8,mb,35,137,,1.19,us,usp000ccrx,2014-11-07T01:20:28.038Z,"Bonin Islands, Japan region",earthquake,,,,10,reviewed,us,us
+2003-11-13T05:41:26.430Z,-7.052,104.236,33,4.9,mb,41,74.8,,0.86,us,usp000ccru,2014-11-07T01:20:28.022Z,"191 km WSW of Labuan, Indonesia",earthquake,,,,17,reviewed,us,us
+2003-11-13T04:46:45.030Z,-21.075,177.732,33,4.8,ms,24,118.7,,0.91,us,usp000ccrq,2014-11-07T01:20:28.011Z,"south of the Fiji Islands",earthquake,,,,1,reviewed,us,us
+2003-11-13T04:40:29.620Z,1.448,126.423,33,4.6,mb,32,118.5,,1.01,us,usp000ccrp,2014-11-07T01:20:28.008Z,"129 km NW of Ternate, Indonesia",earthquake,,,,22,reviewed,us,us
+2003-11-13T02:49:02.210Z,-54.213,143.824,10,6,mwb,63,63.1,,1.09,us,usp000ccrk,2022-05-02T16:53:44.751Z,"west of Macquarie Island",earthquake,,,,,reviewed,us,us
+2003-11-13T02:35:10.340Z,34.712,103.834,10,5.1,mwc,245,35.4,,0.95,us,usp000ccrh,2022-05-02T16:53:43.649Z,"104 km WNW of Mawu, China",earthquake,,,,,reviewed,us,hrv
+2003-11-13T01:58:38.770Z,19.836,95.738,10,4.6,mb,43,98.9,,0.99,us,usp000ccrf,2014-11-07T01:20:27.946Z,"27 km SE of Taungdwingyi, Myanmar",earthquake,,,,20,reviewed,us,us
+2003-11-13T01:42:27.290Z,22.4,143.496,77.7,4.7,mb,47,87.2,,0.81,us,usp000ccre,2014-11-07T01:20:27.941Z,"Volcano Islands, Japan region",earthquake,,11.5,,20,reviewed,us,us
+2003-11-13T00:38:13.960Z,-16.175,178.104,33,4.8,mb,18,132,,0.99,us,usp000ccra,2014-11-07T01:20:27.933Z,"137 km WNW of Labasa, Fiji",earthquake,,,,7,reviewed,us,us
+2003-11-12T19:39:09.030Z,27.016,66.317,33,4.5,mb,41,102,,1.14,us,usp000ccqj,2014-11-07T01:20:27.876Z,"87 km N of Bela, Pakistan",earthquake,,,,20,reviewed,us,us
+2003-11-12T19:24:18.580Z,40.494,63.36,33,4.7,mb,82,35.8,,0.79,us,usp000ccqh,2014-11-07T01:20:27.868Z,"41 km NNW of Gazli, Uzbekistan",earthquake,,,,42,reviewed,us,us
+2003-11-12T17:29:29.770Z,-20.839,-178.821,600,4.8,mb,121,82.3,,0.99,us,usp000ccqc,2014-11-07T01:20:27.762Z,"Fiji region",earthquake,,,,48,reviewed,us,us
+2003-11-12T16:29:07.690Z,-19.058,-173.549,33,4.5,mb,12,139.9,,0.78,us,usp000ccq7,2014-11-07T01:20:27.751Z,"64 km SE of Neiafu, Tonga",earthquake,,,,2,reviewed,us,us
+2003-11-12T16:02:45.250Z,28.441,139.691,435.7,4.8,mb,110,97.3,,0.69,us,usp000ccq5,2014-11-07T01:20:27.741Z,"Bonin Islands, Japan region",earthquake,,,,51,reviewed,us,us
+2003-11-12T15:11:26.130Z,0.341,126.41,33,4.8,mb,14,161.3,,0.91,us,usp000ccq2,2014-11-07T01:20:27.735Z,"119 km WSW of Ternate, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-12T08:26:43.740Z,33.171,137.072,384.9,6.4,mwb,559,26.3,,1.19,us,usp000ccpg,2022-05-02T16:53:42.280Z,"118 km ESE of Shing?, Japan",earthquake,,,,,reviewed,us,us
+2003-11-12T07:00:25.970Z,-15.516,-174.875,200,4.6,mb,13,153.5,,0.89,us,usp000ccp8,2014-11-07T01:20:27.599Z,"125 km WNW of Hihifo, Tonga",earthquake,,,,1,reviewed,us,us
+2003-11-12T06:39:33.440Z,-28.282,-12.864,10,4.7,mb,37,98.1,,1.27,us,usp000ccp6,2014-11-07T01:20:27.594Z,"southern Mid-Atlantic Ridge",earthquake,,,,20,reviewed,us,us
+2003-11-12T05:56:06.790Z,-2.185,81.399,10,4.8,mb,27,81,,0.96,us,usp000ccp4,2014-11-07T01:20:27.590Z,"South Indian Ocean",earthquake,,,,8,reviewed,us,us
+2003-11-12T05:48:14.610Z,4.517,97.768,33,4.5,mb,25,84.1,,1.06,us,usp000ccp3,2014-11-07T01:20:27.587Z,"northern Sumatra, Indonesia",earthquake,,,,7,reviewed,us,us
+2003-11-12T04:54:56.420Z,28.967,-113.219,10,5.6,mwb,289,78,,0.87,us,usp000ccp2,2022-05-02T16:53:36.889Z,"78 km NE of San Luis, Mexico",earthquake,,,,,reviewed,us,us
+2003-11-12T03:46:36.360Z,-30.358,-179.095,33,4.5,mb,9,197.3,,1.25,us,usp000ccp0,2014-11-07T01:20:27.550Z,"Kermadec Islands region",earthquake,,,,1,reviewed,us,us
+2003-11-12T01:54:24.310Z,-40.022,-74.868,29.6,5.6,mwc,131,94.5,,0.97,us,usp000ccnr,2022-05-02T16:53:31.495Z,"Off the coast of Los Lagos, Chile",earthquake,,,,,reviewed,us,hrv
+2003-11-12T00:51:14.940Z,1.486,126.308,33,4.7,mb,26,131.6,,1.01,us,usp000ccnk,2014-11-07T01:20:27.508Z,"142 km WNW of Ternate, Indonesia",earthquake,,,,9,reviewed,us,us
+2003-11-12T00:37:55.520Z,1.502,126.682,33,4.6,mb,16,110.7,,1.03,us,usp000ccnj,2014-11-07T01:20:27.477Z,"110 km NW of Ternate, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-12T00:29:45.350Z,1.593,126.48,33,6.2,mwc,203,48.4,,1.15,us,usp000ccng,2022-05-02T16:53:30.365Z,"134 km NW of Ternate, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-12T00:27:47.210Z,-3.202,130.541,33,4.9,mb,48,67,,1.16,us,usp000ccnf,2014-11-07T01:20:27.443Z,"180 km E of Amahai, Indonesia",earthquake,,,,26,reviewed,us,us
+2003-11-12T00:18:14.460Z,-5.747,149.088,116.6,4.8,mb,22,72.3,,0.95,us,usp000ccnd,2014-11-07T01:20:27.439Z,"71 km NW of Kandrian, Papua New Guinea",earthquake,,8.4,,8,reviewed,us,us
+2003-11-12T00:02:35.570Z,24.469,122.075,51.5,4.7,mb,65,88.2,,0.99,us,usp000ccnc,2014-11-07T01:20:27.432Z,"45 km SE of Yilan, Taiwan",earthquake,,8.4,,25,reviewed,us,us
+2003-11-11T22:42:30.750Z,50.147,87.888,10,5.1,mwc,220,28.2,,0.95,us,usp000ccn6,2022-05-02T16:53:29.241Z,"20 km SSE of Aktash, Russia",earthquake,,,,,reviewed,us,hrv
+2003-11-11T18:48:23.760Z,22.321,143.246,101,6,mwb,291,47.5,,0.94,us,usp000ccmw,2022-05-02T16:53:28.047Z,"Volcano Islands, Japan region",earthquake,,,,,reviewed,us,us
+2003-11-11T16:51:57.400Z,15.048,-93.807,44.5,4.7,mb,55,111.7,,0.97,us,usp000ccmr,2014-11-07T01:20:27.333Z,"80 km SW of El Palmarcito, Mexico",earthquake,,,,21,reviewed,us,us
+2003-11-11T16:51:01.290Z,37.348,143.272,10,4.8,mb,33,127.4,,1.12,us,usp000ccmq,2014-11-07T01:20:27.330Z,"201 km E of Namie, Japan",earthquake,,,,9,reviewed,us,us
+2003-11-11T16:28:45.840Z,28.107,142.936,33,4.7,mb,40,85.1,,1.14,us,usp000ccmm,2014-11-07T01:20:27.323Z,"Bonin Islands, Japan region",earthquake,,,,11,reviewed,us,us
+2003-11-11T15:39:33.590Z,-30.659,-179.376,33,6.1,mwc,85,51.4,,1.41,us,usp000ccmj,2022-05-02T15:54:33.394Z,"Kermadec Islands region",earthquake,,,,,reviewed,us,hrv
+2003-11-11T15:36:47.090Z,-2.743,138.689,33,4.6,mb,20,104.1,,1.17,us,usp000ccmh,2014-11-07T01:20:27.298Z,"216 km W of Abepura, Indonesia",earthquake,,,,5,reviewed,us,us
+2003-11-11T14:18:40.440Z,-30.313,-178.407,33,4.6,mb,8,224.1,,0.68,us,usp000ccmb,2014-11-07T01:20:27.288Z,"Kermadec Islands, New Zealand",earthquake,,,,3,reviewed,us,us
+2003-11-11T13:58:55.350Z,-5.272,145.563,128.5,4.8,mb,26,89,,0.97,us,usp000ccm8,2014-11-07T01:20:27.277Z,"25 km WSW of Madang, Papua New Guinea",earthquake,,11.3,,8,reviewed,us,us
+2003-11-11T13:44:53.280Z,-30.616,-179.01,33,6.1,mwb,70,118.7,,1.43,us,usp000ccm6,2022-05-02T16:53:26.914Z,"Kermadec Islands region",earthquake,,,,,reviewed,us,us
+2003-11-11T13:11:20.580Z,-30.484,-179.031,22.7,4.7,mb,11,136.8,,0.86,us,usp000ccm4,2014-11-07T01:20:27.229Z,"Kermadec Islands region",earthquake,,,,2,reviewed,us,us
+2003-11-11T02:21:51.600Z,-28.964,-71.347,51.1,4.5,mb,31,114.3,,0.56,us,usp000cck7,2014-11-07T01:20:27.115Z,"71 km SW of Vallenar, Chile",earthquake,,4.5,,1,reviewed,us,us
+2003-11-11T00:32:18.980Z,-14.469,-177.938,33,4.6,mb,14,131.9,,1.28,us,usp000cck1,2014-11-07T01:20:27.099Z,"25 km SE of Alo, Wallis and Futuna",earthquake,,,,2,reviewed,us,us
+2003-11-10T23:35:09.570Z,-20.81,-177.984,500,4.8,mb,31,122.7,,1.11,us,usp000ccjz,2014-11-07T01:20:27.094Z,"290 km W of Haveluloto, Tonga",earthquake,,,,11,reviewed,us,us
+2003-11-10T19:55:09.910Z,49.918,87.782,10,4.6,mb,86,57.1,,0.85,us,usp000ccjp,2014-11-07T01:20:27.067Z,"34 km NE of Belyashi, Russia",earthquake,,,,44,reviewed,us,us
+2003-11-10T18:40:36.500Z,-42.83,-179.19,33,4.6,ml,31,277.8,,,us,usp000ccjj,2014-11-07T01:20:27.059Z,"246 km WNW of Waitangi, New Zealand",earthquake,,,,,reviewed,wel,wel
+2003-11-10T14:45:51.370Z,41.035,67.93,10,5.1,mwc,222,32.8,,0.95,us,usp000ccj6,2022-05-02T16:53:25.818Z,"25 km S of Chardara, Kazakhstan",earthquake,,,,,reviewed,us,hrv
+2003-11-10T13:32:54.770Z,-22.347,-174.986,33,4.6,mb,20,119.2,,1.32,us,usp000ccj2,2014-11-07T01:20:27.006Z,"112 km S of ‘Ohonua, Tonga",earthquake,,,,5,reviewed,us,us
+2003-11-10T13:08:12.000Z,53.517,-165.217,23,4.6,mb,45,137.2,,,us,usp000ccj0,2019-02-12T23:23:40.812Z,"77 km SSE of Akutan, Alaska",earthquake,,,,15,reviewed,aeic,us
+2003-11-10T12:04:54.660Z,14.328,-92.095,33,4.8,mb,115,99.4,,0.8,us,usp000cchx,2014-11-07T01:20:26.988Z,"20 km W of Champerico, Guatemala",earthquake,,,,59,reviewed,us,us
+2003-11-10T10:45:59.750Z,-14.222,-80.516,33,4.8,mb,22,97.4,,1.17,us,usp000cchq,2014-11-07T01:20:26.978Z,"off the coast of central Peru",earthquake,,,,9,reviewed,us,us
+2003-11-10T08:43:43.880Z,41.079,48.98,33,4.7,mb,12,154.3,,1.17,us,usp000cchm,2014-11-07T01:20:26.973Z,"11 km W of Kyzyl-Burun, Azerbaijan",earthquake,,,,2,reviewed,us,us
+2003-11-10T08:11:20.400Z,37.917,143.517,10,5,mb,70,120.8,,1.01,us,usp000cchj,2014-11-07T01:20:26.963Z,"202 km ESE of Ishinomaki, Japan",earthquake,,,,26,reviewed,us,us
+2003-11-10T07:47:44.090Z,-2.626,140.438,33,4.8,mb,26,59.6,,1.08,us,usp000cchg,2014-11-07T01:20:26.937Z,"21 km W of Abepura, Indonesia",earthquake,,,,8,reviewed,us,us
+2003-11-10T06:31:13.370Z,24.346,143.168,33,4.5,mb,12,139.6,,0.58,us,usp000cchc,2014-11-07T01:20:26.928Z,"Volcano Islands, Japan region",earthquake,,,,1,reviewed,us,us
+2003-11-10T02:32:43.100Z,45.659,142.695,302.3,4.7,mb,118,129.7,,0.87,us,usp000ccgp,2014-11-07T01:20:26.859Z,"75 km ENE of Makubetsu, Japan",earthquake,,5.8,,62,reviewed,us,us
+2003-11-09T22:56:25.550Z,-0.472,-19.692,10,5.4,mwc,127,52.1,,0.79,us,usp000ccge,2025-12-19T23:09:30.664Z,"central Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,hrv
+2003-11-09T22:31:33.840Z,14.106,121.691,137,4.5,mb,13,187.5,,0.47,us,usp000ccgc,2014-11-07T01:20:26.807Z,"8 km SE of Sampaloc, Philippines",earthquake,,7.7,,7,reviewed,us,us
+2003-11-09T21:32:56.720Z,-19.722,-174.427,33,4.5,mb,37,119.1,,0.89,us,usp000ccga,2014-11-07T01:20:26.785Z,"12 km NW of Pangai, Tonga",earthquake,,,,6,reviewed,us,us
+2003-11-09T20:40:30.700Z,17.738,-61.48,33,4.5,mb,52,108.8,,0.73,us,usp000ccg7,2014-11-07T01:20:26.651Z,"39 km ENE of Codrington, Antigua and Barbuda",earthquake,,,,14,reviewed,us,us
+2003-11-09T19:52:36.820Z,-0.674,-19.689,10,6.6,mwc,276,47.8,,1.2,us,usp000ccg3,2022-05-02T16:53:24.460Z,"central Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,hrv
+2003-11-09T19:52:31.230Z,-0.549,-19.858,10,4.6,mb,45,75.6,,1.01,us,usp000ccg2,2016-11-09T04:58:14.297Z,"central Mid-Atlantic Ridge",earthquake,,,,6,reviewed,us,us
+2003-11-09T19:23:28.610Z,1.562,127.358,133.9,5.8,mwb,172,43.8,,0.76,us,usp000ccfw,2022-05-02T16:53:18.715Z,"74 km WSW of Tobelo, Indonesia",earthquake,,,,,reviewed,us,us
+2003-11-09T19:07:33.220Z,-12.848,169.05,600,4.6,mb,14,138.6,,0.79,us,usp000ccft,2014-11-07T01:20:26.194Z,"198 km NE of Sola, Vanuatu",earthquake,,,,1,reviewed,us,us
+2003-11-09T17:40:16.830Z,14.434,-93.233,33,4.8,mb,94,71.7,,0.94,us,usp000ccfm,2014-11-07T01:20:26.158Z,"93 km WSW of Puerto Madero, Mexico",earthquake,,,,53,reviewed,us,us
+2003-11-09T15:04:05.480Z,-0.773,123.28,106.1,4.5,mb,31,109.9,,1.21,us,usp000ccfd,2014-11-07T01:20:26.145Z,"58 km ENE of Luwuk, Indonesia",earthquake,,14.9,,7,reviewed,us,us
+2003-11-09T13:48:01.960Z,-59.513,-25.899,65.3,5,mwc,47,52.9,,0.81,us,usp000ccf9,2025-12-19T23:09:29.883Z,"South Sandwich Islands region",earthquake,,,,,reviewed,us,hrv
+2003-11-09T13:05:41.100Z,37.327,143.055,10,4.7,mb,39,120.2,,0.99,us,usp000ccf2,2014-11-07T01:20:26.107Z,"182 km E of Namie, Japan",earthquake,,,,17,reviewed,us,us
+2003-11-09T09:50:05.920Z,40.056,75.136,33,4.5,mb,30,169.6,,0.83,us,usp000cce7,2014-11-07T01:20:26.004Z,"97 km NW of Kashgar, China",earthquake,,,,11,reviewed,us,us
+2003-11-09T09:42:25.440Z,-12.545,166.459,33,4.6,mb,16,143.3,,0.99,us,usp000cce5,2014-11-07T01:20:26.000Z,"188 km NW of Sola, Vanuatu",earthquake,,,,4,reviewed,us,us
+2003-11-09T08:36:16.920Z,52.731,160.674,33,4.9,ms,121,126,,1.05,us,usp000cce0,2014-11-07T01:20:25.981Z,"140 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,,,,5,reviewed,us,us
+2003-11-09T08:25:50.940Z,29.469,130.601,33,5,mwc,67,101.5,,1.07,us,usp000ccdz,2016-11-09T23:55:30.657Z,"85 km S of Koshima, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-09T06:57:02.230Z,41.798,144.226,33,4.5,mb,39,134.6,,0.98,us,usp000ccdx,2014-11-07T01:20:25.968Z,"131 km S of Kushiro, Japan",earthquake,,,,7,reviewed,us,us
+2003-11-09T01:17:17.950Z,-23.577,-175.91,33,4.8,mb,26,119.2,,1.03,us,usp000ccd7,2014-11-07T01:20:25.918Z,"267 km SSW of ‘Ohonua, Tonga",earthquake,,,,6,reviewed,us,us
+2003-11-09T00:25:36.050Z,-65.468,171.126,10,5.1,mwc,19,63.6,,1.4,us,usp000ccd4,2025-12-19T23:09:29.148Z,"Balleny Islands region",earthquake,,,,,reviewed,us,hrv
+2003-11-08T20:38:36.640Z,-15.117,-173.816,42.8,4.5,mb,22,94.6,,0.86,us,usp000cccx,2014-11-07T01:20:25.850Z,"92 km N of Hihifo, Tonga",earthquake,,,,7,reviewed,us,us
+2003-11-08T20:26:03.610Z,37.429,143.171,10,4.9,mb,41,136.3,,0.83,us,usp000cccw,2014-11-07T01:20:25.846Z,"192 km E of Namie, Japan",earthquake,,,,15,reviewed,us,us
+2003-11-08T20:11:37.860Z,-6.332,131.245,33,5,mb,53,61.5,,0.86,us,usp000cccv,2014-11-07T01:20:25.840Z,"184 km WSW of Tual, Indonesia",earthquake,,,,24,reviewed,us,us
+2003-11-08T19:13:34.160Z,36.647,71.21,218.1,4.7,mb,33,101,,0.85,us,usp000cccs,2014-11-07T01:20:25.834Z,"29 km W of Ashk?sham, Afghanistan",earthquake,,,,12,reviewed,us,us
+2003-11-08T17:25:19.670Z,-29.932,-176.448,33,4.9,mb,20,112.2,,1.49,us,usp000ccch,2014-11-07T01:20:25.818Z,"Kermadec Islands region",earthquake,,,,4,reviewed,us,us
+2003-11-08T10:01:43.000Z,-30.489,-176.788,33,4.8,mb,18,112.9,,1.51,us,usp000ccbu,2014-11-07T01:20:25.771Z,"Kermadec Islands region",earthquake,,,,2,reviewed,us,us
+2003-11-08T08:37:18.500Z,-8.657,111.211,33,4.5,mb,17,136.4,,1.01,us,usp000ccbq,2014-11-07T01:20:25.765Z,"84 km SW of Trenggalek, Indonesia",earthquake,,,,3,reviewed,us,us
+2003-11-08T08:22:49.460Z,46.591,153.756,37.1,4.7,mb,32,136.5,,1.14,us,usp000ccbp,2014-11-07T01:20:25.761Z,"Kuril Islands",earthquake,,,,8,reviewed,us,us
+2003-11-08T05:58:56.550Z,23.63,93.664,33,4.9,mb,96,105.8,,0.79,us,usp000ccbf,2022-05-02T16:53:17.567Z,"61 km ENE of Khawhai, India",earthquake,,,,47,reviewed,us,us
+2003-11-08T03:35:18.670Z,-30.053,-176.591,33,4.9,mb,17,119.1,,0.97,us,usp000ccb9,2014-11-07T01:20:25.721Z,"Kermadec Islands region",earthquake,,,,4,reviewed,us,us
+2003-11-08T01:57:37.230Z,38.153,143.235,10,5,mb,93,115.2,,1.06,us,usp000ccb5,2014-11-07T01:20:25.696Z,"166 km SE of ?funato, Japan",earthquake,,,,45,reviewed,us,us
+2003-11-08T01:22:01.700Z,36.43,140.601,77.9,4.6,mb,22,155,,0.55,us,usp000ccb3,2014-11-07T01:20:25.692Z,"5 km SE of Funaishikawa, Japan",earthquake,,9.7,,4,reviewed,us,us
+2003-11-08T00:50:16.850Z,-5.074,151.643,75.5,4.8,mb,29,172,,0.98,us,usp000ccb1,2014-11-07T01:20:25.686Z,"106 km SW of Kokopo, Papua New Guinea",earthquake,,,,11,reviewed,us,us
+2003-11-07T23:42:09.160Z,-30.038,-176.706,33,4.6,mb,27,62.7,,0.92,us,usp000ccav,2014-11-07T01:20:25.672Z,"Kermadec Islands region",earthquake,,,,7,reviewed,us,us
+2003-11-07T23:13:17.590Z,-2.48,140.303,33,4.7,mb,37,98.8,,0.96,us,usp000ccas,2014-11-07T01:20:25.665Z,"38 km WNW of Abepura, Indonesia",earthquake,,,,13,reviewed,us,us
+2003-11-07T23:08:44.270Z,-23.422,172.175,33,4.5,mb,11,163.7,,1.21,us,usp000ccar,2014-11-07T01:20:25.664Z,"southeast of the Loyalty Islands",earthquake,,,,5,reviewed,us,us
+2003-11-07T21:21:29.170Z,-57.053,-25.702,33,5,mb,77,41.6,,0.95,us,usp000ccan,2014-11-07T01:20:25.650Z,"South Sandwich Islands region",earthquake,,,,19,reviewed,us,us
+2003-11-07T21:18:29.370Z,-65.057,178.173,10,4.8,mb,15,124.9,,1.32,us,usp000ccam,2014-11-07T01:20:25.648Z,"Balleny Islands region",earthquake,,,,3,reviewed,us,us
+2003-11-07T18:19:07.490Z,-57.305,-25.013,33,5,mwc,45,65.2,,0.89,us,usp000ccae,2025-12-19T23:09:28.430Z,"South Sandwich Islands region",earthquake,,,,,reviewed,us,hrv
+2003-11-07T17:40:19.350Z,-15.039,-174.784,33,4.5,mb,18,123.4,,1.38,us,usp000ccac,2014-11-07T01:20:25.629Z,"146 km NW of Hihifo, Tonga",earthquake,,,,5,reviewed,us,us
+2003-11-07T16:35:14.160Z,2.063,126.864,10,4.8,mb,48,109.3,,0.66,us,usp000cca8,2014-11-07T01:20:25.620Z,"132 km WNW of Tobelo, Indonesia",earthquake,,,,27,reviewed,us,us
+2003-11-07T14:21:42.000Z,48.82,-129.09,10,4.6,mb,125,152.3,,,us,usp000cca0,2014-11-07T01:20:25.598Z,"235 km W of Tofino, Canada",earthquake,,,,20,reviewed,pgc,us
+2003-11-07T13:59:28.790Z,2.041,126.88,10,5.6,mwc,91,81.6,,0.94,us,usp000cc9z,2022-05-02T16:53:16.301Z,"130 km WNW of Tobelo, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-07T11:47:17.770Z,22.509,143.547,96.6,4.6,mb,15,144.4,,0.66,us,usp000cc9v,2014-11-07T01:20:25.571Z,"Volcano Islands, Japan region",earthquake,,22.7,,1,reviewed,us,us
+2003-11-07T08:41:58.700Z,23.147,120.837,33,4.6,ml,11,99.3,,0.69,us,usp000cc9e,2014-11-07T01:20:25.544Z,"38 km E of Yujing, Taiwan",earthquake,,,,,reviewed,us,tap
+2003-11-07T07:19:11.900Z,-16.823,-175.223,200,4.5,mb,16,153.4,,0.79,us,usp000cc93,2014-11-07T01:20:25.524Z,"180 km WSW of Hihifo, Tonga",earthquake,,,,6,reviewed,us,us
+2003-11-07T06:14:39.960Z,-54.354,5.306,10,4.6,mb,23,100.8,,1.29,us,usp000cc90,2014-11-07T01:20:25.517Z,"Bouvet Island region",earthquake,,,,6,reviewed,us,us
+2003-11-07T05:32:01.640Z,1.469,126.288,10,4.8,mb,42,113.2,,0.99,us,usp000cc8w,2014-11-07T01:20:25.506Z,"143 km WNW of Ternate, Indonesia",earthquake,,,,19,reviewed,us,us
+2003-11-07T05:01:37.400Z,6.782,123.839,600,4.6,mb,15,114.1,,0.79,us,usp000cc8t,2014-11-07T01:20:25.501Z,"20 km W of Gadung, Philippines",earthquake,,,,4,reviewed,us,us
+2003-11-07T03:59:07.970Z,50.976,157.223,66,5.5,mwb,485,41.4,,0.91,us,usp000cc8q,2025-12-19T22:37:29.842Z,"76 km SE of Ozernovskiy, Russia",earthquake,,,,,reviewed,us,us
+2003-11-07T02:34:33.600Z,10.506,93.82,161.1,4.6,mb,148,61.6,,0.8,us,usp000cc8h,2014-11-07T01:20:25.428Z,"173 km SE of Port Blair, India",earthquake,,7.1,,73,reviewed,us,us
+2003-11-07T00:15:40.160Z,1.825,127.314,33,4.8,mb,13,156.5,,0.9,us,usp000cc8e,2014-11-07T01:20:25.422Z,"78 km W of Tobelo, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-06T22:15:19.700Z,18.764,-63.335,33,4.9,mb,65,164.9,,0.66,us,usp000cc89,2014-11-07T01:20:25.403Z,"67 km NNW of The Valley, Anguilla",earthquake,,,,28,reviewed,us,us
+2003-11-06T22:11:22.510Z,-61.097,-23.546,33,4.6,mb,31,101,,1.01,us,usp000cc87,2014-11-07T01:20:25.394Z,"South Sandwich Islands region",earthquake,,,,12,reviewed,us,us
+2003-11-06T21:26:33.150Z,-11.925,166.417,33,4.8,mb,18,196.2,,0.94,us,usp000cc83,2014-11-07T01:20:25.381Z,"148 km SSE of Lata, Solomon Islands",earthquake,,,,9,reviewed,us,us
+2003-11-06T20:22:31.800Z,41.823,144.447,33,4.6,mb,26,168.6,,1.21,us,usp000cc7z,2014-11-07T01:20:25.364Z,"128 km S of Kushiro, Japan",earthquake,,,,10,reviewed,us,us
+2003-11-06T18:24:16.230Z,5.443,124.785,100,4.5,mb,25,131.2,,1.05,us,usp000cc7v,2014-11-07T01:20:25.355Z,"49 km SSW of Lumatil, Philippines",earthquake,,,,10,reviewed,us,us
+2003-11-06T16:19:52.260Z,2.121,126.936,10,4.7,mb,25,135,,0.89,us,usp000cc7n,2014-11-07T01:20:25.338Z,"127 km WNW of Tobelo, Indonesia",earthquake,,,,12,reviewed,us,us
+2003-11-06T15:19:56.320Z,13.927,-91.531,71,4.5,mb,76,110.1,,0.9,us,usp000cc7h,2014-11-07T01:20:25.304Z,"39 km SW of Nueva Concepción, Guatemala",earthquake,,8.9,,31,reviewed,us,us
+2003-11-06T15:18:54.090Z,19.741,95.702,10,4.8,mb,24,170.6,,1.05,us,usp000cc7g,2014-11-07T01:20:25.300Z,"33 km SSE of Taungdwingyi, Myanmar",earthquake,,,,6,reviewed,us,us
+2003-11-06T14:30:57.360Z,-17.978,-175.452,271.2,4.8,mb,95,70.6,,0.89,us,usp000cc7e,2014-11-07T01:20:25.288Z,"172 km WNW of Neiafu, Tonga",earthquake,,,,45,reviewed,us,us
+2003-11-06T13:58:44.370Z,23.006,120.472,33,4.8,mb,63,55.8,,1.07,us,usp000cc7a,2014-11-07T01:20:25.275Z,"13 km S of Yujing, Taiwan",earthquake,,,,25,reviewed,us,us
+2003-11-06T13:53:10.100Z,19.69,95.655,10,4.5,mb,26,171,,0.52,us,usp000cc79,2014-11-07T01:20:25.272Z,"36 km SSE of Taungdwingyi, Myanmar",earthquake,,,,4,reviewed,us,us
+2003-11-06T12:39:58.600Z,-38.84,174.11,16,4.7,mb,64,76.2,,,us,usp000cc74,2014-11-07T01:20:25.254Z,"21 km NNW of Waitara, New Zealand",earthquake,,,,3,reviewed,wel,us
+2003-11-06T11:16:53.180Z,13.692,121.112,127.4,4.5,mb,10,179.3,,0.77,us,usp000cc70,2014-11-07T01:20:25.247Z,"2 km ESE of Santo Niño, Philippines",earthquake,,8,,1,reviewed,us,us
+2003-11-06T10:38:04.290Z,-19.262,168.892,113.7,6.6,mwb,475,26.2,,1.01,us,usp000cc6u,2022-05-02T16:53:15.082Z,"51 km NW of Isangel, Vanuatu",earthquake,,,,,reviewed,us,us
+2003-11-06T08:14:57.860Z,2.001,127.033,10,5.8,mwc,109,53.8,,1.01,us,usp000cc6h,2022-05-02T16:53:13.591Z,"112 km WNW of Tobelo, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-06T05:16:34.670Z,-16.672,-174.659,33,4.5,mb,12,172.8,,1.1,us,usp000cc6d,2014-11-07T01:20:25.131Z,"121 km SW of Hihifo, Tonga",earthquake,,,,4,reviewed,us,us
+2003-11-06T03:30:45.220Z,37.427,142.936,10,4.8,mb,41,128.5,,1.28,us,usp000cc67,2014-11-07T01:20:25.112Z,"171 km E of Namie, Japan",earthquake,,,,17,reviewed,us,us
+2003-11-06T02:48:46.510Z,41.914,144.724,33,4.5,mb,24,135,,0.87,us,usp000cc65,2014-11-07T01:20:25.104Z,"121 km SSE of Kushiro, Japan",earthquake,,,,6,reviewed,us,us
+2003-11-06T02:13:02.050Z,30.711,69.848,33,4.7,mb,70,73.1,,1.12,us,usp000cc61,2014-11-07T01:20:25.088Z,"76 km W of Taunsa, Pakistan",earthquake,,,,30,reviewed,us,us
+2003-11-06T00:35:26.630Z,-2.861,121.174,33,4.5,mb,22,152.2,,1.26,us,usp000cc5t,2014-11-07T01:20:25.061Z,"109 km E of Palopo, Indonesia",earthquake,,,,7,reviewed,us,us
+2003-11-06T00:33:06.260Z,12.844,57.923,10,5,mwc,119,47.4,,1.18,us,usp000cc5r,2016-11-09T23:54:02.548Z,"Owen Fracture Zone region",earthquake,,,,,reviewed,us,hrv
+2003-11-05T22:20:14.800Z,7,-33.688,10,5.1,mb,195,33.7,,0.94,us,usp000cc5k,2014-11-07T01:20:25.022Z,"central Mid-Atlantic Ridge",earthquake,,,,88,reviewed,us,us
+2003-11-05T22:13:18.960Z,41.815,144.794,33,4.8,mb,62,134.9,,1,us,usp000cc5j,2014-11-07T01:20:25.017Z,"133 km SSE of Kushiro, Japan",earthquake,,,,24,reviewed,us,us
+2003-11-05T22:02:45.510Z,-2.735,121.295,33,5.1,mwc,56,73.7,,0.94,us,usp000cc5f,2022-05-02T16:53:07.353Z,"125 km ENE of Palopo, Indonesia",earthquake,,,,,reviewed,us,hrv
+2003-11-05T18:00:50.950Z,-11.523,162.676,33,4.5,mb,13,129.6,,0.64,us,usp000cc56,2014-11-07T01:20:24.993Z,"144 km SE of Kirakira, Solomon Islands",earthquake,,,,5,reviewed,us,us
+2003-11-05T17:05:32.270Z,-7.224,128.856,76.1,5,mb,41,82.7,,0.72,us,usp000cc53,2014-11-07T01:20:24.985Z,"250 km NE of Lospalos, Timor Leste",earthquake,,12.8,,18,reviewed,us,us
+2003-11-05T16:04:18.000Z,-46.5,166.12,12,4.7,mb,62,79.9,,,us,usp000cc4y,2014-11-07T01:20:24.970Z,"146 km W of Riverton, New Zealand",earthquake,,,,11,reviewed,wel,us
+2003-11-05T15:17:50.490Z,50.079,88,10,4.5,mb,46,56.4,,0.8,us,usp000cc4v,2014-11-07T01:20:24.959Z,"31 km SE of Aktash, Russia",earthquake,,,,17,reviewed,us,us
+2003-11-05T13:24:25.070Z,-30.515,-176.615,33,4.9,mb,27,121.4,,0.85,us,usp000cc4m,2014-11-07T01:20:24.944Z,"Kermadec Islands region",earthquake,,,,11,reviewed,us,us
+2003-11-05T11:38:25.970Z,-21.858,174.363,33,4.8,mb,17,112.3,,1.17,us,usp000cc4k,2014-11-07T01:20:24.941Z,"Vanuatu region",earthquake,,,,6,reviewed,us,us
+2003-11-05T07:58:51.990Z,27.532,56.124,33,4.9,mwc,283,45.2,,0.89,us,usp000cc3t,2016-11-09T23:53:26.173Z,"41 km NNW of Bandar Abbas, Iran",earthquake,,,,,reviewed,us,hrv
+2003-11-05T03:52:37.900Z,-25.086,-71.197,27.2,4.5,mb,31,112.5,,,us,usp000cc3d,2014-11-07T01:20:24.808Z,"80 km WNW of Taltal, Chile",earthquake,,,,8,reviewed,guc,us
+2003-11-05T02:38:30.950Z,11.902,124.085,33,4.7,mb,39,112.1,,1,us,usp000cc39,2014-11-07T01:20:24.798Z,"4 km ENE of Limbuhan, Philippines",earthquake,,,,16,reviewed,us,us
+2003-11-05T01:08:02.350Z,71.8,-2.078,10,4.6,mb,61,71.8,,0.64,us,usp000cc37,2014-11-07T01:20:24.789Z,"256 km ENE of Olonkinbyen, Svalbard and Jan Mayen",earthquake,,,,32,reviewed,us,us
+2003-11-05T00:58:51.110Z,4.973,-77.77,33,6,mwb,432,70.4,,1.12,us,usp000cc36,2022-05-02T16:53:00.498Z,"44 km W of Pizarro, Colombia",earthquake,,,,,reviewed,us,us
+2003-11-05T00:57:24.900Z,11.199,-86.751,61.9,5.6,mwc,143,96.5,,1.09,us,usp000cc35,2022-05-02T16:52:58.856Z,"69 km SSW of Masachapa, Nicaragua",earthquake,,5.2,,,reviewed,us,hrv
+2003-11-04T22:07:59.310Z,49.901,88.256,10,4.8,mb,111,55.1,,0.96,us,usp000cc2v,2014-11-07T01:20:24.694Z,"31 km WSW of Kosh-Agach, Russia",earthquake,,,,57,reviewed,us,us
+2003-11-04T21:43:34.360Z,26.577,100.701,33,4.6,mb,44,58.8,,1.34,us,usp000cc2r,2014-11-07T01:20:24.681Z,"57 km SE of Lijiang, China",earthquake,,,,10,reviewed,us,us
+2003-11-04T18:45:41.340Z,-4.075,102.631,78.4,5.1,mwc,159,37.6,,0.95,us,usp000cc2e,2025-12-19T23:09:27.841Z,"50 km SE of Bengkulu, Indonesia",earthquake,,9.8,,,reviewed,us,hrv
+2003-11-04T18:05:29.080Z,41.271,144.306,33,4.8,mb,30,126.8,,0.81,us,usp000cc2c,2014-11-07T01:20:24.640Z,"189 km S of Kushiro, Japan",earthquake,,,,4,reviewed,us,us
+2003-11-04T17:16:23.720Z,41.889,144.93,33,4.6,mb,98,126.8,,0.85,us,usp000cc2a,2014-11-07T01:20:24.629Z,"128 km SSE of Kushiro, Japan",earthquake,,,,44,reviewed,us,us
+2003-11-04T17:10:56.270Z,71.791,-1.484,10,4.5,mb,52,87.3,,1.08,us,usp000cc29,2014-11-07T01:20:24.623Z,"275 km ENE of Olonkinbyen, Svalbard and Jan Mayen",earthquake,,,,23,reviewed,us,us
+2003-11-04T13:47:28.150Z,-23.602,-175.919,33,4.5,mb,15,123.7,,0.81,us,usp000cc1x,2014-11-07T01:20:24.589Z,"270 km SSW of ‘Ohonua, Tonga",earthquake,,,,1,reviewed,us,us
+2003-11-04T09:20:34.710Z,2.596,128.988,33,4.6,mb,10,154.7,,1.31,us,usp000cc1h,2014-11-07T01:20:24.451Z,"145 km NE of Tobelo, Indonesia",earthquake,,,,1,reviewed,us,us
+2003-11-04T05:38:18.750Z,25.003,122.818,33,4.6,mb,16,73.8,,1.14,us,usp000cc15,2014-11-07T01:20:24.380Z,"62 km NNW of Yonakuni, Japan",earthquake,,,,1,reviewed,us,us
+2003-11-04T05:27:08.250Z,-6.946,125.53,482.2,4.5,mb,48,111.2,,0.85,us,usp000cc14,2014-11-07T01:20:24.349Z,"176 km N of Metinaro, Timor Leste",earthquake,,13.3,,22,reviewed,us,us
+2003-11-04T04:37:50.520Z,-1.967,68.989,10,5,mb,34,76.1,,0.91,us,usp000cc10,2014-11-07T01:20:24.329Z,"Carlsberg Ridge",earthquake,,,,10,reviewed,us,us
+2003-11-04T04:28:15.600Z,-29.112,-177.922,33,4.5,mb,9,107.6,,0.94,us,usp000cc0y,2014-11-07T01:20:24.324Z,"Kermadec Islands, New Zealand",earthquake,,,,3,reviewed,us,us
+2003-11-04T01:52:15.790Z,-16.371,177.712,33,5.1,mwc,24,119.4,,1.04,us,usp000cc0s,2022-05-02T16:52:57.505Z,"128 km N of Ba, Fiji",earthquake,,,,,reviewed,us,hrv
+2003-11-04T01:33:19.320Z,-3.924,142.537,33,4.8,mb,20,116.2,,1.27,us,usp000cc0p,2014-11-07T01:20:24.290Z,"45 km NW of Ambunti, Papua New Guinea",earthquake,,,,5,reviewed,us,us
+2003-11-04T01:00:15.000Z,65.5,-123.87,20,4.5,mb,78,53.1,,,us,usp000cc0m,2014-11-07T01:20:24.277Z,"139 km E of Norman Wells, Canada",earthquake,,,,25,reviewed,pgc,us
+2003-11-03T23:55:02.030Z,-0.305,129.327,33,4.8,mb,23,121.5,,1.15,us,usp000cc0e,2014-11-07T01:20:24.259Z,"224 km WNW of Sorong, Indonesia",earthquake,,,,8,reviewed,us,us
+2003-11-03T22:50:21.540Z,-17.55,-178.647,500,4.8,mb,27,122.3,,1.01,us,usp000cc0c,2014-11-07T01:20:24.189Z,"223 km ENE of Levuka, Fiji",earthquake,,,,9,reviewed,us,us
+2003-11-03T20:34:06.380Z,25.14,127.967,33,5.2,mb,109,94,,0.92,us,usp000cc02,2014-11-07T01:20:24.131Z,"113 km SSE of Itoman, Japan",earthquake,,,,50,reviewed,us,us
+2003-11-03T17:47:48.560Z,-1.384,99.788,21.7,5,mb,42,82.2,,1.01,us,usp000cbzv,2014-11-07T01:20:24.087Z,"79 km SW of Padang, Indonesia",earthquake,,,,10,reviewed,us,us
+2003-11-03T13:55:27.340Z,34.686,32.964,27.5,4.6,mb,46,112.9,,0.95,us,usp000cbzf,2014-11-07T01:20:23.904Z,"0 km SE of Ýpsonas, Cyprus",earthquake,,3.3,,10,reviewed,us,us
+2003-11-03T10:36:35.710Z,-16.872,-173.11,33,4.6,mb,18,124.2,,0.91,us,usp000cbz7,2014-11-07T01:20:23.851Z,"125 km SE of Hihifo, Tonga",earthquake,,,,3,reviewed,us,us
+2003-11-03T09:51:45.400Z,-7.974,123.178,300,4.6,mb,28,114.9,,0.9,us,usp000cbz5,2014-11-07T01:20:23.818Z,"128 km NE of Maumere, Indonesia",earthquake,,,,9,reviewed,us,us
+2003-11-03T07:50:15.220Z,-12.622,166.129,33,4.5,mb,32,154.8,,1.12,us,usp000cbz0,2014-11-07T01:20:23.795Z,"207 km NW of Sola, Vanuatu",earthquake,,,,5,reviewed,us,us
+2003-11-03T07:35:50.360Z,12.777,125.251,33,4.9,mb,19,120.4,,0.87,us,usp000cbyz,2014-11-07T01:20:23.788Z,"25 km ENE of Cabodiongan, Philippines",earthquake,,,,5,reviewed,us,us
+2003-11-03T07:11:33.950Z,37.435,142.313,10,5.4,mwc,126,111.2,,0.96,us,usp000cbyx,2025-12-19T23:09:27.087Z,"116 km E of Namie, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-03T06:35:40.390Z,-30.986,-176.477,33,4.7,mb,9,233.1,,1.04,us,usp000cbyv,2014-11-07T01:20:23.737Z,"Kermadec Islands region",earthquake,,,,2,reviewed,us,us
+2003-11-03T04:33:34.130Z,-4.142,143.979,33,4.7,mb,23,111.2,,1.15,us,usp000cbyr,2014-11-07T01:20:23.722Z,"13 km SW of Angoram, Papua New Guinea",earthquake,,,,6,reviewed,us,us
+2003-11-03T01:37:34.420Z,-17.037,-177.881,33,4.5,mb,11,133.3,,0.47,us,usp000cbya,2014-11-07T01:20:23.643Z,"Fiji region",earthquake,,,,3,reviewed,us,us
+2003-11-02T21:24:44.620Z,44.744,150.112,50,4.5,mb,23,137.6,,1.02,us,usp000cbxx,2014-11-07T01:20:23.591Z,"184 km ESE of Kuril’sk, Russia",earthquake,,,,6,reviewed,us,us
+2003-11-02T19:58:41.300Z,-10.026,160.925,149.8,4.6,mb,32,104.2,,0.64,us,usp000cbxh,2014-11-07T01:20:23.492Z,"118 km WNW of Kirakira, Solomon Islands",earthquake,,,,16,reviewed,us,us
+2003-11-02T16:04:07.090Z,4.489,-76.552,99.3,4.5,mb,26,66.9,,1.25,us,usp000cbwz,2014-11-07T01:20:23.284Z,"20 km SSE of Sipí, Colombia",earthquake,,,,1,reviewed,us,us
+2003-11-02T14:37:28.340Z,-5.927,130.416,100,5,mb,42,76.6,,0.88,us,usp000cbwu,2014-11-07T01:20:23.234Z,"260 km W of Tual, Indonesia",earthquake,,,,24,reviewed,us,us
+2003-11-02T13:58:08.670Z,-45.081,166.607,10,5.2,mwc,39,63.4,,1.01,us,usp000cbwr,2022-05-02T16:52:55.992Z,"94 km WNW of Te Anau, New Zealand",earthquake,,,,,reviewed,us,hrv
+2003-11-02T13:35:31.100Z,44.579,150.329,33,5.5,mwc,362,117.6,,0.99,us,usp000cbwp,2025-12-19T23:09:26.338Z,"206 km ESE of Kuril’sk, Russia",earthquake,,,,,reviewed,us,hrv
+2003-11-02T11:24:29.210Z,-36.818,179.28,10,5.1,mb,53,194.7,,1.12,us,usp000cbwg,2014-11-07T01:20:23.027Z,"220 km NE of Opotiki, New Zealand",earthquake,,,,11,reviewed,us,us
+2003-11-02T09:39:30.570Z,12.936,-91.482,57.3,4.6,mb,50,106.3,,1.28,us,usp000cbw9,2014-11-07T01:20:22.987Z,"130 km SSW of Puerto San José, Guatemala",earthquake,,20.4,,13,reviewed,us,us
+2003-11-02T09:01:15.600Z,-45.077,166.695,10,4.5,mb,23,88.4,,0.89,us,usp000cbw7,2014-11-07T01:20:22.971Z,"off the west coast of the South Island of New Zealand",earthquake,,,,5,reviewed,us,us
+2003-11-02T06:35:15.930Z,-44.843,166.745,10,4.6,mb,23,88.9,,1.16,us,usp000cbvy,2014-11-07T01:20:22.517Z,"99 km NW of Te Anau, New Zealand",earthquake,,,,4,reviewed,us,us
+2003-11-02T05:32:15.720Z,-45.19,166.535,10,6.4,mwb,81,36.3,,1.23,us,usp000cbvu,2022-05-02T16:52:54.296Z,"96 km WNW of Te Anau, New Zealand",earthquake,,,,,reviewed,us,us
+2003-11-02T04:08:44.790Z,44.554,146.279,147.4,4.8,mb,152,125.5,,0.84,us,usp000cbvm,2014-11-07T01:20:22.193Z,"63 km NNE of Otrada, Russia",earthquake,,6.5,,78,reviewed,us,us
+2003-11-02T02:58:14.130Z,37.734,143.066,10,5.3,mwc,232,93.2,,0.71,us,usp000cbvc,2025-12-19T23:09:25.614Z,"172 km ESE of Ishinomaki, Japan",earthquake,,,,,reviewed,us,hrv
+2003-11-02T02:14:38.380Z,44.567,150.19,45.1,5.4,mwc,382,113.3,,0.88,us,usp000cbva,2025-12-19T23:09:24.830Z,"196 km ESE of Kuril’sk, Russia",earthquake,,,,,reviewed,us,hrv
+2003-11-02T02:01:38.920Z,37.707,143.293,10,4.6,mb,36,120.6,,0.74,us,usp000cbv9,2014-11-07T01:20:21.976Z,"191 km ESE of Ishinomaki, Japan",earthquake,,,,10,reviewed,us,us
+2003-11-02T00:21:45.230Z,13.946,120.18,84.3,4.5,mb,38,81.7,,1.11,us,usp000cbv2,2014-11-07T01:20:21.774Z,"11 km NNE of Lubang, Philippines",earthquake,,10.2,,8,reviewed,us,us
+2003-11-01T23:44:13.530Z,42.166,144.293,33,5.1,mb,152,119.6,,0.85,us,usp000cbv0,2014-11-07T01:20:21.625Z,"90 km S of Kushiro, Japan",earthquake,,,,74,reviewed,us,us
+2003-11-01T22:02:52.300Z,-2.842,140.597,33,4.5,mb,16,100.5,,0.88,us,usp000cbuq,2014-11-07T01:20:21.575Z,"27 km S of Abepura, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-01T21:34:06.210Z,-4.474,101.946,33,4.6,mb,16,201.1,,1.19,us,usp000cbuj,2014-11-07T01:20:21.547Z,"82 km SSW of Bengkulu, Indonesia",earthquake,,,,2,reviewed,us,us
+2003-11-01T20:17:02.970Z,-5.148,152.311,67.8,4.7,mb,17,176.8,,1.05,us,usp000cbuf,2014-11-07T01:20:21.531Z,"89 km S of Kokopo, Papua New Guinea",earthquake,,,,4,reviewed,us,us
+2003-11-01T19:23:09.860Z,-8.23,118.278,33,4.9,mb,42,70.9,,1.27,us,usp000cbuc,2014-11-07T01:20:21.508Z,"39 km NNW of Dompu, Indonesia",earthquake,,,,21,reviewed,us,us
+2003-11-01T16:42:04.910Z,-6.151,129.324,276,4.5,mb,31,98.7,,1,us,usp000cbu7,2014-11-07T01:20:21.474Z,"299 km SSE of Ambon, Indonesia",earthquake,,14.7,,6,reviewed,us,us
+2003-11-01T15:24:53.700Z,37.416,143.164,10,4.7,mb,28,135.6,,0.96,us,usp000cbu4,2014-11-07T01:20:21.430Z,"191 km E of Namie, Japan",earthquake,,,,9,reviewed,us,us
+2003-11-01T14:30:42.350Z,37.453,143.062,10,4.8,mb,29,135.7,,1.17,us,usp000cbty,2014-11-07T01:20:21.350Z,"182 km E of Namie, Japan",earthquake,,,,10,reviewed,us,us
+2003-11-01T13:38:01.410Z,37.632,143.267,10,4.6,mb,23,138.8,,0.97,us,usp000cbtt,2014-11-07T01:20:21.309Z,"193 km ESE of Ishinomaki, Japan",earthquake,,,,9,reviewed,us,us
+2003-11-01T13:10:07.660Z,37.742,143.083,10,5.9,mwb,378,36.6,,0.91,us,usp000cbtq,2022-05-02T16:52:53.180Z,"173 km ESE of Ishinomaki, Japan",earthquake,,,,,reviewed,us,us
+2003-11-01T12:17:28.850Z,-56.222,-125.43,10,4.6,mb,12,115.1,,1.2,us,usp000cbtj,2014-11-07T01:20:20.563Z,"southern East Pacific Rise",earthquake,,,,5,reviewed,us,us
+2003-11-01T12:04:57.250Z,13.146,50.493,10,4.7,mb,35,85.7,,1.22,us,usp000cbth,2014-11-07T01:20:20.546Z,"133 km NNW of Caluula, Somalia",earthquake,,,,6,reviewed,us,us
+2003-11-01T11:36:25.070Z,37.442,143.095,10,4.6,mb,29,136.2,,0.81,us,usp000cbtf,2014-11-07T01:20:20.524Z,"185 km E of Namie, Japan",earthquake,,,,6,reviewed,us,us
+2003-11-01T09:25:12.620Z,37.835,143.157,10,4.8,mb,15,148.7,,1.38,us,usp000cbt7,2014-11-07T01:20:20.431Z,"175 km ESE of Ishinomaki, Japan",earthquake,,,,3,reviewed,us,us
+2003-11-01T03:19:26.490Z,41.771,144.412,33,4.9,mb,132,124.3,,1.05,us,usp000cbsj,2014-11-07T01:20:20.134Z,"133 km S of Kushiro, Japan",earthquake,,,,61,reviewed,us,us
+2003-11-01T03:19:12.950Z,-35.603,-67.692,33,5.1,mwc,36,59.1,,1.29,us,usp000cbsh,2022-05-02T16:52:46.537Z,"96 km NW of Santa Isabel, Argentina",earthquake,,,,,reviewed,us,hrv
+2003-11-01T02:56:13.860Z,30.58,137.478,474.7,4.7,mb,91,123.3,,0.77,us,usp000cbsg,2014-11-07T01:20:20.026Z,"Izu Islands, Japan region",earthquake,,6,,24,reviewed,us,us
+2003-11-01T00:26:56.840Z,37.793,143.164,10,5,mwc,113,120.7,,0.84,us,usp000cbs9,2025-12-19T23:09:24.018Z,"177 km ESE of Ishinomaki, Japan",earthquake,,,,,reviewed,us,hrv

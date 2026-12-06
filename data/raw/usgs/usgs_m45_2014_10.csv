@@ -1,0 +1,755 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2014-10-31T22:45:19.200Z,-4.5943,153.0138,66.11,4.8,mb,,51,0.937,0.74,us,usc000st9w,2015-01-20T09:03:07.040Z,"87 km ESE of Kokopo, Papua New Guinea",earthquake,5.3,5.1,0.054,108,reviewed,us,us
+2014-10-31T21:32:26.100Z,64.621,-17.777,10.4,5,mb,,34,1.531,0.78,us,usc000st92,2022-05-03T17:05:51.861Z,"119 km S of Akureyri, Iceland",earthquake,5.8,3.5,0.029,417,reviewed,us,us
+2014-10-31T21:24:30.200Z,4.8804,-76.2802,120.79,4.5,mb,,62,1.952,0.97,us,usc000st8z,2015-01-20T09:03:07.040Z,"5 km WSW of San José del Palmar, Colombia",earthquake,8.2,6,0.04,193,reviewed,us,us
+2014-10-31T21:08:49.460Z,-6.4803,154.2767,102.87,4.9,mb,,66,3.098,1.19,us,usc000swm9,2015-01-20T09:03:06.040Z,"134 km W of Panguna, Papua New Guinea",earthquake,12,8.7,0.145,15,reviewed,us,us
+2014-10-31T20:36:35.220Z,28.2107,141.9443,40.56,4.6,mb,,116,1.13,1.1,us,usc000st8i,2015-01-20T09:03:06.040Z,"Bonin Islands, Japan region",earthquake,8.2,6.5,0.104,31,reviewed,us,us
+2014-10-31T19:15:25.000Z,-30.815,121.232,10,4.5,mb,,,,1.99,us,usc000st80,2015-01-20T09:03:06.040Z,"21 km WSW of Somerville, Australia",earthquake,6.6,1.9,0.118,26,reviewed,aust,us
+2014-10-31T19:11:47.180Z,64.5784,-17.3611,7.7,4.6,mb,,88,1.714,0.95,us,usc000swll,2015-01-20T09:03:06.040Z,"109 km WNW of Höfn, Iceland",earthquake,9,4.6,0.107,30,reviewed,us,us
+2014-10-31T19:08:25.520Z,-24.9079,69.9141,15.86,4.6,mb,,108,42.401,0.22,us,usc000swm3,2015-01-20T09:03:06.040Z,"Mid-Indian Ridge",earthquake,14.8,4.6,0.245,7,reviewed,us,us
+2014-10-31T18:57:12.820Z,64.5639,-17.6154,11.62,4.6,mb,,102,1.607,0.74,us,usc000st7t,2015-01-20T09:03:06.040Z,"120 km WNW of Höfn, Iceland",earthquake,8.5,4.4,0.077,53,reviewed,us,us
+2014-10-31T18:42:18.280Z,-7.6047,-76.3621,17.59,5.4,mb,,29,2.069,0.95,us,usc000st7e,2022-05-03T17:05:46.456Z,"55 km SE of Huicungo, Peru",earthquake,6.6,2.8,0.028,465,reviewed,us,us
+2014-10-31T18:03:09.900Z,-20.3311,-175.8509,135.52,4.7,mb,,65,5.718,1.19,us,usc000swli,2015-01-20T09:03:06.040Z,"112 km NW of Nuku‘alofa, Tonga",earthquake,10.4,6.2,0.098,33,reviewed,us,us
+2014-10-31T17:54:14.500Z,-10.749,165.2683,35.25,5,mb,,50,5.035,1.32,us,usc000st6u,2015-01-20T09:03:06.040Z,"57 km W of Lata, Solomon Islands",earthquake,7.9,6.2,0.087,44,reviewed,us,us
+2014-10-31T17:04:58.240Z,-5.4184,35.8954,10,5.1,mb,,55,4.251,0.84,us,usb000ss3p,2022-07-27T06:22:03.192Z,"58 km SSE of Kondoa, Tanzania",earthquake,7.1,1.8,0.053,121,reviewed,us,us
+2014-10-31T16:50:01.680Z,-5.3739,35.8833,10,4.6,mb,,96,4.21,0.64,us,usb000ss3v,2015-01-20T09:03:06.040Z,"Tanzania",earthquake,9,1.9,0.245,6,reviewed,us,us
+2014-10-31T16:11:39.230Z,28.6792,143.3343,35.03,4.5,mb,,153,1.877,0.7,us,usc000swm1,2015-01-20T09:03:06.040Z,"Bonin Islands, Japan region",earthquake,4.1,8.7,0.221,8,reviewed,us,us
+2014-10-31T12:40:04.300Z,-17.0159,-172.4891,10,4.7,mb,,56,3.163,1.21,us,usc000swlf,2015-01-20T09:03:05.040Z,"182 km SE of Hihifo, Tonga",earthquake,7,1.9,0.194,9,reviewed,us,us
+2014-10-31T12:26:49.960Z,0.0958,123.6684,127.4,4.5,mb,,90,1.442,0.72,us,usc000swle,2015-01-20T09:03:05.040Z,"83 km SE of Gorontalo, Indonesia",earthquake,7.6,7.3,0.124,21,reviewed,us,us
+2014-10-31T09:19:54.050Z,-2.7556,138.954,38.96,4.8,mb,,56,1.764,0.75,us,usb000sryc,2025-12-22T17:01:10.051Z,"187 km W of Abepura, Indonesia",earthquake,6.8,6.4,0.077,54,reviewed,us,us
+2014-10-31T08:13:12.450Z,9.5489,125.6965,107.82,4.6,mb,,111,8.876,0.72,us,usc000swlm,2015-01-20T09:03:05.040Z,"4 km WSW of Claver, Philippines",earthquake,12.1,7.4,0.129,18,reviewed,us,us
+2014-10-31T06:33:32.780Z,40.1652,142.4054,43.34,4.7,mwr,,94,1.458,0.88,us,usb000srxv,2015-01-20T09:03:05.040Z,"69 km NE of Miyako, Japan",earthquake,4.6,5.3,0.065,23,reviewed,us,us
+2014-10-31T04:12:45.000Z,-8.6,-76.21,30,4.6,mb,,,,1.01,us,usb000srx6,2015-01-20T09:03:05.040Z,"31 km ESE of Uchiza, Peru",earthquake,8.6,2.9,0.116,42,reviewed,lim,us
+2014-10-31T01:30:38.970Z,64.76,-17.2373,5.37,5.2,mww,,47,1.753,0.82,us,usb000srwk,2022-05-03T15:27:25.713Z,"107 km S of Laugar, Iceland",earthquake,7.4,3.8,,,reviewed,us,us
+2014-10-31T01:05:02.410Z,0.4918,29.9951,10,4.5,mb,,70,1.316,1.2,us,usb000srwl,2022-07-27T06:19:08.077Z,"14 km NE of Margherita, Uganda",earthquake,9.4,1.9,0.102,44,reviewed,us,us
+2014-10-30T22:37:15.990Z,-16.1509,-73.6349,63.96,5.1,mww,,82,3.843,0.71,us,usb000srvl,2025-12-22T16:49:54.116Z,"6 km NNW of Atico, Peru",earthquake,2.7,4.3,,,reviewed,us,us
+2014-10-30T22:35:12.980Z,-14.0006,166.4478,51.76,4.5,mb,,130,1.613,1.27,us,usc000swie,2015-01-20T09:03:04.040Z,"120 km W of Sola, Vanuatu",earthquake,6.3,11.7,0.15,14,reviewed,us,us
+2014-10-30T21:51:15.780Z,-22.8199,-63.6684,519.86,4.8,mb,,31,4.845,0.72,us,usb000srv1,2015-01-20T09:03:04.040Z,"Salta, Argentina",earthquake,10,6,0.028,428,reviewed,us,us
+2014-10-30T19:21:51.810Z,64.5198,-17.6586,8.99,4.6,mb,,114,1.596,1.38,us,usb000srtp,2015-01-20T09:03:03.040Z,"121 km WNW of Höfn, Iceland",earthquake,9,4.8,0.074,66,reviewed,us,us
+2014-10-30T17:38:14.430Z,-55.9355,-29.1183,248.18,4.8,mb,,45,4.544,0.57,us,usb000srt0,2015-01-20T09:03:03.040Z,"South Sandwich Islands region",earthquake,10.4,4.9,0.074,57,reviewed,us,us
+2014-10-30T15:56:54.900Z,-49.1241,30.7938,10,4.7,mb,,48,18.329,0.8,us,usb000srsc,2015-01-20T09:03:03.040Z,"south of Africa",earthquake,12.7,1.8,0.098,34,reviewed,us,us
+2014-10-30T14:33:34.150Z,1.07,123.8499,262.13,4.8,mb,,62,2.358,0.91,us,usb000srrh,2015-01-20T09:03:03.040Z,"105 km NE of Gorontalo, Indonesia",earthquake,8.4,5.8,0.064,76,reviewed,us,us
+2014-10-30T12:11:35.650Z,-6.9881,117.5894,535,5.7,mww,,21,2.91,0.76,us,usb000srnq,2022-05-03T18:26:18.477Z,"157 km N of Pototano, Indonesia",earthquake,8.8,1.9,,,reviewed,us,us
+2014-10-30T09:44:01.610Z,64.6106,-17.5801,10,4.6,mb,,105,1.616,0.97,us,usb000srm5,2015-01-20T09:03:03.040Z,"120 km WNW of Höfn, Iceland",earthquake,5.9,1.8,0.091,41,reviewed,us,us
+2014-10-30T06:38:58.320Z,39.795,67.6455,24.09,4.5,mb,,53,1.982,0.88,us,usb000srlm,2015-01-20T09:03:02.040Z,"32 km E of Bulung’ur Shahri, Uzbekistan",earthquake,6.8,5,0.145,21,reviewed,us,us
+2014-10-30T05:33:58.140Z,52.6653,-173.969,183.65,4.8,mb,,97,0.325,0.81,us,usb000srlb,2023-07-24T19:27:14.859Z,"54 km NNE of Atka, Alaska",earthquake,6.8,4.4,0.031,353,reviewed,us,us
+2014-10-30T05:23:21.260Z,64.5652,-17.3121,8.71,4.5,mb,,109,1.737,0.5,us,usb000srla,2015-01-20T09:03:02.040Z,"107 km WNW of Höfn, Iceland",earthquake,7.9,4,0.064,83,reviewed,us,us
+2014-10-30T00:02:27.120Z,1.9712,97.8857,56.78,4.7,mb,,67,0.731,0.51,us,usb000srkd,2015-01-20T09:03:02.040Z,"36 km SSE of Singkil, Indonesia",earthquake,6,6.1,0.072,60,reviewed,us,us
+2014-10-29T21:14:54.460Z,-5.9967,148.7249,70.73,5.2,mb,,24,3.724,0.76,us,usb000srj6,2025-12-22T17:07:05.528Z,"93 km WNW of Kandrian, Papua New Guinea",earthquake,6,4.7,0.054,115,reviewed,us,us
+2014-10-29T17:28:11.950Z,-12.2369,165.6721,150,4.5,mb,,135,3.52,1.05,us,usc000swah,2015-01-20T09:03:01.040Z,"167 km S of Lata, Solomon Islands",earthquake,15.2,2,0.151,14,reviewed,us,us
+2014-10-29T16:28:05.400Z,-6.0235,148.772,73.26,5.2,mb,,25,3.719,0.93,us,usb000srej,2022-07-27T06:12:08.985Z,"88 km WNW of Kandrian, Papua New Guinea",earthquake,7,4.9,0.057,109,reviewed,us,us
+2014-10-29T16:15:20.850Z,7.9862,-103.4945,10,4.5,mb,,191,12.346,0.76,us,usb000sreb,2015-01-20T09:03:01.040Z,"northern East Pacific Rise",earthquake,17.7,1.9,0.071,69,reviewed,us,us
+2014-10-29T16:09:22.870Z,64.62,-17.4682,10,4.6,mb,,102,1.663,0.91,us,usb000sre6,2015-01-20T09:03:00.040Z,"116 km WNW of Höfn, Iceland",earthquake,4.3,1.9,0.075,63,reviewed,us,us
+2014-10-29T15:50:43.900Z,59.3886,-30.3389,10,4.5,mb,,61,6.838,0.75,us,usb000srdy,2015-01-20T09:03:00.040Z,"Reykjanes Ridge",earthquake,7.2,1.9,0.071,67,reviewed,us,us
+2014-10-29T15:35:43.530Z,-43.2737,-16.1357,10,4.5,mb,,117,37.116,0.93,us,usc000swaz,2015-01-20T09:03:00.040Z,"southern Mid-Atlantic Ridge",earthquake,11.4,1.9,0.241,7,reviewed,us,us
+2014-10-29T15:09:46.050Z,-31.3068,-177.6183,10,4.6,mb,,188,2.072,1.37,us,usc000swau,2015-01-20T09:03:00.040Z,"Kermadec Islands region",earthquake,9.7,1.9,0.244,7,reviewed,us,us
+2014-10-29T14:52:13.420Z,0.8593,-77.8412,10,4.7,mb,,51,5.294,1.05,us,usb000srdg,2015-01-20T09:03:00.040Z,"7 km SW of Cumbal, Colombia",earthquake,7.4,1.8,0.041,203,reviewed,us,us
+2014-10-29T14:04:07.820Z,59.5496,-30.209,10.3,4.5,mb,,117,6.667,0.64,us,usb000srg4,2015-01-20T09:03:00.040Z,"Reykjanes Ridge",earthquake,7.8,4.7,0.085,50,reviewed,us,us
+2014-10-29T13:58:59.910Z,59.4078,-30.5552,9.68,4.5,mb,,106,6.885,0.59,us,usc000swbj,2015-01-20T09:03:00.040Z,"Reykjanes Ridge",earthquake,8.4,5.1,0.205,11,reviewed,us,us
+2014-10-29T13:42:57.390Z,-17.6779,179.4857,591.94,4.6,mb,,69,1.367,0.83,us,usc000swb4,2015-01-20T09:03:00.040Z,"46 km NNE of Levuka, Fiji",earthquake,10.1,7,0.079,56,reviewed,us,us
+2014-10-29T13:22:43.890Z,5.9873,-82.6736,10,4.9,mb,,62,4.235,1.15,us,usb000srch,2025-12-22T17:01:01.271Z,"227 km S of Punta de Burica, Panama",earthquake,7.9,1.8,0.035,280,reviewed,us,us
+2014-10-29T11:12:31.460Z,-3.6287,138.3624,32.28,4.7,mb,,36,2.587,0.98,us,usb000srbx,2015-01-20T09:02:59.040Z,"276 km WSW of Abepura, Indonesia",earthquake,6.7,0.9,0.088,41,reviewed,us,us
+2014-10-29T11:01:43.230Z,13.2318,144.976,55.3,4.7,mb,,43,0.37,0.48,us,usb000srbw,2022-07-27T06:10:03.243Z,"25 km E of Inarajan Village, Guam",earthquake,8.2,2.3,0.079,52,reviewed,us,us
+2014-10-29T08:18:12.930Z,-23.1576,-179.6169,562.82,4.5,mb,,118,5.811,0.67,us,usc000swb9,2015-01-20T09:02:59.040Z,"south of the Fiji Islands",earthquake,15,11.1,0.113,27,reviewed,us,us
+2014-10-29T07:42:57.900Z,-17.4525,-174.3409,118.34,4.5,mb,,129,4.301,0.89,us,usc000swar,2015-01-20T09:02:59.040Z,"137 km NNW of Neiafu, Tonga",earthquake,7.4,9.8,0.139,19,reviewed,us,us
+2014-10-29T05:23:39.570Z,64.5663,-17.5976,10,4.7,mb,,88,1.615,1.15,us,usb000srar,2015-01-20T09:02:59.040Z,"120 km WNW of Höfn, Iceland",earthquake,8.8,1.8,0.07,74,reviewed,us,us
+2014-10-29T05:14:25.140Z,-16.9238,-70.5886,22.55,4.6,mb,,93,1.458,1.37,us,usb000srap,2015-01-20T09:02:59.040Z,"16 km SE of Carumas, Peru",earthquake,6.3,4.3,0.117,28,reviewed,us,us
+2014-10-29T02:29:25.150Z,64.7014,-17.1822,8.02,4.5,mb,,107,11.691,0.77,us,usb000sr9y,2015-01-20T09:02:58.040Z,"107 km WNW of Höfn, Iceland",earthquake,6.4,4.4,0.073,69,reviewed,us,us
+2014-10-28T22:50:35.360Z,27.2061,140.2435,477.47,4.6,mb,,18,1.733,0.62,us,usb000sr96,2015-01-17T01:25:44.040Z,"Bonin Islands, Japan region",earthquake,9.6,5.6,0.042,176,reviewed,us,us
+2014-10-28T18:52:11.630Z,36.5171,71.3805,94.86,4.5,mb,,74,0.886,1.1,us,usb000sr62,2015-01-17T01:25:43.040Z,"22 km SW of Ashk?sham, Afghanistan",earthquake,5.4,6.6,0.096,37,reviewed,us,us
+2014-10-28T18:48:16.180Z,64.4737,-17.653,6.01,4.6,mb,,107,1.607,0.85,us,usc000sw20,2015-01-17T01:25:43.040Z,"120 km W of Höfn, Iceland",earthquake,9.9,5.2,0.173,11,reviewed,us,us
+2014-10-28T18:40:12.330Z,18.3687,146.2377,111.67,4.7,mb,,104,4.931,0.98,us,usc000sw23,2015-01-17T01:25:43.040Z,"Pagan region, Northern Mariana Islands",earthquake,16.3,9.3,0.225,7,reviewed,us,us
+2014-10-28T17:37:27.480Z,36.1202,141.1505,17.15,4.5,mb,,121,0.784,1.11,us,usc000sw1s,2015-01-17T01:25:43.040Z,"48 km ENE of Kashima-shi, Japan",earthquake,2.5,4.8,0.108,27,reviewed,us,us
+2014-10-28T16:26:21.440Z,-52.697,20.2571,10,4.6,mb,,142,21.592,0.61,us,usc000sw1f,2015-01-17T01:25:43.040Z,"south of Africa",earthquake,10.9,1.9,0.222,8,reviewed,us,us
+2014-10-28T16:22:40.730Z,7.2636,94.138,38.7,4.5,mb,,103,6.84,0.71,us,usc000sw1x,2015-01-17T01:25:43.040Z,"200 km NW of Sabang, Indonesia",earthquake,13.1,8.4,0.18,12,reviewed,us,us
+2014-10-28T16:15:19.990Z,49.591,-28.4782,15.45,4.7,mb,,69,16.414,0.69,us,usb000sr5b,2015-01-17T01:25:43.040Z,"northern Mid-Atlantic Ridge",earthquake,11.8,4.3,0.053,127,reviewed,us,us
+2014-10-28T16:11:29.680Z,49.4821,-28.4861,15.62,4.7,mb,,121,14.301,0.62,us,usb000sr58,2015-01-17T01:25:43.040Z,"northern Mid-Atlantic Ridge",earthquake,10.7,4.3,0.048,150,reviewed,us,us
+2014-10-28T16:10:31.880Z,49.5411,-28.5063,15.52,4.6,mb,,134,19.985,0.56,us,usc000sw18,2015-01-17T01:25:43.040Z,"northern Mid-Atlantic Ridge",earthquake,11.7,4.3,0.114,28,reviewed,us,us
+2014-10-28T15:08:15.290Z,53.5628,169.5649,30.16,4.7,mb,,96,6.339,0.72,us,usb000sr3y,2015-01-17T01:25:43.040Z,"254 km WNW of Attu Station, Alaska",earthquake,9,4.4,0.059,110,reviewed,us,us
+2014-10-28T14:18:13.750Z,-25.3587,179.6785,496.36,4.6,mb,,44,4.417,1.02,us,usb000sr3p,2015-01-17T01:25:43.040Z,"south of the Fiji Islands",earthquake,10,5.8,0.061,101,reviewed,us,us
+2014-10-28T13:55:38.760Z,-26.9704,26.835,5,4.5,mb,,166,2.153,0.63,us,usc000sw1c,2022-07-27T09:29:42.037Z,"15 km SSE of Stilfontein, South Africa",earthquake,7.1,1.9,0.311,4,reviewed,us,us
+2014-10-28T13:36:21.430Z,-4.2913,153.4576,191.42,4.5,mb,,67,1.294,0.8,us,usc000sw1i,2015-01-17T01:25:43.040Z,"132 km E of Kokopo, Papua New Guinea",earthquake,11.6,4.2,0.121,21,reviewed,us,us
+2014-10-28T13:13:08.950Z,-36.0143,53.5134,10,5.4,mwb,,50,10.48,0.88,us,usb000sr37,2025-12-22T17:23:07.096Z,"South Indian Ocean",earthquake,4.9,1.7,0.071,19,reviewed,us,us
+2014-10-28T11:49:49.540Z,-24.7441,179.79,496.81,4.8,mb,,95,4.923,1.12,us,usc000sw13,2015-01-17T01:25:43.040Z,"south of the Fiji Islands",earthquake,11.3,6.9,0.097,36,reviewed,us,us
+2014-10-28T10:16:59.000Z,8.506,-103.5449,10,4.6,mb,,192,10.223,0.91,us,usb000sr2n,2015-01-17T01:25:42.040Z,"northern East Pacific Rise",earthquake,12.6,2,0.053,120,reviewed,us,us
+2014-10-28T09:32:57.530Z,39.104,22.369,87.7,4.5,mb,,,,0.99,us,usb000sr2k,2015-01-17T01:25:42.040Z,"6 km ESE of Domokós, Greece",earthquake,7.1,6.3,0.192,8,reviewed,ath,us
+2014-10-28T08:19:02.710Z,28.4334,52.9114,10,4.9,mb,,40,0.161,0.98,us,usb000sr2a,2022-05-03T17:05:42.369Z,"56 km SE of F?r?z?b?d, Iran",earthquake,4.9,1.8,0.057,102,reviewed,us,us
+2014-10-28T07:51:22.500Z,-21.7909,-175.9925,80.6,4.6,mb,,94,6.296,0.41,us,usc000sw19,2015-01-17T01:25:42.040Z,"107 km SW of Haveluloto, Tonga",earthquake,13.1,9.2,0.125,20,reviewed,us,us
+2014-10-28T07:09:15.280Z,-56.317,-26.7428,69.06,4.8,mb,,57,5.927,0.62,us,usb000sr23,2015-01-17T01:25:42.040Z,"South Sandwich Islands region",earthquake,11,5.2,0.076,55,reviewed,us,us
+2014-10-28T06:05:01.000Z,64.6061,-17.5504,8.22,4.7,mb,,85,1.63,1.09,us,usb000sr1w,2015-01-17T01:25:42.040Z,"119 km WNW of Höfn, Iceland",earthquake,9.8,4.6,0.081,58,reviewed,us,us
+2014-10-28T05:34:07.520Z,-12.7773,166.7655,167.15,4.6,mb,,143,2.687,0.84,us,usc000sw1g,2015-01-17T01:25:42.040Z,"148 km NW of Sola, Vanuatu",earthquake,7.6,7.1,0.125,27,reviewed,us,us
+2014-10-28T04:54:52.300Z,64.5699,-17.5952,7.9,4.8,mb,,101,1.615,0.15,us,usb000sr1t,2015-01-17T01:25:42.040Z,"120 km WNW of Höfn, Iceland",earthquake,9.5,4.5,0.071,74,reviewed,us,us
+2014-10-28T03:15:37.950Z,-15.2954,-174.6752,8,6,mww,,45,5.892,0.55,us,usb000sr1a,2022-05-03T18:19:08.527Z,"119 km NW of Hihifo, Tonga",earthquake,6.6,1.7,,,reviewed,us,us
+2014-10-28T01:30:24.000Z,51.1911,-178.3693,25.6,4.7,mb,,,,0.99,us,usb000sr0i,2023-07-24T19:15:45.204Z,"142 km WSW of Adak, Alaska",earthquake,5.4,4.1,0.049,140,reviewed,ak,us
+2014-10-28T00:58:17.000Z,-31.732,-69.919,115,4.5,mwr,,,,0.72,us,usb000sr09,2015-01-17T01:25:42.040Z,"64 km SW of Calingasta, Argentina",earthquake,5.8,2.3,0.066,22,reviewed,sja,us
+2014-10-28T00:44:03.060Z,-15.5323,-174.3655,10,4.6,mb,,63,2.979,1.04,us,usc000sw1t,2015-01-17T01:25:42.040Z,"76 km NW of Hihifo, Tonga",earthquake,8.5,1.6,0.206,8,reviewed,us,us
+2014-10-27T21:00:35.100Z,37.516,56.224,7.7,4.5,mb,,,,0.96,us,usb000sqyn,2015-01-17T01:25:42.040Z,"66 km ENE of Kal?leh, Iran",earthquake,5.6,4.6,0.11,28,reviewed,teh,us
+2014-10-27T19:39:01.670Z,-18.0852,-174.5743,89.21,4.8,mb,,51,4.516,0.58,us,usc000svf5,2015-01-17T01:25:42.040Z,"88 km NW of Neiafu, Tonga",earthquake,9.1,5.9,0.075,57,reviewed,us,us
+2014-10-27T18:47:34.070Z,-7.0996,154.86,32.94,4.7,mb,,63,3.943,0.89,us,usb000sqx9,2015-01-17T01:25:42.040Z,"110 km SW of Panguna, Papua New Guinea",earthquake,8.4,5.1,0.117,24,reviewed,us,us
+2014-10-27T17:36:06.560Z,64.5531,-17.7758,10,4.6,mb,,103,1.54,0.86,us,usc000svf4,2015-01-17T01:25:41.040Z,"126 km S of Akureyri, Iceland",earthquake,9.6,1.9,0.125,25,reviewed,us,us
+2014-10-27T17:19:08.110Z,-8.2625,104.8137,28.41,4.6,mb,,171,2.354,0.9,us,usb000sr1g,2015-01-17T01:25:41.040Z,"236 km SSW of Labuan, Indonesia",earthquake,9,5.4,0.125,21,reviewed,us,us
+2014-10-27T14:49:06.820Z,15.2586,-94.6872,10,4.6,mb,,88,1.483,1.04,us,usb000sqvm,2022-07-27T06:05:13.769Z,"107 km S of San Francisco del Mar Viejo, Mexico",earthquake,6.2,1.9,0.044,169,reviewed,us,us
+2014-10-27T13:11:41.570Z,-11.936,166.536,138.48,5.1,mb,,27,3.549,0.75,us,usb000sqvc,2025-12-22T16:49:54.769Z,"156 km SSE of Lata, Solomon Islands",earthquake,7.8,3.4,0.054,119,reviewed,us,us
+2014-10-27T11:47:11.860Z,32.3049,141.8541,3.5,4.6,mb,,124,1.9,0.5,us,usb000sqv6,2015-01-17T01:25:41.040Z,"Izu Islands, Japan region",earthquake,4.8,5.4,0.173,13,reviewed,us,us
+2014-10-27T10:06:37.230Z,9.9077,126.9755,31.29,4.5,mb,,151,9.084,1.19,us,usb000squy,2015-01-17T01:25:41.040Z,"96 km E of Pilar, Philippines",earthquake,6.4,6.7,0.14,18,reviewed,us,us
+2014-10-27T09:54:04.880Z,51.4364,-177.8438,52.62,5.1,mb,,87,0.416,0.99,us,usb000squv,2023-07-24T19:12:57.002Z,"96 km WSW of Adak, Alaska",earthquake,5.3,4.4,0.028,448,reviewed,us,us
+2014-10-27T09:05:17.180Z,-15.3166,-173.2635,15.9,4.7,mb,,110,2.006,1.25,us,usc000svew,2015-01-17T01:25:41.040Z,"90 km NE of Hihifo, Tonga",earthquake,9.7,4.5,0.159,17,reviewed,us,us
+2014-10-27T08:34:20.850Z,9.7575,126.7514,46.09,5.5,mwc,,37,2.911,1.12,us,usb000squk,2025-12-22T17:23:06.336Z,"70 km E of Union, Philippines",earthquake,7.2,4.6,,,reviewed,us,gcmt
+2014-10-27T08:32:09.210Z,9.6705,126.7486,58.75,5.1,mb,,69,2.831,0.87,us,usb000squi,2025-12-22T17:00:59.228Z,"70 km E of Union, Philippines",earthquake,7.6,5.1,0.056,107,reviewed,us,us
+2014-10-27T07:59:20.440Z,44.4408,147.976,90.42,4.5,mb,,165,3.879,0.75,us,usc000sveh,2015-01-17T01:25:41.040Z,"87 km S of Kuril’sk, Russia",earthquake,9,9.9,0.27,5,reviewed,us,us
+2014-10-27T06:36:24.650Z,35.8148,140.1114,71.67,4.7,mb,,108,0.42,1.02,us,usb000squ6,2022-07-27T06:01:28.282Z,"4 km ENE of Shiroi, Japan",earthquake,5.9,5.4,0.07,66,reviewed,us,us
+2014-10-27T04:32:59.560Z,40.7159,141.943,81.15,4.6,mb,,86,0.964,0.83,us,usb000squ0,2015-01-17T01:25:41.040Z,"44 km ENE of Hachinohe, Japan",earthquake,5.5,4.6,0.052,124,reviewed,us,us
+2014-10-27T04:02:57.780Z,40.6457,142.6868,55,4.6,mb,,149,1.413,0.86,us,usc000svem,2015-01-17T01:25:41.040Z,"101 km E of Hachinohe, Japan",earthquake,8.3,7.1,0.207,9,reviewed,us,us
+2014-10-27T03:50:28.840Z,12.4357,126.1608,36.92,4.9,mb,,83,5.349,0.9,us,usc000svej,2015-01-17T01:25:41.040Z,"76 km ENE of San Policarpo, Philippines",earthquake,10.2,5.7,0.084,47,reviewed,us,us
+2014-10-27T01:05:19.020Z,64.5097,-17.8011,9.5,4.8,mb,,44,1.537,0.98,us,usb000sqtg,2015-01-17T01:25:40.040Z,"128 km WNW of Höfn, Iceland",earthquake,7,4,0.05,139,reviewed,us,us
+2014-10-27T00:02:49.630Z,5.2888,97.9817,59.65,4.7,mb,,37,1.031,0.91,us,usb000sqt8,2022-07-27T05:59:23.293Z,"90 km N of Langsa, Indonesia",earthquake,3.4,5.5,0.071,65,reviewed,us,us
+2014-10-26T23:24:55.960Z,-10.2751,112.8117,47.26,4.5,mb,,88,2.228,1.07,us,usb000sqt4,2015-01-17T01:25:40.040Z,"228 km S of Dampit, Indonesia",earthquake,7.2,7.5,0.087,43,reviewed,us,us
+2014-10-26T23:14:13.310Z,-22.222,170.0368,61.9,4.5,mb,,112,3.334,0.73,us,usc000sve4,2015-01-17T01:25:40.040Z,"235 km ESE of Tadine, New Caledonia",earthquake,11.6,8.6,0.124,21,reviewed,us,us
+2014-10-26T22:07:15.240Z,7.4901,94.1879,18.94,4.7,mb,,85,3.545,0.58,us,usb000sqsx,2022-05-03T17:05:17.600Z,"216 km NW of Sabang, Indonesia",earthquake,7.7,5,0.112,25,reviewed,us,us
+2014-10-26T20:47:37.570Z,-65.33,174.805,10,5.05,mw,,,,,iscgem,iscgem605634852,2025-12-22T17:01:03.613Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-26T19:47:35.560Z,-4.7711,152.6343,60.28,5,mb,,63,0.743,0.82,us,usb000sqsf,2015-01-17T01:25:40.040Z,"62 km SE of Kokopo, Papua New Guinea",earthquake,7.4,4.8,0.072,63,reviewed,us,us
+2014-10-26T17:30:32.520Z,-56.2056,-26.7165,95.87,4.5,mb,,78,18.493,0.74,us,usb000sqru,2015-01-17T01:25:40.040Z,"South Sandwich Islands region",earthquake,13.9,9.6,0.135,17,reviewed,us,us
+2014-10-26T16:56:39.700Z,-26.6799,-115.5068,10,4.7,mb,,176,45.061,0.66,us,usc000svdz,2025-12-22T17:01:02.904Z,"southern East Pacific Rise",earthquake,10,1.9,0.072,76,reviewed,us,us
+2014-10-26T16:02:34.790Z,27.1132,103.5467,33.26,4.6,mb,,78,2.11,0.73,us,usb000sqrp,2015-01-17T01:25:40.040Z,"28 km SW of Zhaotong, China",earthquake,7.6,4.4,0.06,88,reviewed,us,us
+2014-10-26T14:33:18.870Z,-26.6184,-115.3242,10,4.6,mb,,137,13.392,0.71,us,usc000svdw,2025-12-22T17:01:02.184Z,"southern East Pacific Rise",earthquake,16.1,1.9,0.129,23,reviewed,us,us
+2014-10-26T13:20:23.800Z,-5.4227,146.7911,230.9,4.6,mb,,72,3.405,0.78,us,usc000svdv,2015-01-17T01:25:40.040Z,"113 km ESE of Madang, Papua New Guinea",earthquake,9,8.4,0.137,17,reviewed,us,us
+2014-10-26T12:47:59.470Z,-5.2017,150.3569,35,4.7,mb,,56,2.061,1.33,us,usb000sqrb,2015-01-17T01:25:40.040Z,"45 km NNE of Kimbe, Papua New Guinea",earthquake,5.8,1.9,0.11,28,reviewed,us,us
+2014-10-26T12:13:24.590Z,-5.3877,150.4768,40.56,5.2,mb,,33,2.058,1.21,us,usb000sqr9,2022-05-03T17:05:23.924Z,"41 km ENE of Kimbe, Papua New Guinea",earthquake,7.2,5.8,0.059,99,reviewed,us,us
+2014-10-26T11:30:19.360Z,-4.0878,133.8799,33.41,4.6,mb,,27,1.999,0.73,us,usb000sqr1,2015-01-17T01:25:40.040Z,"197 km WSW of Nabire, Indonesia",earthquake,6,4.4,0.088,44,reviewed,us,us
+2014-10-26T10:45:31.840Z,-10.5571,-74.0836,125,5.7,mww,,46,3.056,1.01,us,usb000sqqu,2022-07-27T05:53:23.114Z,"69 km NNE of Puerto Ocopa, Peru",earthquake,6.8,1.8,,,reviewed,us,us
+2014-10-26T10:02:26.470Z,9.3949,126.0245,91.08,4.5,mb,,121,2.351,1.08,us,usc000svds,2015-01-17T01:25:40.040Z,"8 km NE of Cantilan, Philippines",earthquake,10.6,7,0.078,50,reviewed,us,us
+2014-10-26T09:36:05.010Z,-32.0191,-177.4046,50.39,4.5,mb,,126,2.801,1.03,us,usb000sqqq,2015-01-17T01:25:39.040Z,"south of the Kermadec Islands",earthquake,9.3,9.8,0.15,18,reviewed,us,us
+2014-10-26T09:07:24.990Z,-10.3177,112.7863,29.91,4.9,mb,,39,2.277,1.07,us,usb000sqqh,2015-01-17T01:25:39.040Z,"232 km S of Dampit, Indonesia",earthquake,6.5,4,0.077,56,reviewed,us,us
+2014-10-26T08:56:41.720Z,-10.2403,112.7996,36.09,5,mb,,26,2.207,0.97,us,usb000sqqg,2015-01-17T01:25:39.040Z,"224 km S of Dampit, Indonesia",earthquake,4.6,4.6,0.074,64,reviewed,us,us
+2014-10-26T05:54:47.810Z,64.5311,-17.324,8.01,5.3,mww,,21,1.737,0.68,us,usb000sqpv,2022-05-03T17:05:06.477Z,"106 km WNW of Höfn, Iceland",earthquake,7.1,3.5,,,reviewed,us,us
+2014-10-26T04:23:53.320Z,-12.409,166.9125,207.03,4.5,mb,,44,3.033,0.55,us,usc000svdh,2015-01-17T01:25:39.040Z,"176 km NNW of Sola, Vanuatu",earthquake,11.6,5.7,0.11,39,reviewed,us,us
+2014-10-26T02:58:44.360Z,7.5323,94.412,10,4.7,mb,,39,3.403,0.8,us,usb000sqp2,2025-12-22T17:00:58.440Z,"207 km NNW of Sabang, Indonesia",earthquake,7.5,1.8,0.104,58,reviewed,us,us
+2014-10-26T02:52:53.000Z,-20.568,-70.553,44.8,4.7,mb,,,,1.26,us,usb000sqp0,2022-07-27T05:52:24.053Z,"57 km SW of Iquique, Chile",earthquake,4.9,4.1,0.11,52,reviewed,guc,us
+2014-10-26T01:22:56.500Z,44.2351,147.5925,74.75,4.5,mb,,135,3.598,0.66,us,usb000sqnx,2015-01-17T01:25:39.040Z,"84 km NE of Shikotan, Russia",earthquake,9.6,3.1,0.091,53,reviewed,us,us
+2014-10-26T01:19:05.260Z,41.2767,-29.3452,10,4.7,mb,,49,2.688,1.09,us,usb000sqnu,2015-01-17T01:25:39.040Z,"252 km NE of Santa Cruz das Flores, Portugal",earthquake,9.7,1.8,0.066,103,reviewed,us,us
+2014-10-25T23:55:34.110Z,64.6516,-17.5814,8.88,4.6,mb,,46,1.612,0.62,us,usb000sqnj,2015-01-17T01:25:39.040Z,"117 km SSE of Akureyri, Iceland",earthquake,7.3,3.1,0.062,85,reviewed,us,us
+2014-10-25T22:45:06.320Z,-10.409,66.4395,10,4.8,mb,,54,6.645,0.62,us,usb000sqmz,2015-01-17T01:25:39.040Z,"Mid-Indian Ridge",earthquake,9.9,1.5,0.068,72,reviewed,us,us
+2014-10-25T21:12:21.590Z,-19.2187,169.1041,162.85,4.9,mb,,80,3.776,0.69,us,usb000sqll,2015-01-17T01:25:38.040Z,"Vanuatu",earthquake,7.5,5.1,0.044,168,reviewed,us,us
+2014-10-25T20:49:24.640Z,-5.5268,151.8067,35,4.7,mb,,85,1.373,0.52,us,usb000sqlh,2022-05-03T17:05:00.898Z,"140 km SSW of Kokopo, Papua New Guinea",earthquake,3.9,1.9,0.072,60,reviewed,us,us
+2014-10-25T18:41:25.520Z,-13.4206,-76.4763,42.29,4.7,mb,,93,1.468,0.76,us,usb000sqkn,2022-07-27T05:49:34.882Z,"37 km W of Chincha Alta, Peru",earthquake,8.1,6.7,0.063,88,reviewed,us,us
+2014-10-25T17:39:50.880Z,64.6949,-17.2409,7.76,4.6,mb,,106,1.754,1.03,us,usc000sv1q,2015-01-17T01:25:38.040Z,"109 km WNW of Höfn, Iceland",earthquake,9.7,4.6,0.151,18,reviewed,us,us
+2014-10-25T17:05:17.130Z,-34.0091,-72.3035,18.26,4.7,mwr,,63,1.044,0.77,us,usb000sqk0,2022-07-27T05:48:35.584Z,"79 km SW of San Antonio, Chile",earthquake,4.9,3,0.053,34,reviewed,us,us
+2014-10-25T16:36:11.310Z,6.1846,127.3276,55.39,4.6,mb,,125,1.946,1.3,us,usb000sqjv,2015-01-17T01:25:38.040Z,"128 km E of Pondaguitan, Philippines",earthquake,9.3,8.5,0.119,23,reviewed,us,us
+2014-10-25T16:13:58.920Z,-60.819,-26.2559,10,4.7,mb,,104,8.546,0.9,us,usb000sqjq,2015-01-17T01:25:38.040Z,"South Sandwich Islands region",earthquake,8.7,1.7,0.13,19,reviewed,us,us
+2014-10-25T12:10:36.000Z,64.6077,-17.4497,10.88,4.6,mb,,107,1.673,0.77,us,usb000sqj3,2015-01-17T01:25:38.040Z,"114 km WNW of Höfn, Iceland",earthquake,9.2,4.2,0.065,77,reviewed,us,us
+2014-10-25T10:53:00.600Z,8.4787,125.7072,34.15,4.7,mb,,69,1.405,1.12,us,usb000sqiu,2015-01-17T01:25:38.040Z,"4 km W of San Luis, Philippines",earthquake,7.6,4.9,0.078,54,reviewed,us,us
+2014-10-25T10:32:35.000Z,51.6585,-175.205,27.1,4.6,mb,,,,1.22,us,usb000sqiq,2023-07-24T19:03:31.058Z,"91 km SW of Atka, Alaska",earthquake,5,4.6,0.046,154,reviewed,ak,us
+2014-10-25T05:04:03.900Z,19.4822,-108.6285,10,4.8,mb,,179,4.741,0.98,us,usb000sqht,2025-12-22T17:00:57.505Z,"Revilla Gigedo Islands region",earthquake,5.4,1.9,0.042,196,reviewed,us,us
+2014-10-25T02:26:01.700Z,34.2509,102.348,10,4.5,mb,,27,5.457,0.63,us,usb000sqhb,2015-01-17T01:25:37.040Z,"168 km SSW of Linxia Chengguanzhen, China",earthquake,7.8,1.9,0.096,53,reviewed,us,us
+2014-10-25T01:48:38.110Z,64.4457,-17.6238,7.11,5,mb,,63,1.625,0.92,us,usb000sqgw,2025-12-22T17:00:56.268Z,"118 km W of Höfn, Iceland",earthquake,7.4,3.5,0.038,248,reviewed,us,us
+2014-10-25T00:53:03.280Z,-52.3522,15.1009,10,4.7,mb,,79,20.388,1.26,us,usc000sv1x,2015-01-17T01:25:37.040Z,"southwest of Africa",earthquake,11.5,1.9,0.142,16,reviewed,us,us
+2014-10-24T23:43:15.500Z,38.9193,21.1252,0.1,5.3,mww,,,,1.09,us,usb000sqgd,2022-07-27T05:46:39.618Z,"5 km WSW of Kríkellos, Greece",earthquake,5.4,1,,,reviewed,the,us
+2014-10-24T19:19:38.550Z,-41.1379,-90.1463,10,4.5,mb,,81,14.821,0.91,us,usc000sv12,2025-12-22T16:49:52.874Z,"southeast of Easter Island",earthquake,15.7,1.9,0.242,5,reviewed,us,us
+2014-10-24T18:15:01.450Z,-7.1552,146.0976,179.65,4.7,mb,,36,2.469,0.86,us,usb000sqez,2015-01-17T01:25:36.040Z,"60 km W of Bulolo, Papua New Guinea",earthquake,8.7,5.2,0.053,112,reviewed,us,us
+2014-10-24T17:23:49.890Z,7.4067,94.2272,11.38,4.7,mb,,81,3.462,0.82,us,usb000sqek,2015-01-17T01:25:36.040Z,"206 km NW of Sabang, Indonesia",earthquake,9.2,4.6,0.085,45,reviewed,us,us
+2014-10-24T15:26:44.010Z,7.6177,94.2305,45.42,4.5,mb,,179,3.594,0.96,us,usc000suzy,2015-01-17T01:25:36.040Z,"225 km NNW of Sabang, Indonesia",earthquake,13.9,10.8,0.157,12,reviewed,us,us
+2014-10-24T15:25:12.030Z,5.0631,95.1783,87.24,4.5,mb,,177,1.769,0.67,us,usb000sqcy,2015-01-17T01:25:36.040Z,"55 km SSW of Banda Aceh, Indonesia",earthquake,13.3,8.6,0.135,19,reviewed,us,us
+2014-10-24T12:38:56.300Z,27.772,57.4,23.8,5.3,mb,,,,1.02,us,usb000sqam,2022-07-27T05:45:31.318Z,"77 km NNE of M?n?b, Iran",earthquake,5,3.7,0.046,161,reviewed,teh,us
+2014-10-24T11:57:22.880Z,2.5989,89.6595,10,4.5,mb,,99,7.725,0.7,us,usc000sv14,2015-01-17T01:25:35.040Z,"North Indian Ocean",earthquake,8.3,1.9,0.204,8,reviewed,us,us
+2014-10-24T11:34:11.350Z,-5.0026,152.3664,60,4.5,mb,,95,0.831,0.92,us,usc000suzx,2015-01-17T01:25:35.040Z,"73 km S of Kokopo, Papua New Guinea",earthquake,10.5,8.3,0.156,12,reviewed,us,us
+2014-10-24T11:21:21.420Z,-44.3237,-82.0554,10,5.2,mb,,50,7.292,1,us,usb000sqah,2025-12-22T17:00:50.188Z,"West Chile Rise",earthquake,9.7,1.7,0.052,135,reviewed,us,us
+2014-10-24T10:56:13.500Z,35.4505,141.5157,17.88,4.5,mb,,135,1.328,1.07,us,usc000sv0e,2015-01-17T01:25:35.040Z,"69 km ESE of Hasaki, Japan",earthquake,6.4,5.1,0.163,14,reviewed,us,us
+2014-10-24T10:24:02.370Z,64.6567,-17.2531,9.34,4.8,mb,,60,1.752,1.05,us,usb000sqa9,2015-01-17T01:25:35.040Z,"108 km WNW of Höfn, Iceland",earthquake,7.7,3.9,0.047,161,reviewed,us,us
+2014-10-24T10:20:42.740Z,64.6004,-17.4908,6.82,4.6,mb,,101,1.656,0.87,us,usb000sqac,2015-01-17T01:25:35.040Z,"116 km WNW of Höfn, Iceland",earthquake,8.4,4.1,0.076,59,reviewed,us,us
+2014-10-24T09:52:48.730Z,36.5657,71.1712,94.52,4.5,mb,,71,0.735,1.47,us,usb000sqa0,2015-01-17T01:25:35.040Z,"34 km WSW of Ashk?sham, Afghanistan",earthquake,6.1,6.2,0.111,25,reviewed,us,us
+2014-10-24T09:18:50.370Z,-2.3181,138.8394,37.36,4.9,mb,,42,6.61,0.92,us,usb000sq9s,2015-01-17T01:25:35.040Z,"201 km W of Abepura, Indonesia",earthquake,6.7,6,0.073,62,reviewed,us,us
+2014-10-24T07:16:41.000Z,-33.996,-72.242,25.3,4.9,mww,,,,0.96,us,usb000sq9h,2015-01-17T01:25:35.040Z,"73 km SW of San Antonio, Chile",earthquake,4.3,4.1,,,reviewed,guc,us
+2014-10-24T05:40:34.030Z,7.2393,117.256,15.69,4.6,mb,,122,1.574,0.63,us,usb000sq9e,2015-01-17T01:25:35.040Z,"61 km NE of Kudat, Malaysia",earthquake,8.6,4.5,0.109,27,reviewed,us,us
+2014-10-24T05:11:56.070Z,23.6866,94.6864,108.67,4.6,mb,,63,3.184,0.87,us,usb000sq9d,2015-01-17T01:25:35.040Z,"29 km E of Mawlaik, Myanmar",earthquake,5.9,7.1,0.096,34,reviewed,us,us
+2014-10-24T04:52:48.960Z,-15.7555,-174.7979,19.87,4.6,mb,,114,5.702,0.75,us,usc000sv0p,2015-01-17T01:25:35.040Z,"109 km WNW of Hihifo, Tonga",earthquake,16.2,4.8,0.116,44,reviewed,us,us
+2014-10-24T03:17:05.650Z,36.6557,71.1489,78.97,4.5,mb,,70,0.656,1.25,us,usb000sq97,2015-01-17T01:25:35.040Z,"34 km W of Ashk?sham, Afghanistan",earthquake,5.3,5.7,0.136,28,reviewed,us,us
+2014-10-24T02:23:46.430Z,1.4558,126.4462,43.65,5.2,mb,,35,1.143,0.95,us,usb000sq91,2022-05-03T17:04:53.689Z,"127 km NW of Ternate, Indonesia",earthquake,6.2,4.5,0.054,129,reviewed,us,us
+2014-10-24T01:23:30.070Z,-15.9834,67.6777,10,4.6,mb,,71,9.715,1.29,us,usc000suzq,2025-12-22T17:01:46.037Z,"Mid-Indian Ridge",earthquake,12.2,1.9,0.182,19,reviewed,us,us
+2014-10-24T01:04:58.090Z,-5.2765,152.7084,38.64,4.5,mb,,198,1.207,0.67,us,usc000sv0g,2015-01-17T01:25:35.040Z,"114 km SSE of Kokopo, Papua New Guinea",earthquake,10,8.9,0.541,3,reviewed,us,us
+2014-10-24T00:05:26.880Z,23.9814,93.9631,69.37,4.6,mb,,40,2.481,0.86,us,usb000sq85,2015-01-17T01:25:34.040Z,"49 km SE of Chur?ch?ndpur, India",earthquake,8,7.2,0.079,51,reviewed,us,us
+2014-10-23T23:38:52.290Z,-33.9887,-72.2833,17.32,5,mwr,,52,1.059,1.47,us,usb000sq7s,2022-07-27T05:42:37.199Z,"76 km SW of San Antonio, Chile",earthquake,4.2,3.1,0.048,41,reviewed,us,us
+2014-10-23T23:32:27.440Z,-2.8867,122.6763,42.4,4.6,mb,,34,1.835,0.89,us,usb000sq7q,2015-01-17T01:25:34.040Z,"121 km N of Kendari, Indonesia",earthquake,6.6,6.8,0.084,45,reviewed,us,us
+2014-10-23T23:27:18.740Z,64.6808,-17.4298,7.71,4.6,mb,,66,1.674,0.81,us,usb000sq7m,2015-01-17T01:25:34.040Z,"115 km SSE of Akureyri, Iceland",earthquake,8.8,4.9,0.08,55,reviewed,us,us
+2014-10-23T23:05:32.000Z,12.952,-88.728,50.9,4.9,mb,,,,1.16,us,usb000sq7e,2022-07-27T05:41:35.989Z,"41 km SSW of Puerto El Triunfo, El Salvador",earthquake,5.5,3.9,0.033,312,reviewed,snet,us
+2014-10-23T23:03:35.900Z,-10.6617,160.9256,51.03,4.9,mb,,85,1.55,1.27,us,usc000suln,2015-01-17T01:25:34.040Z,"111 km WSW of Kirakira, Solomon Islands",earthquake,6.5,9.3,0.15,16,reviewed,us,us
+2014-10-23T22:54:31.460Z,-25.9868,-178.1969,494.69,4.5,mb,,98,3.254,1.26,us,usc000sul0,2015-01-17T01:25:34.040Z,"south of the Fiji Islands",earthquake,14.3,10,0.118,22,reviewed,us,us
+2014-10-23T21:31:55.560Z,-20.2477,-69.1324,96.63,4.5,mwr,,53,0.107,0.93,us,usb000sq6n,2015-01-17T01:25:34.040Z,"106 km E of Iquique, Chile",earthquake,5.7,4.4,0.06,27,reviewed,us,us
+2014-10-23T19:41:57.300Z,-6.9917,129.8512,142.05,4.7,mb,,63,1.74,0.78,us,usb000sq5n,2015-01-17T01:25:34.040Z,"Banda Sea",earthquake,7.9,5.5,0.066,73,reviewed,us,us
+2014-10-23T19:30:42.020Z,36.4281,141.0169,38.23,4.5,mb,,150,0.695,1.12,us,usb000t2c6,2015-01-17T01:25:34.040Z,"38 km ESE of Hitachi, Japan",earthquake,5.9,9.1,0.163,14,reviewed,us,us
+2014-10-23T16:30:23.968Z,65.1644,-149.0523,20.1,5,mw,,,,0.99,ak,ak014dlss56k,2023-07-24T18:51:22.947Z,"14 km E of Minto, Alaska",earthquake,,0.1,,,reviewed,ak,ak
+2014-10-23T15:43:52.080Z,-17.3936,-172.6401,27.17,4.5,mb,,115,3.073,0.3,us,usc000sult,2015-01-17T01:25:34.040Z,"199 km NE of Neiafu, Tonga",earthquake,10,8,0.242,8,reviewed,us,us
+2014-10-23T15:03:27.160Z,-19.1806,-174.9247,93.88,4.8,mb,,90,4.725,0.84,us,usc000suld,2015-01-17T01:25:34.040Z,"92 km NW of Pangai, Tonga",earthquake,12,6.1,0.102,32,reviewed,us,us
+2014-10-23T14:53:19.220Z,13.9317,56.9783,10,4.5,mb,,116,3.233,0.91,us,usc000sukw,2015-01-17T01:25:34.040Z,"Socotra region",earthquake,11.1,1.9,0.27,6,reviewed,us,us
+2014-10-23T13:07:09.210Z,64.5792,-17.6296,10,4.5,mb,,122,1.599,1.18,us,usb000sq1s,2015-01-17T01:25:34.040Z,"122 km WNW of Höfn, Iceland",earthquake,11,1.9,0.171,11,reviewed,us,us
+2014-10-23T12:18:32.070Z,-33.2418,-179.4869,35,5.3,mwc,,43,4.201,1.07,us,usb000sq19,2026-02-04T20:30:14.796Z,"south of the Kermadec Islands",earthquake,8.2,1.9,,,reviewed,us,gcmt
+2014-10-23T09:56:45.190Z,-7.0466,154.8259,98.86,4.7,mb,,68,3.881,1,us,usb000spzt,2015-01-17T01:25:33.040Z,"108 km SW of Panguna, Papua New Guinea",earthquake,8.2,2.2,0.071,61,reviewed,us,us
+2014-10-23T09:56:36.080Z,-63.022,171.14,10,5.01,mw,,,,,iscgem,iscgem605635139,2025-12-22T17:01:09.425Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-23T09:50:16.240Z,5.7817,125.8402,128.75,4.9,mb,,59,1.305,1.36,us,usb000spzs,2025-12-22T17:00:48.982Z,"26 km SE of Caburan, Philippines",earthquake,7.2,1.4,0.064,83,reviewed,us,us
+2014-10-23T09:48:45.770Z,64.6094,-17.5571,10,4.5,mb,,87,1.626,0.69,us,usc000sula,2015-01-17T01:25:33.040Z,"119 km WNW of Höfn, Iceland",earthquake,9.7,1.4,0.135,17,reviewed,us,us
+2014-10-23T08:39:31.770Z,-62.8597,170.6341,10,4.6,mb,,120,10.337,0.6,us,usc000sul9,2025-12-22T17:00:55.050Z,"Balleny Islands region",earthquake,7.8,1.9,0.146,16,reviewed,us,us
+2014-10-23T06:59:20.560Z,1.723,127.3296,102.96,5.2,mb,,62,0.945,0.73,us,usb000spz5,2015-01-17T01:25:33.040Z,"75 km W of Tobelo, Indonesia",earthquake,6.7,3.9,0.06,93,reviewed,us,us
+2014-10-23T06:27:02.150Z,64.5605,-17.4836,10,4.6,mb,,106,1.664,0.76,us,usb000spz1,2015-01-17T01:25:33.040Z,"114 km WNW of Höfn, Iceland",earthquake,7.5,1.8,0.101,35,reviewed,us,us
+2014-10-23T05:51:49.530Z,-17.4671,-178.9282,542.16,4.8,mb,,75,2.892,0.64,us,usb000spyt,2015-01-17T01:25:33.040Z,"197 km ENE of Levuka, Fiji",earthquake,8.1,5.6,0.037,260,reviewed,us,us
+2014-10-23T04:05:35.260Z,34.9154,73.8777,34.56,4.8,mb,,39,1.358,0.42,us,usb000spya,2015-01-17T01:25:33.040Z,"71 km NNE of Muzaffar?b?d, Pakistan",earthquake,3.9,4.2,0.079,57,reviewed,us,us
+2014-10-23T02:15:28.880Z,-15.9279,-173.8064,68.51,4.9,mb,,31,2.806,0.73,us,usb000spxi,2025-12-22T17:00:47.850Z,"3 km NNW of Hihifo, Tonga",earthquake,8.4,5.4,0.041,215,reviewed,us,us
+2014-10-23T01:37:00.410Z,64.6505,-17.5417,7.53,4.6,mb,,105,1.629,0.23,us,usb000spxe,2015-01-17T01:25:33.040Z,"117 km SSE of Akureyri, Iceland",earthquake,8.7,4.2,0.087,45,reviewed,us,us
+2014-10-23T00:21:27.260Z,-28.7095,-69.4168,118.58,4.8,mb,,46,0.762,1.35,us,usb000spx3,2015-01-17T01:25:33.040Z,"118 km W of Vinchina, Argentina",earthquake,5.9,4.7,0.063,83,reviewed,us,us
+2014-10-23T00:12:47.050Z,-9.5899,158.5947,34.43,4.6,mb,,46,1.342,0.57,us,usb000spx6,2015-01-17T01:25:33.040Z,"123 km W of Malango, Solomon Islands",earthquake,8.9,5.1,0.098,32,reviewed,us,us
+2014-10-22T21:56:55.990Z,14.9514,-44.9415,10,5.3,mb,,33,12.377,0.49,us,usb000spvk,2015-01-17T01:25:32.040Z,"northern Mid-Atlantic Ridge",earthquake,9.3,1.8,0.037,257,reviewed,us,us
+2014-10-22T20:49:21.680Z,64.4935,-17.6281,7.84,4.5,mb,,131,1.614,1.07,us,usc000sumi,2015-01-17T01:25:32.040Z,"119 km WNW of Höfn, Iceland",earthquake,9.1,3.3,0.128,19,reviewed,us,us
+2014-10-22T20:21:08.670Z,-63.0338,171.0452,10,4.8,mb,,64,14.846,1.03,us,usb000spuu,2025-12-22T16:49:52.245Z,"Balleny Islands region",earthquake,7.8,1.9,0.118,30,reviewed,us,us
+2014-10-22T17:34:12.360Z,13.1145,143.8885,136.64,4.5,mb,,84,1.064,0.55,us,usc000sunz,2015-01-17T01:25:32.040Z,"86 km WSW of Merizo Village, Guam",earthquake,6,7.7,0.131,20,reviewed,us,us
+2014-10-22T16:58:50.460Z,-63.2199,170.6198,10,4.5,mb,,89,10.609,0.85,us,usc000sun4,2025-12-22T17:00:52.535Z,"Balleny Islands region",earthquake,7.8,1.9,0.204,7,reviewed,us,us
+2014-10-22T16:46:22.620Z,-17.4651,168.5962,229.66,4.5,mb,,123,2.41,0.87,us,usc000sunl,2015-01-17T01:25:32.040Z,"42 km NE of Port-Vila, Vanuatu",earthquake,11,7.7,0.098,33,reviewed,us,us
+2014-10-22T16:05:33.710Z,-63.2246,168.8875,10,4.5,mb,,121,10.135,1.45,us,usc000sunp,2025-12-22T17:01:08.713Z,"Balleny Islands region",earthquake,14,1.8,0.14,15,reviewed,us,us
+2014-10-22T13:30:17.330Z,-63.276,171.0301,19.94,4.8,mb,,85,10.771,1.08,us,usb000spqg,2025-12-22T17:00:43.208Z,"Balleny Islands region",earthquake,10,2.3,0.083,51,reviewed,us,us
+2014-10-22T13:21:33.260Z,64.6173,-17.5611,7.76,4.6,mb,,61,1.624,0.62,us,usb000spqd,2015-01-17T01:25:32.040Z,"120 km WNW of Höfn, Iceland",earthquake,8,4.1,0.069,68,reviewed,us,us
+2014-10-22T13:12:26.690Z,-13.1258,167.0511,197.99,4.5,mb,,74,2.312,0.73,us,usc000sums,2015-01-17T01:25:32.040Z,"99 km NNW of Sola, Vanuatu",earthquake,11.2,6.2,0.09,39,reviewed,us,us
+2014-10-22T13:07:57.580Z,-63.0167,170.6636,10,4.5,mb,,127,14.84,0.03,us,usc000sumq,2015-01-17T01:25:32.040Z,"Balleny Islands region",earthquake,16,2,0.312,3,reviewed,us,us
+2014-10-22T12:38:21.510Z,-55.3685,-27.9959,10,5,mb,,44,5.029,0.57,us,usb000spqa,2025-12-22T17:00:42.048Z,"South Sandwich Islands region",earthquake,10.1,1.8,0.077,55,reviewed,us,us
+2014-10-22T12:14:34.420Z,-63.0181,170.5314,10,4.7,mb,,99,14.831,0.64,us,usc000sun3,2015-01-17T01:25:32.040Z,"Balleny Islands region",earthquake,12.7,1.8,0.224,7,reviewed,us,us
+2014-10-22T12:10:43.420Z,1.4187,126.4928,32.59,4.6,mb,,96,1.084,0.75,us,usb000spq7,2015-01-17T01:25:32.040Z,"121 km NW of Ternate, Indonesia",earthquake,7,3.6,0.107,27,reviewed,us,us
+2014-10-22T12:07:24.180Z,-19.2028,-173.5789,10,4.7,mb,,162,5.539,0.61,us,usc000sum4,2015-01-17T01:25:32.040Z,"74 km SE of Neiafu, Tonga",earthquake,12.6,1.8,0.152,15,reviewed,us,us
+2014-10-22T11:36:16.840Z,-63.0186,170.3064,10,4.7,mb,,99,14.817,0.68,us,usc000sum3,2015-01-17T01:25:32.040Z,"Balleny Islands region",earthquake,11.9,1.9,0.184,12,reviewed,us,us
+2014-10-22T11:32:04.550Z,-63.0485,170.6511,10,4.6,mb,,119,14.808,0.69,us,usc000sumn,2015-01-17T01:25:32.040Z,"Balleny Islands region",earthquake,10,1.9,0.182,11,reviewed,us,us
+2014-10-22T11:23:24.880Z,-15.2037,-72.7567,99.1,4.6,mb,,129,3.907,1.25,us,usb000spq1,2015-01-17T01:25:32.040Z,"7 km S of Alca, Peru",earthquake,2.8,6.1,0.063,87,reviewed,us,us
+2014-10-22T10:40:15.160Z,-62.9019,170.7758,10,4.8,mb,,162,14.961,1.15,us,usc000sumy,2025-12-22T17:01:08.048Z,"Balleny Islands region",earthquake,7.3,1.9,0.176,12,reviewed,us,us
+2014-10-22T10:16:19.980Z,51.6589,-176.9117,52.83,5.2,mb,,67,0.226,0.64,us,usb000sppq,2023-07-24T18:45:17.242Z,"30 km SW of Adak, Alaska",earthquake,6.2,4.1,0.03,403,reviewed,us,us
+2014-10-22T10:13:51.390Z,-34.7494,-107.8978,10,4.7,mb,,65,29.972,0.88,us,usc000sun8,2025-12-22T17:01:07.423Z,"southern East Pacific Rise",earthquake,14.7,1.5,0.13,19,reviewed,us,us
+2014-10-22T10:13:30.820Z,-3.1286,135.5595,32.7,4.6,mb,,156,3.312,0.87,us,usc000sum7,2015-01-17T01:25:31.040Z,"26 km NNE of Nabire, Indonesia",earthquake,11.5,7.7,0.119,21,reviewed,us,us
+2014-10-22T09:50:44.850Z,-63.103,170.7,10,5.04,mw,,,,,iscgem,iscgem605635128,2025-12-22T17:01:06.715Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-22T09:11:51.820Z,64.6358,-17.3935,9.33,4.7,mb,,60,1.694,0.77,us,usb000sppg,2015-01-17T01:25:31.040Z,"113 km WNW of Höfn, Iceland",earthquake,6.9,4.2,0.053,129,reviewed,us,us
+2014-10-22T09:08:26.300Z,-63.027,170.268,10,4.97,mw,,,,,iscgem,iscgem605635126,2025-12-22T17:01:06.058Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-22T08:13:56.590Z,-63.13,170.115,10,5.01,mw,,,,,iscgem,iscgem605635124,2025-12-22T17:01:05.329Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-22T06:52:33.880Z,-63.022,170.263,10,4.96,mw,,,,,iscgem,iscgem605635120,2025-12-22T17:01:04.515Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-22T06:48:09.390Z,-63.066,170.581,10,4.97,mw,,,,,iscgem,iscgem605605610,2025-12-22T17:00:51.335Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-22T05:24:26.660Z,64.5398,-17.7306,10,4.7,mb,,111,1.562,1.32,us,usb000spp7,2015-01-17T01:25:31.040Z,"125 km WNW of Höfn, Iceland",earthquake,4.7,1.9,0.094,39,reviewed,us,us
+2014-10-22T04:14:42.610Z,-6.9463,105.3084,42.67,4.6,mb,,70,2.559,0.71,us,usb000spnw,2022-07-27T05:34:01.249Z,"85 km SW of Labuan, Indonesia",earthquake,6.1,6.5,0.089,41,reviewed,us,us
+2014-10-22T03:33:30.060Z,64.7254,-17.7532,7.93,4.5,mb,,111,1.533,0.56,us,usc000sum1,2015-01-17T01:25:31.040Z,"107 km S of Akureyri, Iceland",earthquake,10.5,2.7,0.204,7,reviewed,us,us
+2014-10-22T02:30:33.210Z,6.8337,125.1776,30.05,4.7,mb,,80,0.462,0.63,us,usb000spnl,2022-07-27T05:31:03.736Z,"3 km NNW of Dolo, Philippines",earthquake,8.1,5.9,0.097,33,reviewed,us,us
+2014-10-22T00:15:17.440Z,27.4158,128.5533,43,5.8,mww,,19,0.629,0.95,us,usb000spn6,2022-07-27T05:30:08.677Z,"Ryukyu Islands, Japan",earthquake,5.4,1.8,,,reviewed,us,us
+2014-10-21T23:11:06.370Z,-11.6883,-14.2538,10,4.9,mb,,31,3.733,0.9,us,usb000spmu,2025-12-22T16:49:51.537Z,"Ascension Island region",earthquake,9.2,1.8,0.084,69,reviewed,us,us
+2014-10-21T23:01:18.320Z,-63.4595,169.6619,10,5.6,mwb,,21,14.342,0.98,us,usb000spms,2022-05-03T17:04:42.603Z,"Balleny Islands region",earthquake,10.8,1.7,0.062,25,reviewed,us,us
+2014-10-21T22:35:29.580Z,-63.281,170.836,10,4.99,mw,,,,,iscgem,iscgem605597499,2025-12-22T17:00:46.740Z,"Balleny Islands region",earthquake,,25,0.1,,reviewed,iscgem,iscgem
+2014-10-21T22:23:46.330Z,0.6415,146.345,14.86,4.6,mb,,67,2.855,0.79,us,usc000stww,2015-01-15T20:03:37.040Z,"Federated States of Micronesia region",earthquake,10.4,4.2,0.117,22,reviewed,us,us
+2014-10-21T20:55:53.650Z,27.0302,127.4559,106.81,4.7,mb,,49,0.754,1.12,us,usb000spl9,2022-07-27T05:29:12.559Z,"69 km NW of Nago, Japan",earthquake,5.9,3.4,0.075,56,reviewed,us,us
+2014-10-21T19:50:34.530Z,64.5596,-17.8833,6.92,4.6,mb,,106,1.494,0.93,us,usb000spjr,2015-01-15T20:03:37.040Z,"125 km S of Akureyri, Iceland",earthquake,9.4,4.4,0.122,23,reviewed,us,us
+2014-10-21T19:20:09.340Z,-21.2568,-172.2374,14.89,4.7,mb,,199,3.068,0.4,us,usc000stxi,2015-01-15T20:03:37.040Z,"272 km SE of Pangai, Tonga",earthquake,10.7,6.9,0.159,12,reviewed,us,us
+2014-10-21T19:06:05.340Z,12.4415,-88.4078,65.78,4.6,mb,,85,0.984,0.87,us,usb000spj2,2022-07-27T05:28:11.759Z,"90 km SSW of Chirilagua, El Salvador",earthquake,7.1,6.3,0.051,117,reviewed,us,us
+2014-10-21T17:42:39.510Z,-49.208,105.6808,14.98,4.6,mb,,106,31.939,0.56,us,usc000stxt,2015-01-15T20:03:37.040Z,"southeast Indian Ridge",earthquake,15.5,3.9,0.193,8,reviewed,us,us
+2014-10-21T17:23:46.730Z,0.6817,-77.961,9.88,4.5,mb,,91,0.659,1.41,us,usb000spi3,2015-01-15T20:03:37.040Z,"6 km NNW of El Ángel, Ecuador",earthquake,7.9,5.9,0.089,38,reviewed,us,us
+2014-10-21T17:14:20.260Z,-30.3851,-177.9753,14.07,4.6,mb,,84,1.136,0.6,us,usc000stwv,2015-01-15T20:03:37.040Z,"Kermadec Islands, New Zealand",earthquake,8.8,5,0.133,18,reviewed,us,us
+2014-10-21T16:08:12.020Z,2.5067,128.3392,205.45,4.7,mb,,85,1.978,0.78,us,usb000sphg,2015-01-15T20:03:37.040Z,"93 km NNE of Tobelo, Indonesia",earthquake,7.1,5.8,0.069,76,reviewed,us,us
+2014-10-21T15:44:30.340Z,-15.2143,-173.1996,10,4.8,mb,,85,1.892,1.28,us,usb000sph8,2015-01-15T20:03:37.040Z,"103 km NE of Hihifo, Tonga",earthquake,10.1,1.8,0.091,48,reviewed,us,us
+2014-10-21T15:11:48.590Z,-2.8459,129.9763,35.2,4.7,mb,,59,2.27,0.75,us,usb000sph5,2015-01-15T20:03:37.040Z,"129 km ENE of Amahai, Indonesia",earthquake,5.9,5.6,0.083,51,reviewed,us,us
+2014-10-21T14:34:07.180Z,-36.2953,-99.3412,10,4.9,mb,,58,17.02,0.73,us,usb000spgu,2025-12-22T17:00:40.743Z,"southeast of Easter Island",earthquake,11.7,1.8,0.044,185,reviewed,us,us
+2014-10-21T13:13:06.510Z,-13.9047,166.5119,47.13,4.8,mb,,129,1.672,0.9,us,usc000stwu,2015-01-15T20:03:37.040Z,"112 km W of Sola, Vanuatu",earthquake,9.9,6.8,0.091,46,reviewed,us,us
+2014-10-21T10:45:31.490Z,0.4439,122.3595,131.4,4.5,mb,,90,1.532,0.68,us,usb000speg,2015-01-15T20:03:37.040Z,"78 km W of Gorontalo, Indonesia",earthquake,5.3,6.7,0.096,35,reviewed,us,us
+2014-10-21T08:36:40.480Z,64.5169,-17.1099,10,5.2,mb,,46,1.831,1.1,us,usb000spe3,2025-12-22T17:00:37.433Z,"96 km WNW of Höfn, Iceland",earthquake,7.7,1.8,0.033,337,reviewed,us,us
+2014-10-21T08:34:49.860Z,64.6136,-17.4419,7.78,4.6,mb,,60,1.675,0.77,us,usb000spe2,2015-01-15T20:03:36.040Z,"114 km WNW of Höfn, Iceland",earthquake,8.5,4.3,0.08,55,reviewed,us,us
+2014-10-21T08:20:49.420Z,3.7908,128.5867,53.88,4.8,mb,,108,3.237,0.9,us,usb000spdz,2015-01-15T20:03:36.040Z,"236 km NNE of Tobelo, Indonesia",earthquake,8.6,5.7,0.068,71,reviewed,us,us
+2014-10-21T06:30:43.570Z,-4.4315,100.871,30.12,4.6,mb,,108,2.079,1.09,us,usb000spdr,2015-01-15T20:03:36.040Z,"169 km WSW of Bengkulu, Indonesia",earthquake,7.6,3.7,0.132,21,reviewed,us,us
+2014-10-21T05:12:58.050Z,15.3809,147.3476,23.58,4.7,mb,,72,1.502,1.33,us,usb000spdg,2015-01-15T20:03:36.040Z,"Mariana Islands region",earthquake,8.4,5.7,0.142,17,reviewed,us,us
+2014-10-21T00:36:58.333Z,65.1489,-149.0413,13.1,4.9,mw,,,,0.93,ak,ak014di87vgp,2023-07-24T18:33:52.519Z,"14 km E of Minto, Alaska",earthquake,,0.1,,,reviewed,ak,ak
+2014-10-20T22:24:55.910Z,0.6713,-77.9984,9.85,4.5,mb,,78,0.624,0.81,us,usb000spbu,2015-01-15T20:03:36.040Z,"8 km NW of El Ángel, Ecuador",earthquake,5.9,4.3,0.082,45,reviewed,us,us
+2014-10-20T22:18:24.960Z,64.5859,-17.6962,7.66,4.5,mb,,105,1.57,0.59,us,usb000spbs,2015-01-15T20:03:36.040Z,"123 km S of Akureyri, Iceland",earthquake,8.5,4.4,0.074,55,reviewed,us,us
+2014-10-20T21:45:15.520Z,0.6951,146.3072,15.04,4.5,mb,,195,2.918,0.38,us,usb000ss4r,2015-01-15T20:03:36.040Z,"Federated States of Micronesia region",earthquake,12.8,6.6,0.191,9,reviewed,us,us
+2014-10-20T21:29:15.310Z,-21.2986,-174.4245,10,4.5,mb,,161,7.769,0.3,us,usb000ss4q,2015-01-15T20:03:36.040Z,"54 km E of ‘Ohonua, Tonga",earthquake,13.8,1.9,0.171,15,reviewed,us,us
+2014-10-20T20:28:54.860Z,0.518,-77.9327,10,4.5,mb,,80,0.588,0.81,us,usb000spa1,2015-01-15T20:03:35.040Z,"11 km S of El Ángel, Ecuador",earthquake,5.5,1.9,0.101,30,reviewed,us,us
+2014-10-20T19:48:32.180Z,-6.0255,150.1417,70.26,4.6,mb,,89,2.716,0.65,us,usc000st5b,2015-01-15T20:03:35.040Z,"52 km S of Kimbe, Papua New Guinea",earthquake,11,5.2,0.146,17,reviewed,us,us
+2014-10-20T19:33:21.830Z,0.6623,-77.8895,10,5.6,mwb,,27,0.702,0.95,us,usb000sp80,2022-07-27T05:26:07.751Z,"7 km NE of El Ángel, Ecuador",earthquake,5.5,1.7,0.054,33,reviewed,us,us
+2014-10-20T18:53:55.530Z,6.9873,124.9495,19.05,4.7,mb,,55,0.63,1.26,us,usb000sp7r,2022-07-27T05:25:06.626Z,"6 km E of Bialong, Philippines",earthquake,6.6,4.7,0.088,44,reviewed,us,us
+2014-10-20T16:34:22.370Z,-15.5429,-173.2368,10,5.3,mb,,38,4.726,0.69,us,usb000sp75,2025-12-22T17:00:36.312Z,"75 km NE of Hihifo, Tonga",earthquake,10.9,1.7,0.037,274,reviewed,us,us
+2014-10-20T15:32:31.990Z,8.5406,-39.3836,10,4.8,mb,,62,13.6,0.76,us,usb000ss54,2015-01-15T20:03:35.040Z,"central Mid-Atlantic Ridge",earthquake,11.2,1.8,0.078,63,reviewed,us,us
+2014-10-20T14:53:01.620Z,8.5778,-39.3908,10,5.1,mb,,33,13.602,0.91,us,usb000sp68,2025-12-22T17:00:35.126Z,"central Mid-Atlantic Ridge",earthquake,10.3,1.8,0.041,211,reviewed,us,us
+2014-10-20T14:49:16.440Z,8.7619,-39.2263,10,4.6,mb,,117,21.133,1.35,us,usb000ss4e,2015-01-15T20:03:35.040Z,"central Mid-Atlantic Ridge",earthquake,11.3,1.8,0.183,12,reviewed,us,us
+2014-10-20T13:55:22.130Z,8.5103,-39.3309,10,4.8,mb,,50,14.648,0.66,us,usb000ss4u,2025-12-22T17:00:39.620Z,"central Mid-Atlantic Ridge",earthquake,10.3,1.8,0.098,43,reviewed,us,us
+2014-10-20T13:33:43.080Z,8.5582,-39.3444,10,4.6,mb,,144,22.529,0.69,us,usb000ss48,2015-01-15T20:03:35.040Z,"central Mid-Atlantic Ridge",earthquake,16.3,1.8,0.206,8,reviewed,us,us
+2014-10-20T13:31:10.120Z,64.5882,-17.2396,7.61,4.6,mb,,111,1.765,0.83,us,usb000sp5z,2015-01-15T20:03:35.040Z,"104 km WNW of Höfn, Iceland",earthquake,9.2,4.4,0.092,49,reviewed,us,us
+2014-10-20T13:27:58.950Z,64.6106,-17.4693,8,4.6,mb,,75,1.664,0.65,us,usb000sp5p,2015-01-15T20:03:35.040Z,"115 km WNW of Höfn, Iceland",earthquake,7.5,4.2,0.067,81,reviewed,us,us
+2014-10-20T13:25:05.930Z,10.5419,126.6249,15.91,4.6,mb,,68,9.734,1.19,us,usb000ss4i,2015-01-15T20:03:35.040Z,"86 km NE of Santa Monica, Philippines",earthquake,10.6,4.4,0.107,28,reviewed,us,us
+2014-10-20T13:22:25.230Z,8.6156,-39.3652,10,4.9,mb,,36,13.635,0.92,us,usb000sp5v,2015-01-15T20:03:35.040Z,"central Mid-Atlantic Ridge",earthquake,10.4,1.8,0.047,167,reviewed,us,us
+2014-10-20T13:15:36.080Z,-14.905,-176.9181,68.66,4.8,mb,,115,5.593,0.85,us,usb000sp5h,2025-12-22T17:00:34.049Z,"144 km ESE of Alo, Wallis and Futuna",earthquake,12.9,5.9,0.055,131,reviewed,us,us
+2014-10-20T12:56:12.940Z,86.2357,35.503,10,4.7,mb,,54,7.83,1.44,us,usb000sp5c,2015-01-15T20:03:35.040Z,"north of Franz Josef Land",earthquake,8.8,1.9,0.049,139,reviewed,us,us
+2014-10-20T11:42:14.350Z,8.5917,-39.3765,10,4.7,mb,,89,22.513,0.95,us,usb000ss3z,2015-01-15T20:03:35.040Z,"central Mid-Atlantic Ridge",earthquake,6,1.9,0.126,26,reviewed,us,us
+2014-10-20T10:18:17.000Z,-35.609,-71.555,91.4,4.6,mwr,,,,0.99,us,usb000sp4x,2015-01-15T20:03:35.040Z,"10 km SW of San Clemente, Chile",earthquake,7.4,4.7,0.065,23,reviewed,guc,us
+2014-10-20T08:54:40.360Z,64.6648,-17.5866,10,4.6,mb,,99,1.608,0.72,us,usb000sp4p,2015-01-15T20:03:35.040Z,"115 km SSE of Akureyri, Iceland",earthquake,8.4,1.9,0.052,134,reviewed,us,us
+2014-10-20T07:58:52.360Z,-61.9473,161.3242,10,5.7,mwb,,37,7.574,1.18,us,usb000sp4a,2022-05-03T17:04:41.037Z,"Balleny Islands region",earthquake,9.4,1.7,0.065,23,reviewed,us,us
+2014-10-20T07:49:29.560Z,-53.7939,-134.5142,10,4.5,mb,,68,35.676,0.48,us,usb000ss4t,2015-01-15T20:03:34.040Z,"Pacific-Antarctic Ridge",earthquake,15.3,1.6,0.156,12,reviewed,us,us
+2014-10-20T07:34:22.330Z,-15.0789,-75.7036,32.92,4.6,mb,,165,3.266,1.03,us,usb000sp48,2015-01-15T20:03:34.040Z,"65 km WNW of Minas de Marcona, Peru",earthquake,9.8,5.9,0.129,21,reviewed,us,us
+2014-10-20T06:27:50.810Z,-1.9597,127.6099,30.96,5,mb,,46,2.724,1.08,us,usb000sp43,2015-01-15T20:03:34.040Z,"202 km NNW of Ambon, Indonesia",earthquake,6.5,4.6,0.061,89,reviewed,us,us
+2014-10-20T03:57:26.910Z,43.8372,88.3288,30.38,4.6,mb,,64,0.452,0.77,us,usb000sp3n,2015-01-15T20:03:34.040Z,"58 km E of Ürümqi, China",earthquake,7.8,4.4,0.078,54,reviewed,us,us
+2014-10-20T03:43:48.240Z,-30.0353,-177.3829,32.07,4.5,mb,,198,0.92,1.09,us,usc000st5x,2015-01-15T20:03:34.040Z,"Kermadec Islands, New Zealand",earthquake,13.1,8.8,0.171,11,reviewed,us,us
+2014-10-20T01:00:26.210Z,64.5855,-17.4443,8.45,4.6,mb,,60,1.678,0.89,us,usb000sp3a,2015-01-15T20:03:34.040Z,"113 km WNW of Höfn, Iceland",earthquake,8.9,4.2,0.062,93,reviewed,us,us
+2014-10-19T23:58:56.740Z,8.7298,-39.4078,10,4.9,mb,,75,14.878,0.78,us,usb000sp35,2025-12-22T17:00:38.508Z,"central Mid-Atlantic Ridge",earthquake,10,1.9,0.055,124,reviewed,us,us
+2014-10-19T23:56:07.650Z,8.5874,-39.5462,10,4.8,mb,,75,14.774,0.7,us,usb000sp34,2025-12-22T17:00:32.890Z,"central Mid-Atlantic Ridge",earthquake,10.3,1.9,0.047,166,reviewed,us,us
+2014-10-19T23:52:15.930Z,8.1241,-38.789,10,4.6,mb,,108,14.155,0.89,us,usb000ss2p,2015-01-15T20:03:34.040Z,"central Mid-Atlantic Ridge",earthquake,11.6,1.6,0.164,12,reviewed,us,us
+2014-10-19T23:50:43.990Z,9.2824,-39.8175,10,4.7,mb,,74,15.509,0.82,us,usb000ss2l,2015-01-15T20:03:34.040Z,"central Mid-Atlantic Ridge",earthquake,4.2,1.9,0.112,25,reviewed,us,us
+2014-10-19T22:46:56.630Z,-1.095,-12.5374,10,4.7,mb,,94,10.874,0.61,us,usb000sp2m,2015-01-15T20:03:34.040Z,"north of Ascension Island",earthquake,11.8,1.9,0.115,26,reviewed,us,us
+2014-10-19T21:08:05.310Z,8.7643,-39.4373,10,4.8,mb,,78,13.603,0.29,us,usb000ss1k,2015-01-15T20:03:34.040Z,"central Mid-Atlantic Ridge",earthquake,7.9,1.8,0.093,42,reviewed,us,us
+2014-10-19T20:47:29.460Z,-15.937,-174.502,10,5.02,mw,,,,,iscgem,iscgem605597491,2025-12-22T17:00:45.509Z,"75 km W of Hihifo, Tonga",earthquake,,70.4,0.1,,reviewed,iscgem,iscgem
+2014-10-19T20:06:13.260Z,8.6802,-39.3344,10,5.4,mwc,,78,16.608,0.93,us,usb000sp1u,2025-12-22T17:00:31.749Z,"central Mid-Atlantic Ridge",earthquake,12.3,1.9,,,reviewed,us,gcmt
+2014-10-19T19:51:10.150Z,8.7008,-39.4059,10,5.3,mwc,,52,14.849,1.25,us,usb000sp1k,2025-12-22T16:49:50.880Z,"central Mid-Atlantic Ridge",earthquake,8.8,1.6,,,reviewed,us,gcmt
+2014-10-19T19:38:38.300Z,-3.3258,150.8427,10,5.8,mww,,46,1.573,1.06,us,usb000sp1f,2022-05-03T18:19:05.655Z,"83 km S of Kavieng, Papua New Guinea",earthquake,8,1.8,,,reviewed,us,us
+2014-10-19T19:09:52.530Z,26.7621,129.6226,28.75,4.8,mb,,80,1.716,1.05,us,usb000sp1c,2015-01-15T20:03:34.040Z,"163 km E of Nago, Japan",earthquake,5.4,4.9,0.098,36,reviewed,us,us
+2014-10-19T18:58:33.120Z,-3.3695,150.9204,10,5.2,mb,,87,1.485,0.97,us,usb000sp1b,2025-12-22T17:00:30.634Z,"89 km S of Kavieng, Papua New Guinea",earthquake,7.4,1.9,0.105,33,reviewed,us,us
+2014-10-19T18:14:30.700Z,14.2324,124.4802,52.56,5,mb,,56,3.439,1.13,us,usb000sp13,2015-01-15T20:03:34.040Z,"39 km ENE of Pandan, Philippines",earthquake,8.6,5.3,0.056,108,reviewed,us,us
+2014-10-19T18:07:42.530Z,-45.0162,167.4913,133.42,4.7,mb,,59,0.565,0.59,us,usb000sp0y,2015-01-15T20:03:34.040Z,"47 km NNW of Te Anau, New Zealand",earthquake,8.4,4.7,0.115,25,reviewed,us,us
+2014-10-19T16:16:36.200Z,-17.4348,-172.3367,43.39,4.7,mb,,101,2.812,0.89,us,usb000ss1y,2015-01-15T20:03:33.040Z,"220 km NE of Neiafu, Tonga",earthquake,15,14.5,0.173,13,reviewed,us,us
+2014-10-19T15:45:25.170Z,44.1699,149.1827,36.7,4.6,mb,,136,4.743,0.6,us,usb000sp0i,2015-01-15T20:03:33.040Z,"156 km SE of Kuril’sk, Russia",earthquake,10.3,6.6,0.111,30,reviewed,us,us
+2014-10-19T14:14:43.110Z,-14.1169,-14.3072,14.92,4.6,mb,,129,31.385,0.16,us,usb000ss2n,2015-01-15T20:03:33.040Z,"southern Mid-Atlantic Ridge",earthquake,15.9,5.7,0.314,5,reviewed,us,us
+2014-10-19T13:43:17.880Z,6.5751,60.2117,15.05,4.6,mb,,132,37.499,1.15,us,usb000ss2c,2015-01-15T20:03:33.040Z,"Carlsberg Ridge",earthquake,17.8,5.4,0.272,8,reviewed,us,us
+2014-10-19T13:31:53.100Z,64.6331,-17.4816,9.11,4.5,mb,,106,1.656,0.63,us,usb000sp06,2015-01-15T20:03:33.040Z,"117 km WNW of Höfn, Iceland",earthquake,5.7,4.3,0.066,78,reviewed,us,us
+2014-10-19T11:42:04.250Z,16.3715,-98.91,16.19,4.5,mb,,188,0.751,0.72,us,usb000snzq,2015-01-15T20:03:33.040Z,"24 km NE of Barra de Tecoanapa, Mexico",earthquake,8.6,6.1,0.04,194,reviewed,us,us
+2014-10-19T11:14:50.900Z,0.7397,146.2301,16.15,4.9,mb,,28,6.4,1.02,us,usb000snzj,2015-01-15T20:03:33.040Z,"Federated States of Micronesia region",earthquake,7,3.3,0.067,74,reviewed,us,us
+2014-10-19T10:29:30.720Z,4.9588,127.4666,104.74,4.5,mb,,83,2.814,0.67,us,usb000snzg,2015-01-15T20:03:33.040Z,"210 km SE of Pondaguitan, Philippines",earthquake,7.6,4.8,0.071,60,reviewed,us,us
+2014-10-19T09:32:17.820Z,-17.9081,-178.3943,598.36,4.9,mb,,73,3.388,0.99,us,usb000snz9,2015-01-15T20:03:33.040Z,"243 km E of Levuka, Fiji",earthquake,10.1,4.9,0.072,65,reviewed,us,us
+2014-10-19T09:14:04.930Z,4.3984,127.7516,147.03,4.5,mb,,53,3.422,0.68,us,usb000ss29,2015-01-15T20:03:33.040Z,"277 km ESE of Sarangani, Philippines",earthquake,8.1,6.4,0.074,57,reviewed,us,us
+2014-10-19T08:51:17.840Z,30.9433,141.9129,10.95,4.7,mb,,101,2.805,1.11,us,usb000snz5,2015-01-15T20:03:33.040Z,"Izu Islands, Japan region",earthquake,5.5,4.1,0.088,44,reviewed,us,us
+2014-10-19T05:38:56.840Z,-55.2701,-32.926,15.35,4.7,mb,,113,2.287,0.44,us,usb000ss27,2015-01-15T20:03:32.040Z,"South Georgia Island region",earthquake,10.5,4.9,0.126,21,reviewed,us,us
+2014-10-19T04:02:45.440Z,11.5034,143.486,10,4.5,mb,,89,2.473,1.06,us,usb000snyp,2015-01-15T20:03:32.040Z,"233 km SSW of Merizo Village, Guam",earthquake,12.2,1.9,0.131,25,reviewed,us,us
+2014-10-19T03:22:08.730Z,64.6995,-17.4465,5.79,4.8,mb,,74,1.666,0.88,us,usb000snye,2015-01-15T20:03:32.040Z,"Iceland",earthquake,7.1,3.8,0.057,127,reviewed,us,us
+2014-10-19T00:35:33.200Z,5.3828,94.4111,69.4,4.5,mb,,170,2.53,0.9,us,usb000snxj,2015-01-15T20:03:32.040Z,"103 km W of Banda Aceh, Indonesia",earthquake,9.9,7.6,0.076,56,reviewed,us,us
+2014-10-18T20:17:07.010Z,64.5794,-17.6024,7.21,4.5,mb,,111,1.611,0.55,us,usb000snwq,2015-01-15T20:03:32.040Z,"120 km WNW of Höfn, Iceland",earthquake,8.7,4.5,0.075,54,reviewed,us,us
+2014-10-18T19:44:40.010Z,-21.05,-179.0092,610.16,4.6,mb,,55,4.301,0.69,us,usb000snwh,2015-01-15T20:03:32.040Z,"Fiji region",earthquake,11.2,6.3,0.055,101,reviewed,us,us
+2014-10-18T19:13:49.100Z,14.065,-93.49,15,4.6,mb,,,,1.5,us,usb000snw6,2015-01-15T20:03:32.040Z,"136 km WSW of Puerto Madero, Mexico",earthquake,7,4.7,0.064,75,reviewed,unm,us
+2014-10-18T17:29:40.780Z,44.5752,149.1766,55.25,4.7,mb,,98,4.744,0.68,us,usb000snul,2015-01-15T20:03:31.040Z,"125 km SE of Kuril’sk, Russia",earthquake,8.5,6.4,0.048,143,reviewed,us,us
+2014-10-18T17:24:01.070Z,-14.3957,-76.1446,6.75,4.8,mb,,102,2.488,0.78,us,usb000snup,2015-01-15T20:03:31.040Z,"52 km WSW of Santiago, Peru",earthquake,6.8,2.9,0.055,112,reviewed,us,us
+2014-10-18T17:23:56.150Z,-46.8458,33.4893,10,5,mb,,33,17.405,0.81,us,usb000snuu,2025-12-22T17:00:29.504Z,"Prince Edward Islands region",earthquake,11.4,1.8,0.1,39,reviewed,us,us
+2014-10-18T17:21:47.360Z,-14.3913,167.5751,173.59,4.5,mb,,87,1.109,1.44,us,usb000ss0f,2015-01-15T20:03:31.040Z,"57 km S of Sola, Vanuatu",earthquake,9.9,4.7,0.11,25,reviewed,us,us
+2014-10-18T17:07:31.440Z,12.1762,141.1896,116.19,4.6,mb,,70,3.852,0.55,us,usb000srzy,2015-01-15T20:03:31.040Z,"276 km NNE of Fais, Micronesia",earthquake,10.1,3,0.116,23,reviewed,us,us
+2014-10-18T16:42:17.520Z,-4.8595,151.9687,89.95,4.6,mb,,90,0.691,1.21,us,usb000snu5,2015-01-15T20:03:31.040Z,"66 km SSW of Kokopo, Papua New Guinea",earthquake,9.7,6,0.103,30,reviewed,us,us
+2014-10-18T14:34:23.230Z,55.484,160.5249,138.32,4.5,mb,,113,2.7,0.66,us,usb000sntd,2015-01-15T20:03:31.040Z,"57 km ESE of Atlasovo, Russia",earthquake,9.8,7.1,0.07,65,reviewed,us,us
+2014-10-18T13:59:41.940Z,6.9551,92.3706,31.9,4.7,mb,,59,4.685,0.87,us,usb000sntc,2015-01-15T20:03:31.040Z,"Nicobar Islands, India region",earthquake,7.9,4.9,0.126,22,reviewed,us,us
+2014-10-18T13:33:29.926Z,54.86,-158.2781,8.4,4.7,mb,,,,0.61,ak,ak014ddhbri8,2023-07-24T18:25:06.221Z,"129 km SSE of Perryville, Alaska",earthquake,,1.2,,,reviewed,ak,ak
+2014-10-18T12:14:09.710Z,-58.438,-26.5432,161.91,5,mb,,52,6.915,0.56,us,usb000snt1,2025-12-22T17:01:12.934Z,"South Sandwich Islands region",earthquake,10.1,2.3,0.071,66,reviewed,us,us
+2014-10-18T10:10:56.530Z,7.6165,94.5896,41.02,4.6,mb,,86,3.334,0.58,us,usb000srzn,2015-01-15T20:03:31.040Z,"207 km NNW of Sabang, Indonesia",earthquake,5,7.3,0.122,23,reviewed,us,us
+2014-10-18T10:09:46.080Z,49.3544,-28.6172,10,4.5,mb,,103,16.613,1.03,us,usb000srzl,2015-01-15T20:03:31.040Z,"northern Mid-Atlantic Ridge",earthquake,8.7,1.9,0.191,9,reviewed,us,us
+2014-10-18T09:57:12.130Z,7.6597,94.5227,45.91,4.6,mb,,126,6.526,0.6,us,usb000ss08,2015-01-15T20:03:31.040Z,"214 km NNW of Sabang, Indonesia",earthquake,5.2,9.7,0.158,12,reviewed,us,us
+2014-10-18T09:47:45.640Z,7.6598,94.4064,10,4.7,mb,,71,3.493,0.82,us,usb000snsi,2015-01-15T20:03:31.040Z,"220 km NNW of Sabang, Indonesia",earthquake,8.5,1.8,0.102,34,reviewed,us,us
+2014-10-18T09:40:54.580Z,-33.1845,-179.1764,10,5,mb,,60,4.069,0.8,us,usb000snsd,2015-01-15T20:03:31.040Z,"south of the Kermadec Islands",earthquake,8.4,1.8,0.083,49,reviewed,us,us
+2014-10-18T09:40:13.680Z,64.7254,-17.2768,8.8,5.3,mww,,45,1.737,0.81,us,usb000snsb,2022-05-03T18:19:03.900Z,"111 km S of Laugar, Iceland",earthquake,7.4,3.5,,,reviewed,us,us
+2014-10-18T08:02:34.320Z,-6.0198,103.9472,75.07,5.1,mb,,54,1.921,0.89,us,usb000sns6,2022-07-27T05:09:25.902Z,"159 km WSW of Bandar Lampung, Indonesia",earthquake,6,5,0.061,91,reviewed,us,us
+2014-10-18T06:29:44.560Z,1.0202,96.8647,10,4.5,mb,,196,0.764,0.85,us,usb000ss0a,2015-01-15T20:03:31.040Z,"170 km SSE of Sinabang, Indonesia",earthquake,3.9,1.9,0.204,7,reviewed,us,us
+2014-10-18T05:32:05.360Z,60.1385,-150.9798,65.3,4.5,mw,,,,0.83,ak,ak014ddck120,2023-07-24T18:24:12.740Z,"25 km ESE of Clam Gulch, Alaska",earthquake,,0.3,,,reviewed,ak,ak
+2014-10-18T02:17:40.200Z,-8.6351,123.4776,160.77,4.5,mb,,62,1.226,0.91,us,usb000snqz,2015-01-15T20:03:30.040Z,"111 km NNW of Naisano Dua, Indonesia",earthquake,6.4,3.5,0.086,49,reviewed,us,us
+2014-10-18T00:11:20.540Z,64.6177,-17.6449,6.5,4.6,mb,,60,1.588,0.72,us,usb000snq5,2015-01-15T20:03:30.040Z,"120 km S of Akureyri, Iceland",earthquake,7.9,4.3,0.045,167,reviewed,us,us
+2014-10-17T23:32:49.180Z,7.5479,94.5951,42.97,4.7,mb,,38,3.282,0.73,us,usb000snpy,2015-01-15T20:03:30.040Z,"199 km NNW of Sabang, Indonesia",earthquake,5.9,6.4,0.081,50,reviewed,us,us
+2014-10-17T23:13:12.910Z,55.2484,113.6024,10,4.5,mb,,73,6.935,0.74,us,usb000snpw,2015-01-15T20:03:30.040Z,"90 km N of Bagdarin, Russia",earthquake,7.7,1.9,0.077,56,reviewed,us,us
+2014-10-17T21:03:24.960Z,12.1246,57.8917,10,4.5,mb,,83,3.835,1.07,us,usb000srqf,2015-01-15T20:03:30.040Z,"Owen Fracture Zone region",earthquake,8.1,1.9,0.157,13,reviewed,us,us
+2014-10-17T19:29:10.220Z,-20.0095,168.1726,20.86,4.5,mb,,165,2.611,1.24,us,usb000srpl,2015-01-15T20:03:30.040Z,"127 km WSW of Isangel, Vanuatu",earthquake,9.7,7.2,0.156,14,reviewed,us,us
+2014-10-17T19:18:20.360Z,29.5783,128.4674,22.15,4.5,mb,,97,2.576,0.86,us,usb000srqg,2015-01-15T20:03:30.040Z,"166 km NW of Naze, Japan",earthquake,6.1,6.1,0.106,30,reviewed,us,us
+2014-10-17T19:01:00.280Z,-15.0551,-173.562,18.81,4.8,mb,,83,2.07,1.03,us,usb000snma,2025-12-22T17:00:28.394Z,"102 km NNE of Hihifo, Tonga",earthquake,7.9,4,0.07,73,reviewed,us,us
+2014-10-17T18:45:11.110Z,29.6255,128.7225,45.58,4.5,mb,,82,2.398,0.74,us,usb000snl4,2015-01-15T20:03:30.040Z,"157 km NNW of Naze, Japan",earthquake,6.3,4.5,0.079,51,reviewed,us,us
+2014-10-17T18:35:08.110Z,-5.0307,134.0162,10,4.5,mb,,168,2.74,1.48,us,usb000snkt,2015-01-15T20:03:30.040Z,"154 km ENE of Tual, Indonesia",earthquake,5.8,1.9,0.164,11,reviewed,us,us
+2014-10-17T17:53:45.750Z,-33.4968,77.6736,14.27,4.8,mb,,59,4.291,0.76,us,usb000srq7,2025-12-22T17:00:27.329Z,"Mid-Indian Ridge",earthquake,6.9,3.7,0.094,41,reviewed,us,us
+2014-10-17T17:41:34.680Z,29.7016,128.518,41.28,5,mb,,21,2.455,0.85,us,usb000snjw,2025-12-22T17:00:25.931Z,"175 km NNW of Naze, Japan",earthquake,6.5,6.2,0.047,152,reviewed,us,us
+2014-10-17T14:50:58.970Z,-19.2088,-175.7901,196.57,5,mb,,42,5.544,0.97,us,usb000sng7,2025-12-22T17:01:12.245Z,"164 km WNW of Pangai, Tonga",earthquake,10.7,6.6,0.062,90,reviewed,us,us
+2014-10-17T10:09:50.370Z,64.6003,-17.5397,7.29,4.6,mb,,82,1.635,0.68,us,usb000snca,2015-01-15T20:03:29.040Z,"118 km WNW of Höfn, Iceland",earthquake,8.3,4.3,0.083,52,reviewed,us,us
+2014-10-17T09:58:31.840Z,36.0186,140.9407,36.67,4.6,mb,,164,0.643,1.15,us,usb000srpv,2015-01-15T20:03:29.040Z,"27 km ENE of Kashima-shi, Japan",earthquake,6.1,10.7,0.243,5,reviewed,us,us
+2014-10-17T09:49:28.980Z,-18.2864,-70.6302,59.22,4.6,mb,,157,0.286,1.33,us,usb000snbv,2015-01-15T20:03:29.040Z,"40 km WNW of Arica, Chile",earthquake,3.4,7.5,0.109,27,reviewed,us,us
+2014-10-17T09:44:50.750Z,27.1694,97.0744,10,4.7,mb,,84,4.945,0.74,us,usb000snbu,2015-01-15T20:03:29.040Z,"109 km NNE of Sarupathar, India",earthquake,6.5,1.7,0.076,56,reviewed,us,us
+2014-10-17T09:37:39.950Z,0.5285,98.2298,35,4.5,mb,,104,1.01,0.72,us,usb000srq3,2015-01-15T20:03:29.040Z,"147 km SSW of Sibolga, Indonesia",earthquake,7.3,2,0.127,19,reviewed,us,us
+2014-10-17T09:26:00.240Z,-6.4963,107.1731,151.61,5.2,mb,,19,0.545,1.04,us,usb000snbi,2025-12-22T17:00:24.786Z,"26 km S of Cikarang, Indonesia",earthquake,6.5,4,0.053,120,reviewed,us,us
+2014-10-17T09:25:28.070Z,5.5177,125.9847,71.46,4.5,mb,,110,1.593,0.8,us,usb000srq0,2015-01-15T20:03:29.040Z,"58 km SE of Caburan, Philippines",earthquake,12.5,6.4,0.191,9,reviewed,us,us
+2014-10-17T08:53:55.530Z,-13.9813,165.4082,10,4.6,mb,,87,2.267,1.01,us,usb000srpe,2015-01-15T20:03:29.040Z,"214 km WNW of Port-Olry, Vanuatu",earthquake,10.9,1.9,0.182,9,reviewed,us,us
+2014-10-17T01:58:55.580Z,64.6369,-17.2366,8.26,4.5,mb,,114,1.761,0.86,us,usb000sn9i,2015-01-15T20:03:28.040Z,"106 km WNW of Höfn, Iceland",earthquake,9.2,4.6,0.067,92,reviewed,us,us
+2014-10-17T00:27:24.760Z,-32.1688,179.6879,323.76,4.5,mb,,54,3.564,0.86,us,usb000sn90,2015-01-15T20:03:28.040Z,"south of the Kermadec Islands",earthquake,7.7,3.5,0.073,56,reviewed,us,us
+2014-10-16T22:37:07.540Z,-34.9919,-178.9451,5.86,4.8,mb,,168,3.392,0.9,us,usb000sn84,2015-01-15T20:03:28.040Z,"south of the Kermadec Islands",earthquake,7.1,6.2,0.101,30,reviewed,us,us
+2014-10-16T22:21:22.300Z,1.2268,126.8851,72.26,4.6,mb,,106,0.66,0.7,us,usb000srni,2015-01-15T20:03:28.040Z,"73 km NW of Ternate, Indonesia",earthquake,13.2,7.2,0.158,12,reviewed,us,us
+2014-10-16T21:25:04.150Z,64.4803,-17.8386,6.91,4.6,mb,,60,1.527,1.11,us,usb000sn71,2015-01-15T20:03:28.040Z,"129 km W of Höfn, Iceland",earthquake,8.4,4.2,0.066,75,reviewed,us,us
+2014-10-16T21:21:52.440Z,11.7125,144.0051,51.51,4.8,mb,,177,2.046,0.63,us,usb000srnb,2015-01-15T20:03:28.040Z,"186 km SSW of Merizo Village, Guam",earthquake,13.5,8.9,0.127,21,reviewed,us,us
+2014-10-16T20:38:59.000Z,51.7892,178.6438,106,4.9,mb,,,,0.93,us,usb000sn5v,2023-07-24T18:20:00.114Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.7,3.6,0.031,346,reviewed,ak,us
+2014-10-16T18:58:10.160Z,49.4301,155.4669,67.5,4.6,mb,,129,3.94,0.68,us,usb000smzf,2015-01-15T20:03:28.040Z,"146 km SSW of Severo-Kuril’sk, Russia",earthquake,9.6,3.9,0.056,110,reviewed,us,us
+2014-10-16T18:53:17.280Z,5.0683,125.4089,193.48,4.5,mb,,56,1.995,0.68,us,usb000srna,2015-01-15T20:03:28.040Z,"37 km S of Sarangani, Philippines",earthquake,9.3,7.9,0.113,24,reviewed,us,us
+2014-10-16T18:29:29.340Z,-30.0651,-177.7073,43.3,4.6,mb,,88,0.839,0.58,us,usb000srn9,2015-01-15T20:03:28.040Z,"Kermadec Islands, New Zealand",earthquake,9,8.2,0.141,16,reviewed,us,us
+2014-10-16T17:59:52.700Z,37.8798,21.44,21.8,4.6,mb,,,,0.77,us,usb000smye,2015-01-15T20:03:27.040Z,"5 km ENE of Synoikismós Chavaríou, Greece",earthquake,6.6,5.5,0.194,10,reviewed,the,us
+2014-10-16T17:08:17.810Z,5.5076,126.4243,43.95,5,mb,,63,1.764,0.93,us,usb000smxp,2015-01-15T20:03:27.040Z,"97 km ESE of Caburan, Philippines",earthquake,7.3,4.3,0.05,134,reviewed,us,us
+2014-10-16T16:45:32.680Z,18.0012,-81.7543,25,4.6,mb,,48,1.412,0.92,us,usb000smx6,2015-01-15T20:03:27.040Z,"147 km SSW of George Town, Cayman Islands",earthquake,6.7,5.4,0.058,94,reviewed,us,us
+2014-10-16T16:10:37.380Z,64.6624,-17.5007,7.57,4.6,mb,,63,1.645,0.75,us,usb000smwn,2015-01-15T20:03:27.040Z,"117 km SSE of Akureyri, Iceland",earthquake,7.2,4,0.053,122,reviewed,us,us
+2014-10-16T12:30:56.340Z,13.9769,119.9806,66.88,4.5,mb,,96,0.936,0.5,us,usb000srn1,2015-01-15T20:03:27.040Z,"12 km NW of Cabra, Philippines",earthquake,10,13.4,0.242,7,reviewed,us,us
+2014-10-16T12:22:28.360Z,-3.5646,151.0063,38.24,4.6,mb,,83,1.311,1.07,us,usb000srn0,2015-01-15T20:03:27.040Z,"112 km SSE of Kavieng, Papua New Guinea",earthquake,7.5,8.3,0.243,7,reviewed,us,us
+2014-10-16T09:24:30.580Z,-15.1557,-173.5273,10,5.1,mb,,47,2.099,0.73,us,usb000smru,2015-01-15T20:03:27.040Z,"92 km NNE of Hihifo, Tonga",earthquake,8.3,1.7,0.043,204,reviewed,us,us
+2014-10-16T08:34:48.290Z,3.9505,93.4388,12,5.3,mwb,,37,3.72,0.99,us,usb000smr9,2026-02-04T20:30:10.143Z,"274 km SW of Banda Aceh, Indonesia",earthquake,5.3,1.8,0.046,46,reviewed,us,us
+2014-10-16T06:59:56.700Z,12.3813,124.8267,10,4.6,mb,,108,9.503,1.04,us,usb000srmp,2015-01-15T20:03:27.040Z,"9 km N of Silvino Lobos, Philippines",earthquake,12.4,1.9,0.146,14,reviewed,us,us
+2014-10-16T06:56:12.760Z,3.6728,128.2727,51.99,4.5,mb,,83,3.02,0.81,us,usb000smqy,2015-01-15T20:03:27.040Z,"216 km N of Tobelo, Indonesia",earthquake,6.3,15.7,0.131,18,reviewed,us,us
+2014-10-16T06:55:40.030Z,7.3107,127.0527,48.36,4.6,mb,,102,1.481,0.98,us,usb000srm9,2015-01-15T20:03:27.040Z,"52 km E of Santiago, Philippines",earthquake,9.7,6.7,0.085,43,reviewed,us,us
+2014-10-16T06:48:28.080Z,35.6487,26.5797,65,4.6,mb,,,,1.38,us,usb000smqw,2015-01-15T20:03:27.040Z,"40 km NW of Fry, Greece",earthquake,7.4,6,0.065,76,reviewed,ath,us
+2014-10-16T05:41:06.750Z,8.4499,-83.0332,25.72,4.6,mb,,140,1.873,0.67,us,usb000smqa,2015-01-15T20:03:26.040Z,"19 km WNW of Finca Blanco, Panama",earthquake,7.7,5.8,0.055,101,reviewed,us,us
+2014-10-16T05:23:45.450Z,11.5882,141.531,29.6,4.8,mb,,77,3.817,0.81,us,usb000smq6,2015-01-15T20:03:26.040Z,"229 km NNE of Fais, Micronesia",earthquake,10.8,5.3,0.07,67,reviewed,us,us
+2014-10-16T04:59:22.470Z,1.7626,126.3831,47.86,4.6,mb,,90,1.391,0.67,us,usb000smpz,2015-01-15T20:03:26.040Z,"154 km NW of Ternate, Indonesia",earthquake,7.2,5.8,0.097,35,reviewed,us,us
+2014-10-16T03:14:59.200Z,64.6175,-17.5353,7.72,4.7,mb,,113,1.635,0.42,us,usb000smpm,2015-01-15T20:03:26.040Z,"119 km WNW of Höfn, Iceland",earthquake,8.5,4.4,0.065,80,reviewed,us,us
+2014-10-16T02:11:13.720Z,-45.8174,-14.1358,14.72,5,mb,,73,26.488,0.46,us,usb000smp4,2015-01-15T20:03:26.040Z,"southern Mid-Atlantic Ridge",earthquake,12.8,4.1,0.094,39,reviewed,us,us
+2014-10-16T01:27:09.120Z,49.5278,-28.4852,15.04,4.7,mb,,144,19.967,0.23,us,usb000srmj,2015-01-15T20:03:26.040Z,"northern Mid-Atlantic Ridge",earthquake,12.7,3.9,0.12,28,reviewed,us,us
+2014-10-16T00:56:30.690Z,1.0484,97.221,26.76,5.1,mb,,25,0.435,0.53,us,usb000smnj,2022-05-03T17:04:38.610Z,"150 km SSW of Singkil, Indonesia",earthquake,6.9,3.9,0.052,125,reviewed,us,us
+2014-10-16T00:27:16.300Z,32.77,47.794,17.6,4.6,mb,,,,0.73,us,usb000smnf,2015-01-15T20:03:26.040Z,"42 km SE of ?bd?n?n, Iran",earthquake,4.4,3.9,0.062,82,reviewed,teh,us
+2014-10-15T23:53:02.260Z,31.7863,140.5047,60,5.5,mww,,29,1.448,0.69,us,usb000smn6,2022-05-03T18:18:56.241Z,"Izu Islands, Japan region",earthquake,6.6,1.8,,,reviewed,us,us
+2014-10-15T22:31:42.200Z,32.501,47.918,12,4.6,mb,,,,0.81,us,usb000smm9,2015-01-15T20:03:26.040Z,"Iran-Iraq border region",earthquake,5.1,4.2,0.066,72,reviewed,teh,us
+2014-10-15T18:32:19.130Z,-3.1617,128.0216,31.77,5,mb,,22,3.961,1.27,us,usb000smiz,2022-05-03T17:04:39.761Z,"61 km NNW of Ambon, Indonesia",earthquake,5.3,3.3,0.06,96,reviewed,us,us
+2014-10-15T15:48:58.330Z,-3.819,-102.8098,10,4.6,mb,,174,38.72,0.54,us,usb000srfk,2015-01-15T20:03:26.040Z,"central East Pacific Rise",earthquake,21.6,2,0.315,3,reviewed,us,us
+2014-10-15T15:24:38.620Z,6.7463,-73.0239,164.56,4.5,mb,,54,2.287,0.77,us,usb000smg6,2015-01-15T20:03:25.040Z,"5 km W of Cepitá, Colombia",earthquake,8.7,6.3,0.04,192,reviewed,us,us
+2014-10-15T14:07:43.780Z,-24.7566,-179.6196,468.21,4.5,mb,,102,4.718,1.24,us,usb000smfn,2015-01-15T20:03:25.040Z,"south of the Fiji Islands",earthquake,13.1,7.1,0.086,42,reviewed,us,us
+2014-10-15T13:45:21.410Z,32.279,47.8931,10,4.7,mb,,55,7.199,0.87,us,usb000smfh,2015-01-15T20:03:25.040Z,"34 km WNW of Sh?sh, Iran",earthquake,7.9,1.8,0.073,61,reviewed,us,us
+2014-10-15T13:35:52.840Z,32.5273,47.8065,10,5.7,mww,,44,6.951,0.65,us,usb000smff,2022-07-27T04:59:13.063Z,"53 km ESE of Dehlor?n, Iran",earthquake,6.9,1.7,,,reviewed,us,us
+2014-10-15T12:33:04.040Z,81.6729,118.93,10,4.5,mb,,56,10.323,0.95,us,usb000smf1,2015-01-15T20:03:25.040Z,"east of Severnaya Zemlya",earthquake,5,1.9,0.081,48,reviewed,us,us
+2014-10-15T11:46:47.950Z,-62.7091,-60.1109,40.5,4.5,mb,,121,2.713,0.68,us,usb000srf2,2015-01-15T20:03:25.040Z,"South Shetland Islands",earthquake,13,5.4,0.14,17,reviewed,us,us
+2014-10-15T11:16:33.900Z,64.4814,-18.0043,10,5.5,mww,,75,1.456,0.97,us,usb000smcv,2022-05-03T17:04:37.120Z,"134 km S of Akureyri, Iceland",earthquake,7,1.8,,,reviewed,us,us
+2014-10-15T09:14:49.920Z,-13.6439,-112.0773,10,4.8,mb,,119,20.423,0.64,us,usb000smcg,2015-01-15T20:03:25.040Z,"central East Pacific Rise",earthquake,5.1,2,0.051,133,reviewed,us,us
+2014-10-15T08:44:49.490Z,44.1302,149.1219,20.48,5,mb,,98,4.7,0.76,us,usb000smc8,2015-01-15T20:03:25.040Z,"156 km SE of Kuril’sk, Russia",earthquake,8.7,4.2,0.042,201,reviewed,us,us
+2014-10-15T07:06:49.890Z,44.1028,149.161,47.7,4.7,mb,,98,4.73,1.07,us,usb000smbh,2015-01-15T20:03:25.040Z,"161 km SE of Kuril’sk, Russia",earthquake,8.8,5.4,0.065,80,reviewed,us,us
+2014-10-15T04:15:17.820Z,-32.5246,-111.153,10,4.7,mb,,113,34.044,0.39,us,usb000srfb,2015-01-15T20:03:25.040Z,"southern East Pacific Rise",earthquake,10.2,1.9,0.147,15,reviewed,us,us
+2014-10-15T03:59:53.530Z,14.6503,-92.6077,70.21,4.8,mb,,126,0.418,0.56,us,usb000smaq,2015-01-15T20:03:25.040Z,"21 km WSW of Puerto Madero, Mexico",earthquake,7,7.8,0.04,201,reviewed,us,us
+2014-10-15T03:51:16.030Z,38.5725,141.6264,61.44,4.7,mb,,124,0.963,0.35,us,usb000sman,2022-07-27T04:58:12.806Z,"33 km ENE of Ishinomaki, Japan",earthquake,6.6,6.4,0.047,159,reviewed,us,us
+2014-10-15T01:32:25.850Z,-35.7697,53.6912,10,4.5,mb,,169,12.214,0.83,us,usb000srg3,2015-01-15T20:03:25.040Z,"Southwest Indian Ridge",earthquake,20.3,1.7,0.22,6,reviewed,us,us
+2014-10-15T01:25:45.960Z,-2.148,-79.1361,105.35,4.7,mb,,110,2.466,0.63,us,usb000sma2,2022-07-27T04:57:06.310Z,"32 km W of Alausí, Ecuador",earthquake,8.7,7.4,0.047,155,reviewed,us,us
+2014-10-14T23:57:48.010Z,5.2079,-77.9364,18.05,4.5,mb,,64,3.619,1.27,us,usb000sm92,2022-07-27T04:56:07.803Z,"69 km WNW of Pizarro, Colombia",earthquake,5.5,4.3,0.127,29,reviewed,us,us
+2014-10-14T23:41:12.540Z,-23.6175,179.163,529.93,4.6,mb,,40,5.934,0.9,us,usb000sm8x,2015-01-06T23:49:57.040Z,"south of the Fiji Islands",earthquake,5.8,5.4,0.048,161,reviewed,us,us
+2014-10-14T22:52:08.990Z,26.2531,127.4224,34.65,5.3,mwb,,25,3.446,0.76,us,usb000sm8k,2022-07-27T04:55:07.056Z,"26 km W of Naha, Japan",earthquake,6.2,3.3,0.061,26,reviewed,us,us
+2014-10-14T22:12:14.340Z,-6.1969,146.6736,69.05,4.7,mb,,43,3.223,0.9,us,usb000sm7u,2022-07-27T04:54:05.397Z,"68 km NNW of Lae, Papua New Guinea",earthquake,7.9,6.2,0.07,64,reviewed,us,us
+2014-10-14T21:56:57.640Z,-29.9488,-177.4007,29.95,4.5,mb,,189,0.838,0.81,us,usb000sr50,2015-01-06T23:49:57.040Z,"Kermadec Islands, New Zealand",earthquake,6.3,5.9,0.15,14,reviewed,us,us
+2014-10-14T21:56:56.340Z,64.6338,-17.4853,8.1,4.6,mb,,76,1.655,0.58,us,usb000sm7i,2015-01-06T23:49:57.040Z,"117 km WNW of Höfn, Iceland",earthquake,7.3,4.3,0.058,97,reviewed,us,us
+2014-10-14T18:51:17.870Z,64.6479,-17.5133,9,4.7,mb,,103,1.641,0.83,us,usb000sm3z,2015-01-06T23:49:57.040Z,"118 km SSE of Akureyri, Iceland",earthquake,5,4.2,0.052,131,reviewed,us,us
+2014-10-14T18:36:06.270Z,7.5569,94.2408,10,5,mb,,32,3.547,0.84,us,usb000sm3q,2025-12-22T16:49:50.140Z,"Nicobar Islands, India region",earthquake,7.6,1.8,0.06,95,reviewed,us,us
+2014-10-14T18:08:45.960Z,40.9297,143.2338,29.32,5,mb,,74,1.085,0.92,us,usb000sm3f,2025-12-22T17:00:20.056Z,"154 km ENE of Hachinohe, Japan",earthquake,5.1,4.2,0.039,228,reviewed,us,us
+2014-10-14T18:08:43.840Z,-6.5747,128.7975,300.3,4.6,mb,,75,2.848,1.01,us,usb000sr45,2015-01-06T23:49:57.040Z,"292 km NE of Lospalos, Timor Leste",earthquake,8.5,10.2,0.193,9,reviewed,us,us
+2014-10-14T17:09:46.570Z,-33.2977,-179.2405,10,4.6,mb,,203,4.702,1.3,us,usb000sr4t,2015-01-06T23:49:57.040Z,"south of the Kermadec Islands",earthquake,15.2,2,0.165,11,reviewed,us,us
+2014-10-14T14:59:26.250Z,23.4826,142.1614,94.8,4.8,mb,,121,3.597,0.5,us,usb000sr4r,2015-01-06T23:49:57.040Z,"Volcano Islands, Japan region",earthquake,12.6,6.6,0.128,21,reviewed,us,us
+2014-10-14T13:47:23.040Z,-7.6767,147.708,64.3,4.7,mb,,62,1.8,0.64,us,usb000sm1n,2015-01-06T23:49:57.040Z,"115 km ESE of Wau, Papua New Guinea",earthquake,8.3,6.5,0.082,54,reviewed,us,us
+2014-10-14T13:03:35.260Z,64.6289,-17.5042,8.33,4.6,mb,,104,1.647,0.55,us,usb000sm1f,2015-01-06T23:49:57.040Z,"118 km WNW of Höfn, Iceland",earthquake,9.6,4.6,0.061,93,reviewed,us,us
+2014-10-14T12:27:22.830Z,12.3079,-88.2137,35,4.6,mb,,84,0.922,1.33,us,usb000sm19,2015-01-06T23:49:56.040Z,"95 km WSW of Jiquilillo, Nicaragua",earthquake,5.4,1.9,0.049,131,reviewed,us,us
+2014-10-14T10:48:25.680Z,-34.6634,-178.9362,10,4.5,mb,,161,3.653,1.14,us,usb000sr4i,2015-01-06T23:49:56.040Z,"south of the Kermadec Islands",earthquake,12.9,2,0.18,9,reviewed,us,us
+2014-10-14T09:34:03.150Z,-24.9574,-177.2169,123.24,4.6,mb,,115,4.317,1.14,us,usb000slz8,2015-01-06T23:49:56.040Z,"south of the Fiji Islands",earthquake,9.4,5.3,0.079,52,reviewed,us,us
+2014-10-14T09:16:43.000Z,-33.733,-72.071,19.1,5,mwr,,,,0.76,us,usb000slyx,2022-07-27T04:52:59.839Z,"45 km WSW of San Antonio, Chile",earthquake,5.3,3.1,0.055,32,reviewed,guc,us
+2014-10-14T08:35:23.230Z,-30.0384,-177.512,34.56,5.2,mb,,71,0.87,1.11,us,usb000slyn,2015-01-06T23:49:56.040Z,"Kermadec Islands, New Zealand",earthquake,9.5,3.9,0.047,170,reviewed,us,us
+2014-10-14T07:50:21.550Z,-56.087,-27.5336,119.01,4.6,mb,,64,5.439,0.85,us,usb000sm1l,2015-01-06T23:49:56.040Z,"South Sandwich Islands region",earthquake,11.1,5.9,0.096,34,reviewed,us,us
+2014-10-14T06:41:30.790Z,64.4883,-17.8712,10,4.5,mb,,124,1.511,1.47,us,usb000slyf,2015-01-06T23:49:56.040Z,"131 km W of Höfn, Iceland",earthquake,8.7,1.8,0.108,31,reviewed,us,us
+2014-10-14T04:12:27.040Z,-34.8164,179.864,14.21,5.7,mb,,52,3.015,0.51,us,usb000slwz,2022-05-03T17:06:02.439Z,"south of the Kermadec Islands",earthquake,9.2,3.3,0.041,229,reviewed,us,us
+2014-10-14T04:01:32.070Z,12.3131,-88.2005,39.07,4.5,mb,,149,0.909,0.65,us,usb000slws,2022-07-27T04:51:59.013Z,"94 km WSW of Jiquilillo, Nicaragua",earthquake,5.9,13.2,0.222,6,reviewed,us,us
+2014-10-14T03:51:34.460Z,12.5262,-88.1225,40,7.3,mww,,18,1.078,0.7,us,usb000slwn,2025-02-20T04:04:21.848Z,"74 km S of Intipucá, El Salvador",earthquake,5.6,1.8,,,reviewed,us,us
+2014-10-14T03:32:59.080Z,7.5258,94.4428,37.18,4.5,mb,,51,3.376,0.6,us,usb000slwl,2015-01-06T23:49:56.040Z,"205 km NNW of Sabang, Indonesia",earthquake,10.2,6.1,0.121,26,reviewed,us,us
+2014-10-14T03:31:16.440Z,9.2773,-83.95,56.43,4.5,mb,,77,0.737,0.5,us,usb000slwj,2022-07-27T04:49:50.164Z,"28 km SE of Quepos, Costa Rica",earthquake,7.5,4.7,0.054,106,reviewed,us,us
+2014-10-14T02:44:22.930Z,-56.6245,-26.9288,67.69,4.6,mb,,59,5.923,0.63,us,usb000slwb,2015-01-06T23:49:56.040Z,"South Sandwich Islands region",earthquake,6.9,6.5,0.119,23,reviewed,us,us
+2014-10-14T01:10:12.250Z,64.6879,-17.5508,7.18,4.7,mb,,111,1.622,0.24,us,usb000slvv,2015-01-06T23:49:56.040Z,"113 km SSE of Akureyri, Iceland",earthquake,10.7,4.8,0.065,82,reviewed,us,us
+2014-10-14T01:08:12.550Z,-26.1239,-178.7167,348.36,4.5,mb,,55,3.186,0.66,us,usb000slv2,2015-01-06T23:49:56.040Z,"south of the Fiji Islands",earthquake,9.2,5.8,0.081,49,reviewed,us,us
+2014-10-14T00:54:27.260Z,36.5261,70.8709,189.56,4.6,mb,,46,0.643,0.8,us,usb000sluu,2022-07-27T04:48:31.126Z,"37 km S of Jurm, Afghanistan",earthquake,6.5,4.5,0.053,110,reviewed,us,us
+2014-10-14T00:35:34.310Z,-31.5417,76.6103,10,4.8,mb,,93,37,0.74,us,usb000sr4g,2015-01-06T23:49:56.040Z,"Mid-Indian Ridge",earthquake,9.2,1.8,0.107,30,reviewed,us,us
+2014-10-14T00:34:58.360Z,-31.4896,76.6261,10,4.5,mb,,82,34.003,0.38,us,usb000sr54,2015-01-06T23:49:56.040Z,"Mid-Indian Ridge",earthquake,10,1.8,0.164,13,reviewed,us,us
+2014-10-14T00:32:15.120Z,-6.3378,147.619,63.16,4.7,mb,,37,3.08,0.8,us,usb000slum,2015-01-06T23:49:56.040Z,"35 km NW of Finschhafen, Papua New Guinea",earthquake,8.3,6.3,0.078,52,reviewed,us,us
+2014-10-13T22:05:39.580Z,-6.6661,129.704,155.12,5.3,mb,,18,2.052,0.63,us,usb000sltd,2025-12-22T17:00:18.947Z,"Banda Sea",earthquake,6.3,4.6,0.056,110,reviewed,us,us
+2014-10-13T21:49:05.680Z,-37.5385,78.134,10,4.5,mb,,150,0.517,0.47,us,usb000sqe1,2015-01-06T23:49:56.040Z,"Mid-Indian Ridge",earthquake,10.1,2,0.192,9,reviewed,us,us
+2014-10-13T21:24:58.840Z,40.9721,141.7329,70.88,4.7,mb,,103,0.821,0.81,us,usb000slsn,2015-01-06T23:49:56.040Z,"42 km NE of Misawa, Japan",earthquake,5.6,5.3,0.052,122,reviewed,us,us
+2014-10-13T20:11:21.930Z,36.7151,71.3319,184.54,4.5,mb,,68,0.731,1.12,us,usb000slqi,2015-01-06T23:49:55.040Z,"18 km W of Ashk?sham, Afghanistan",earthquake,4.2,6,0.071,64,reviewed,us,us
+2014-10-13T19:00:17.510Z,64.648,-17.5143,10,4.7,mb,,95,1.641,0.78,us,usb000slpk,2015-01-06T23:49:55.040Z,"118 km SSE of Akureyri, Iceland",earthquake,7.7,1.8,0.045,170,reviewed,us,us
+2014-10-13T17:21:18.190Z,7.392,94.304,23.06,4.7,mb,,78,3.394,0.9,us,usb000slnd,2015-01-06T23:49:55.040Z,"200 km NW of Sabang, Indonesia",earthquake,11.6,5.7,0.126,22,reviewed,us,us
+2014-10-13T16:15:01.390Z,64.5621,-17.8399,10,4.5,mb,,122,1.512,0.91,us,usb000slmi,2015-01-06T23:49:55.040Z,"125 km S of Akureyri, Iceland",earthquake,5.1,1.9,0.069,71,reviewed,us,us
+2014-10-13T16:12:46.320Z,-20.1556,-173.2696,10,4.7,mb,,130,3.328,0.52,us,usb000slmm,2015-01-06T23:49:55.040Z,"119 km ESE of Pangai, Tonga",earthquake,10.1,1.7,0.138,20,reviewed,us,us
+2014-10-13T15:41:19.080Z,36.2106,140.9481,34.46,4.6,mb,,135,0.612,0.71,us,usb000slly,2015-01-06T23:49:55.040Z,"34 km ESE of ?arai, Japan",earthquake,4.7,4,0.103,31,reviewed,us,us
+2014-10-13T15:40:13.510Z,-31.8865,-178.5631,41.74,4.6,mb,,168,2.689,0.19,us,usb000sqd1,2015-01-06T23:49:55.040Z,"Kermadec Islands region",earthquake,13.1,9.2,0.172,12,reviewed,us,us
+2014-10-13T15:16:28.000Z,-20.5307,-178.3394,612.83,4.5,mb,,147,9.09,0.52,us,usb000sqdz,2015-01-06T23:49:55.040Z,"Fiji region",earthquake,10.4,12.5,0.11,25,reviewed,us,us
+2014-10-13T15:14:27.000Z,-15.25,-73.53,95,5.4,mwb,,,,0.99,us,usb000slle,2025-12-22T17:00:17.691Z,"4 km E of Incuyo, Peru",earthquake,5.8,3.8,0.075,17,reviewed,lim,us
+2014-10-13T14:50:46.900Z,-3.3448,138.5072,68.1,4.5,mb,,62,2.344,0.8,us,usb000sll7,2015-01-06T23:49:55.040Z,"250 km WSW of Abepura, Indonesia",earthquake,9.9,7.2,0.131,18,reviewed,us,us
+2014-10-13T13:24:02.640Z,-37.5749,78.1863,10,4.7,mb,,82,0.537,0.61,us,usb000sqde,2015-01-06T23:49:55.040Z,"Mid-Indian Ridge",earthquake,5.5,1.9,0.137,17,reviewed,us,us
+2014-10-13T11:57:18.350Z,-3.5587,135.4309,33.31,4.6,mb,,49,3.239,1.06,us,usb000sljm,2015-01-06T23:49:55.040Z,"23 km SSW of Nabire, Indonesia",earthquake,7,4.5,0.103,31,reviewed,us,us
+2014-10-13T10:20:24.760Z,-5.3867,152.2585,35,4.7,mb,,91,1.191,0.74,us,usb000slj6,2015-01-06T23:49:55.040Z,"115 km S of Kokopo, Papua New Guinea",earthquake,6.6,1.9,0.123,21,reviewed,us,us
+2014-10-13T09:40:30.220Z,-21.2505,-178.5409,534.61,4.7,mb,,100,4.741,0.93,us,usb000sliy,2015-01-06T23:49:55.040Z,"Fiji region",earthquake,12.5,7.5,0.088,41,reviewed,us,us
+2014-10-13T09:23:08.780Z,2.3211,96.2292,41.38,4.7,mb,,174,1.682,0.83,us,usb000slim,2015-01-06T23:49:55.040Z,"24 km SW of Sinabang, Indonesia",earthquake,3.7,7,0.108,29,reviewed,us,us
+2014-10-13T09:16:50.090Z,64.6412,-17.4395,10,4.6,mb,,103,1.673,0.88,us,usb000slil,2015-01-06T23:49:55.040Z,"115 km WNW of Höfn, Iceland",earthquake,6.9,1.5,0.055,117,reviewed,us,us
+2014-10-13T08:29:40.200Z,14.613,-92.552,75,4.7,mb,,,,1.18,us,usb000sli8,2015-01-06T23:49:55.040Z,"18 km SW of Puerto Madero, Mexico",earthquake,5.5,4.2,0.045,153,reviewed,unm,us
+2014-10-13T08:23:40.920Z,-22.0351,-179.4804,594.06,4.6,mb,,61,4.858,0.92,us,usb000sli5,2015-01-06T23:49:55.040Z,"south of the Fiji Islands",earthquake,11.1,6.6,0.057,102,reviewed,us,us
+2014-10-13T05:13:44.060Z,-46.2066,165.9628,20,5.8,mww,,46,0.5,0.75,us,usb000slgy,2022-07-27T04:43:11.408Z,"159 km W of Riverton, New Zealand",earthquake,7.2,1.8,,,reviewed,us,us
+2014-10-13T04:58:24.850Z,5.1628,-82.6925,10,4.6,mb,,87,4.883,1.25,us,usb000slgt,2025-12-22T17:00:16.426Z,"south of Panama",earthquake,6.2,1.8,0.051,128,reviewed,us,us
+2014-10-13T03:21:24.520Z,-32.5587,-111.2883,10,5,mb,,59,5.673,0.88,us,usb000slgm,2025-12-22T17:00:15.065Z,"southern East Pacific Rise",earthquake,11.9,1.8,0.05,143,reviewed,us,us
+2014-10-13T02:31:44.460Z,-15.6344,-71.4674,149.38,4.7,mb,,88,2.926,1.32,us,usb000slg9,2015-01-06T23:49:54.040Z,"14 km SE of Tuti, Peru",earthquake,8.6,6.8,0.059,89,reviewed,us,us
+2014-10-13T01:36:46.180Z,-38.0429,78.2285,10,4.5,mb,,169,0.576,1.25,us,usb000sqdd,2015-01-06T23:49:54.040Z,"Mid-Indian Ridge",earthquake,10.5,2,0.242,7,reviewed,us,us
+2014-10-12T23:39:20.760Z,-5.3955,152.2746,35,5,mb,,115,1.201,0.9,us,usb000slfa,2015-01-06T23:49:54.040Z,"116 km S of Kokopo, Papua New Guinea",earthquake,9.5,2,0.069,69,reviewed,us,us
+2014-10-12T23:37:10.510Z,-5.556,152.1565,36.39,4.6,mb,,195,1.355,0.82,us,usb000sqcg,2015-01-06T23:49:54.040Z,"New Britain region, Papua New Guinea",earthquake,5.8,10.5,0.116,24,reviewed,us,us
+2014-10-12T23:27:00.980Z,-31.6129,76.7442,10,4.9,mb,,52,6.206,0.67,us,usb000sqcj,2025-12-22T17:00:13.772Z,"Mid-Indian Ridge",earthquake,10.4,1.8,0.081,52,reviewed,us,us
+2014-10-12T21:50:02.000Z,-5.4639,152.0628,31.59,4.7,mb,,89,1.268,0.72,us,usb000sle7,2015-01-06T23:49:54.040Z,"126 km S of Kokopo, Papua New Guinea",earthquake,5.3,6,0.117,25,reviewed,us,us
+2014-10-12T21:23:16.090Z,64.5756,-17.764,7.73,4.8,mb,,111,1.542,0.58,us,usb000sldt,2015-01-06T23:49:54.040Z,"124 km S of Akureyri, Iceland",earthquake,7.5,4.3,0.098,36,reviewed,us,us
+2014-10-12T20:59:12.750Z,35.5532,21.6007,25.77,4.7,mb,,104,1.643,1.12,us,usb000slde,2015-01-06T23:49:54.040Z,"140 km S of Methóni, Greece",earthquake,5.2,6.1,0.103,31,reviewed,us,us
+2014-10-12T20:57:59.710Z,-5.4065,152.0578,35,5.1,mb,,89,1.211,0.86,us,usb000sldi,2015-01-06T23:49:54.040Z,"119 km SSW of Kokopo, Papua New Guinea",earthquake,10.1,2,0.073,63,reviewed,us,us
+2014-10-12T19:54:46.570Z,-5.4094,152.0913,35,5.2,mb,,114,1.212,0.76,us,usb000slct,2015-01-06T23:49:53.040Z,"119 km S of Kokopo, Papua New Guinea",earthquake,10.3,1.9,0.075,61,reviewed,us,us
+2014-10-12T19:41:52.020Z,-5.433,152.0891,35,5.3,mb,,61,1.236,0.56,us,usb000slcj,2022-05-03T17:04:34.406Z,"122 km S of Kokopo, Papua New Guinea",earthquake,4,1.9,0.069,72,reviewed,us,us
+2014-10-12T19:34:23.260Z,-5.388,152.1504,35,5.1,mb,,40,1.189,0.72,us,usb000slc9,2022-05-03T17:04:32.835Z,"116 km S of Kokopo, Papua New Guinea",earthquake,7.9,1.9,0.07,69,reviewed,us,us
+2014-10-12T19:22:33.430Z,-5.6361,152.3749,10,4.6,mb,,196,1.45,1.07,us,usb000sqbt,2015-01-06T23:49:53.040Z,"143 km S of Kokopo, Papua New Guinea",earthquake,8.1,2,0.123,22,reviewed,us,us
+2014-10-12T19:03:54.730Z,-5.4252,152.1546,16,5.2,mwb,,66,1.226,0.93,us,usb000slc4,2022-05-03T17:06:01.128Z,"120 km S of Kokopo, Papua New Guinea",earthquake,7.2,1.8,0.048,41,reviewed,us,us
+2014-10-12T18:41:24.500Z,53.4205,172.3463,20.41,4.5,mb,,161,4.024,1.25,us,usb000slm6,2023-07-24T18:07:10.083Z,"85 km NW of Attu Station, Alaska",earthquake,11.9,9.5,0.145,15,reviewed,us,us
+2014-10-12T17:07:47.860Z,-22.179,-11.9597,10,5.3,mb,,49,8.53,0.74,us,usb000slbg,2025-12-22T17:00:12.656Z,"southern Mid-Atlantic Ridge",earthquake,9.6,1.8,0.069,74,reviewed,us,us
+2014-10-12T15:58:16.900Z,-0.1695,-16.5235,10,4.6,mb,,187,13.48,0.9,us,usb000sqc8,2015-01-06T23:49:53.040Z,"north of Ascension Island",earthquake,8.6,1.9,0.223,10,reviewed,us,us
+2014-10-12T15:53:00.800Z,22.36,120.29,36.3,4.6,mb,,,,1.03,us,usb000sy07,2015-01-06T23:49:53.040Z,"20 km SW of Donggang, Taiwan",earthquake,6.1,8.1,0.243,7,reviewed,tap,us
+2014-10-12T15:05:46.760Z,57.2282,-33.3475,10,4.5,mb,,82,9.521,0.86,us,usb000sqck,2015-01-06T23:49:53.040Z,"Reykjanes Ridge",earthquake,6.5,1.8,0.192,15,reviewed,us,us
+2014-10-12T11:00:24.820Z,-7.3608,120.5991,531.9,4.5,mb,,70,2.058,1.11,us,usb000sqc0,2015-01-06T23:49:53.040Z,"139 km N of Ruteng, Indonesia",earthquake,9.9,8.4,0.11,26,reviewed,us,us
+2014-10-12T10:59:17.750Z,-2.2658,99.2838,20.34,4.5,mb,,182,3.116,0.73,us,usb000sl9v,2015-01-06T23:49:53.040Z,"188 km SW of Padang, Indonesia",earthquake,8.7,3.7,0.131,20,reviewed,us,us
+2014-10-12T10:44:11.040Z,-22.871,-68.063,120.13,5,mb,,33,0.824,1.21,us,usb000sl9k,2025-12-22T17:00:11.549Z,"14 km ENE of San Pedro de Atacama, Chile",earthquake,5.5,4.2,0.051,126,reviewed,us,us
+2014-10-12T10:23:20.710Z,-62.6926,-59.6943,15.05,4.5,mb,,118,2.849,0.81,us,usb000sqbl,2015-01-06T23:49:52.040Z,"South Shetland Islands",earthquake,11.6,4.6,0.171,12,reviewed,us,us
+2014-10-12T10:07:22.510Z,64.6064,-17.5819,10,4.6,mb,,82,1.616,0.75,us,usb000sl9c,2015-01-06T23:49:52.040Z,"120 km WNW of Höfn, Iceland",earthquake,7.3,1.7,0.054,113,reviewed,us,us
+2014-10-12T09:12:54.980Z,6.2402,124.0472,56.24,4.5,mb,,56,1.73,0.89,us,usb000sqbz,2015-01-06T23:49:52.040Z,"16 km WNW of Palimbang, Philippines",earthquake,7.6,5.6,0.097,33,reviewed,us,us
+2014-10-12T08:43:44.090Z,64.533,-17.6572,10,5.1,mb,,24,1.594,0.62,us,usb000sl8u,2022-05-03T17:04:26.504Z,"121 km WNW of Höfn, Iceland",earthquake,7.7,1.8,0.029,425,reviewed,us,us
+2014-10-12T08:12:24.310Z,-18.741,-175.5407,159.7,4.8,mb,,52,5.324,0.77,us,usb000sl8r,2015-01-06T23:49:52.040Z,"164 km W of Neiafu, Tonga",earthquake,9.6,6,0.075,58,reviewed,us,us
+2014-10-12T06:42:20.840Z,57.3841,-33.2021,10,4.6,mb,,60,7.311,0.61,us,usb000sl8e,2015-01-06T23:49:52.040Z,"Reykjanes Ridge",earthquake,8.5,1.8,0.057,106,reviewed,us,us
+2014-10-12T06:25:25.030Z,8.3968,-83.0433,10,4.7,mb,,62,1.912,1.15,us,usb000sl8a,2015-01-06T23:49:52.040Z,"18 km W of Finca Blanco, Panama",earthquake,3,1.8,0.041,187,reviewed,us,us
+2014-10-12T05:43:19.200Z,57.3711,-33.1829,10,4.8,mb,,50,7.327,0.59,us,usb000sl84,2015-01-06T23:49:52.040Z,"Reykjanes Ridge",earthquake,8,1.8,0.069,70,reviewed,us,us
+2014-10-12T05:40:43.700Z,57.282,-33.2667,10,5.6,mww,,23,7.344,0.63,us,usb000sl82,2022-05-03T17:04:25.302Z,"Reykjanes Ridge",earthquake,7.3,1.7,,,reviewed,us,us
+2014-10-12T05:17:37.290Z,57.2989,-33.2673,10,5.3,mwc,,23,7.334,0.53,us,usb000sl7z,2025-12-22T17:23:05.642Z,"Reykjanes Ridge",earthquake,8,1.8,,,reviewed,us,gcmt
+2014-10-12T04:30:40.210Z,-5.359,152.0906,53.82,4.5,mb,,67,1.162,1.02,us,usb000sl7r,2015-01-06T23:49:52.040Z,"114 km S of Kokopo, Papua New Guinea",earthquake,8.8,6.7,0.118,42,reviewed,us,us
+2014-10-12T03:32:46.310Z,12.8728,93.8655,136.26,4.9,mb,,19,1.632,0.8,us,usb000sl7f,2025-12-22T16:49:49.383Z,"180 km NE of Bamboo Flat, India",earthquake,7.5,4.1,0.054,127,reviewed,us,us
+2014-10-12T03:14:57.180Z,-52.5106,27.9826,10,4.7,mb,,66,16.63,0.53,us,usb000sl7b,2025-12-22T17:00:10.390Z,"south of Africa",earthquake,12.4,1.8,0.166,23,reviewed,us,us
+2014-10-11T23:27:09.320Z,1.4765,-79.4518,32.7,4.6,mb,,86,1.586,0.87,us,usb000sq10,2015-01-06T23:49:52.040Z,"57 km WNW of Valdez, Ecuador",earthquake,5.8,4.5,0.067,69,reviewed,us,us
+2014-10-11T22:23:52.800Z,41.9845,63.4325,13.76,4.5,mb,,40,4.441,1.03,us,usb000sl5q,2015-01-06T23:49:51.040Z,"190 km ENE of Gazojak, Turkmenistan",earthquake,6.9,4.2,0.071,62,reviewed,us,us
+2014-10-11T21:51:39.010Z,-23.3481,-179.6825,560.17,4.5,mb,,99,5.964,0.9,us,usb000sq0u,2015-01-06T23:49:51.040Z,"south of the Fiji Islands",earthquake,13.6,12.4,0.083,43,reviewed,us,us
+2014-10-11T20:36:30.520Z,7.328,94.3262,27.7,4.5,mb,,172,3.337,0.74,us,usb000sq0t,2015-01-06T23:49:51.040Z,"193 km NW of Sabang, Indonesia",earthquake,9,6.3,0.116,25,reviewed,us,us
+2014-10-11T20:28:08.150Z,35.6642,140.8939,22.75,4.5,mb,,135,0.803,0.77,us,usb000sq0s,2015-01-06T23:49:51.040Z,"9 km SE of Hasaki, Japan",earthquake,5.5,6.1,0.157,14,reviewed,us,us
+2014-10-11T19:34:01.670Z,64.5703,-17.5229,9.2,4.5,mb,,82,1.646,0.47,us,usb000sl4h,2015-01-06T23:49:51.040Z,"116 km WNW of Höfn, Iceland",earthquake,8.8,4.4,0.066,73,reviewed,us,us
+2014-10-11T17:34:18.770Z,11.501,-87.1262,53.17,4.7,mb,,52,1.076,0.98,us,usb000sl3u,2015-01-06T23:49:51.040Z,"73 km WSW of Masachapa, Nicaragua",earthquake,6.9,7.3,0.043,174,reviewed,us,us
+2014-10-11T16:46:02.100Z,16.025,-95.649,10,5.5,mww,,,,2.1,us,usb000sl3m,2022-08-07T02:26:30.793Z,"1 km E of San Pedro Huamelula, Mexico",earthquake,4.2,3.9,,,reviewed,unm,us
+2014-10-11T16:12:54.540Z,-15.1416,170.2816,15.09,4.6,mb,,113,2.986,0.93,us,usb000sl3h,2015-01-06T23:49:51.040Z,"Vanuatu region",earthquake,9.4,4.3,0.224,7,reviewed,us,us
+2014-10-11T16:09:13.150Z,7.3967,94.3768,35,4.5,mb,,108,3.341,0.83,us,usb000sl3f,2015-01-06T23:49:51.040Z,"196 km NNW of Sabang, Indonesia",earthquake,12.3,2,0.172,12,reviewed,us,us
+2014-10-11T14:11:00.370Z,-22.908,172.8477,35,4.6,mb,,136,5.98,1.46,us,usb000sl2w,2015-01-06T23:49:51.040Z,"southeast of the Loyalty Islands",earthquake,10.4,2,0.132,19,reviewed,us,us
+2014-10-11T12:26:02.710Z,-10.2198,161.5244,92.34,4.7,mb,,81,1.737,0.67,us,usb000sl23,2015-01-06T23:49:51.040Z,"50 km WNW of Kirakira, Solomon Islands",earthquake,8.4,6.1,0.074,58,reviewed,us,us
+2014-10-11T12:16:31.700Z,-6.7879,104.6153,22.99,4.8,mb,,63,2.922,1.28,us,usb000sl1y,2022-07-27T04:35:45.850Z,"141 km WSW of Labuan, Indonesia",earthquake,5.5,3.9,0.079,56,reviewed,us,us
+2014-10-11T11:44:18.420Z,-6.5042,149.36,63.09,4.5,mb,,71,3.612,0.64,us,usb000sl1t,2015-01-06T23:49:51.040Z,"38 km SSW of Kandrian, Papua New Guinea",earthquake,7.9,5.6,0.116,23,reviewed,us,us
+2014-10-11T11:30:19.660Z,64.6752,-17.405,8.01,4.7,mb,,73,1.685,0.6,us,usb000sl1m,2015-01-06T23:49:51.040Z,"115 km WNW of Höfn, Iceland",earthquake,7.7,4.3,0.049,142,reviewed,us,us
+2014-10-11T10:05:42.550Z,40.9867,143.105,36.33,4.7,mb,,142,1.028,0.86,us,usb000sl1d,2015-01-06T23:49:51.040Z,"145 km ENE of Hachinohe, Japan",earthquake,6.7,8.9,0.224,9,reviewed,us,us
+2014-10-11T09:58:10.370Z,40.8383,143.1698,32.7,4.5,mb,,136,1.175,1.06,us,usb000sl19,2015-01-06T23:49:51.040Z,"146 km ENE of Hachinohe, Japan",earthquake,6.3,4.4,0.163,13,reviewed,us,us
+2014-10-11T08:13:37.870Z,34.3887,79.2005,35,4.5,mb,,115,4.98,0.59,us,usb000sl0g,2015-01-06T23:49:51.040Z,"150 km E of Leh, India",earthquake,8.5,2,0.131,19,reviewed,us,us
+2014-10-11T07:44:04.150Z,-20.0379,-178.0593,583.48,4.5,mb,,88,4.33,0.71,us,usb000sl0b,2015-01-06T23:49:50.040Z,"Fiji region",earthquake,12.2,7.1,0.055,106,reviewed,us,us
+2014-10-11T07:42:16.640Z,14.7372,-94.3579,10,4.5,mb,,52,1.976,1.23,us,usb000sl09,2015-01-06T23:49:50.040Z,"144 km SW of Manuel Ávila Camacho (Ponte Duro), Mexico",earthquake,5.9,1.9,0.052,118,reviewed,us,us
+2014-10-11T07:28:33.450Z,-21.2112,-178.6881,547.78,4.6,mb,,80,4.619,0.99,us,usb000sl06,2015-01-06T23:49:50.040Z,"Fiji region",earthquake,10.8,5,0.065,74,reviewed,us,us
+2014-10-11T06:06:36.130Z,5.9556,94.319,72.24,4.6,mb,,132,2.713,0.27,us,usb000sq0k,2015-01-06T23:49:50.040Z,"110 km W of Sabang, Indonesia",earthquake,10.8,7.9,0.206,9,reviewed,us,us
+2014-10-11T06:05:14.930Z,23.4364,100.5024,15.58,4.7,mb,,63,2.643,0.73,us,usb000skzt,2015-01-06T23:49:50.040Z,"118 km SW of Jianshui, China",earthquake,6.4,4.4,0.088,43,reviewed,us,us
+2014-10-11T06:04:13.790Z,5.7643,126.8908,67.45,4.6,mb,,78,1.838,0.66,us,usb000skzu,2015-01-06T23:49:50.040Z,"102 km SE of Pondaguitan, Philippines",earthquake,5.2,7.2,0.095,35,reviewed,us,us
+2014-10-11T05:20:35.040Z,40.9544,143.0805,20,5.4,mww,,68,1.061,0.61,us,usb000skze,2022-05-03T18:18:42.348Z,"142 km ENE of Hachinohe, Japan",earthquake,5.1,1.8,,,reviewed,us,us
+2014-10-11T04:40:06.300Z,-6.5445,129.7987,162.21,4.8,mb,,36,2.063,0.84,us,usb000skz8,2015-01-06T23:49:50.040Z,"Banda Sea",earthquake,7.8,6.2,0.086,54,reviewed,us,us
+2014-10-11T02:35:47.480Z,41.0272,143.1649,22,6.1,mww,,28,0.987,0.72,us,usb000skys,2022-07-27T04:32:09.682Z,"152 km ENE of Hachinohe, Japan",earthquake,5.9,1.4,,,reviewed,us,us
+2014-10-10T23:51:19.910Z,64.6186,-17.5864,8.86,4.5,mb,,107,1.613,0.82,us,usb000sky5,2015-01-06T23:49:50.040Z,"121 km S of Akureyri, Iceland",earthquake,8.1,4.5,0.062,87,reviewed,us,us
+2014-10-10T22:52:45.090Z,45.2973,150.2405,62.38,4.6,mb,,100,5.458,0.59,us,usb000skxq,2015-01-06T23:49:50.040Z,"185 km E of Kuril’sk, Russia",earthquake,9.7,5.5,0.042,182,reviewed,us,us
+2014-10-10T22:41:39.530Z,-22.8795,172.8065,35,4.6,mb,,75,5.939,1.1,us,usb000skxg,2025-12-22T17:00:09.296Z,"southeast of the Loyalty Islands",earthquake,8.1,1.9,0.067,71,reviewed,us,us
+2014-10-10T22:21:11.390Z,-22.0926,179.6622,587.12,4.5,mb,,58,4.582,1.45,us,usb000skxe,2015-01-06T23:49:50.040Z,"south of the Fiji Islands",earthquake,10.4,4.2,0.052,115,reviewed,us,us
+2014-10-10T22:08:19.990Z,-31.4632,-177.5679,22.23,4.7,mb,,215,2.232,0.74,us,usb000sprz,2015-01-06T23:49:50.040Z,"Kermadec Islands region",earthquake,14.7,13,0.225,7,reviewed,us,us
+2014-10-10T21:04:58.280Z,64.6431,-17.6189,8.96,4.7,mb,,70,1.596,0.76,us,usb000skw0,2015-01-06T23:49:50.040Z,"118 km S of Akureyri, Iceland",earthquake,8,4.4,0.044,172,reviewed,us,us
+2014-10-10T20:58:03.990Z,-22.7499,172.7388,42.33,4.7,mb,,76,5.863,1.31,us,usb000sprx,2025-12-22T17:00:23.664Z,"southeast of the Loyalty Islands",earthquake,6.6,6.5,0.097,33,reviewed,us,us
+2014-10-10T20:16:57.140Z,36.4853,142.4856,35,4.7,mb,,127,1.869,1.04,us,usb000skvc,2015-01-06T23:49:50.040Z,"156 km ESE of Iwaki, Japan",earthquake,7.1,6.8,0.126,22,reviewed,us,us
+2014-10-10T18:59:00.610Z,-32.084,-110.7827,10,5.2,mb,,24,5.098,0.74,us,usb000skuc,2025-12-22T17:00:08.069Z,"southern East Pacific Rise",earthquake,9.1,1.7,0.03,394,reviewed,us,us
+2014-10-10T18:27:24.860Z,30.7203,141.7407,19.56,4.8,mb,,105,2.895,0.74,us,usb000sprm,2015-01-06T23:49:50.040Z,"Izu Islands, Japan region",earthquake,7.5,4.2,0.091,41,reviewed,us,us
+2014-10-10T18:25:38.980Z,22.3095,143.526,66.67,4.5,mb,,141,14.18,1.14,us,usb000spru,2015-01-06T23:49:50.040Z,"Volcano Islands, Japan region",earthquake,16.7,9.1,0.181,10,reviewed,us,us
+2014-10-10T17:12:25.400Z,-32.7895,-111.6431,10,5.2,mb,,37,5.988,0.97,us,usb000skt1,2025-12-22T17:00:06.846Z,"southern East Pacific Rise",earthquake,10.3,1.7,0.032,336,reviewed,us,us
+2014-10-10T16:22:59.430Z,-5.5794,154.3505,164.03,4.8,mb,,81,2.578,0.8,us,usb000sksf,2015-01-06T23:49:50.040Z,"149 km WNW of Panguna, Papua New Guinea",earthquake,8.6,6.4,0.072,63,reviewed,us,us
+2014-10-10T16:16:21.490Z,-6.2929,130.1759,114.53,4.5,mb,,90,2.014,1,us,usb000sksc,2015-01-06T23:49:50.040Z,"294 km WSW of Tual, Indonesia",earthquake,8.6,7,0.113,24,reviewed,us,us
+2014-10-10T12:58:18.530Z,4.3528,126.3313,73.47,5,mb,,86,2.8,1.01,us,usb000sknj,2015-01-06T23:49:49.040Z,"150 km SE of Sarangani, Philippines",earthquake,7.1,6.1,0.058,98,reviewed,us,us
+2014-10-10T12:27:26.900Z,44.0693,149.1667,28.59,4.6,mb,,137,4.735,0.78,us,usb000sprn,2015-01-06T23:49:49.040Z,"164 km SE of Kuril’sk, Russia",earthquake,9.4,5.8,0.101,32,reviewed,us,us
+2014-10-10T11:26:10.380Z,64.7719,-17.5737,7.99,4.8,mb,,73,1.609,1.08,us,usb000skmw,2015-01-06T23:49:49.040Z,"104 km SSE of Akureyri, Iceland",earthquake,7.7,3.7,0.05,139,reviewed,us,us
+2014-10-10T10:52:39.600Z,8.4656,-83.0271,41.97,4.6,mb,,143,1.864,1.1,us,usb000skmp,2022-07-27T04:31:08.652Z,"17 km SSE of Golfito, Costa Rica",earthquake,7.7,6.2,0.047,136,reviewed,us,us
+2014-10-10T08:22:07.110Z,39.0297,142.069,65.49,4.6,mb,,150,1.533,0.35,us,usb000sps3,2015-01-06T23:49:49.040Z,"30 km E of ?funato, Japan",earthquake,8.3,9.2,0.173,11,reviewed,us,us
+2014-10-10T07:37:22.210Z,44.2015,149.1486,45.44,4.6,mb,,136,4.717,0.36,us,usb000spr6,2015-01-06T23:49:49.040Z,"152 km SE of Kuril’sk, Russia",earthquake,8.1,8.2,0.158,14,reviewed,us,us
+2014-10-10T07:33:07.390Z,44.1831,149.0673,29.23,5.1,mb,,81,4.659,0.61,us,usb000skl2,2015-01-06T23:49:49.040Z,"149 km SE of Kuril’sk, Russia",earthquake,8.4,4.3,0.04,231,reviewed,us,us
+2014-10-10T06:22:57.000Z,8.37,-83.126,20.5,5,mwr,,,,0.8,us,usb000skkx,2022-07-27T04:29:02.019Z,"25 km S of Golfito, Costa Rica",earthquake,6.1,1.7,,,reviewed,ucr,ucr
+2014-10-10T05:14:20.950Z,-60.3595,-50.006,10,4.9,mb,,83,7.843,0.69,us,usb000skkb,2025-12-22T17:00:05.700Z,"Scotia Sea",earthquake,6.4,1.8,0.093,38,reviewed,us,us
+2014-10-10T05:12:11.080Z,53.4466,-34.9654,10,4.5,mb,,121,14.674,0.67,us,usb000sprr,2015-01-06T23:49:49.040Z,"Reykjanes Ridge",earthquake,9,1.9,0.163,13,reviewed,us,us
+2014-10-10T05:10:16.190Z,53.1993,-35.3685,10,4.6,mb,,44,9.655,0.57,us,usb000skk6,2025-12-22T17:00:04.559Z,"Reykjanes Ridge",earthquake,9,1.9,0.043,174,reviewed,us,us
+2014-10-10T04:57:24.750Z,53.7735,-34.9042,10,4.8,mb,,80,9.311,1.07,us,usb000skkg,2025-12-22T17:00:02.556Z,"Reykjanes Ridge",earthquake,10.3,1.8,0.06,107,reviewed,us,us
+2014-10-10T04:07:50.630Z,-32.1648,-110.836,10,5.6,mww,,31,5.187,0.74,us,usb000skjd,2022-05-03T18:18:39.693Z,"southern East Pacific Rise",earthquake,4.8,1.7,,,reviewed,us,us
+2014-10-10T02:24:37.540Z,64.5691,-17.593,6.45,4.5,mb,,88,1.616,0.64,us,usb000skis,2015-01-06T23:49:49.040Z,"120 km WNW of Höfn, Iceland",earthquake,9,4.6,0.095,48,reviewed,us,us
+2014-10-10T01:45:19.170Z,-10.5517,166.6874,10,4.7,mb,,67,4.891,0.96,us,usb000sprp,2025-12-22T17:00:22.430Z,"99 km E of Lata, Solomon Islands",earthquake,9.4,1.8,0.115,36,reviewed,us,us
+2014-10-10T01:02:46.070Z,-31.8867,-111.2642,10,4.5,mb,,90,5.032,1.1,us,usb000sprc,2015-01-06T23:49:49.040Z,"Easter Island region",earthquake,12.4,1.9,0.171,22,reviewed,us,us
+2014-10-10T00:44:37.790Z,-60.7741,-43.1277,12.33,4.7,mb,,97,7.42,0.94,us,usb000spra,2015-01-06T23:49:49.040Z,"Scotia Sea",earthquake,11.4,5.3,0.165,13,reviewed,us,us
+2014-10-09T23:42:27.950Z,-59.8939,-27.476,97.19,4.5,mb,,97,7.46,0.84,us,usb000spga,2015-01-06T23:49:49.040Z,"South Sandwich Islands region",earthquake,9.4,5.1,0.104,29,reviewed,us,us
+2014-10-09T22:23:28.230Z,44.5076,149.4105,35.5,4.6,mb,,178,4.908,0.78,us,usb000spgb,2015-01-06T23:49:49.040Z,"145 km SE of Kuril’sk, Russia",earthquake,11.7,9.3,0.105,30,reviewed,us,us
+2014-10-09T21:22:13.360Z,64.6209,-17.479,8.92,4.7,mb,,74,1.659,0.6,us,usb000skft,2015-01-06T23:49:48.040Z,"116 km WNW of Höfn, Iceland",earthquake,5,3.9,0.038,235,reviewed,us,us
+2014-10-09T20:59:59.600Z,-31.9909,-111.1953,10,5.7,mww,,37,5.111,0.89,us,usb000skff,2022-05-03T18:18:38.320Z,"Easter Island region",earthquake,5.3,1.7,,,reviewed,us,us
+2014-10-09T20:34:41.600Z,7.6062,94.5076,30.32,4.6,mb,,65,3.384,0.76,us,usb000skeu,2015-01-06T23:49:48.040Z,"209 km NNW of Sabang, Indonesia",earthquake,7.7,4.3,0.1,35,reviewed,us,us
+2014-10-09T19:20:05.710Z,20.2635,120.2004,10,5.1,mb,,31,2.67,0.96,us,usb000skdb,2015-01-06T23:49:48.040Z,"185 km W of Basco, Philippines",earthquake,6.1,1.7,0.052,128,reviewed,us,us
+2014-10-09T19:13:16.850Z,64.5106,-17.9455,10,4.6,mb,,116,1.475,0.58,us,usb000spfy,2015-01-06T23:49:48.040Z,"130 km S of Akureyri, Iceland",earthquake,12.3,1.9,0.096,35,reviewed,us,us
+2014-10-09T17:34:46.000Z,-44.478,-78.357,25,4.9,mwr,,,,1.57,us,usb000skbk,2015-01-06T23:49:48.040Z,"Off the coast of Aisen, Chile",earthquake,7.7,4.6,,,reviewed,guc,guc
+2014-10-09T16:19:00.080Z,-11.3065,166.3942,81.94,4.8,mb,,114,4.19,0.96,us,usb000spfv,2015-01-06T23:49:48.040Z,"91 km SE of Lata, Solomon Islands",earthquake,10.7,7.5,0.148,15,reviewed,us,us
+2014-10-09T15:55:13.890Z,-32.4385,-110.856,14.23,4.6,mb,,60,33.172,0.79,us,usb000spg1,2015-01-06T23:49:48.040Z,"southern East Pacific Rise",earthquake,15.4,3.8,0.165,13,reviewed,us,us
+2014-10-09T13:44:34.580Z,-37.7897,49.7957,10,4.7,mb,,106,8.769,0.79,us,usb000spfd,2015-01-06T23:49:48.040Z,"Southwest Indian Ridge",earthquake,9,1.9,0.208,7,reviewed,us,us
+2014-10-09T12:17:40.810Z,43.6077,139.4959,211.94,4.6,mb,,87,2.297,0.32,us,usb000sk8u,2015-01-06T23:49:48.040Z,"108 km NW of Iwanai, Japan",earthquake,7.3,5.6,0.076,55,reviewed,us,us
+2014-10-09T11:34:51.350Z,-22.0892,179.549,569.4,4.7,mb,,76,4.545,1.15,us,usb000sk8n,2015-01-06T23:49:48.040Z,"south of the Fiji Islands",earthquake,10.2,6.4,0.051,137,reviewed,us,us
+2014-10-09T10:33:35.270Z,7.4686,-78.2096,41.62,4.7,mb,,57,2.332,1.06,us,usb000sk8i,2015-01-06T23:49:48.040Z,"7 km SW of Jaqué, Panama",earthquake,6.8,5.4,0.052,138,reviewed,us,us
+2014-10-09T10:03:28.490Z,18.2953,95.2938,59.14,4.5,mb,,98,3.469,1.01,us,usb000sk7j,2015-01-06T23:49:48.040Z,"Myanmar",earthquake,12,4.2,0.156,17,reviewed,us,us
+2014-10-09T08:14:23.680Z,-32.6135,-111.656,10,5.7,mwc,,36,5.827,0.72,us,usb000sk7e,2022-05-03T18:18:36.996Z,"southern East Pacific Rise",earthquake,10.8,1.7,,,reviewed,us,gcmt
+2014-10-09T04:37:19.310Z,64.5598,-17.5741,7.71,4.8,mb,,61,1.626,0.36,us,usb000sk73,2015-01-06T23:49:48.040Z,"118 km WNW of Höfn, Iceland",earthquake,7.1,3.7,0.058,115,reviewed,us,us
+2014-10-09T04:01:29.110Z,-32.3976,-110.9592,10,4.5,mb,,116,32.963,0.4,us,usb000spfe,2015-01-06T23:49:48.040Z,"southern East Pacific Rise",earthquake,16.8,1.9,0.205,7,reviewed,us,us
+2014-10-09T03:48:57.690Z,-32.511,-110.8934,10,4.8,mb,,60,5.534,0.41,us,usb000sk71,2015-01-06T23:49:48.040Z,"southern East Pacific Rise",earthquake,12.5,1.9,0.072,76,reviewed,us,us
+2014-10-09T03:19:38.080Z,-32.1166,-110.6847,15.3,5.2,mb,,38,5.109,0.44,us,usb000sk6v,2015-01-06T23:49:48.040Z,"southern East Pacific Rise",earthquake,10.5,2.7,0.048,164,reviewed,us,us
+2014-10-09T02:32:05.140Z,-32.0953,-110.8647,10,6.6,mww,,32,5.127,0.43,us,usb000sk6q,2022-05-03T18:18:35.492Z,"southern East Pacific Rise",earthquake,9.3,1.7,,,reviewed,us,us
+2014-10-09T02:14:31.440Z,-32.1082,-110.8112,16.54,7,mww,,22,5.127,0.43,us,usb000sk6k,2022-05-03T18:18:34.155Z,"southern East Pacific Rise",earthquake,8.2,2.9,,,reviewed,us,us
+2014-10-09T00:19:47.660Z,-7.1689,154.8288,10,4.5,mb,,87,3.972,0.68,us,usb000spfa,2015-01-06T23:49:47.040Z,"118 km SW of Panguna, Papua New Guinea",earthquake,5.5,1.9,0.172,11,reviewed,us,us
+2014-10-08T18:48:59.380Z,64.6032,-17.8498,7.87,4.6,mb,,121,1.502,0.7,us,usb000snhg,2015-01-06T23:49:47.040Z,"120 km S of Akureyri, Iceland",earthquake,10.4,4.8,0.102,31,reviewed,us,us
+2014-10-08T18:27:56.340Z,-53.7431,139.9588,10,4.5,mb,,92,19.091,0.76,us,usb000snhf,2015-01-06T23:49:47.040Z,"west of Macquarie Island",earthquake,8.3,1.9,0.163,13,reviewed,us,us
+2014-10-08T15:24:16.530Z,64.6021,-17.4972,8.63,4.6,mb,,80,1.653,0.63,us,usb000sjzr,2015-01-06T23:49:47.040Z,"116 km WNW of Höfn, Iceland",earthquake,5.6,4.2,0.057,114,reviewed,us,us
+2014-10-08T15:23:57.940Z,51.8782,159.0558,23.17,4.6,mb,,138,1.173,0.6,us,usb000snhr,2015-01-06T23:49:47.040Z,"125 km SSE of Vilyuchinsk, Russia",earthquake,10.2,5.4,0.386,5,reviewed,us,us
+2014-10-08T14:31:10.640Z,-0.2073,124.6153,65.1,4.7,mb,,41,2.021,1.26,us,usb000sjyz,2015-01-06T23:49:47.040Z,"169 km S of Tomohon, Indonesia",earthquake,7,2.1,0.083,53,reviewed,us,us
+2014-10-08T14:05:24.080Z,3.5965,-82.83,10,4.6,mb,,78,5.502,0.81,us,usb000sjyw,2015-01-06T23:49:47.040Z,"south of Panama",earthquake,7.5,1.9,0.095,36,reviewed,us,us
+2014-10-08T13:48:59.030Z,20.7215,144.7471,145.93,4.6,mb,,35,6.764,0.56,us,usb000sjyp,2015-01-06T23:49:47.040Z,"Maug Islands region, Northern Mariana Islands",earthquake,9.1,5.1,0.041,207,reviewed,us,us
+2014-10-08T11:15:39.400Z,5.3788,94.253,35,4.6,mb,,171,2.687,0.95,us,usb000sjxu,2015-01-06T23:49:47.040Z,"121 km W of Banda Aceh, Indonesia",earthquake,6.5,2,0.116,26,reviewed,us,us
+2014-10-08T11:06:26.460Z,7.461,94.2304,23.35,4.7,mb,,54,3.494,0.83,us,usb000snh4,2015-01-06T23:49:47.040Z,"211 km NW of Sabang, Indonesia",earthquake,8.3,4.6,0.11,29,reviewed,us,us
+2014-10-08T10:29:58.850Z,80.6283,-2.5068,10,4.9,mb,,45,3.091,0.65,us,usb000sjxl,2015-01-06T23:49:47.040Z,"north of Svalbard",earthquake,7.9,1.8,0.039,228,reviewed,us,us
+2014-10-08T10:26:06.630Z,3.5343,-82.7872,10,4.7,mb,,150,5.431,1.46,us,usb000sjxj,2015-01-06T23:49:47.040Z,"south of Panama",earthquake,8.4,1.9,0.051,128,reviewed,us,us
+2014-10-08T09:24:26.000Z,14.563,-92.492,82.7,4.7,mb,,,,1.38,us,usb000sjv6,2015-01-06T23:49:47.040Z,"19 km SSW of Puerto Madero, Mexico",earthquake,6.2,4.6,0.036,233,reviewed,unm,us
+2014-10-08T05:40:58.850Z,10.6272,-86.825,32.68,4.8,mb,,72,1.475,0.81,us,usb000sjtz,2015-01-06T23:49:46.040Z,"125 km WSW of San Juan del Sur, Nicaragua",earthquake,6.4,2.4,0.031,343,reviewed,us,us
+2014-10-08T05:17:54.670Z,30.3105,-41.8479,10,4.6,mb,,72,22.342,0.82,us,usb000sjtv,2015-01-06T23:49:46.040Z,"northern Mid-Atlantic Ridge",earthquake,11.7,1.9,0.08,67,reviewed,us,us
+2014-10-08T03:45:27.640Z,30.2923,-41.9055,10,4.5,mb,,101,22.335,0.35,us,usb000sngu,2015-01-06T23:49:46.040Z,"northern Mid-Atlantic Ridge",earthquake,8.6,1.9,0.221,10,reviewed,us,us
+2014-10-08T03:04:08.390Z,30.3137,-41.8857,10,5.6,mwc,,28,19.588,0.53,us,usb000sjt5,2022-05-03T17:04:23.012Z,"northern Mid-Atlantic Ridge",earthquake,10.1,1.8,,,reviewed,us,gcmt
+2014-10-08T02:40:53.110Z,23.8441,-108.3311,10,6.1,mww,,50,1.868,0.32,us,usb000sjt0,2022-07-27T04:25:54.911Z,"96 km SSW of Altata, Mexico",earthquake,5.4,1.8,,,reviewed,us,us
+2014-10-07T22:19:55.030Z,18.5566,146.1313,109.06,4.5,mb,,158,2.239,0.47,us,usb000snfu,2014-12-23T01:42:07.040Z,"Pagan region, Northern Mariana Islands",earthquake,10.2,10.1,0.128,19,reviewed,us,us
+2014-10-07T21:14:04.610Z,30.1975,102.9603,10,4.7,mb,,25,5.058,0.75,us,usb000sjqh,2024-01-17T21:08:48.453Z,"23 km N of Ya'an, China",earthquake,7.6,1.8,0.062,83,reviewed,us,us
+2014-10-07T20:49:57.430Z,-21.1771,171.4829,30.75,4.5,mb,,114,4.772,0.93,us,usb000snfr,2014-12-23T01:42:07.040Z,"292 km SE of Isangel, Vanuatu",earthquake,10.2,7.8,0.204,8,reviewed,us,us
+2014-10-07T20:21:27.870Z,-21.4707,171.4731,43.11,4.7,mb,,64,4.712,1.2,us,usb000sjpg,2025-12-22T17:00:01.358Z,"southeast of the Loyalty Islands",earthquake,8.9,8,0.118,25,reviewed,us,us
+2014-10-07T19:45:12.420Z,36.5254,70.8084,197.52,4.5,mb,,72,0.627,0.98,us,usb000sjng,2014-12-23T01:42:07.040Z,"37 km S of Jurm, Afghanistan",earthquake,5.1,5.6,0.127,22,reviewed,us,us
+2014-10-07T19:13:42.920Z,-7.0787,124.9831,502.76,4.5,mb,,52,2.752,1.01,us,usb000sk0r,2014-12-23T01:42:07.040Z,"171 km N of Maubara, Timor Leste",earthquake,10.8,10.5,0.191,10,reviewed,us,us
+2014-10-07T19:07:33.130Z,36.4139,143.2694,34.26,4.8,mb,,127,2.456,0.83,us,usb000sjmr,2014-12-23T01:42:07.040Z,"224 km ESE of Iwaki, Japan",earthquake,7.4,5.4,0.098,40,reviewed,us,us
+2014-10-07T18:29:38.040Z,51.307,178.799,37.1,4.5,mb,,,,1.45,us,usb000sjls,2023-07-24T17:50:48.505Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,5.5,5.3,0.054,108,reviewed,ak,us
+2014-10-07T18:08:09.430Z,23.6088,121.6137,30.1,4.7,mwr,,30,0.361,0.83,us,usb000sjli,2022-07-27T04:22:40.445Z,"40 km S of Hualien City, Taiwan",earthquake,4.5,4.1,0.065,23,reviewed,us,us
+2014-10-07T17:28:42.880Z,53.3925,159.9243,68.78,4.5,mb,,115,0.851,1.13,us,usb000snfv,2014-12-23T01:42:06.040Z,"93 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.9,6.8,0.145,15,reviewed,us,us
+2014-10-07T15:42:13.890Z,-6.7596,146.7533,112.73,4.7,mb,,65,2.658,0.91,us,usb000sjjd,2022-07-27T04:23:46.808Z,"27 km W of Lae, Papua New Guinea",earthquake,4.1,5.8,0.071,72,reviewed,us,us
+2014-10-07T15:00:06.550Z,18.8561,146.8181,59.69,4.9,mb,,35,2.714,0.71,us,usb000sjj5,2014-12-23T01:42:06.040Z,"Pagan region, Northern Mariana Islands",earthquake,8.8,5.6,0.046,186,reviewed,us,us
+2014-10-07T14:11:07.300Z,15.777,-96.44,41.9,4.6,mb,,,,0.96,us,usc000su5x,2014-12-23T01:42:06.040Z,"2 km ESE of San Roque, Mexico",earthquake,6.7,5.2,0.244,5,reviewed,unm,us
+2014-10-07T13:58:24.710Z,18.4529,121.3062,69.54,4.5,mb,,129,4.347,0.46,us,usb000snfp,2014-12-23T01:42:06.040Z,"3 km WSW of Pamplona, Philippines",earthquake,13.5,12.4,0.272,5,reviewed,us,us
+2014-10-07T13:49:39.720Z,23.3834,100.4702,8.51,6.1,mww,,23,2.7,0.8,us,usb000sjim,2022-07-27T04:20:20.159Z,"125 km SW of Jianshui, China",earthquake,6.3,3.1,,,reviewed,us,us
+2014-10-07T13:05:51.690Z,-20.0657,-70.9382,15.59,4.9,mww,,96,0.867,0.9,us,usb000sjig,2014-12-23T01:42:06.040Z,"83 km WNW of Iquique, Chile",earthquake,5,3.7,,,reviewed,us,us
+2014-10-07T12:33:22.790Z,-20.0157,-70.9857,11.86,5.3,mww,,99,0.912,0.92,us,usb000sji8,2025-12-22T17:23:04.963Z,"90 km WNW of Iquique, Chile",earthquake,3.5,3.1,,,reviewed,us,us
+2014-10-07T12:32:54.340Z,10.6568,-41.3497,10,4.7,mb,,83,12.47,0.41,us,usb000sng5,2014-12-23T01:42:06.040Z,"northern Mid-Atlantic Ridge",earthquake,11.7,1.9,0.195,8,reviewed,us,us
+2014-10-07T12:07:45.700Z,-1.1651,127.2765,36.41,4.5,mb,,86,1.926,1.1,us,usb000sji3,2014-12-23T01:42:06.040Z,"212 km S of Sofifi, Indonesia",earthquake,7.9,8.4,0.124,21,reviewed,us,us
+2014-10-07T10:22:30.750Z,64.5298,-17.1994,4,5.5,mww,,44,1.79,0.66,us,usb000sjhk,2022-05-03T17:04:09.682Z,"100 km WNW of Höfn, Iceland",earthquake,7.4,1.8,,,reviewed,us,us
+2014-10-07T08:55:43.490Z,-9.8829,160.9091,121.68,4.7,mb,,55,1.045,0.76,us,usb000sjg9,2025-12-22T16:49:48.750Z,"116 km ESE of Honiara, Solomon Islands",earthquake,8.8,5.5,0.051,127,reviewed,us,us
+2014-10-07T08:37:14.370Z,-24.1388,-67.1685,180.71,4.6,mb,,86,2.207,0.74,us,usb000sjg0,2014-12-23T01:42:06.040Z,"86 km W of San Antonio de los Cobres, Argentina",earthquake,11,11.4,0.386,3,reviewed,us,us
+2014-10-07T08:29:10.090Z,-6.8215,155.3398,35,4.6,mb,,68,4.101,0.92,us,usb000snfh,2014-12-23T01:42:06.040Z,"58 km SSW of Panguna, Papua New Guinea",earthquake,6.2,1.8,0.105,28,reviewed,us,us
+2014-10-07T08:03:17.740Z,13.7263,121.0824,29.41,4.7,mb,,128,0.399,1.31,us,usb000snfg,2022-07-27T05:33:03.408Z,"Mindoro, Philippines",earthquake,8.8,6.2,0.12,23,reviewed,us,us
+2014-10-07T06:05:56.520Z,6.2099,-77.5713,25.22,4.7,mb,,56,3.507,1.37,us,usb000sjfh,2014-12-23T01:42:06.040Z,"18 km W of Bahía Solano, Colombia",earthquake,6.7,4.2,0.044,170,reviewed,us,us
+2014-10-07T05:09:25.330Z,-30.0357,-177.4749,12.62,4.8,mb,,178,0.881,1.47,us,usb000sjfa,2014-12-23T01:42:06.040Z,"Kermadec Islands, New Zealand",earthquake,8.3,1.8,0.139,17,reviewed,us,us
+2014-10-07T05:09:10.000Z,-19.653,-69.769,109.2,5.4,mww,,,,1.19,us,usb000sjf7,2025-12-22T17:01:53.325Z,"73 km NNE of Iquique, Chile",earthquake,4.2,3.4,,,reviewed,guc,us
+2014-10-07T04:47:03.680Z,-15.9481,167.9234,164.4,4.5,mb,,175,6.249,0.74,us,usb000snf8,2014-12-23T01:42:05.040Z,"56 km ENE of Lakatoro, Vanuatu",earthquake,18.3,12,0.157,14,reviewed,us,us
+2014-10-07T04:28:55.660Z,11.5028,-85.7206,190.84,5.1,mb,,44,0.707,0.76,us,usb000sjf4,2025-12-22T17:00:00.047Z,"4 km SSW of Moyogalpa, Nicaragua",earthquake,6.4,4.2,0.026,512,reviewed,us,us
+2014-10-07T03:51:38.190Z,64.6614,-17.8463,7.7,4.7,mb,,108,1.497,0.31,us,usb000sjf2,2014-12-23T01:42:05.040Z,"114 km S of Akureyri, Iceland",earthquake,10.3,4.7,0.078,61,reviewed,us,us
+2014-10-06T23:44:56.720Z,-37.5219,78.1439,10,4.6,mb,,113,0.532,0.16,us,usb000sndk,2014-12-23T01:42:05.040Z,"Mid-Indian Ridge",earthquake,6.8,1.9,0.164,12,reviewed,us,us
+2014-10-06T23:17:22.890Z,0.7111,146.2718,10,4.7,mb,,95,2.946,0.61,us,usb000sndh,2014-12-23T01:42:05.040Z,"Federated States of Micronesia region",earthquake,7.2,1.9,0.114,25,reviewed,us,us
+2014-10-06T20:05:25.350Z,-22.7549,-176.2522,270.84,4.5,mb,,126,6.952,0.48,us,usb000sndg,2014-12-23T01:42:05.040Z,"205 km SSW of Vaini, Tonga",earthquake,21.2,10.9,0.104,28,reviewed,us,us
+2014-10-06T19:50:42.190Z,-60.4405,-49.8313,10,4.8,mb,,52,7.858,1.23,us,usb000sjau,2014-12-23T01:42:05.040Z,"Scotia Sea",earthquake,4.4,1.8,0.116,24,reviewed,us,us
+2014-10-06T19:03:36.860Z,64.6181,-17.4453,8.2,4.6,mb,,99,1.673,0.57,us,usb000sjah,2014-12-23T01:42:05.040Z,"114 km WNW of Höfn, Iceland",earthquake,9.2,4.4,0.061,89,reviewed,us,us
+2014-10-06T17:52:03.500Z,27.7416,141.7918,40.75,4.5,mb,,178,0.731,0.6,us,usb000sndd,2014-12-23T01:42:05.040Z,"Bonin Islands, Japan region",earthquake,16.2,16.2,0.243,6,reviewed,us,us
+2014-10-06T17:03:45.530Z,-56.2722,-27.2531,132.85,4.5,mb,,114,5.642,0.38,us,usb000sndn,2014-12-23T01:42:05.040Z,"South Sandwich Islands region",earthquake,15.2,10,0.145,15,reviewed,us,us
+2014-10-06T15:07:32.250Z,64.5494,-17.7548,7.98,4.5,mb,,97,1.55,0.71,us,usb000snd1,2014-12-23T01:42:05.040Z,"126 km WNW of Höfn, Iceland",earthquake,9.9,4.8,0.116,29,reviewed,us,us
+2014-10-06T14:39:47.380Z,-5.3158,133.6308,19.77,4.6,mb,,95,2.75,0.71,us,usb000sncy,2014-12-23T01:42:05.040Z,"103 km ENE of Tual, Indonesia",earthquake,7,6.5,0.546,2,reviewed,us,us
+2014-10-06T14:24:31.900Z,15.4253,147.3131,31.86,4.8,mb,,34,1.474,0.84,us,usb000sncw,2014-12-23T01:42:05.040Z,"169 km E of Saipan, Northern Mariana Islands",earthquake,4.5,5.3,0.143,23,reviewed,us,us
+2014-10-06T14:21:22.130Z,15.4292,147.2284,42.4,4.7,mb,,99,1.393,0.57,us,usb000sncx,2014-12-23T01:42:05.040Z,"160 km E of Saipan, Northern Mariana Islands",earthquake,5.8,7.5,0.134,24,reviewed,us,us
+2014-10-06T14:10:21.210Z,14.2611,93.1258,35.18,4.6,mb,,75,2.616,0.54,us,usb000snd2,2014-12-23T01:42:05.040Z,"286 km N of Bamboo Flat, India",earthquake,8.2,7.6,0.141,21,reviewed,us,us
+2014-10-06T14:04:05.570Z,15.4121,147.2265,4,5.7,mww,,17,1.389,0.77,us,usb000sj6k,2022-05-03T17:04:03.334Z,"159 km E of Saipan, Northern Mariana Islands",earthquake,7,1.7,,,reviewed,us,us
+2014-10-06T12:03:41.000Z,-31.33,-68.447,116,4.8,mww,,,,1.17,us,usb000sj5j,2022-07-27T04:14:38.117Z,"12 km NNE of San Martín, Argentina",earthquake,7.2,3.3,,,reviewed,sja,us
+2014-10-06T11:04:07.110Z,64.6403,-17.4566,10,4.6,mb,,90,1.666,0.92,us,usb000sj57,2014-12-23T01:42:04.040Z,"116 km WNW of Höfn, Iceland",earthquake,8.7,1.8,0.054,124,reviewed,us,us
+2014-10-06T09:41:54.590Z,-18.9917,-173.5269,10,4.7,mb,,88,3.406,1.33,us,usb000sncr,2014-12-23T01:42:04.040Z,"61 km SE of Neiafu, Tonga",earthquake,7.3,1.6,0.093,37,reviewed,us,us
+2014-10-06T09:33:07.260Z,-7.8471,116.6862,275.7,4.5,mb,,57,2.584,0.95,us,usb000sj4j,2014-12-23T01:42:04.040Z,"72 km N of Labuan Lombok, Indonesia",earthquake,7.3,7,0.103,31,reviewed,us,us
+2014-10-06T07:57:49.480Z,-24.4037,179.9033,523.51,4.6,mb,,63,5.196,1.41,us,usb000sj3c,2014-12-23T01:42:04.040Z,"south of the Fiji Islands",earthquake,10.8,5.7,0.055,114,reviewed,us,us
+2014-10-06T06:37:58.700Z,38.2524,142.0632,35,4.6,mb,,135,1.075,0.95,us,usb000sj2l,2014-12-23T01:42:04.040Z,"69 km ESE of Ishinomaki, Japan",earthquake,6,2,0.164,14,reviewed,us,us
+2014-10-06T06:33:59.020Z,27.283,130.1975,23.48,4.5,mb,,81,1.722,1.14,us,usb000sncp,2014-12-23T01:42:04.040Z,"139 km SSE of Naze, Japan",earthquake,7.4,6.7,0.18,11,reviewed,us,us
+2014-10-06T05:20:25.210Z,-5.1357,133.8363,22.36,4.5,mb,,71,2.712,1.1,us,usb000sj2b,2014-12-23T01:42:04.040Z,"131 km ENE of Tual, Indonesia",earthquake,5.2,4.9,0.128,20,reviewed,us,us
+2014-10-06T03:26:59.900Z,-40.1193,46.1449,10,5.1,mb,,30,7.559,0.71,us,usb000sj1x,2025-12-22T16:59:56.684Z,"Southwest Indian Ridge",earthquake,10.9,1.7,0.073,67,reviewed,us,us
+2014-10-06T01:14:31.570Z,-38.5632,176.4434,123.16,5.1,mww,,67,0.602,1.52,us,usb000sj1d,2025-12-22T16:59:55.578Z,"24 km WSW of Murupara, New Zealand",earthquake,5.6,3.6,,,reviewed,us,us
+2014-10-06T01:07:42.200Z,63.0585,172.2437,17.38,4.5,mb,,40,5.57,1.06,us,usb000sj1b,2014-12-23T01:42:04.040Z,"Chukotskiy Avtonomnyy Okrug, Russia",earthquake,8.1,4.2,0.052,120,reviewed,us,us
+2014-10-05T23:11:10.310Z,62.9926,172.1185,15.33,4.5,mb,,64,5.609,0.86,us,usb000sj0p,2014-12-23T01:42:04.040Z,"Chukotskiy Avtonomnyy Okrug, Russia",earthquake,8,4.1,0.058,94,reviewed,us,us
+2014-10-05T21:19:34.770Z,53.8544,171.005,24.91,4.8,mb,,94,2.173,0.27,us,usb000sizx,2014-12-23T01:42:03.040Z,"183 km NW of Attu Station, Alaska",earthquake,7.5,4.4,0.042,196,reviewed,us,us
+2014-10-05T17:16:47.100Z,-19.6964,-176.0692,10,5,mb,,87,5.83,1.05,us,usb000siza,2025-12-22T16:59:54.480Z,"180 km W of Pangai, Tonga",earthquake,10.1,1.5,0.13,21,reviewed,us,us
+2014-10-05T16:58:58.180Z,64.5896,-17.3642,10.74,4.9,mb,,63,6.174,1.14,us,usb000siz3,2014-12-23T01:42:03.040Z,"110 km WNW of Höfn, Iceland",earthquake,8.2,3.7,0.042,219,reviewed,us,us
+2014-10-05T16:31:58.050Z,-5.473,151.9668,56.9,4.5,mb,,73,1.288,0.72,us,usb000smv1,2014-12-23T01:42:03.040Z,"129 km SSW of Kokopo, Papua New Guinea",earthquake,8.5,3.4,0.118,28,reviewed,us,us
+2014-10-05T15:13:14.080Z,-50.0029,-7.6319,9.47,4.6,mb,,114,21.853,0.47,us,usb000smvi,2014-12-23T01:42:03.040Z,"southern Mid-Atlantic Ridge",earthquake,9.2,5,0.132,24,reviewed,us,us
+2014-10-05T15:09:16.650Z,37.4722,141.297,51.88,4.6,mb,,113,0.564,0.41,us,usb000smux,2014-12-23T01:42:03.040Z,"26 km E of Namie, Japan",earthquake,5.7,5.8,0.109,31,reviewed,us,us
+2014-10-05T15:06:12.540Z,21.0585,145.6808,35,4.6,mb,,97,16.139,0.7,us,usb000siyq,2014-12-23T01:42:03.040Z,"Mariana Islands region",earthquake,11.3,1.9,0.079,68,reviewed,us,us
+2014-10-05T14:52:32.400Z,-1.3122,132.4019,3.03,5.3,mwb,,18,1.218,0.83,us,usb000siyn,2024-06-16T23:47:31.968Z,"135 km ESE of Sorong, Indonesia",earthquake,6.3,2.9,0.059,28,reviewed,us,us
+2014-10-05T13:54:45.000Z,-4.4042,-76.3667,35.57,4.6,mb,,82,3.38,0.75,us,usb000siyl,2014-12-23T01:42:03.040Z,"58 km NE of Barranca, Peru",earthquake,8.6,6.3,0.066,87,reviewed,us,us
+2014-10-05T12:05:11.370Z,0.6676,98.6943,77.22,4.5,mb,,160,1.284,0.82,us,usb000siyb,2014-12-23T01:42:03.040Z,"101 km SW of Padangsidempuan, Indonesia",earthquake,5.1,7.7,0.106,27,reviewed,us,us
+2014-10-05T11:14:27.770Z,64.5776,-17.5548,9.43,4.5,mb,,111,1.631,0.92,us,usb000siy5,2014-12-23T01:42:03.040Z,"118 km WNW of Höfn, Iceland",earthquake,8.6,4.7,0.081,57,reviewed,us,us
+2014-10-05T11:05:29.910Z,38.8972,144.3508,22.26,4.6,mb,,136,2.98,1.03,us,usb000siy2,2014-12-23T01:42:03.040Z,"216 km ESE of Yamada, Japan",earthquake,8.9,5.6,0.137,17,reviewed,us,us
+2014-10-05T10:54:28.570Z,-56.038,-26.6503,10,4.5,mb,,127,5.907,0.6,us,usb000smvh,2014-12-23T01:42:03.040Z,"South Sandwich Islands region",earthquake,9.2,1.9,0.136,18,reviewed,us,us
+2014-10-05T09:36:22.320Z,-10.8342,161.8674,10,4.8,mb,,63,2.344,1.37,us,usb000sixu,2022-05-03T17:03:40.763Z,"42 km S of Kirakira, Solomon Islands",earthquake,8.9,1.4,0.069,71,reviewed,us,us
+2014-10-05T08:11:37.620Z,26.6871,129.7593,21.14,4.6,mb,,69,1.573,0.71,us,usb000sixl,2014-12-23T01:42:03.040Z,"176 km E of Nago, Japan",earthquake,6.1,5.7,0.085,44,reviewed,us,us
+2014-10-05T07:24:43.270Z,-49.7979,125.7688,10,5.5,mww,,34,16.364,0.9,us,usb000siwy,2022-05-03T18:18:32.788Z,"western Indian-Antarctic Ridge",earthquake,9.9,1.7,,,reviewed,us,us
+2014-10-05T05:16:16.770Z,-5.5568,152.1993,59.72,4.7,mb,,115,1.357,0.99,us,usb000siwk,2014-12-23T01:42:02.040Z,"134 km S of Kokopo, Papua New Guinea",earthquake,6.2,6.6,0.086,43,reviewed,us,us
+2014-10-05T02:03:36.310Z,-5.0895,133.856,22.52,4.6,mb,,65,2.686,0.89,us,usb000sivc,2014-12-23T01:42:02.040Z,"136 km ENE of Tual, Indonesia",earthquake,6.2,4.6,0.097,46,reviewed,us,us
+2014-10-05T00:01:00.710Z,-5.548,146.188,69.88,4.5,mb,,33,3.95,0.69,us,usb000siur,2014-12-23T01:42:02.040Z,"57 km SE of Madang, Papua New Guinea",earthquake,6,5.6,0.073,58,reviewed,us,us
+2014-10-04T21:28:22.580Z,26.8064,142.5272,33.46,4.7,mb,,112,0.42,1.03,us,usb000siu2,2014-12-23T01:42:02.040Z,"Bonin Islands, Japan region",earthquake,9.8,6.1,0.092,40,reviewed,us,us
+2014-10-04T21:18:08.160Z,1.4513,126.4332,43.46,5.1,mb,,37,1.151,1.19,us,usb000siu0,2022-05-03T17:07:15.250Z,"128 km NW of Ternate, Indonesia",earthquake,6.1,3.8,0.046,154,reviewed,us,us
+2014-10-04T20:58:50.620Z,15.4831,147.4776,20.66,4.5,mb,,76,1.639,0.63,us,usb000smtb,2014-12-23T01:42:02.040Z,"187 km E of Saipan, Northern Mariana Islands",earthquake,8.1,5.6,0.118,23,reviewed,us,us
+2014-10-04T19:16:36.000Z,17.418,-94.822,145.8,5.6,mww,,,,1.3,us,usb000sitc,2022-07-27T04:08:50.496Z,"13 km SW of Vicente Guerrero, Mexico",earthquake,4.9,0.3,,,reviewed,unm,us
+2014-10-04T18:55:09.730Z,64.6536,-17.5307,8.61,4.8,mb,,90,1.633,0.72,us,usb000sit7,2014-12-23T01:42:02.040Z,"117 km SSE of Akureyri, Iceland",earthquake,6.5,3,0.048,149,reviewed,us,us
+2014-10-04T18:44:34.080Z,10.9036,125.9934,73.57,4.6,mb,,129,5.872,0.94,us,usb000smt5,2014-12-23T01:42:02.040Z,"18 km E of Sulangan, Philippines",earthquake,9.9,7.3,0.084,46,reviewed,us,us
+2014-10-04T18:34:45.320Z,-14.2338,166.6114,10,5.3,mb,,63,1.335,1.15,us,usb000sit2,2022-05-03T17:03:35.576Z,"102 km NNW of Port-Olry, Vanuatu",earthquake,7.2,1.8,0.071,70,reviewed,us,us
+2014-10-04T17:50:32.930Z,31.4106,141.6044,10,4.5,mb,,121,2.278,0.78,us,usb000smt3,2014-12-23T01:42:02.040Z,"Izu Islands, Japan region",earthquake,5.2,1.9,0.15,16,reviewed,us,us
+2014-10-04T17:38:42.340Z,10.921,125.9606,63.68,5.2,mb,,37,3.845,0.87,us,usb000siss,2025-12-22T16:59:53.379Z,"14 km E of Sulangan, Philippines",earthquake,3.7,4.6,0.044,175,reviewed,us,us
+2014-10-04T16:07:40.970Z,13.7634,-88.7865,200.88,4.5,mb,,82,0.439,0.67,us,usb000sisc,2014-12-23T01:42:02.040Z,"6 km ENE of San Sebastián, El Salvador",earthquake,4.6,5.6,0.074,55,reviewed,us,us
+2014-10-04T15:38:47.860Z,35.188,-35.514,10,4.96,mw,,,,,iscgem,iscgem605725124,2025-12-22T17:01:49.022Z,"northern Mid-Atlantic Ridge",earthquake,,3.3,0.1,,reviewed,iscgem,iscgem
+2014-10-04T13:57:19.750Z,1.5725,126.607,36.61,4.6,mb,,112,1.099,0.94,us,usb000sirv,2014-12-23T01:42:01.040Z,"122 km NW of Ternate, Indonesia",earthquake,7.7,7.5,0.098,33,reviewed,us,us
+2014-10-04T12:45:42.270Z,-7.3297,128.4393,170.63,4.6,mb,,29,2.907,0.49,us,usb000sirm,2014-12-23T01:42:01.040Z,"206 km NE of Lospalos, Timor Leste",earthquake,7,6.6,0.089,40,reviewed,us,us
+2014-10-04T12:27:56.040Z,35.1004,26.2324,60.7,4.9,mb,,75,0.88,0.85,us,usb000sirk,2014-12-23T01:42:01.040Z,"11 km S of Palekastro, Greece",earthquake,6.4,5.8,0.051,127,reviewed,us,us
+2014-10-04T12:07:36.860Z,-5.878,131.5533,141.98,4.5,mb,,146,2.106,0.71,us,usb000sirf,2014-12-23T01:42:01.040Z,"135 km WSW of Tual, Indonesia",earthquake,8.5,11,0.157,14,reviewed,us,us
+2014-10-04T12:05:22.630Z,64.6203,-17.5307,9.16,4.9,mb,,60,1.637,0.77,us,usb000sird,2022-05-03T17:03:34.376Z,"118 km WNW of Höfn, Iceland",earthquake,7.6,3.9,0.038,252,reviewed,us,us
+2014-10-04T09:27:22.630Z,-6.4317,130.9411,70.71,4.7,mb,,39,1.581,1.14,us,usb000siqy,2014-12-23T01:42:01.040Z,"219 km WSW of Tual, Indonesia",earthquake,6.2,5.9,0.088,41,reviewed,us,us
+2014-10-04T07:22:19.050Z,-5.325,152.4279,48.71,4.5,mb,,80,1.156,0.41,us,usb000smsn,2014-12-23T01:42:01.040Z,"109 km S of Kokopo, Papua New Guinea",earthquake,9.8,15.5,0.145,15,reviewed,us,us
+2014-10-04T05:57:01.480Z,64.5313,-17.7787,8.35,4.6,mb,,82,1.543,0.72,us,usb000siq7,2014-12-23T01:42:01.040Z,"127 km WNW of Höfn, Iceland",earthquake,6.8,4.4,0.058,103,reviewed,us,us
+2014-10-04T04:59:39.050Z,41.1414,47.9386,50.09,4.8,mb,,39,3.361,0.98,us,usb000siq4,2022-05-03T17:03:32.894Z,"19 km NNE of Qutqashen, Azerbaijan",earthquake,7.5,5.9,0.059,110,reviewed,us,us
+2014-10-04T04:52:10.670Z,-14.8977,166.881,7.7,4.5,mb,,55,0.628,1.12,us,usb000smsi,2014-12-23T01:42:01.040Z,"26 km NW of Port-Olry, Vanuatu",earthquake,8.2,4.8,0.27,11,reviewed,us,us
+2014-10-04T03:36:33.210Z,6.7622,-72.9688,166.92,4.7,mb,,46,2.332,0.94,us,usb000sipu,2022-07-27T04:02:27.668Z,"1 km NE of Cepitá, Colombia",earthquake,5.6,5.7,0.042,208,reviewed,us,us
+2014-10-04T03:22:18.320Z,5.4118,-77.6988,44.29,4.5,mb,,60,3.411,1.14,us,usb000sipr,2014-12-23T01:42:01.040Z,"57 km SW of Nuquí, Colombia",earthquake,8.5,7,0.071,78,reviewed,us,us
+2014-10-04T03:02:54.920Z,38.2443,88.8686,10,4.8,mb,,120,5.633,1.05,us,usb000smsg,2014-12-23T01:42:01.040Z,"southern Xinjiang, China",earthquake,10.6,1.9,0.392,5,reviewed,us,us
+2014-10-04T02:24:33.670Z,64.362,-17.744,8.01,4.7,mb,,74,1.595,0.82,us,usb000sipc,2014-12-23T01:42:00.040Z,"123 km W of Höfn, Iceland",earthquake,7.8,4,0.063,102,reviewed,us,us
+2014-10-04T00:34:00.370Z,44.6057,147.9509,98.08,5,mb,,66,3.873,0.76,us,usb000sip0,2014-12-23T01:42:00.040Z,"69 km S of Kuril’sk, Russia",earthquake,6.5,4.4,0.031,367,reviewed,us,us
+2014-10-03T23:05:09.280Z,-5.0778,133.8525,30.84,4.5,mb,,43,3.842,0.84,us,usb000sina,2014-12-23T01:42:00.040Z,"136 km ENE of Tual, Indonesia",earthquake,7,4.7,0.086,42,reviewed,us,us
+2014-10-03T22:40:44.100Z,-5.35,151.9658,63.05,4.5,mb,,73,1.168,0.73,us,usb000sin1,2014-12-23T01:42:00.040Z,"116 km SSW of Kokopo, Papua New Guinea",earthquake,6.2,7.5,0.096,35,reviewed,us,us
+2014-10-03T22:20:45.530Z,34.4354,26.3013,15.49,5.1,mww,,42,1.314,0.79,us,usb000simv,2022-05-03T18:18:30.132Z,"81 km SE of Ierápetra, Greece",earthquake,6.2,3.6,,,reviewed,us,us
+2014-10-03T22:02:47.920Z,64.3133,-18.2422,15.07,4.5,mb,,103,1.403,1.03,us,usb000smeu,2014-12-23T01:42:00.040Z,"139 km NE of Vestmannaeyjar, Iceland",earthquake,9.6,1.3,0.128,19,reviewed,us,us
+2014-10-03T21:25:26.710Z,-5.4427,152.047,50.36,4.9,mb,,63,1.248,0.95,us,usb000simc,2022-05-03T17:03:31.363Z,"124 km SSW of Kokopo, Papua New Guinea",earthquake,7,5.6,0.063,84,reviewed,us,us
+2014-10-03T21:22:19.600Z,-5.4381,152.0207,55.9,4.7,mb,,41,1.246,0.8,us,usb000simd,2014-12-23T01:42:00.040Z,"124 km SSW of Kokopo, Papua New Guinea",earthquake,6.9,5.6,0.064,82,reviewed,us,us
+2014-10-03T21:00:53.210Z,-10.2604,161.5071,83.44,4.8,mb,,61,1.74,0.91,us,usb000sily,2014-12-23T01:42:00.040Z,"50 km WNW of Kirakira, Solomon Islands",earthquake,9.4,7,0.098,35,reviewed,us,us
+2014-10-03T19:32:59.430Z,12.8112,124.1183,117.04,4.5,mb,,117,3.35,0.62,us,usb000smef,2014-12-23T01:42:00.040Z,"6 km SSW of Barcelona, Philippines",earthquake,8.6,3.1,0.091,36,reviewed,us,us
+2014-10-03T18:49:32.690Z,64.6788,-17.5131,7.63,4.5,mb,,105,1.639,0.6,us,usb000smej,2014-12-23T01:42:00.040Z,"115 km SSE of Akureyri, Iceland",earthquake,8,4.8,0.144,17,reviewed,us,us
+2014-10-03T18:28:24.930Z,-21.007,-174.198,4.9,5.3,mb,,37,8.87,0.96,us,usb000sijp,2025-12-22T17:01:11.405Z,"86 km ENE of ‘Ohonua, Tonga",earthquake,9.5,2.9,0.045,181,reviewed,us,us
+2014-10-03T17:01:14.940Z,-61.8671,-56.8817,12.78,4.8,mb,,90,4.353,0.81,us,usb000smed,2014-12-23T01:42:00.040Z,"South Shetland Islands",earthquake,7.5,3.9,0.148,17,reviewed,us,us
+2014-10-03T15:12:11.700Z,37.9353,21.7652,17.5,4.7,mww,,,,1.41,us,usb000sihx,2022-07-27T03:57:55.276Z,"18 km SE of Káto Mazaráki, Greece",earthquake,6,3.1,,,reviewed,the,us
+2014-10-03T15:02:41.150Z,-23.2938,-176.5981,56.73,4.9,mb,,87,6.045,1.11,us,usb000sihu,2014-12-23T01:42:00.040Z,"274 km SSW of Vaini, Tonga",earthquake,9.2,3.8,0.082,49,reviewed,us,us
+2014-10-03T14:58:28.960Z,48.585,153.4223,153.75,4.5,mb,,134,5.276,1.07,us,usb000sihn,2014-12-23T01:42:00.040Z,"Kuril Islands",earthquake,11.3,7.9,0.083,45,reviewed,us,us
+2014-10-03T12:42:54.700Z,64.6141,-17.5472,10,4.7,mb,,88,1.63,0.76,us,usb000sih2,2014-12-23T01:42:00.040Z,"119 km WNW of Höfn, Iceland",earthquake,7.8,1.8,0.05,139,reviewed,us,us
+2014-10-03T10:41:50.000Z,-31.387,-69.008,119,4.5,mb,,,,1.08,us,usb000sige,2014-12-23T01:41:59.040Z,"31 km NW of Villa Basilio Nievas, Argentina",earthquake,8,4.6,0.054,117,reviewed,sja,us
+2014-10-03T08:05:44.270Z,11.3267,122.1187,19.45,5.5,mwb,,39,2.99,0.64,us,usb000sif9,2022-07-27T03:56:17.434Z,"7 km E of San Francisco, Philippines",earthquake,6.8,3.1,0.075,17,reviewed,us,us
+2014-10-03T07:50:54.310Z,5.4559,126.2057,75.23,4.7,mb,,116,1.719,0.56,us,usb000sifi,2014-12-23T01:41:59.040Z,"80 km SE of Caburan, Philippines",earthquake,8.6,7.9,0.089,40,reviewed,us,us
+2014-10-03T07:40:12.310Z,-15.9786,-173.1821,42.25,4.5,mb,,101,2.464,0.86,us,usb000smdw,2014-12-23T01:41:59.040Z,"65 km E of Hihifo, Tonga",earthquake,7.6,9.5,0.205,8,reviewed,us,us
+2014-10-03T05:50:19.770Z,-32.0358,-178.7024,24.45,4.7,mb,,129,2.86,0.49,us,usb000sme0,2014-12-23T01:41:59.040Z,"south of the Kermadec Islands",earthquake,9.4,4.7,0.13,20,reviewed,us,us
+2014-10-03T05:37:18.010Z,4.7434,-82.6095,10,5.3,mww,,68,5.184,0.71,us,usb000siea,2025-12-22T16:59:51.136Z,"south of Panama",earthquake,6.9,1.8,,,reviewed,us,us
+2014-10-03T05:36:14.130Z,-4.1641,142.426,125.93,4.9,mb,,58,2.374,0.61,us,usb000sie8,2014-12-23T01:41:59.040Z,"43 km W of Ambunti, Papua New Guinea",earthquake,4.9,8.1,0.087,42,reviewed,us,us
+2014-10-03T05:26:29.940Z,-9.4264,110.3297,60.7,4.5,mb,,92,1.516,0.67,us,usb000smdq,2014-12-23T01:41:59.040Z,"163 km S of Pundong, Indonesia",earthquake,4.9,9.3,0.113,25,reviewed,us,us
+2014-10-03T01:41:37.550Z,64.6103,-17.5157,10,4.8,mb,,60,1.644,0.73,us,usb000sid1,2014-12-23T01:41:59.040Z,"117 km WNW of Höfn, Iceland",earthquake,6.1,1.8,0.046,178,reviewed,us,us
+2014-10-03T00:57:30.710Z,40.1565,142.7657,30,5.5,mww,,20,1.88,0.79,us,usb000sicw,2022-07-27T03:50:27.015Z,"90 km NE of Miyako, Japan",earthquake,6.3,1.7,,,reviewed,us,us
+2014-10-03T00:36:23.950Z,-16.5282,-174.8748,165.29,4.6,mb,,104,3.964,1.29,us,usb000smeq,2014-12-23T01:41:58.040Z,"131 km WSW of Hihifo, Tonga",earthquake,9.8,8.5,0.157,14,reviewed,us,us
+2014-10-02T22:52:15.390Z,27.4538,128.5073,60.93,4.5,mb,,79,4.382,0.98,us,usb000sm0p,2014-12-23T01:41:58.040Z,"106 km NNE of Nago, Japan",earthquake,10,8.5,0.15,14,reviewed,us,us
+2014-10-02T22:20:29.920Z,-62.5415,-158.0021,10,4.6,mb,,158,19.622,0.63,us,usb000sm0n,2014-12-23T01:41:58.040Z,"Pacific-Antarctic Ridge",earthquake,12.9,1.9,0.172,11,reviewed,us,us
+2014-10-02T22:15:42.500Z,-16.5681,-177.5337,416.09,4.6,mb,,31,4.378,0.91,us,usb000sias,2014-12-23T01:41:58.040Z,"257 km SSE of Alo, Wallis and Futuna",earthquake,10.5,5.8,0.039,211,reviewed,us,us
+2014-10-02T21:33:55.810Z,-8.9048,157.7281,10,4.9,mb,,47,2.254,0.67,us,usb000si9r,2014-12-23T01:41:58.040Z,"131 km SE of Gizo, Solomon Islands",earthquake,6.5,1.8,0.058,96,reviewed,us,us
+2014-10-02T16:13:24.470Z,15.1343,120.7411,203.56,4.7,mb,,64,1.043,0.8,us,usb000si6f,2014-12-23T01:41:58.040Z,"3 km WSW of Arayat, Philippines",earthquake,7.1,4.7,0.048,138,reviewed,us,us
+2014-10-02T15:56:32.070Z,36.3702,97.7681,12.28,5.1,mwb,,20,8.673,0.66,us,usb000si6c,2022-05-03T17:03:08.982Z,"northern Qinghai, China",earthquake,7,3.6,0.089,12,reviewed,us,us
+2014-10-02T14:09:48.000Z,-23.088,-69.188,82.1,4.6,mb,,,,1.89,us,usb000si4l,2014-12-23T01:41:58.040Z,"74 km SSW of Calama, Chile",earthquake,6.4,4.9,0.194,9,reviewed,guc,us
+2014-10-02T13:51:00.940Z,-18.1523,-178.8992,547.39,4.7,mb,,39,8.041,0.81,us,usb000si4i,2014-12-23T01:41:58.040Z,"189 km E of Levuka, Fiji",earthquake,7.4,6.5,0.077,57,reviewed,us,us
+2014-10-02T13:27:48.810Z,64.4518,-17.8099,9.18,4.5,mb,,85,1.545,1.21,us,usb000si4d,2014-12-23T01:41:57.040Z,"127 km W of Höfn, Iceland",earthquake,6.8,3.2,0.079,54,reviewed,us,us
+2014-10-02T12:57:05.750Z,52.3188,158.0527,143,5.7,mww,,24,0.793,0.88,us,usb000si49,2022-07-27T03:44:10.061Z,"72 km SSW of Vilyuchinsk, Russia",earthquake,4.6,1.8,,,reviewed,us,us
+2014-10-02T07:59:58.050Z,-7.405,128.7368,148.09,4.6,mb,,76,2.603,0.98,us,usb000si34,2014-12-23T01:41:57.040Z,"228 km ENE of Lospalos, Timor Leste",earthquake,9.2,8.2,0.092,37,reviewed,us,us
+2014-10-02T07:42:49.770Z,-17.7286,-178.4006,561.8,4.5,mb,,120,3.38,0.83,us,usb000si30,2014-12-23T01:41:57.040Z,"244 km E of Levuka, Fiji",earthquake,11.8,7.4,0.104,29,reviewed,us,us
+2014-10-02T07:02:05.150Z,-20.9311,-174.2899,10,5.1,mb,,44,8.909,0.76,us,usb000si2u,2025-12-22T17:01:16.515Z,"81 km ENE of ‘Ohonua, Tonga",earthquake,10.7,1.7,0.044,187,reviewed,us,us
+2014-10-02T06:39:35.110Z,64.634,-17.4635,7.5,4.6,mb,,69,1.664,0.62,us,usb000si2s,2014-12-23T01:41:57.040Z,"116 km WNW of Höfn, Iceland",earthquake,7.3,4,0.049,160,reviewed,us,us
+2014-10-02T06:32:56.690Z,-11.3355,164.3752,10,4.5,mb,,213,4.746,0.43,us,usb000slzw,2014-12-23T01:41:57.040Z,"169 km WSW of Lata, Solomon Islands",earthquake,13.2,2,0.27,5,reviewed,us,us
+2014-10-02T05:32:36.150Z,38.4099,141.8047,52.45,4.6,mb,,96,0.965,0.48,us,usb000si2j,2014-12-23T01:41:57.040Z,"44 km E of Ishinomaki, Japan",earthquake,5.4,6.4,0.109,28,reviewed,us,us
+2014-10-02T01:27:22.060Z,-24.5057,-179.9794,524.26,4.5,mb,,118,6.973,0.76,us,usb000si24,2014-12-23T01:41:57.040Z,"south of the Fiji Islands",earthquake,13.3,8.1,0.098,32,reviewed,us,us
+2014-10-02T00:37:01.600Z,64.5978,-17.6197,8.27,4.9,mb,,63,1.601,0.45,us,usb000si1b,2014-12-23T01:41:57.040Z,"122 km WNW of Höfn, Iceland",earthquake,6.7,3.8,0.045,163,reviewed,us,us
+2014-10-02T00:13:39.470Z,-21.1,-174.4863,10,5,mb,,76,17.764,0.42,us,usb000si16,2025-12-22T16:59:45.574Z,"54 km ENE of ‘Ohonua, Tonga",earthquake,10.3,1.7,0.055,111,reviewed,us,us
+2014-10-01T21:20:16.350Z,-60.092,-26.0956,35,4.6,mb,,64,14.854,0.88,us,usb000skrq,2014-12-23T01:41:57.040Z,"South Sandwich Islands region",earthquake,8.1,1.9,0.151,15,reviewed,us,us
+2014-10-01T19:20:11.970Z,31.4223,-41.0399,11.37,5.1,mb,,68,20.104,0.97,us,usb000shxb,2025-12-22T16:59:44.388Z,"northern Mid-Atlantic Ridge",earthquake,10.5,3.4,0.028,440,reviewed,us,us
+2014-10-01T18:06:58.960Z,26.7797,129.9067,32.26,4.6,mb,,128,1.52,0.56,us,usb000skrz,2014-12-23T01:41:57.040Z,"180 km SSE of Naze, Japan",earthquake,10.7,6.2,0.206,8,reviewed,us,us
+2014-10-01T17:59:53.890Z,64.6446,-17.5005,8.6,4.6,mb,,107,1.647,0.53,us,usb000shuf,2014-12-23T01:41:57.040Z,"118 km WNW of Höfn, Iceland",earthquake,8,4.1,0.052,126,reviewed,us,us
+2014-10-01T16:49:20.920Z,38.5901,69.5866,15.55,4.6,mb,,51,0.342,1.22,us,usb000shtw,2014-12-23T01:41:57.040Z,"17 km SW of Obigarm, Tajikistan",earthquake,4.6,4.5,0.07,81,reviewed,us,us
+2014-10-01T16:19:02.600Z,-16.3784,-172.1571,42.75,4.7,mb,,259,20.976,0.3,us,usb000shtd,2014-12-23T01:41:56.040Z,"181 km ESE of Hihifo, Tonga",earthquake,24.9,14.3,0.194,18,reviewed,us,us
+2014-10-01T15:37:29.080Z,6.7047,-72.9661,168.68,4.6,mb,,40,2.287,0.63,us,usb000shsx,2022-07-27T03:39:20.337Z,"5 km S of Cepitá, Colombia",earthquake,7.4,5.3,0.036,242,reviewed,us,us
+2014-10-01T15:01:33.190Z,12.3951,-88.3146,35,4.8,mb,,96,1.288,0.84,us,usb000shqq,2014-12-23T01:41:56.040Z,"93 km SSW of Intipucá, El Salvador",earthquake,6.8,1.9,0.04,217,reviewed,us,us
+2014-10-01T14:47:42.790Z,4.2421,126.2062,79.07,4.5,mb,,58,2.877,0.79,us,usb000shql,2014-12-23T01:41:56.040Z,"152 km SSE of Sarangani, Philippines",earthquake,8.5,6.4,0.076,59,reviewed,us,us
+2014-10-01T11:47:01.640Z,12.3056,-88.4221,47.05,4.6,mb,,147,1.412,0.85,us,usb000shnz,2014-12-23T01:41:56.040Z,"105 km SSW of Chirilagua, El Salvador",earthquake,6.2,8.8,0.041,195,reviewed,us,us
+2014-10-01T10:58:25.710Z,12.2435,-88.4645,35,4.8,mb,,90,1.47,0.86,us,usb000shnp,2014-12-23T01:41:56.040Z,"113 km SSW of Chirilagua, El Salvador",earthquake,6.1,2,0.036,255,reviewed,us,us
+2014-10-01T06:08:32.650Z,-16.6493,-67.5513,16.67,4.9,mb,,59,0.662,1.34,us,usb000shln,2022-07-27T03:37:20.456Z,"26 km S of Chulumani, Bolivia",earthquake,6.5,3.5,0.059,98,reviewed,us,us
+2014-10-01T03:38:51.760Z,-6.0706,149.5329,42,6,mww,,19,3.217,0.61,us,usb000shl2,2024-06-16T23:47:26.894Z,"15 km N of Kandrian, Papua New Guinea",earthquake,4.8,1.7,,,reviewed,us,us
+2014-10-01T02:44:47.560Z,64.5609,-17.7804,7.94,4.6,mb,,106,1.537,0.65,us,usb000skr1,2014-12-23T01:41:56.040Z,"125 km S of Akureyri, Iceland",earthquake,8.7,4.3,0.122,24,reviewed,us,us
+2014-10-01T02:41:01.480Z,52.1881,151.7961,548.56,4.8,mb,,32,3.711,0.26,us,usb000shkb,2025-12-22T16:59:43.189Z,"Sea of Okhotsk",earthquake,8.6,5.7,0.024,563,reviewed,us,us
+2014-10-01T01:23:29.420Z,28.3998,102.7906,9.32,5.1,mb,,26,3.263,0.41,us,usb000shjw,2022-07-26T23:06:30.360Z,"76 km NE of Xichang, China",earthquake,6.7,3.2,0.046,164,reviewed,us,us

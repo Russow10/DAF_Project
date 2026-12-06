@@ -1,0 +1,835 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2011-04-30T23:32:29.100Z,1.407,132.681,14.1,4.6,mb,54,77.4,,1.03,us,usp000j0uc,2014-11-07T01:44:39.703Z,"247 km SE of Tobi Village, Palau",earthquake,,26.2,,23,reviewed,us,us
+2011-04-30T22:36:01.090Z,15.196,42.242,10,4.5,mb,82,55.4,,0.96,us,usp000j0u9,2014-11-07T01:44:39.688Z,"88 km WNW of Al ?udaydah, Yemen",earthquake,,,,40,reviewed,us,us
+2011-04-30T21:46:55.580Z,13.192,-89.655,69.3,4.7,mwr,125,71.6,,1.28,us,usp000j0u8,2022-07-19T13:57:41.432Z,"48 km SSE of Acajutla, El Salvador",earthquake,,6.1,,,reviewed,us,us
+2011-04-30T18:08:48.120Z,39.818,143.552,18.1,4.5,mb,83,126.9,,0.91,us,usp000j0u6,2014-11-07T01:44:39.670Z,"139 km E of Miyako, Japan",earthquake,,13.7,,30,reviewed,us,us
+2011-04-30T17:11:59.790Z,36.322,140.796,27.2,4.9,mb,180,105.8,,0.95,us,usp000j0u3,2014-11-07T01:44:39.647Z,"19 km E of ?arai, Japan",earthquake,,9.8,,100,reviewed,us,us
+2011-04-30T17:00:36.050Z,-21.729,-174.818,35,5.1,mb,16,96.7,,1.1,us,usp000j0u1,2014-11-07T01:44:39.643Z,"45 km SSE of ‘Ohonua, Tonga",earthquake,,,,9,reviewed,us,us
+2011-04-30T15:49:40.000Z,-6.92,-77.1,45,4.5,mb,32,56.6,,,us,usp000j0u0,2014-11-07T01:44:39.640Z,"36 km W of Saposoa, Peru",earthquake,,,,4,reviewed,lim,us
+2011-04-30T14:07:20.730Z,55.862,162.098,59.1,4.8,mb,172,108.7,,0.96,us,usp000j0ty,2014-11-07T01:44:39.625Z,"47 km SSW of Ust’-Kamchatsk Staryy, Russia",earthquake,,5.6,,101,reviewed,us,us
+2011-04-30T12:21:01.520Z,-17.959,168.07,65,4.6,mb,32,70.3,,1.38,us,usp000j0tw,2014-11-07T01:44:39.619Z,"35 km SW of Port-Vila, Vanuatu",earthquake,,13.2,,18,reviewed,us,us
+2011-04-30T12:04:43.620Z,-11.99,166.719,35,4.7,mb,29,91.7,,1.09,us,usp000j0tv,2014-11-07T01:44:39.616Z,"172 km SE of Lata, Solomon Islands",earthquake,,,,7,reviewed,us,us
+2011-04-30T11:33:26.910Z,37.33,143.78,35,4.5,mb,11,141,,1.32,us,usp000j0tu,2014-11-07T01:44:39.615Z,"246 km E of Namie, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-30T11:13:51.070Z,35.146,141.585,22.9,5,mwc,135,113.9,,1.08,us,usp000j0tr,2025-12-22T16:01:46.530Z,"94 km SE of Hasaki, Japan",earthquake,,12,,,reviewed,us,gcmt
+2011-04-30T10:21:44.690Z,36.823,141.251,19.5,4.8,mb,21,128.1,,0.92,us,usp000j0tp,2014-11-07T01:44:39.595Z,"41 km SE of Iwaki, Japan",earthquake,,21.6,,1,reviewed,us,us
+2011-04-30T10:08:29.700Z,37.081,142.598,10,4.6,mb,27,121.2,,0.65,us,usp000j0tn,2014-11-07T01:44:39.572Z,"148 km ESE of Namie, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-30T09:10:53.280Z,-12.049,166.576,86.2,4.8,mb,18,91.1,,0.7,us,usp000j0tm,2014-11-07T01:44:39.569Z,"169 km SSE of Lata, Solomon Islands",earthquake,,9.7,,2,reviewed,us,us
+2011-04-30T09:03:39.060Z,-5.269,146.452,179.8,4.7,mb,57,36.3,,0.87,us,usp000j0tk,2014-11-07T01:44:39.563Z,"73 km E of Madang, Papua New Guinea",earthquake,,5.4,,9,reviewed,us,us
+2011-04-30T08:35:38.840Z,24.616,121.845,78.6,5.1,mwr,149,42.1,,0.97,us,usp000j0th,2022-07-19T13:56:15.281Z,"18 km SSE of Yilan, Taiwan",earthquake,,3.2,,,reviewed,us,us
+2011-04-30T08:19:16.710Z,6.854,-82.33,12,6.1,mww,377,59,,1.24,us,usp000j0tf,2022-04-08T21:50:44.015Z,"143 km SSE of Punta de Burica, Panama",earthquake,,,,,reviewed,us,us
+2011-04-30T07:44:29.830Z,-16.102,-173.288,10,4.5,mb,24,66.4,,1.3,us,usp000j0tc,2014-11-07T01:44:39.480Z,"56 km ESE of Hihifo, Tonga",earthquake,,,,6,reviewed,us,us
+2011-04-30T06:39:55.020Z,15.001,42.063,10,4.6,mb,62,105.1,,0.7,us,usp000j0t8,2014-11-07T01:44:39.471Z,"98 km WNW of Al ?udaydah, Yemen",earthquake,,,,24,reviewed,us,us
+2011-04-30T06:06:52.070Z,37.45,143.582,35,4.6,mb,47,120.2,,1.14,us,usp000j0t5,2014-11-07T01:44:39.458Z,"227 km ESE of Ishinomaki, Japan",earthquake,,,,15,reviewed,us,us
+2011-04-30T06:04:25.980Z,36.751,141.057,44.1,4.8,mb,165,107.5,,0.78,us,usp000j0t4,2014-11-07T01:44:39.446Z,"27 km E of Kitaibaraki, Japan",earthquake,,4.6,,89,reviewed,us,us
+2011-04-30T05:47:01.930Z,37.387,141.2,40.2,4.7,mb,176,67.2,,0.86,us,usp000j0t3,2014-11-07T01:44:39.433Z,"20 km ESE of Namie, Japan",earthquake,,4.8,,104,reviewed,us,us
+2011-04-30T05:45:35.040Z,-3.262,148.625,8,5.7,mww,167,19.5,,1,us,usp000j0t2,2022-04-08T21:50:45.116Z,"202 km SE of Lorengau, Papua New Guinea",earthquake,,,,,reviewed,us,us
+2011-04-30T05:06:35.860Z,36.785,141.067,38.8,5.1,mwc,356,74.8,,0.72,us,usp000j0sz,2022-04-08T22:16:48.405Z,"28 km E of Kitaibaraki, Japan",earthquake,,4,,,reviewed,us,gcmt
+2011-04-30T03:10:07.990Z,-19.35,167.63,24.2,4.6,mb,29,75.9,,1.28,us,usp000j0su,2014-11-07T01:44:39.351Z,"174 km W of Isangel, Vanuatu",earthquake,,30.5,,9,reviewed,us,us
+2011-04-30T03:02:59.570Z,-19.367,167.95,10,4.7,mb,23,121.1,,0.83,us,usp000j0st,2014-11-07T01:44:39.349Z,"141 km W of Isangel, Vanuatu",earthquake,,,,8,reviewed,us,us
+2011-04-30T01:54:28.720Z,39.652,142.13,69.2,4.6,mb,67,118.1,,0.83,us,usp000j0sr,2014-11-07T01:44:39.342Z,"16 km E of Miyako, Japan",earthquake,,4.8,,20,reviewed,us,us
+2011-04-30T01:07:16.820Z,30.758,-105.751,10,4.6,md,30,131.4,,0.72,us,usp000j0sp,2014-11-07T01:44:39.334Z,"54 km SSE of Porvenir, Mexico",earthquake,,,,,reviewed,us,unm
+2011-04-29T22:31:58.310Z,28.738,-113.125,10,5.2,mwr,267,80.4,,1.42,us,usp000j0sj,2022-04-08T21:46:21.111Z,"69 km ENE of San Luis, Mexico",earthquake,,,,,reviewed,us,us
+2011-04-29T22:19:33.370Z,38.859,141.916,59.2,5.2,mwc,292,48.1,,0.89,us,usp000j0sf,2022-04-08T21:46:19.864Z,"29 km SE of ?funato, Japan",earthquake,,3.8,,,reviewed,us,gcmt
+2011-04-29T20:42:10.610Z,37.538,142.359,24,4.8,mb,132,64.9,,0.89,us,usp000j0se,2014-11-07T01:44:39.270Z,"120 km E of Namie, Japan",earthquake,,9.2,,50,reviewed,us,us
+2011-04-29T20:24:34.410Z,-3.528,100.631,24.9,5.3,mwc,154,101.7,,1.01,us,usp000j0sd,2022-04-08T21:46:13.011Z,"183 km SSW of Sungai Penuh, Indonesia",earthquake,,10.6,,,reviewed,us,gcmt
+2011-04-29T20:03:36.150Z,-5.032,128.966,14.2,4.8,mb,61,31.4,,1.32,us,usp000j0sc,2014-11-07T01:44:39.253Z,"171 km SSE of Ambon, Indonesia",earthquake,,17.9,,28,reviewed,us,us
+2011-04-29T20:02:17.710Z,19.743,-64.456,43.3,4.9,mb,91,48,,1.41,us,usp000j0sb,2014-11-07T01:44:39.242Z,"160 km NNE of Cruz Bay, U.S. Virgin Islands",earthquake,,5.6,,67,reviewed,us,us
+2011-04-29T19:08:04.060Z,-43.175,172.008,8.7,4.8,mwr,83,75.5,,,us,usp000j0sa,2022-07-19T13:54:44.725Z,"19 km NW of Oxford, New Zealand",earthquake,,,,,reviewed,wel,us
+2011-04-29T18:22:59.200Z,39.55,142.554,62.1,4.6,mb,53,146.7,,1.07,us,usp000j0s7,2014-11-07T01:44:39.223Z,"52 km E of Yamada, Japan",earthquake,,6.8,,11,reviewed,us,us
+2011-04-29T17:04:13.290Z,35.273,140.881,20.9,4.9,mb,148,90.5,,0.87,us,usp000j0s4,2014-11-07T01:44:39.208Z,"44 km E of ?hara, Japan",earthquake,,9.9,,76,reviewed,us,us
+2011-04-29T16:41:32.140Z,15.094,42.027,9.7,4.6,mb,66,68.2,,1.25,us,usp000j0s3,2014-11-07T01:44:39.203Z,"105 km WNW of Al ?udaydah, Yemen",earthquake,,30.3,,26,reviewed,us,us
+2011-04-29T16:00:42.560Z,-19.401,167.884,37.6,4.9,mb,41,76.9,,0.94,us,usp000j0s2,2014-11-07T01:44:39.199Z,"147 km W of Isangel, Vanuatu",earthquake,,11,,12,reviewed,us,us
+2011-04-29T13:12:46.160Z,21.134,122.008,181.1,5.3,mww,306,22,,0.88,us,usp000j0rx,2025-12-22T16:01:44.406Z,"75 km N of Basco, Philippines",earthquake,,3,,,reviewed,us,us
+2011-04-29T13:08:29.120Z,-19.332,167.767,10,5,mb,50,76.2,,0.96,us,usp000j0rw,2014-11-07T01:44:39.157Z,"160 km W of Isangel, Vanuatu",earthquake,,,,21,reviewed,us,us
+2011-04-29T11:06:48.430Z,27.008,143.774,10,4.7,mb,105,52.1,,0.8,us,usp000j0rv,2014-11-07T01:44:39.147Z,"Bonin Islands, Japan region",earthquake,,,,55,reviewed,us,us
+2011-04-29T09:53:51.360Z,-19.29,167.971,10,4.7,mb,19,112.8,,0.85,us,usp000j0ru,2014-11-07T01:44:39.144Z,"140 km WNW of Isangel, Vanuatu",earthquake,,,,3,reviewed,us,us
+2011-04-29T09:47:12.630Z,-19.363,167.824,23.4,5,mwc,84,76.6,,0.95,us,usp000j0rt,2025-12-22T16:01:43.738Z,"154 km W of Isangel, Vanuatu",earthquake,,15.5,,,reviewed,us,gcmt
+2011-04-29T09:38:27.750Z,-19.245,167.924,10,5,mwc,185,51.7,,1,us,usp000j0rs,2025-12-22T16:02:08.732Z,"Vanuatu region",earthquake,,,,,reviewed,us,gcmt
+2011-04-29T09:13:25.990Z,28.138,-46.279,10,4.5,mb,33,93.7,,0.72,us,usp000j0rn,2014-11-07T01:44:39.094Z,"northern Mid-Atlantic Ridge",earthquake,,,,9,reviewed,us,us
+2011-04-29T08:56:47.700Z,4.032,95.756,44,5.4,mwb,345,17.8,,1.1,us,usp000j0rm,2022-07-19T13:49:23.749Z,"42 km WSW of Meulaboh, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-29T08:35:50.050Z,36.412,143.335,19.9,4.7,mb,74,118.9,,0.69,us,usp000j0rk,2014-11-07T01:44:39.055Z,"230 km ESE of Iwaki, Japan",earthquake,,13.7,,29,reviewed,us,us
+2011-04-29T07:37:47.410Z,-19.161,167.705,10,4.9,mb,28,75.2,,1.37,us,usp000j0rj,2014-11-07T01:44:39.052Z,"170 km SSW of Port-Vila, Vanuatu",earthquake,,,,9,reviewed,us,us
+2011-04-29T07:36:19.500Z,-19.156,167.917,10,5.1,mwc,137,93.8,,1.11,us,usp000j0rh,2025-12-22T16:01:42.919Z,"149 km WNW of Isangel, Vanuatu",earthquake,,,,,reviewed,us,gcmt
+2011-04-29T07:31:50.000Z,-34.057,-72.278,28.5,5,mb,70,134,,,us,usp000j0rg,2014-11-07T01:44:39.036Z,"80 km SW of San Antonio, Chile",earthquake,,,,31,reviewed,guc,us
+2011-04-29T07:21:09.360Z,-19.262,167.954,10,5,mwc,114,51.8,,1.04,us,usp000j0rf,2025-12-22T16:01:42.124Z,"142 km WNW of Isangel, Vanuatu",earthquake,,,,,reviewed,us,gcmt
+2011-04-29T06:54:49.660Z,39.325,141.88,60.2,4.9,mb,220,101.2,,0.85,us,usp000j0rd,2014-11-07T01:44:39.009Z,"4 km SSW of ?tsuchi, Japan",earthquake,,4.6,,144,reviewed,us,us
+2011-04-29T04:38:37.770Z,30.256,130.782,51.1,4.8,mb,126,58.3,,0.98,us,usp000j0rb,2014-11-07T01:44:38.999Z,"19 km SE of Koseda, Japan",earthquake,,4.5,,58,reviewed,us,us
+2011-04-29T02:00:31.560Z,-6.761,102.452,11.3,4.6,mb,61,69.7,,0.86,us,usp000j0r7,2014-11-07T01:44:38.985Z,"southwest of Sumatra, Indonesia",earthquake,,14.7,,16,reviewed,us,us
+2011-04-29T01:13:54.370Z,37.489,142.446,32,4.8,mb,123,113.4,,0.91,us,usp000j0r6,2014-11-07T01:44:38.976Z,"127 km E of Namie, Japan",earthquake,,4.8,,62,reviewed,us,us
+2011-04-28T23:45:14.290Z,36.747,142.151,24.4,4.5,mb,25,119,,0.94,us,usp000j0r4,2014-11-07T01:44:38.971Z,"117 km ESE of Iwaki, Japan",earthquake,,16.4,,3,reviewed,us,us
+2011-04-28T21:37:55.190Z,18.746,119.95,16.3,4.5,mb,62,61.9,,0.77,us,usp000j0qy,2014-11-07T01:44:38.945Z,"72 km WNW of Davila, Philippines",earthquake,,14.3,,24,reviewed,us,us
+2011-04-28T20:59:22.320Z,37.825,142.631,38,4.6,mb,41,120.9,,0.65,us,usp000j0qx,2014-11-07T01:44:38.942Z,"133 km ESE of Ishinomaki, Japan",earthquake,,6.5,,8,reviewed,us,us
+2011-04-28T17:41:56.100Z,-8.883,109.777,24.4,4.9,mb,46,49,,1.08,us,usp000j0qv,2014-11-07T01:44:38.935Z,"116 km SSW of Srandakan, Indonesia",earthquake,,11.5,,14,reviewed,us,us
+2011-04-28T17:24:51.110Z,-16.931,-174.247,136.9,4.6,mb,25,64.7,,1.01,us,usp000j0qt,2014-11-07T01:44:38.931Z,"118 km SSW of Hihifo, Tonga",earthquake,,12,,7,reviewed,us,us
+2011-04-28T17:17:58.220Z,39.087,142.385,57.1,4.6,mb,40,134.7,,1.04,us,usp000j0qs,2014-11-07T01:44:38.927Z,"49 km ESE of Kamaishi, Japan",earthquake,,8,,12,reviewed,us,us
+2011-04-28T15:11:08.640Z,-18.671,-172.621,35,4.7,mb,11,202.3,,0.68,us,usp000j0qq,2014-11-07T01:44:38.919Z,"143 km E of Neiafu, Tonga",earthquake,,,,4,reviewed,us,us
+2011-04-28T14:04:38.420Z,37.151,142.715,10,4.5,mb,43,121.7,,1.24,us,usp000j0qn,2014-11-07T01:44:38.910Z,"156 km ESE of Namie, Japan",earthquake,,,,10,reviewed,us,us
+2011-04-28T13:07:43.850Z,10.129,-103.614,10,5.8,mww,261,65.5,,1.24,us,usp000j0qk,2022-04-08T21:45:32.037Z,"northern East Pacific Rise",earthquake,,,,,reviewed,us,us
+2011-04-28T11:40:59.770Z,-6.411,132.54,10,4.7,mb,71,37.6,,1.03,us,usp000j0qh,2014-11-07T01:44:38.857Z,"89 km SSW of Tual, Indonesia",earthquake,,,,23,reviewed,us,us
+2011-04-28T09:27:47.230Z,37.455,141.653,38,5.5,mww,422,45,,0.74,us,usp000j0qd,2022-04-08T21:45:20.133Z,"near the east coast of Honshu, Japan",earthquake,,,,,reviewed,us,us
+2011-04-28T09:15:02.350Z,36.395,141.933,12.4,4.5,mb,36,127.4,,0.8,us,usp000j0qc,2014-11-07T01:44:38.810Z,"114 km ESE of Kitaibaraki, Japan",earthquake,,20.3,,10,reviewed,us,us
+2011-04-28T07:42:34.860Z,-9.973,160.492,11,5.7,mww,125,61.4,,1.14,us,usp000j0q8,2022-04-08T21:48:20.697Z,"84 km SE of Honiara, Solomon Islands",earthquake,,,,,reviewed,us,us
+2011-04-28T07:22:13.400Z,18.755,120.063,46,4.7,mb,62,119.1,,0.7,us,usp000j0q6,2014-11-07T01:44:38.758Z,"62 km WNW of Davila, Philippines",earthquake,,11.5,,24,reviewed,us,us
+2011-04-28T02:04:16.150Z,-3.668,144.205,53.7,4.8,mb,70,36.9,,1.02,us,usp000j0py,2014-11-07T01:44:38.716Z,"46 km NNE of Angoram, Papua New Guinea",earthquake,,8.2,,32,reviewed,us,us
+2011-04-28T01:47:19.060Z,35.267,142.717,23,4.5,mb,34,95,,0.7,us,usp000j0px,2014-11-07T01:44:38.712Z,"178 km ESE of Hasaki, Japan",earthquake,,17.6,,8,reviewed,us,us
+2011-04-28T01:44:49.010Z,38.608,141.745,62.1,4.8,mb,172,70,,0.68,us,usp000j0pw,2014-11-07T01:44:38.688Z,"44 km ENE of Ishinomaki, Japan",earthquake,,3.5,,89,reviewed,us,us
+2011-04-28T00:02:22.820Z,36.719,142.568,15.5,5,mwc,220,112.9,,0.82,us,usp000j0pr,2025-12-22T16:01:38.275Z,"154 km ESE of Iwaki, Japan",earthquake,,9.3,,,reviewed,us,gcmt
+2011-04-27T23:35:08.630Z,-18.054,-178.538,611.5,4.6,mb,183,76.9,,1,us,usp000j0pq,2014-11-07T01:44:38.641Z,"227 km E of Levuka, Fiji",earthquake,,7.9,,102,reviewed,us,us
+2011-04-27T22:19:56.000Z,-18.303,-71.685,34.4,4.8,mb,42,133,,,us,usp000j0pn,2014-11-07T01:44:38.635Z,"81 km SSW of Pacocha, Peru",earthquake,,,,12,reviewed,guc,us
+2011-04-27T21:45:04.220Z,38.151,141.651,66.2,5,mwc,333,99.1,,0.84,us,usp000j0pm,2022-04-08T21:45:14.184Z,"42 km SE of Ishinomaki, Japan",earthquake,,3.5,,,reviewed,us,gcmt
+2011-04-27T21:42:47.120Z,36.798,142.552,9.9,5,mwc,197,96.8,,1.02,us,usp000j0pk,2025-12-22T16:01:37.279Z,"151 km E of Iwaki, Japan",earthquake,,11.9,,,reviewed,us,gcmt
+2011-04-27T21:08:11.140Z,-15.058,-173.643,10,4.5,mb,23,122.1,,0.65,us,usp000j0pj,2014-11-07T01:44:38.593Z,"100 km N of Hihifo, Tonga",earthquake,,0,,5,reviewed,us,us
+2011-04-27T18:56:41.070Z,-48.834,124.053,10,4.8,mb,23,152.5,,1.04,us,usp000j0pd,2014-11-07T01:44:38.582Z,"western Indian-Antarctic Ridge",earthquake,,,,8,reviewed,us,us
+2011-04-27T16:03:29.680Z,26.682,143.682,10,4.9,mb,122,56.9,,0.92,us,usp000j0p8,2014-11-07T01:44:38.563Z,"Bonin Islands, Japan region",earthquake,,,,62,reviewed,us,us
+2011-04-27T15:18:17.880Z,-51.426,151.936,10,4.6,mb,16,130.2,,1.19,us,usp000j0p7,2014-11-07T01:44:38.561Z,"north of Macquarie Island",earthquake,,,,2,reviewed,us,us
+2011-04-27T14:34:03.520Z,-15.564,-174.857,19.1,4.7,mb,58,127.7,,1.53,us,usp000j0p5,2014-11-07T01:44:38.555Z,"121 km WNW of Hihifo, Tonga",earthquake,,7.5,,28,reviewed,us,us
+2011-04-27T11:55:54.140Z,1.644,66.958,10,4.6,mb,20,113.9,,0.97,us,usp000j0ny,2014-11-07T01:44:38.540Z,"Carlsberg Ridge",earthquake,,,,3,reviewed,us,us
+2011-04-27T11:21:15.030Z,-19.752,-66.224,48.6,4.8,mb,81,57.4,,0.89,us,usp000j0nx,2014-11-07T01:44:38.534Z,"52 km WSW of Potosí, Bolivia",earthquake,,5,,42,reviewed,us,us
+2011-04-27T07:03:20.690Z,39.953,142.353,35,4.7,mb,38,134.4,,1.32,us,usp000j0np,2014-11-07T01:44:38.510Z,"49 km NE of Miyako, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-27T06:56:17.430Z,-40.356,-71.733,41.1,4.8,mb,33,135,,1.12,us,usp000j0nn,2014-11-07T01:44:38.506Z,"39 km SW of San Martín de los Andes, Argentina",earthquake,,11.1,,16,reviewed,us,us
+2011-04-27T04:57:32.000Z,-33.948,-72.502,24.2,5.1,mwb,238,78.1,,,us,usp000j0nm,2022-07-19T13:44:33.569Z,"91 km WSW of San Antonio, Chile",earthquake,,,,,reviewed,guc,us
+2011-04-27T04:55:31.090Z,2.148,96.705,43.4,4.8,mb,57,89.8,,0.69,us,usp000j0nk,2014-11-07T01:44:38.484Z,"51 km SE of Sinabang, Indonesia",earthquake,,6.2,,20,reviewed,us,us
+2011-04-26T22:20:28.790Z,-9.996,160.359,32.3,4.9,mb,55,62.9,,1.04,us,usp000j0nd,2014-11-07T01:44:38.468Z,"76 km SE of Honiara, Solomon Islands",earthquake,,24.4,,30,reviewed,us,us
+2011-04-26T21:43:47.550Z,-8.81,125.659,9.8,5.3,mwc,323,31.3,,1.1,us,usp000j0nc,2022-07-19T13:43:04.986Z,"13 km SE of Aileu, Timor Leste",earthquake,,11.9,,,reviewed,us,gcmt
+2011-04-26T21:25:53.280Z,15.872,-92.725,193.8,4.7,mb,90,90.1,,,us,usp000j0nb,2014-11-07T01:44:38.426Z,"0 km SSW of Jaltenango de la Paz, Mexico",earthquake,,,,42,reviewed,unm,us
+2011-04-26T21:10:25.610Z,27.463,-111.533,11.2,5.3,mww,238,85,,1.36,us,usp000j0na,2022-07-19T13:41:36.324Z,"73 km SW of San Carlos, Mexico",earthquake,,7.8,,,reviewed,us,us
+2011-04-26T19:01:41.710Z,-24.981,179.678,508.4,4.7,mb,77,93.5,,0.89,us,usp000j0n8,2014-11-07T01:44:38.396Z,"south of the Fiji Islands",earthquake,,7.2,,59,reviewed,us,us
+2011-04-26T18:39:28.020Z,2.325,128.774,54.5,4.6,mb,73,112.3,,1.05,us,usp000j0n6,2014-11-07T01:44:38.388Z,"107 km NE of Tobelo, Indonesia",earthquake,,9.1,,38,reviewed,us,us
+2011-04-26T18:10:15.740Z,36.379,143.409,10,4.6,mb,52,133.2,,1.16,us,usp000j0n4,2014-11-07T01:44:38.381Z,"237 km ESE of Iwaki, Japan",earthquake,,,,17,reviewed,us,us
+2011-04-26T18:06:29.010Z,36.352,143.254,35.8,4.8,mb,79,82.3,,0.82,us,usp000j0n3,2014-11-07T01:44:38.374Z,"225 km ESE of Iwaki, Japan",earthquake,,8,,36,reviewed,us,us
+2011-04-26T18:03:27.860Z,36.452,143.268,35.1,4.8,mb,117,127.3,,0.75,us,usp000j0n2,2014-11-07T01:44:38.365Z,"223 km ESE of Iwaki, Japan",earthquake,,5.7,,59,reviewed,us,us
+2011-04-26T16:45:38.370Z,-15.503,-172.951,35,4.6,mb,40,130,,0.82,us,usp000j0my,2014-11-07T01:44:38.351Z,"103 km ENE of Hihifo, Tonga",earthquake,,,,21,reviewed,us,us
+2011-04-26T16:07:10.390Z,-14.964,-72.63,126.6,4.5,mb,7,149.6,,1.33,us,usp000j0mw,2014-11-07T01:44:38.346Z,"12 km NNE of Puyca, Peru",earthquake,,16,,2,reviewed,us,us
+2011-04-26T16:02:04.530Z,34.774,142.809,10,4.6,mb,57,111.8,,0.73,us,usp000j0mv,2014-11-07T01:44:38.342Z,"208 km ESE of Hasaki, Japan",earthquake,,19.9,,22,reviewed,us,us
+2011-04-26T15:58:58.370Z,39.767,144.731,2.3,4.6,mb,45,127.4,,0.89,us,usp000j0mu,2014-11-07T01:44:38.338Z,"239 km E of Miyako, Japan",earthquake,,16.6,,12,reviewed,us,us
+2011-04-26T12:26:56.630Z,38.393,141.77,68,4.6,mb,64,99.6,,0.82,us,usp000j0mn,2014-11-07T01:44:38.308Z,"41 km E of Ishinomaki, Japan",earthquake,,5.1,,18,reviewed,us,us
+2011-04-26T12:18:14.980Z,37.527,144.067,35,4.5,mb,34,135.1,,1.17,us,usp000j0mm,2014-11-07T01:44:38.305Z,"262 km ESE of Ishinomaki, Japan",earthquake,,,,3,reviewed,us,us
+2011-04-26T12:14:18.960Z,-24.047,-66.386,194,4.7,mb,79,60,,0.91,us,usp000j0mk,2014-11-07T01:44:38.285Z,"20 km NNW of San Antonio de los Cobres, Argentina",earthquake,,4.5,,37,reviewed,us,us
+2011-04-26T12:12:00.530Z,36.085,139.778,40.2,5,mwc,234,59.6,,0.65,us,usp000j0mj,2022-07-19T13:37:07.993Z,"2 km SW of Sakai, Japan",earthquake,,4,,,reviewed,us,gcmt
+2011-04-26T11:18:32.470Z,16.781,-99.499,12.6,4.6,mb,98,140.3,,1.21,us,usp000j0mg,2022-07-19T13:35:26.459Z,"0 km E of El Cortés, Mexico",earthquake,,6.8,,53,reviewed,us,us
+2011-04-26T11:07:27.040Z,16.851,-99.471,11,5.5,mwb,350,75.3,,0.88,us,usp000j0mf,2022-07-19T13:33:51.514Z,"8 km NNE of El Cortés, Mexico",earthquake,,,,,reviewed,us,us
+2011-04-26T10:43:07.530Z,-13.384,-111.298,10,5.5,mwc,50,77.6,,1.12,us,usp000j0me,2022-04-08T21:45:26.431Z,"central East Pacific Rise",earthquake,,,,,reviewed,us,gcmt
+2011-04-26T10:28:49.520Z,-40.143,176.978,21.6,4.8,mb,97,92.7,,,us,usp000j0md,2014-11-07T01:44:38.205Z,"57 km S of Hastings, New Zealand",earthquake,,,,1,reviewed,wel,us
+2011-04-26T10:16:46.990Z,-4.371,122.832,10,4.6,mb,27,86.2,,1.2,us,usp000j0mc,2014-11-07T01:44:38.202Z,"55 km SE of Kendari, Indonesia",earthquake,,,,8,reviewed,us,us
+2011-04-26T08:12:12.380Z,-11.946,165.394,25.2,4.6,mb,23,143.4,,0.93,us,usp000j0m8,2014-11-07T01:44:38.191Z,"142 km SSW of Lata, Solomon Islands",earthquake,,28.4,,10,reviewed,us,us
+2011-04-26T08:08:27.460Z,-52.825,27.033,10,4.6,mb,25,66.9,,1.2,us,usp000j0m7,2014-11-07T01:44:38.188Z,"south of Africa",earthquake,,,,6,reviewed,us,us
+2011-04-26T07:24:59.030Z,-8.114,108.454,90.4,4.8,mb,143,48,,1.08,us,usp000j0m4,2022-07-19T13:32:20.026Z,"78 km SSW of Sidareja, Indonesia",earthquake,,8.3,,40,reviewed,us,us
+2011-04-26T06:39:36.520Z,-8.081,108.477,95.4,5.6,mww,215,27,,1.03,us,usp000j0m1,2022-07-19T13:30:48.816Z,"74 km SSW of Sidareja, Indonesia",earthquake,,6.7,,,reviewed,us,us
+2011-04-26T04:01:51.630Z,37.301,141.191,36.6,4.9,mb,243,44.3,,0.89,us,usp000j0ks,2014-11-07T01:44:38.113Z,"26 km SE of Namie, Japan",earthquake,,4.6,,162,reviewed,us,us
+2011-04-26T03:16:27.840Z,20.433,120.163,35,4.7,mb,83,77,,1.16,us,usp000j0kq,2014-11-07T01:44:38.104Z,"184 km SSW of Hengchun, Taiwan",earthquake,,,,36,reviewed,us,us
+2011-04-26T01:28:36.550Z,51.254,179.159,48.4,5.4,mwc,287,127.7,,1.03,us,usp000j0km,2022-04-08T21:44:32.067Z,"299 km WSW of Adak, Alaska",earthquake,,3.5,,,reviewed,us,gcmt
+2011-04-26T00:12:16.060Z,-17.422,-174.352,61.9,5.3,mb,60,55.3,,1.25,us,usp000j0kh,2014-11-07T01:44:38.067Z,"141 km NNW of Neiafu, Tonga",earthquake,,13.7,,29,reviewed,us,us
+2011-04-25T23:26:35.180Z,42.046,142.469,68.4,4.8,mb,230,87.6,,1,us,usp000j0kg,2014-11-07T01:44:38.051Z,"33 km SSE of Shizunai-furukawach?, Japan",earthquake,,4.1,,143,reviewed,us,us
+2011-04-25T23:24:51.980Z,36.226,141.109,44.2,4.6,mb,46,113.7,,0.94,us,usp000j0kf,2014-11-07T01:44:38.047Z,"48 km ESE of ?arai, Japan",earthquake,,7.7,,13,reviewed,us,us
+2011-04-25T22:58:59.190Z,-15.007,-173.581,35,4.7,mb,15,63.4,,1.27,us,usp000j0ke,2014-11-07T01:44:38.045Z,"107 km NNE of Hihifo, Tonga",earthquake,,,,2,reviewed,us,us
+2011-04-25T22:42:36.710Z,4.867,-82.543,25.5,4.7,mb,111,81.3,,1.23,us,usp000j0kc,2014-11-07T01:44:38.032Z,"south of Panama",earthquake,,14.4,,69,reviewed,us,us
+2011-04-25T22:22:16.680Z,-2.913,-77.632,41.3,4.8,mb,122,94.2,,1.3,us,usp000j0kb,2022-04-08T21:44:30.522Z,"78 km SE of Sucúa, Ecuador",earthquake,,9.7,,115,reviewed,us,us
+2011-04-25T22:13:54.500Z,56.598,121.337,35,4.5,mb,62,88.4,,1.31,us,usp000j0ka,2014-11-07T01:44:38.012Z,"187 km E of Novaya Chara, Russia",earthquake,,,,21,reviewed,us,us
+2011-04-25T21:16:24.530Z,38.314,141.854,79.3,4.7,mb,31,129.8,,0.78,us,usp000j0k8,2014-11-07T01:44:38.008Z,"49 km ESE of Ishinomaki, Japan",earthquake,,8.7,,11,reviewed,us,us
+2011-04-25T21:14:14.400Z,36.846,142.167,22,5.1,mwc,226,41.2,,0.92,us,usp000j0k7,2025-12-22T15:19:29.261Z,"116 km ESE of Iwaki, Japan",earthquake,,8.2,,,reviewed,us,gcmt
+2011-04-25T19:29:15.921Z,59.0616,-152.5322,57.4,5,mw,,,,0.73,ak,ak0115aiaea0,2025-12-22T16:01:30.835Z,"47 km SW of Nanwalek, Alaska",earthquake,,0.1,,,reviewed,ak,ak
+2011-04-25T19:20:06.560Z,-22.463,-68.307,108.8,4.5,mb,10,91.7,,0.77,us,usp000j0k3,2014-11-07T01:44:37.965Z,"50 km NNW of San Pedro de Atacama, Chile",earthquake,,9.6,,1,reviewed,us,us
+2011-04-25T18:51:13.200Z,11.659,-85.979,206.1,4.8,mb,55,72,,1.05,us,usp000j0k2,2014-11-07T01:44:37.960Z,"13 km SE of Nandaime, Nicaragua",earthquake,,8.2,,24,reviewed,us,us
+2011-04-25T16:26:09.620Z,59.833,163.698,25.2,4.7,mb,187,101.5,,0.74,us,usp000j0ju,2014-11-07T01:44:37.921Z,"74 km NNE of Ossora, Russia",earthquake,,8.7,,121,reviewed,us,us
+2011-04-25T15:22:42.320Z,56.715,121.436,10,4.5,mb,23,64.9,,1.08,us,usp000j0jr,2014-11-07T01:44:37.916Z,"192 km E of Novaya Chara, Russia",earthquake,,0,,3,reviewed,us,us
+2011-04-25T13:38:57.790Z,-15.826,173.016,44.6,5.2,mwc,232,59.4,,0.82,us,usp000j0jh,2025-12-22T16:01:29.350Z,"Fiji region",earthquake,,7.7,,,reviewed,us,gcmt
+2011-04-25T13:10:21.770Z,14.039,-60.103,70,4.6,mb,115,63.1,,,us,usp000j0jg,2022-07-19T13:27:46.924Z,"86 km E of Dennery, Saint Lucia",earthquake,,,,46,reviewed,trn,us
+2011-04-25T13:06:18.340Z,-22.326,171.588,122.5,4.8,mb,24,110.4,,1.18,us,usp000j0jf,2014-11-07T01:44:37.851Z,"southeast of the Loyalty Islands",earthquake,,11.4,,8,reviewed,us,us
+2011-04-25T10:18:08.910Z,-10.135,107.582,42.3,4.6,mb,20,125,,1.19,us,usp000j0jc,2014-11-07T01:44:37.844Z,"south of Java, Indonesia",earthquake,,11.1,,3,reviewed,us,us
+2011-04-25T09:09:32.770Z,37.397,143.828,19.3,4.9,mwc,228,48.1,,0.88,us,usp000j0ja,2014-11-07T01:44:37.824Z,"249 km ESE of Ishinomaki, Japan",earthquake,,11.5,,,reviewed,us,gcmt
+2011-04-25T09:00:21.590Z,36.217,140.887,33.6,5.1,mwc,243,69.7,,0.8,us,usp000j0j9,2022-04-08T22:16:47.506Z,"29 km ESE of ?arai, Japan",earthquake,,8.5,,,reviewed,us,gcmt
+2011-04-25T08:16:46.380Z,12.458,141.582,35,4.5,mb,22,91.2,,0.7,us,usp000j0j8,2014-11-07T01:44:37.803Z,"Mariana Islands region",earthquake,,,,7,reviewed,us,us
+2011-04-25T07:19:22.720Z,-0.521,-19.986,10,4.6,mb,34,88.5,,0.94,us,usp000j0j6,2014-11-07T01:44:37.798Z,"central Mid-Atlantic Ridge",earthquake,,,,8,reviewed,us,us
+2011-04-25T06:41:25.450Z,36.736,141.656,39.2,4.6,mb,107,116.9,,0.85,us,usp000j0j5,2014-11-07T01:44:37.790Z,"77 km ESE of Iwaki, Japan",earthquake,,5.5,,44,reviewed,us,us
+2011-04-25T04:31:00.490Z,-11.984,-72.176,23.8,4.8,mb,59,38.1,,1.05,us,usp000j0j1,2014-11-07T01:44:37.776Z,"central Peru",earthquake,,10.8,,21,reviewed,us,us
+2011-04-25T04:13:33.570Z,-17.937,-177.969,602,4.7,mb,286,29.8,,0.91,us,usp000j0j0,2014-11-07T01:44:37.744Z,"Fiji region",earthquake,,,,185,reviewed,us,us
+2011-04-25T00:54:32.970Z,36.232,72.175,89.9,5,mb,192,48.4,,0.8,us,usp000j0hu,2022-07-19T13:24:46.085Z,"74 km SE of Ishqoshim, Tajikistan",earthquake,,4.6,,106,reviewed,us,us
+2011-04-25T00:49:22.590Z,8.238,-82.829,26.4,4.5,mb,153,157,,1.06,us,usp000j0ht,2022-07-19T13:23:14.299Z,"5 km SE of Puerto Armuelles, Panama",earthquake,,15.3,,123,reviewed,us,us
+2011-04-24T23:25:09.590Z,-4.127,122.63,6,4.8,mb,72,52.8,,1.02,us,usp000j0hf,2014-11-07T01:44:37.656Z,"20 km SE of Kendari, Indonesia",earthquake,,16.6,,29,reviewed,us,us
+2011-04-24T23:10:42.810Z,-4.308,122.89,5.5,4.9,mb,43,55.1,,0.85,us,usp000j0hd,2014-11-07T01:44:37.622Z,"55 km SE of Kendari, Indonesia",earthquake,,21.6,,8,reviewed,us,us
+2011-04-24T23:07:51.490Z,-4.586,122.771,8,6.1,mww,204,40.8,,1.48,us,usp000j0hc,2022-07-19T13:21:44.050Z,"47 km NE of Katabu, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-24T22:53:37.080Z,21.027,121.234,20.7,5,mb,115,34.5,,1.06,us,usp000j0hb,2014-11-07T01:44:37.585Z,"99 km NW of Basco, Philippines",earthquake,,,,61,reviewed,us,us
+2011-04-24T22:44:15.800Z,-35.42,-16.958,10,5.6,mww,52,43.3,,1.38,us,usp000j0ha,2024-01-17T21:03:19.338Z,"southern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,us
+2011-04-24T21:16:44.530Z,-18.334,168.096,55.2,4.7,mb,15,53.7,,1.13,us,usp000j0h7,2014-11-07T01:44:37.558Z,"70 km SSW of Port-Vila, Vanuatu",earthquake,,11.5,,2,reviewed,us,us
+2011-04-24T21:09:32.690Z,-35.704,-16.994,10,5.6,mww,41,66.5,,1.51,us,usp000j0h6,2022-04-08T21:44:02.405Z,"southern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,us
+2011-04-24T21:06:38.640Z,35.196,140.931,41.1,5,mwc,326,53.5,,0.77,us,usp000j0h5,2025-12-22T16:01:27.787Z,"49 km E of ?hara, Japan",earthquake,,4.9,,,reviewed,us,gcmt
+2011-04-24T19:49:39.740Z,40.302,143.615,41.1,4.6,mb,96,123.6,,1.05,us,usp000j0h4,2014-11-07T01:44:37.504Z,"160 km ENE of Miyako, Japan",earthquake,,6.6,,43,reviewed,us,us
+2011-04-24T16:18:35.040Z,38.23,143.495,18.7,4.9,mb,216,87.1,,0.84,us,usp000j0h2,2014-11-07T01:44:37.484Z,"180 km ESE of ?funato, Japan",earthquake,,9.5,,135,reviewed,us,us
+2011-04-24T14:34:04.590Z,38.025,141.694,61.7,4.6,mb,73,124.2,,0.86,us,usp000j0gy,2014-11-07T01:44:37.470Z,"55 km SE of Ishinomaki, Japan",earthquake,,4.6,,16,reviewed,us,us
+2011-04-24T13:54:51.140Z,-6.912,130.055,98.3,4.6,mb,67,51.4,,1.15,us,usp000j0gx,2014-11-07T01:44:37.415Z,"Banda Sea",earthquake,,8.6,,21,reviewed,us,us
+2011-04-24T13:27:49.770Z,44.419,149.054,37.4,4.6,mb,151,80,,0.76,us,usp000j0gw,2014-11-07T01:44:37.393Z,"129 km SE of Kuril’sk, Russia",earthquake,,4.5,,84,reviewed,us,us
+2011-04-24T10:09:55.670Z,37.084,140.516,43.1,4.9,mb,86,89.5,,0.91,us,usp000j0gr,2014-11-07T01:44:37.375Z,"9 km SE of Ishikawa, Japan",earthquake,,5,,32,reviewed,us,us
+2011-04-24T09:51:58.170Z,38.682,141.922,59.4,4.7,mb,89,100.1,,0.86,us,usp000j0gp,2014-11-07T01:44:37.367Z,"46 km SSE of ?funato, Japan",earthquake,,4.7,,33,reviewed,us,us
+2011-04-24T09:30:11.000Z,34.902,140.884,11.1,4.7,mb,75,99,,0.87,us,usp000j0gn,2014-11-07T01:44:37.359Z,"58 km ESE of Katsuura, Japan",earthquake,,13.8,,25,reviewed,us,us
+2011-04-24T06:01:09.580Z,-15.327,-175.795,35,5.2,mwc,188,121.5,,0.75,us,usp000j0g9,2022-04-08T21:43:56.828Z,"225 km WNW of Hihifo, Tonga",earthquake,,,,,reviewed,us,gcmt
+2011-04-24T05:06:07.220Z,34.882,140.918,14.2,4.6,mb,65,109.8,,0.8,us,usp000j0g6,2014-11-07T01:44:37.161Z,"62 km ESE of Katsuura, Japan",earthquake,,15.4,,21,reviewed,us,us
+2011-04-23T22:33:36.870Z,-1.576,136.725,23.6,4.9,mb,90,59.1,,0.89,us,usp000j0fx,2014-11-07T01:44:37.133Z,"84 km ESE of Biak, Indonesia",earthquake,,12.1,,45,reviewed,us,us
+2011-04-23T22:06:51.690Z,35.151,141.364,16.1,4.6,mb,35,122.1,,1.05,us,usp000j0fw,2014-11-07T01:44:37.130Z,"80 km SE of Hasaki, Japan",earthquake,,19.9,,7,reviewed,us,us
+2011-04-23T21:59:36.260Z,37.108,144.209,32.9,4.7,mb,115,91.4,,0.77,us,usp000j0fu,2014-11-07T01:44:37.117Z,"287 km E of Namie, Japan",earthquake,,4.2,,54,reviewed,us,us
+2011-04-23T21:09:10.920Z,-16.388,-179.531,508.7,5.4,mwc,352,72.6,,1.14,us,usp000j0fs,2025-12-22T16:01:26.933Z,"118 km E of Labasa, Fiji",earthquake,,,,,reviewed,us,gcmt
+2011-04-23T20:39:00.590Z,-14.307,166.795,31,4.5,mb,27,135.4,,0.83,us,usp000j0fp,2014-11-07T01:44:37.076Z,"86 km NNW of Port-Olry, Vanuatu",earthquake,,23.7,,6,reviewed,us,us
+2011-04-23T20:05:00.400Z,37.26,141.206,36.8,4.5,mb,55,128.6,,0.63,us,usp000j0fj,2014-11-07T01:44:37.059Z,"30 km SE of Namie, Japan",earthquake,,4.9,,14,reviewed,us,us
+2011-04-23T19:34:26.650Z,36.864,143.931,5.6,4.9,mb,191,113.1,,0.65,us,usp000j0fg,2014-11-07T01:44:37.042Z,"269 km ESE of Namie, Japan",earthquake,,8.9,,106,reviewed,us,us
+2011-04-23T14:31:31.650Z,36.521,140.416,69.8,4.5,mb,42,154.8,,1.04,us,usp000j0f8,2014-11-07T01:44:37.021Z,"3 km S of ?miya, Japan",earthquake,,7.3,,10,reviewed,us,us
+2011-04-23T13:59:22.680Z,37.489,71.741,120.7,4.5,mb,32,96.7,,1.01,us,usp000j0f5,2014-11-07T01:44:36.998Z,"16 km E of Khorugh, Tajikistan",earthquake,,,,12,reviewed,us,us
+2011-04-23T11:38:13.440Z,36.719,142.089,21.8,4.5,mb,45,127.8,,0.97,us,usp000j0f1,2014-11-07T01:44:36.938Z,"113 km ESE of Iwaki, Japan",earthquake,,14.4,,8,reviewed,us,us
+2011-04-23T10:59:23.900Z,35.892,141.664,22.9,4.6,mb,109,92.5,,0.86,us,usp000j0ey,2014-11-07T01:44:36.900Z,"77 km ENE of Hasaki, Japan",earthquake,,11.1,,42,reviewed,us,us
+2011-04-23T10:12:46.980Z,39.097,142.87,31,5.9,mww,313,13.3,,0.9,us,usp000j0ew,2022-07-19T13:11:21.924Z,"88 km ESE of Kamaishi, Japan",earthquake,,,,,reviewed,us,us
+2011-04-23T09:20:32.050Z,51.548,-175.188,27.6,4.7,mb,264,77.1,,,us,usp000j0eu,2018-07-06T23:10:30.679Z,"99 km SW of Atka, Alaska",earthquake,,,,137,reviewed,aeic,us
+2011-04-23T09:14:05.420Z,13.439,147.54,35,4.8,mb,27,52.8,,0.97,us,usp000j0et,2014-11-07T01:44:36.661Z,"267 km SE of San Jose Village, Northern Mariana Islands",earthquake,,,,4,reviewed,us,us
+2011-04-23T08:54:01.220Z,-2.801,102.647,211.8,4.5,mb,89,89.7,,0.92,us,usp000j0es,2014-11-07T01:44:36.654Z,"59 km NNW of Lubuklinggau, Indonesia",earthquake,,6,,26,reviewed,us,us
+2011-04-23T06:30:26.460Z,39.047,142.284,52.3,4.8,mb,101,116.3,,0.73,us,usp000j0ep,2014-11-07T01:44:36.639Z,"44 km SE of Kamaishi, Japan",earthquake,,4.9,,46,reviewed,us,us
+2011-04-23T05:22:11.060Z,37.47,35.584,10.4,4.5,mb,48,61.6,,,us,usp000j0ek,2014-11-07T01:44:36.631Z,"18 km ESE of Alada?, Turkey",earthquake,,,,2,reviewed,isk,us
+2011-04-23T04:16:54.720Z,-10.375,161.2,79,6.8,mww,445,13,,0.98,us,usp000j0eh,2022-07-19T13:09:54.643Z,"79 km W of Kirakira, Solomon Islands",earthquake,,,,,reviewed,us,us
+2011-04-23T04:16:13.440Z,40.281,143.682,35,4.5,mb,37,175.7,,1.06,us,usp000j0eg,2014-11-07T01:44:36.567Z,"164 km ENE of Miyako, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-23T03:06:09.950Z,19.654,121.779,24.5,4.6,mb,70,116.2,,0.81,us,usp000j0ec,2014-11-07T01:44:36.553Z,"90 km SSW of Basco, Philippines",earthquake,,10,,23,reviewed,us,us
+2011-04-23T01:50:32.500Z,11.566,-85.945,196.3,4.9,mb,213,67.9,,1.04,us,usp000j0eb,2022-07-19T13:08:28.214Z,"9 km NW of Belén, Nicaragua",earthquake,,,,137,reviewed,us,us
+2011-04-22T23:11:12.380Z,45.509,82.613,25.2,4.9,mb,155,71.5,,0.68,us,usp000j0e8,2022-04-08T21:43:48.447Z,"30 km NNE of Druzhba, Kazakhstan",earthquake,,5.9,,79,reviewed,us,us
+2011-04-22T18:13:29.300Z,-24.408,179.9,504.2,4.6,mb,174,69.9,,0.99,us,usp000j0e2,2014-11-07T01:44:36.490Z,"south of the Fiji Islands",earthquake,,,,93,reviewed,us,us
+2011-04-22T17:45:18.590Z,-62.143,164.46,10,5.1,mwc,43,86.6,,1.21,us,usp000j0e0,2025-12-22T16:03:12.367Z,"Balleny Islands region",earthquake,,,,,reviewed,us,gcmt
+2011-04-22T17:14:51.160Z,-22.805,-174.592,22.3,5.5,mwc,339,31,,0.79,us,usp000j0dz,2022-04-08T21:48:15.331Z,"167 km SSE of ‘Ohonua, Tonga",earthquake,,11,,,reviewed,us,gcmt
+2011-04-22T17:06:29.910Z,-62.238,163.695,10,5.2,mwc,12,132.7,,0.97,us,usp000j0dy,2025-12-22T16:03:04.512Z,"Balleny Islands region",earthquake,,,,,reviewed,us,gcmt
+2011-04-22T16:27:40.690Z,37.083,144.124,37.8,5,mwc,191,118.5,,0.88,us,usp000j0dw,2025-12-22T16:01:26.188Z,"280 km E of Namie, Japan",earthquake,,6.4,,,reviewed,us,gcmt
+2011-04-22T15:25:17.840Z,37.226,140.988,23.5,5.2,mwc,397,44.1,,0.92,us,usp000j0du,2022-04-08T21:43:47.275Z,"21 km NNE of Iwaki, Japan",earthquake,,7.5,,,reviewed,us,gcmt
+2011-04-22T11:21:04.880Z,-14.835,-176.218,10,4.5,mb,15,106.7,,1.37,us,usp000j0dn,2014-11-07T01:44:36.379Z,"171 km S of Mata-Utu, Wallis and Futuna",earthquake,,,,2,reviewed,us,us
+2011-04-22T10:28:16.750Z,38.49,144.656,24.4,4.7,mb,144,107.4,,0.82,us,usp000j0dm,2014-11-07T01:44:36.369Z,"257 km ESE of Kamaishi, Japan",earthquake,,9.5,,62,reviewed,us,us
+2011-04-22T10:01:12.350Z,-31.19,-179.05,35,4.5,mb,11,166.7,,1.28,us,usp000j0dk,2014-11-07T01:44:36.367Z,"Kermadec Islands region",earthquake,,,,3,reviewed,us,us
+2011-04-22T10:00:12.160Z,-31.007,-178.944,35,4.6,mb,10,159.1,,1.12,us,usp000j0dj,2014-11-07T01:44:36.366Z,"Kermadec Islands region",earthquake,,,,3,reviewed,us,us
+2011-04-22T08:42:40.840Z,37.28,141.896,12.5,4.6,mb,38,135.7,,0.79,us,usp000j0dg,2014-11-07T01:44:36.360Z,"82 km ESE of Namie, Japan",earthquake,,14.9,,8,reviewed,us,us
+2011-04-22T05:12:48.000Z,-37.905,-73.903,19.2,5.6,mwb,267,45.5,,,us,usp000j0d8,2022-07-19T13:06:57.098Z,"39 km SW of Lebu, Chile",earthquake,,,,,reviewed,guc,us
+2011-04-22T03:12:54.180Z,38.503,141.763,41,4.7,mb,94,120,,0.56,us,usp000j0d3,2014-11-07T01:44:36.293Z,"41 km ENE of Ishinomaki, Japan",earthquake,,3.3,,39,reviewed,us,us
+2011-04-22T02:57:39.620Z,-34.697,-71.54,56.2,4.5,mb,62,116.5,,0.82,us,usp000j0d2,2022-07-19T13:05:28.171Z,"17 km WSW of Santa Cruz, Chile",earthquake,,5.5,,24,reviewed,us,us
+2011-04-21T23:10:32.310Z,-3.029,138.747,74.4,5,mb,49,31.8,,0.75,us,usp000j0cs,2014-11-07T01:44:36.256Z,"215 km WSW of Abepura, Indonesia",earthquake,,7.2,,31,reviewed,us,us
+2011-04-21T22:31:20.790Z,-26.77,-176.231,35,4.9,mwc,113,102.8,,0.85,us,usp000j0cq,2014-11-07T01:44:36.231Z,"south of the Fiji Islands",earthquake,,7.2,,,reviewed,us,gcmt
+2011-04-21T20:48:29.110Z,20.745,122.089,10,4.8,mb,33,118,,1.23,us,usp000j0cn,2014-11-07T01:44:36.226Z,"35 km NNE of Basco, Philippines",earthquake,,0,,6,reviewed,us,us
+2011-04-21T20:28:43.370Z,36.573,141.555,33.7,4.6,mb,42,116.2,,0.91,us,usp000j0cm,2014-11-07T01:44:36.222Z,"75 km ESE of Kitaibaraki, Japan",earthquake,,14.3,,14,reviewed,us,us
+2011-04-21T16:31:25.340Z,40.388,143.743,8.3,4.6,mb,39,142.8,,0.74,us,usp000j0cg,2014-11-07T01:44:36.213Z,"174 km ENE of Miyako, Japan",earthquake,,15.7,,13,reviewed,us,us
+2011-04-21T16:11:18.450Z,37.553,141.219,55.6,5.6,mww,345,71.7,,0.73,us,usp000j0cf,2022-07-19T13:03:58.636Z,"20 km ENE of Namie, Japan",earthquake,,3.6,,,reviewed,us,us
+2011-04-21T16:01:11.580Z,-29.305,-177.121,48.3,4.7,mb,25,214.1,,1.66,us,usp000j0cd,2014-11-07T01:44:36.184Z,"Kermadec Islands, New Zealand",earthquake,,19.5,,15,reviewed,us,us
+2011-04-21T15:36:04.140Z,-2.469,138.994,26.7,4.5,mb,48,64.3,,0.73,us,usp000j0cb,2014-11-07T01:44:36.175Z,"182 km W of Abepura, Indonesia",earthquake,,17.8,,22,reviewed,us,us
+2011-04-21T15:06:50.960Z,35.554,140.704,41.6,4.7,mb,103,110.4,,0.79,us,usp000j0c9,2014-11-07T01:44:36.164Z,"18 km SSE of Asahi, Japan",earthquake,,4.2,,38,reviewed,us,us
+2011-04-21T14:18:30.780Z,36.394,70.637,142.4,4.5,mb,71,80.1,,0.97,us,usp000j0c6,2014-11-07T01:44:36.153Z,"55 km SSW of Jurm, Afghanistan",earthquake,,6.1,,21,reviewed,us,us
+2011-04-21T13:54:00.210Z,35.631,140.628,44.1,4.8,mb,75,110.2,,1.16,us,usp000j0c5,2014-11-07T01:44:36.146Z,"9 km SSW of Asahi, Japan",earthquake,,6.4,,19,reviewed,us,us
+2011-04-21T13:47:11.230Z,35.712,140.696,35,5.1,mb,66,126.7,,1.03,us,usp000j0c4,2014-11-07T01:44:36.141Z,"4 km E of Asahi, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-21T13:37:03.340Z,35.579,140.305,43,6.2,mww,393,28.2,,1.12,us,usp000j0c3,2022-07-19T13:02:27.891Z,"6 km WNW of T?gane, Japan",earthquake,,,,,reviewed,us,us
+2011-04-21T10:53:11.540Z,8.682,126.652,82.9,4.6,mb,35,135.5,,1.22,us,usp000j0c0,2014-11-07T01:44:36.091Z,"41 km ESE of Marihatag, Philippines",earthquake,,18.3,,6,reviewed,us,us
+2011-04-21T09:49:40.320Z,-5.511,151.895,52.7,4.6,mb,54,52.4,,0.91,us,usp000j0by,2014-11-07T01:44:36.084Z,"135 km SSW of Kokopo, Papua New Guinea",earthquake,,7.7,,20,reviewed,us,us
+2011-04-21T09:18:06.260Z,12.475,-88.857,76.1,4.5,mb,100,109.6,,0.97,us,usp000j0bw,2014-11-07T01:44:36.073Z,"95 km SSW of Puerto El Triunfo, El Salvador",earthquake,,7.1,,70,reviewed,us,us
+2011-04-21T09:11:28.540Z,-25.689,-177.689,205.5,4.8,mb,38,90.1,,1.17,us,usp000j0bv,2014-11-07T01:44:36.069Z,"south of the Fiji Islands",earthquake,,9.3,,2,reviewed,us,us
+2011-04-21T08:18:16.140Z,38.327,142.093,40.2,5,mwc,354,65.1,,0.7,us,usp000j0bs,2025-12-22T15:19:28.623Z,"70 km E of Ishinomaki, Japan",earthquake,,3.6,,,reviewed,us,gcmt
+2011-04-21T07:01:13.210Z,38.789,143.03,34.5,4.5,mb,66,135.1,,0.83,us,usp000j0bq,2014-11-07T01:44:36.015Z,"114 km ESE of Kamaishi, Japan",earthquake,,10.8,,25,reviewed,us,us
+2011-04-21T03:08:37.540Z,37.265,142.247,24.2,5,mwc,268,83.2,,0.85,us,usp000j0ba,2025-12-22T16:01:24.558Z,"113 km ESE of Namie, Japan",earthquake,,8.1,,,reviewed,us,gcmt
+2011-04-21T01:54:41.580Z,40.306,143.628,11,5.8,mww,382,53.3,,0.88,us,usp000j0b9,2022-04-08T21:30:28.151Z,"161 km ENE of Miyako, Japan",earthquake,,,,,reviewed,us,us
+2011-04-21T00:44:19.780Z,40.242,143.781,38.9,4.7,mb,31,136.2,,1.4,us,usp000j0b8,2014-11-07T01:44:35.924Z,"170 km ENE of Miyako, Japan",earthquake,,14.4,,5,reviewed,us,us
+2011-04-21T00:39:03.210Z,40.341,143.549,10,5.7,mww,350,52,,0.98,us,usp000j0b7,2022-04-08T21:43:43.256Z,"157 km ENE of Miyako, Japan",earthquake,,,,,reviewed,us,us
+2011-04-21T00:10:40.920Z,65.596,124.706,21.7,4.5,mb,77,93.7,,0.77,us,usp000j0b6,2014-11-07T01:44:35.874Z,"143 km SSE of Zhigansk, Russia",earthquake,,14.4,,21,reviewed,us,us
+2011-04-20T22:27:59.980Z,-3.877,-79.473,103.3,4.7,mb,107,80.9,,0.75,us,usp000j0b4,2022-07-19T13:00:46.531Z,"17 km NW of Catamayo, Ecuador",earthquake,,5.3,,63,reviewed,us,us
+2011-04-20T20:55:06.020Z,-31.589,-71.079,63.4,4.8,mb,18,120.7,,1,us,usp000j0b2,2014-11-07T01:44:35.860Z,"9 km ENE of Illapel, Chile",earthquake,,9.8,,1,reviewed,us,us
+2011-04-20T20:54:40.560Z,36.188,142.004,17.5,4.5,mb,25,156.6,,1.12,us,usp000j0b1,2014-11-07T01:44:35.846Z,"117 km ENE of Hasaki, Japan",earthquake,,26.2,,4,reviewed,us,us
+2011-04-20T19:53:22.210Z,4.974,127.651,55.7,4.5,mb,35,133.7,,0.8,us,usp000j0ax,2014-11-07T01:44:35.836Z,"223 km SE of Pondaguitan, Philippines",earthquake,,11.7,,10,reviewed,us,us
+2011-04-20T18:25:07.340Z,35.917,140.001,76.2,4.6,mb,16,173.6,,0.44,us,usp000j0av,2014-11-07T01:44:35.832Z,"1 km S of Moriya, Japan",earthquake,,7.1,,1,reviewed,us,us
+2011-04-20T18:21:44.420Z,27.424,-111.367,10,5,mwc,137,94.2,,1.47,us,usp000j0au,2025-12-22T16:01:45.878Z,"67 km SSW of San Carlos, Mexico",earthquake,,,,,reviewed,us,gcmt
+2011-04-20T16:33:21.760Z,38.213,141.654,63.8,4.7,mb,190,99.2,,0.78,us,usp000j0aq,2014-11-07T01:44:35.803Z,"38 km SE of Ishinomaki, Japan",earthquake,,4,,114,reviewed,us,us
+2011-04-20T15:35:33.080Z,-41.283,-89.628,10,5,mwc,52,74.4,,1.13,us,usp000j0am,2025-12-22T16:01:25.399Z,"southeast of Easter Island",earthquake,,,,,reviewed,us,gcmt
+2011-04-20T15:29:45.400Z,36.599,140.901,53.9,4.5,mb,46,113.6,,0.92,us,usp000j0ak,2014-11-07T01:44:35.791Z,"21 km SE of Takahagi, Japan",earthquake,,6.2,,10,reviewed,us,us
+2011-04-20T12:04:44.680Z,-33.985,-73.138,28.5,4.7,mb,93,90.6,,0.6,us,usp000j0ac,2014-11-07T01:44:35.763Z,"148 km WSW of San Antonio, Chile",earthquake,,9.6,,48,reviewed,us,us
+2011-04-20T11:31:48.040Z,4.727,94.537,45.8,4.7,mb,56,90.3,,0.59,us,usp000j0ab,2014-11-07T01:44:35.758Z,"126 km SW of Banda Aceh, Indonesia",earthquake,,5.3,,11,reviewed,us,us
+2011-04-20T11:02:54.400Z,-62.93,-164.831,10,5.3,mwc,28,56.2,,0.87,us,usp000j0aa,2025-12-22T16:01:45.160Z,"Pacific-Antarctic Ridge",earthquake,,,,,reviewed,us,gcmt
+2011-04-20T08:35:13.640Z,-30.156,-178.075,62,5,mb,106,48.3,,1.03,us,usp000j0a9,2014-11-07T01:44:35.744Z,"Kermadec Islands, New Zealand",earthquake,,,,23,reviewed,us,us
+2011-04-20T08:18:52.160Z,37.832,68.759,21.5,4.6,mb,60,52.4,,1.08,us,usp000j0a7,2014-11-07T01:44:35.734Z,"1 km WSW of Bokhtar, Tajikistan",earthquake,,12.9,,21,reviewed,us,us
+2011-04-20T07:52:18.110Z,36.28,141.676,38.1,4.7,mb,85,119.2,,0.96,us,usp000j0a5,2014-11-07T01:44:35.725Z,"97 km NE of Hasaki, Japan",earthquake,,6.5,,27,reviewed,us,us
+2011-04-20T07:40:33.650Z,36.443,142.472,35,4.5,mb,35,120,,0.76,us,usp000j0a4,2014-11-07T01:44:35.722Z,"157 km ESE of Iwaki, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-20T07:12:56.190Z,53.923,170.857,35,4.6,mb,137,132.5,,0.79,us,usp000j0a2,2014-11-07T01:44:35.702Z,"195 km NW of Attu Station, Alaska",earthquake,,,,68,reviewed,us,us
+2011-04-20T05:21:06.200Z,30.821,-41.549,10,4.6,mb,29,107.1,,0.64,us,usp000j09y,2014-11-07T01:44:35.696Z,"northern Mid-Atlantic Ridge",earthquake,,,,10,reviewed,us,us
+2011-04-20T03:40:42.520Z,-38.168,-73.723,34.2,4.6,mb,49,146.8,,1.06,us,usp000j09t,2014-11-07T01:44:35.684Z,"49 km SW of Cañete, Chile",earthquake,,15.9,,21,reviewed,us,us
+2011-04-20T03:09:13.430Z,-20.841,-175.623,105.3,5.1,mwc,181,24.7,,0.83,us,usp000j09r,2025-12-22T16:01:22.931Z,"54 km NW of Haveluloto, Tonga",earthquake,,8.8,,,reviewed,us,gcmt
+2011-04-20T02:04:04.780Z,39.867,143.116,34,4.6,mb,39,110.2,,0.49,us,usp000j09n,2014-11-07T01:44:35.660Z,"103 km ENE of Miyako, Japan",earthquake,,12.3,,12,reviewed,us,us
+2011-04-20T00:50:54.590Z,37.054,140.458,37.3,4.8,mb,269,81.1,,0.76,us,usp000j09j,2014-11-07T01:44:35.618Z,"10 km S of Ishikawa, Japan",earthquake,,4.2,,170,reviewed,us,us
+2011-04-19T23:29:12.990Z,-44.467,-15.846,15.6,5.4,mww,194,42.9,,1.27,us,usp000j09f,2022-04-08T21:43:30.671Z,"southern Mid-Atlantic Ridge",earthquake,,2.5,,,reviewed,us,us
+2011-04-19T23:07:02.300Z,34.011,140.054,89.7,4.9,mwc,314,29.6,,0.78,us,usp000j09e,2025-12-22T16:01:22.135Z,"109 km S of Tateyama, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-19T21:38:01.520Z,36.319,140.931,28.7,4.6,mb,49,71.9,,1.22,us,usp000j09c,2014-11-07T01:44:35.555Z,"31 km E of ?arai, Japan",earthquake,,19.4,,15,reviewed,us,us
+2011-04-19T20:30:29.230Z,43.704,-28.931,10,5,mwc,144,41,,0.89,us,usp000j097,2025-12-22T16:01:21.371Z,"northern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,gcmt
+2011-04-19T20:24:08.620Z,37.191,144.404,24.6,4.7,mb,24,136.4,,1.13,us,usp000j096,2014-11-07T01:44:35.531Z,"off the east coast of Honshu, Japan",earthquake,,29.3,,6,reviewed,us,us
+2011-04-19T19:29:24.270Z,37.101,141.129,62.2,4.6,mb,94,120.4,,0.87,us,usp000j095,2014-11-07T01:44:35.524Z,"22 km ENE of Iwaki, Japan",earthquake,,4.6,,26,reviewed,us,us
+2011-04-19T19:02:06.130Z,35.431,140.959,12.5,4.5,mb,66,43.1,,1.2,us,usp000j094,2014-11-07T01:44:35.519Z,"35 km SSE of Hasaki, Japan",earthquake,,17.4,,21,reviewed,us,us
+2011-04-19T18:01:52.000Z,-21.739,169.684,58.4,4.6,mb,39,115.4,,1.26,us,usp000j091,2014-11-07T01:44:35.511Z,"187 km E of Tadine, New Caledonia",earthquake,,12.2,,7,reviewed,us,us
+2011-04-19T17:46:11.200Z,13.751,145.197,80.7,4.9,mwc,254,20.8,,0.8,us,usp000j090,2022-07-19T12:54:51.897Z,"40 km NE of Yigo Village, Guam",earthquake,,5.4,,,reviewed,us,gcmt
+2011-04-19T16:27:26.810Z,34.29,89.58,15.1,4.9,mwc,141,82.1,,1.02,us,usp000j08v,2014-11-07T01:44:35.455Z,"Xizang-Qinghai border region",earthquake,,3.6,,,reviewed,us,gcmt
+2011-04-19T15:30:09.630Z,-19.999,-177.686,405.9,5.3,mwc,340,36.2,,0.87,us,usp000j08t,2025-12-22T15:19:33.609Z,"287 km WNW of Haveluloto, Tonga",earthquake,,,,,reviewed,us,gcmt
+2011-04-19T14:47:06.900Z,36.898,140.843,2,4.6,mb,53,113.9,,0.82,us,usp000j08s,2014-11-07T01:44:35.421Z,"14 km NE of Kitaibaraki, Japan",earthquake,,13.6,,20,reviewed,us,us
+2011-04-19T14:10:20.100Z,36.161,139.625,64.2,4.9,mwc,312,59.8,,0.72,us,usp000j08q,2022-07-19T12:53:24.420Z,"5 km NNE of Kazo, Japan",earthquake,,2.9,,,reviewed,us,gcmt
+2011-04-19T12:55:35.150Z,40.077,142.077,68.8,4.5,mb,74,131.7,,0.88,us,usp000j08k,2014-11-07T01:44:35.381Z,"49 km NNE of Miyako, Japan",earthquake,,4.8,,26,reviewed,us,us
+2011-04-19T12:13:19.000Z,38.1,22.08,55,4.5,mb,124,28.9,,,us,usp000j08h,2022-07-19T12:51:50.939Z,"8 km NNW of Kalávryta, Greece",earthquake,,,,27,reviewed,ath,us
+2011-04-19T11:33:23.250Z,-21.605,169.741,57.5,5,mwc,52,95.4,,0.99,us,usp000j08e,2025-12-22T16:01:20.727Z,"192 km E of Tadine, New Caledonia",earthquake,,9.5,,,reviewed,us,gcmt
+2011-04-19T09:37:54.750Z,11.819,44.023,10,4.7,mb,50,95,,1.03,us,usp000j08b,2014-11-07T01:44:35.349Z,"81 km ESE of Obock, Djibouti",earthquake,,,,13,reviewed,us,us
+2011-04-19T09:08:03.160Z,11.923,43.992,10,4.8,mb,53,94.7,,1.18,us,usp000j089,2014-11-07T01:44:35.342Z,"76 km E of Obock, Djibouti",earthquake,,,,16,reviewed,us,us
+2011-04-19T06:53:37.780Z,37.073,140.446,39.2,4.6,mb,170,115.2,,0.82,us,usp000j086,2014-11-07T01:44:35.323Z,"8 km S of Ishikawa, Japan",earthquake,,5.1,,97,reviewed,us,us
+2011-04-19T05:50:45.370Z,-33.846,-72.151,13.1,5.1,mwc,286,64.3,,0.76,us,usp000j085,2022-07-19T12:48:49.960Z,"57 km WSW of San Antonio, Chile",earthquake,,3.5,,,reviewed,us,gcmt
+2011-04-19T05:30:37.730Z,18.911,121.321,40.4,5,mwc,113,114.3,,0.96,us,usp000j084,2022-04-08T21:43:37.005Z,"37 km NNE of Namuac, Philippines",earthquake,,5.5,,,reviewed,us,gcmt
+2011-04-19T05:19:10.110Z,-33.171,78.034,10,4.7,mb,34,64.6,,0.72,us,usp000j082,2014-11-07T01:44:35.288Z,"Mid-Indian Ridge",earthquake,,,,6,reviewed,us,us
+2011-04-19T05:05:28.750Z,28.107,128.243,35,4.8,mb,51,120.9,,0.91,us,usp000j080,2014-11-07T01:44:35.281Z,"125 km WSW of Naze, Japan",earthquake,,,,27,reviewed,us,us
+2011-04-19T04:51:40.130Z,27.965,140.108,324.5,4.5,mb,126,57.1,,0.83,us,usp000j07z,2014-11-07T01:44:35.271Z,"Bonin Islands, Japan region",earthquake,,6.2,,36,reviewed,us,us
+2011-04-19T04:04:30.080Z,37.186,143.491,14.5,5,mwc,258,37.5,,0.84,us,usp000j07x,2025-12-22T16:01:20.017Z,"223 km E of Namie, Japan",earthquake,,10.1,,,reviewed,us,gcmt
+2011-04-19T03:53:25.630Z,-56.567,-25.624,38.7,5,mwc,80,55.1,,0.87,us,usp000j07w,2025-12-22T15:19:27.643Z,"South Sandwich Islands region",earthquake,,10.5,,,reviewed,us,gcmt
+2011-04-19T03:34:07.100Z,24.487,94.561,84.9,4.5,mb,69,58.1,,0.69,us,usp000j07t,2014-11-07T01:44:35.235Z,"51 km ESE of W?ngjing, India",earthquake,,5.3,,28,reviewed,us,us
+2011-04-19T02:16:12.050Z,-5.854,147.023,102.6,4.6,mb,33,73.4,,0.95,us,usp000j07s,2014-11-07T01:44:35.231Z,"96 km N of Lae, Papua New Guinea",earthquake,,9.8,,11,reviewed,us,us
+2011-04-19T00:57:27.000Z,-33.42,-72.426,45.2,5.1,mwc,142,114,,,us,usp000j07n,2025-12-22T16:01:19.273Z,"77 km WNW of Cartagena, Chile",earthquake,,,,,reviewed,guc,gcmt
+2011-04-19T00:04:11.910Z,-30.329,-177.52,28.1,4.7,mb,15,216,,0.8,us,usp000j07k,2014-11-07T01:44:35.209Z,"Kermadec Islands, New Zealand",earthquake,,21.5,,3,reviewed,us,us
+2011-04-18T22:40:37.040Z,0.482,98.89,75.6,4.6,mb,67,133.1,,0.9,us,usp000j07f,2014-11-07T01:44:35.195Z,"107 km SSW of Padangsidempuan, Indonesia",earthquake,,5.1,,26,reviewed,us,us
+2011-04-18T21:33:49.840Z,36.638,141.399,21.6,4.8,mb,172,66.6,,0.92,us,usp000j07a,2014-11-07T01:44:35.175Z,"60 km ESE of Kitaibaraki, Japan",earthquake,,3.8,,96,reviewed,us,us
+2011-04-18T21:16:48.370Z,36.102,141.494,49.4,4.6,mb,62,87.2,,0.75,us,usp000j079,2014-11-07T01:44:35.170Z,"72 km NE of Hasaki, Japan",earthquake,,7,,21,reviewed,us,us
+2011-04-18T19:14:32.580Z,39.668,140.251,36.7,4.6,mb,75,117.3,,1.19,us,usp000j076,2021-10-20T17:57:05.635Z,"12 km ESE of Akita, Japan",earthquake,,6.8,,33,reviewed,us,us
+2011-04-18T18:02:40.130Z,39.541,142.737,43.1,4.8,mb,70,123,,0.9,us,usp000j073,2014-11-07T01:44:35.148Z,"68 km E of Yamada, Japan",earthquake,,6,,31,reviewed,us,us
+2011-04-18T17:54:18.650Z,36.291,141.487,28.8,4.7,mb,20,127.4,,0.97,us,usp000j072,2014-11-07T01:44:35.139Z,"81 km E of ?arai, Japan",earthquake,,22.7,,3,reviewed,us,us
+2011-04-18T17:26:07.470Z,41.471,142.089,73.5,4.5,mb,34,132.8,,0.72,us,usp000j070,2014-11-07T01:44:35.132Z,"75 km ENE of Mutsu, Japan",earthquake,,5.1,,9,reviewed,us,us
+2011-04-18T15:38:03.890Z,32.461,-65.597,10,4.6,mb,74,77.7,,0.85,us,usp000j06z,2022-07-19T12:44:31.178Z,"78 km WNW of Hamilton, Bermuda",earthquake,,6.7,,46,reviewed,us,us
+2011-04-18T15:08:50.630Z,-36.121,-101.499,10,4.6,mb,14,119.4,,0.96,us,usp000j06x,2014-11-07T01:44:35.118Z,"southeast of Easter Island",earthquake,,,,5,reviewed,us,us
+2011-04-18T13:03:33.600Z,40.32,140.478,74.7,5,mb,81,115,,1.19,us,usp000j06s,2014-11-07T01:44:35.105Z,"8 km NW of ?date, Japan",earthquake,,16,,64,reviewed,us,us
+2011-04-18T13:03:02.730Z,-34.336,179.874,86,6.6,mww,467,22.2,,1.09,us,usp000j06q,2022-07-19T12:43:01.195Z,"south of the Kermadec Islands",earthquake,,,,,reviewed,us,us
+2011-04-18T12:26:24.500Z,-21.598,169.829,36.7,4.7,mb,33,95.9,,1.01,us,usp000j06n,2014-11-07T01:44:35.035Z,"201 km E of Tadine, New Caledonia",earthquake,,10.5,,5,reviewed,us,us
+2011-04-18T10:56:04.030Z,38.547,141.948,35,4.6,mb,35,130,,1.12,us,usp000j06j,2014-11-07T01:44:35.022Z,"58 km ENE of Ishinomaki, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-18T08:33:41.720Z,-4.908,145.339,70.4,4.6,mb,29,50.1,,1.35,us,usp000j06e,2014-11-07T01:44:35.011Z,"60 km NW of Madang, Papua New Guinea",earthquake,,10.6,,12,reviewed,us,us
+2011-04-18T08:05:12.360Z,-35.317,78.409,10,4.8,mb,14,100.9,,0.61,us,usp000j06d,2014-11-07T01:44:35.009Z,"Mid-Indian Ridge",earthquake,,,,4,reviewed,us,us
+2011-04-18T07:59:24.290Z,-33.181,-178.544,35,4.5,mb,10,136,,0.88,us,usp000j06a,2014-11-07T01:44:35.002Z,"south of the Kermadec Islands",earthquake,,,,3,reviewed,us,us
+2011-04-18T07:23:42.580Z,-54.341,-131.559,10,4.8,mb,27,54.8,,1,us,usp000j069,2014-11-07T01:44:35.000Z,"Pacific-Antarctic Ridge",earthquake,,,,6,reviewed,us,us
+2011-04-18T07:03:03.070Z,-35.411,78.561,10,4.7,mb,18,100.8,,0.91,us,usp000j067,2014-11-07T01:44:34.994Z,"Mid-Indian Ridge",earthquake,,,,5,reviewed,us,us
+2011-04-18T03:53:40.760Z,37.146,143.603,10,4.6,mb,78,119.8,,0.85,us,usp000j060,2014-11-07T01:44:34.975Z,"233 km E of Namie, Japan",earthquake,,,,32,reviewed,us,us
+2011-04-18T02:56:37.450Z,-17.452,167.925,35,4.8,mb,41,133.2,,0.77,us,usp000j05x,2014-11-07T01:44:34.968Z,"51 km NW of Port-Vila, Vanuatu",earthquake,,,,7,reviewed,us,us
+2011-04-18T02:08:18.280Z,37.172,140.501,43.1,4.5,mb,68,120.7,,0.83,us,usp000j05v,2014-11-07T01:44:34.957Z,"5 km ENE of Ishikawa, Japan",earthquake,,5.6,,25,reviewed,us,us
+2011-04-18T02:04:15.830Z,26.866,143.958,10,4.6,mb,36,114.7,,0.83,us,usp000j05u,2014-11-07T01:44:34.954Z,"Bonin Islands, Japan region",earthquake,,,,9,reviewed,us,us
+2011-04-18T01:30:37.330Z,26.813,143.792,10,4.7,mb,107,49.4,,0.93,us,usp000j05t,2014-11-07T01:44:34.946Z,"Bonin Islands, Japan region",earthquake,,,,60,reviewed,us,us
+2011-04-17T23:23:38.230Z,-6.517,153.51,43.9,4.7,mb,72,27.5,,0.79,us,usp000j05k,2014-11-07T01:44:34.914Z,"219 km W of Panguna, Papua New Guinea",earthquake,,7.1,,34,reviewed,us,us
+2011-04-17T21:48:37.890Z,25.206,124.472,105.8,4.6,mb,82,89,,1.02,us,usp000j05h,2014-11-07T01:44:34.903Z,"94 km WNW of Hirara, Japan",earthquake,,4.1,,33,reviewed,us,us
+2011-04-17T20:20:34.470Z,36.54,141.202,35,4.5,mb,28,122.4,,1.5,us,usp000j05g,2014-11-07T01:44:34.900Z,"47 km ESE of Takahagi, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-17T18:41:18.460Z,-19.921,113.73,10,5.3,mwc,97,42.7,,1.11,us,usp000j05d,2025-12-22T16:01:18.594Z,"226 km N of Exmouth, Australia",earthquake,,,,,reviewed,us,gcmt
+2011-04-17T18:08:48.330Z,35.696,140.07,66.8,4.7,mb,80,107.8,,1.05,us,usp000j05a,2014-11-07T01:44:34.872Z,"7 km E of Honch?, Japan",earthquake,,5.2,,26,reviewed,us,us
+2011-04-17T17:34:20.580Z,38.012,142.605,23.5,4.6,mb,59,121.2,,1.18,us,usp000j059,2022-07-19T12:38:35.468Z,"122 km ESE of Ishinomaki, Japan",earthquake,,14.8,,17,reviewed,us,us
+2011-04-17T16:48:01.440Z,37.405,141.512,46.5,4.5,mb,31,117.4,,0.63,us,usp000j057,2014-11-07T01:44:34.863Z,"46 km E of Namie, Japan",earthquake,,4.2,,5,reviewed,us,us
+2011-04-17T16:00:02.410Z,36.609,141.607,22.5,4.7,mb,131,63.2,,0.9,us,usp000j052,2014-11-07T01:44:34.821Z,"79 km ESE of Kitaibaraki, Japan",earthquake,,1.9,,53,reviewed,us,us
+2011-04-17T15:47:29.360Z,37.02,141.131,20.9,4.9,mb,260,108.7,,0.76,us,usp000j051,2014-11-07T01:44:34.802Z,"22 km E of Iwaki, Japan",earthquake,,2.5,,160,reviewed,us,us
+2011-04-17T14:46:53.670Z,37.077,140.921,19.1,4.6,mb,61,114.6,,0.86,us,usp000j04z,2014-11-07T01:44:34.795Z,"4 km NE of Iwaki, Japan",earthquake,,13.8,,17,reviewed,us,us
+2011-04-17T13:02:08.140Z,-20.24,-178.708,608,5.4,mwc,298,22.9,,0.93,us,usp000j04u,2025-12-22T16:02:08.065Z,"Fiji region",earthquake,,3,,,reviewed,us,gcmt
+2011-04-17T12:51:45.870Z,37.092,140.611,24.4,4.7,mb,174,104.8,,0.75,us,usp000j04t,2014-11-07T01:44:34.745Z,"eastern Honshu, Japan",earthquake,,8.5,,106,reviewed,us,us
+2011-04-17T10:54:44.950Z,-8.816,157.657,35,4.5,mb,13,77.5,,1.15,us,usp000j04q,2014-11-07T01:44:34.740Z,"119 km SE of Gizo, Solomon Islands",earthquake,,,,4,reviewed,us,us
+2011-04-17T07:51:52.600Z,55.533,-161.478,10.1,4.5,mb,159,119.9,,,us,usp000j04j,2018-07-06T23:08:15.629Z,"Alaska Peninsula",earthquake,,,,40,reviewed,aeic,us
+2011-04-17T07:12:52.160Z,37.435,141.286,59.5,4.6,mb,75,128.8,,0.68,us,usp000j04g,2014-11-07T01:44:34.712Z,"25 km ESE of Namie, Japan",earthquake,,4.2,,22,reviewed,us,us
+2011-04-17T06:49:24.230Z,35.733,140.365,39.4,4.6,mb,106,109.2,,0.81,us,usp000j04e,2014-11-07T01:44:34.691Z,"7 km SE of Narita, Japan",earthquake,,4.7,,46,reviewed,us,us
+2011-04-17T06:17:04.950Z,38.16,144.059,10,4.7,mb,29,135.9,,0.62,us,usp000j04c,2014-11-07T01:44:34.685Z,"227 km ESE of Kamaishi, Japan",earthquake,,,,3,reviewed,us,us
+2011-04-17T06:09:46.000Z,17.072,-94.15,147.3,4.5,mb,71,89.1,,,us,usp000j04b,2014-11-07T01:44:34.678Z,"16 km SSE of La Horqueta (Poblado Doce), Mexico",earthquake,,,,29,reviewed,unm,us
+2011-04-17T04:38:59.020Z,35.769,140.37,22,4.5,mb,105,85,,0.83,us,usp000j045,2014-11-07T01:44:34.615Z,"5 km ESE of Narita, Japan",earthquake,,11.5,,44,reviewed,us,us
+2011-04-17T02:59:55.620Z,39.861,143.537,32.5,4.7,mb,64,105.9,,0.88,us,usp000j03z,2014-11-07T01:44:34.598Z,"138 km E of Miyako, Japan",earthquake,,11.6,,25,reviewed,us,us
+2011-04-17T02:59:25.870Z,39.406,143.611,35.5,4.5,mb,52,86,,0.59,us,usp000j03y,2014-11-07T01:44:34.594Z,"143 km E of Yamada, Japan",earthquake,,6,,20,reviewed,us,us
+2011-04-17T02:55:58.350Z,40.016,143.488,20.7,4.5,mb,65,130.2,,0.97,us,usp000j03x,2014-11-07T01:44:34.589Z,"138 km ENE of Miyako, Japan",earthquake,,13.6,,26,reviewed,us,us
+2011-04-17T02:37:13.220Z,-27.682,-63.237,563.2,4.7,mb,287,43.7,,0.79,us,usp000j03u,2014-11-07T01:44:34.561Z,"Santiago del Estero, Argentina",earthquake,,,,154,reviewed,us,us
+2011-04-17T01:58:49.310Z,-27.596,-63.201,556.7,5.7,mww,451,43.6,,0.79,us,usp000j03s,2022-04-08T21:43:25.774Z,"43 km NNE of Suncho Corral, Argentina",earthquake,,,,,reviewed,us,us
+2011-04-17T01:54:27.300Z,40.31,142.38,23.5,4.6,mb,91,125,,1.4,us,usp000j03r,2014-11-07T01:44:34.507Z,"77 km ESE of Hachinohe, Japan",earthquake,,17.5,,57,reviewed,us,us
+2011-04-17T01:37:51.520Z,38.607,142.217,36.2,4.7,mb,100,121.6,,0.83,us,usp000j03p,2014-11-07T01:44:34.498Z,"67 km SE of ?funato, Japan",earthquake,,5.8,,41,reviewed,us,us
+2011-04-17T01:24:33.220Z,-27.617,-63.19,563.4,5.4,mwc,407,41.3,,0.81,us,usp000j03m,2025-12-22T16:01:17.894Z,"42 km NE of Suncho Corral, Argentina",earthquake,,,,,reviewed,us,gcmt
+2011-04-17T01:02:27.510Z,37.619,143.817,17.4,4.6,mb,94,98.4,,0.81,us,usp000j03h,2014-11-07T01:44:34.447Z,"238 km ESE of Ishinomaki, Japan",earthquake,,14.6,,50,reviewed,us,us
+2011-04-17T00:45:37.080Z,38.3891,-118.7433,5.1,4.6,ml,33,56.28,0.295,0.1647,nn,nn00424006,2018-06-28T20:54:38.942Z,"18 km SW of Hawthorne, Nevada",earthquake,,3.4,0.29,8,reviewed,nn,nn
+2011-04-16T22:28:53.170Z,-32.851,-178.4,35,4.5,mb,11,218.6,,0.48,us,usp000j03c,2014-11-07T01:44:34.431Z,"south of the Kermadec Islands",earthquake,,,,3,reviewed,us,us
+2011-04-16T20:54:11.750Z,38.849,141.509,45.2,4.6,mb,28,99.2,,1.17,us,usp000j038,2014-11-07T01:44:34.424Z,"near the east coast of Honshu, Japan",earthquake,,9.2,,15,reviewed,us,us
+2011-04-16T20:50:10.050Z,38.203,75.964,119.5,4.6,mb,107,95.1,,0.85,us,usp000j037,2014-11-07T01:44:34.416Z,"114 km WSW of Shache, China",earthquake,,4.9,,44,reviewed,us,us
+2011-04-16T20:48:48.600Z,-34.388,-179.45,10,4.9,mb,24,186.2,,1.5,us,usp000j036,2014-11-07T01:44:34.413Z,"south of the Kermadec Islands",earthquake,,,,6,reviewed,us,us
+2011-04-16T20:36:46.320Z,36.878,143.917,15.1,5.5,mwb,468,20.8,,0.72,us,usp000j034,2022-04-08T21:43:24.658Z,"267 km ESE of Namie, Japan",earthquake,,7.1,,,reviewed,us,us
+2011-04-16T20:21:34.430Z,36.129,140.891,61.7,4.8,mb,192,112.4,,0.69,us,usp000j031,2014-11-07T01:44:34.341Z,"28 km NE of Kashima-shi, Japan",earthquake,,4.9,,113,reviewed,us,us
+2011-04-16T20:19:18.930Z,37.091,140.846,25.4,4.7,mb,97,120.3,,0.82,us,usp000j030,2014-11-07T01:44:34.324Z,"5 km NW of Iwaki, Japan",earthquake,,9.3,,39,reviewed,us,us
+2011-04-16T18:25:07.250Z,-33.414,-178.112,54.8,4.7,mb,60,114,,1.13,us,usp000j02x,2014-11-07T01:44:34.313Z,"south of the Kermadec Islands",earthquake,,13,,15,reviewed,us,us
+2011-04-16T17:30:51.820Z,12.014,143.01,25.1,4.8,mwc,160,47,,0.76,us,usp000j02v,2014-11-07T01:44:34.298Z,"227 km SW of Merizo Village, Guam",earthquake,,13.6,,,reviewed,us,gcmt
+2011-04-16T15:56:23.820Z,36.975,138.552,17,4.7,mb,137,105.6,,1.16,us,usp000j02r,2021-10-20T17:56:53.003Z,"21 km NE of Iiyama, Japan",earthquake,,6.3,,80,reviewed,us,us
+2011-04-16T09:20:25.670Z,27.937,139.395,506.2,5.2,mwc,180,36.8,,0.85,us,usp000j02m,2025-12-22T15:20:55.712Z,"Bonin Islands, Japan region",earthquake,,,,,reviewed,us,gcmt
+2011-04-16T07:56:39.820Z,-55.379,-27.899,9.4,5,mb,38,60.4,,0.76,us,usp000j02f,2014-11-07T01:44:34.232Z,"South Sandwich Islands region",earthquake,,22.6,,8,reviewed,us,us
+2011-04-16T07:20:22.660Z,38.266,141.963,60.8,4.5,mb,43,129.7,,0.87,us,usp000j02e,2014-11-07T01:44:34.229Z,"60 km ESE of Ishinomaki, Japan",earthquake,,6.6,,15,reviewed,us,us
+2011-04-16T07:04:38.800Z,-9.764,107.448,16.2,4.5,mb,34,87.9,,1.27,us,usp000j02b,2014-11-07T01:44:34.214Z,"276 km SSW of Kawalu, Indonesia",earthquake,,19.8,,8,reviewed,us,us
+2011-04-16T05:49:22.240Z,-43.613,172.789,10.6,5,mwr,112,43.9,,,us,usp000j027,2022-07-19T12:32:47.297Z,"15 km SE of Christchurch, New Zealand",earthquake,,,,,reviewed,wel,us
+2011-04-16T05:31:18.000Z,-20.085,147.764,7,5,mwr,127,24.2,,,us,usp000j026,2022-07-19T12:31:17.318Z,"Queensland, Australia",earthquake,,,,,reviewed,aust,us
+2011-04-16T04:19:55.570Z,37.671,141.482,59.3,4.6,mb,98,96.2,,0.79,us,usp000j024,2014-11-07T01:44:34.175Z,"47 km ENE of Namie, Japan",earthquake,,5.4,,49,reviewed,us,us
+2011-04-16T04:00:11.500Z,46.776,152.66,67.7,4.6,mb,152,82.7,,0.75,us,usp000j023,2014-11-07T01:44:34.163Z,"Kuril Islands",earthquake,,4.4,,82,reviewed,us,us
+2011-04-16T02:29:39.890Z,45.306,98.653,10,4.8,mb,56,45.4,,0.83,us,usp000j021,2022-04-08T21:43:26.937Z,"188 km WSW of Bayanhongor, Mongolia",earthquake,,,,19,reviewed,us,us
+2011-04-16T02:19:30.790Z,36.378,139.653,77,5.8,mww,609,20.6,,0.8,us,usp000j020,2022-07-19T12:29:46.171Z,"6 km ENE of Tanuma, Japan",earthquake,,,,,reviewed,us,us
+2011-04-16T01:11:10.380Z,25.435,123.897,131,5.7,mww,475,23.5,,0.99,us,usp000j01w,2022-07-19T12:28:10.837Z,"123 km NNW of Ishigaki, Japan",earthquake,,,,,reviewed,us,us
+2011-04-15T21:46:22.700Z,-18.691,-175.363,216.3,5.7,mww,477,16,,1,us,usp000j01j,2022-04-08T22:16:18.681Z,"145 km W of Neiafu, Tonga",earthquake,,2.8,,,reviewed,us,us
+2011-04-15T21:19:14.210Z,37.221,144.328,28.9,4.9,mb,183,32.9,,0.74,us,usp000j01h,2014-11-07T01:44:33.937Z,"off the east coast of Honshu, Japan",earthquake,,8.4,,96,reviewed,us,us
+2011-04-15T21:13:38.490Z,-33.368,-178.426,70.8,4.6,mb,16,142.8,,0.61,us,usp000j01f,2014-11-07T01:44:33.933Z,"south of the Kermadec Islands",earthquake,,18.1,,2,reviewed,us,us
+2011-04-15T21:10:37.980Z,37.211,142.41,27.6,5,mwc,249,36.7,,0.87,us,usp000j01e,2025-12-22T16:01:16.473Z,"128 km ESE of Namie, Japan",earthquake,,7.8,,,reviewed,us,gcmt
+2011-04-15T21:10:22.020Z,-33.009,-178.219,35,4.7,mb,15,179.2,,0.93,us,usp000j01d,2014-11-07T01:44:33.914Z,"south of the Kermadec Islands",earthquake,,,,5,reviewed,us,us
+2011-04-15T20:58:55.470Z,-33.478,-178.318,58.9,4.5,mb,46,166.7,,1.1,us,usp000j01c,2014-11-07T01:44:33.909Z,"south of the Kermadec Islands",earthquake,,16.3,,9,reviewed,us,us
+2011-04-15T20:53:32.480Z,-33.423,-178.314,47.7,4.6,mb,50,114.3,,1.31,us,usp000j01b,2014-11-07T01:44:33.905Z,"south of the Kermadec Islands",earthquake,,13.3,,10,reviewed,us,us
+2011-04-15T20:40:48.890Z,-34.6,-178.64,71.3,4.8,mb,39,177.4,,1.04,us,usp000j01a,2014-11-07T01:44:33.901Z,"south of the Kermadec Islands",earthquake,,13,,11,reviewed,us,us
+2011-04-15T20:14:01.660Z,-33.231,-178.083,35,4.6,mb,17,222.3,,1.35,us,usp000j017,2014-11-07T01:44:33.893Z,"south of the Kermadec Islands",earthquake,,,,2,reviewed,us,us
+2011-04-15T19:43:38.470Z,-3.164,100.179,10,4.5,mb,51,181.7,,0.98,us,usp000j016,2014-11-07T01:44:33.889Z,"182 km SW of Sungai Penuh, Indonesia",earthquake,,,,16,reviewed,us,us
+2011-04-15T19:27:06.390Z,40.208,142.518,46.2,4.6,mb,115,126.4,,0.86,us,usp000j015,2014-11-07T01:44:33.880Z,"79 km NE of Miyako, Japan",earthquake,,4.5,,51,reviewed,us,us
+2011-04-15T18:40:12.390Z,-48.097,31.856,10,4.6,mb,15,147.9,,0.74,us,usp000j013,2014-11-07T01:44:33.877Z,"south of Africa",earthquake,,,,8,reviewed,us,us
+2011-04-15T14:34:22.150Z,39.109,142.292,10,4.9,mwc,242,54.5,,0.92,us,usp000j00t,2014-11-07T01:44:33.816Z,"41 km ESE of Kamaishi, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-15T13:00:20.920Z,38.669,144.67,35,4.8,mwc,229,63.4,,0.93,us,usp000j00j,2014-11-07T01:44:33.778Z,"251 km ESE of Yamada, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-15T12:53:08.850Z,37.474,141.222,35,4.6,mb,73,120.9,,1.19,us,usp000j00h,2014-11-07T01:44:33.769Z,"19 km E of Namie, Japan",earthquake,,,,47,reviewed,us,us
+2011-04-15T11:59:11.870Z,-9.714,114.011,39.3,4.8,mb,70,43.1,,0.97,us,usp000j00e,2014-11-07T01:44:33.758Z,"146 km SSW of Muncar, Indonesia",earthquake,,5.1,,19,reviewed,us,us
+2011-04-15T10:33:29.790Z,-36.182,-97.135,10,4.5,mb,24,167.3,,1.36,us,usp000j009,2014-11-07T01:44:33.749Z,"West Chile Rise",earthquake,,,,17,reviewed,us,us
+2011-04-15T09:05:05.790Z,-5.754,151.129,53.9,5,mwc,100,57.1,,0.96,us,usp000j004,2022-04-08T21:43:23.509Z,"112 km ESE of Kimbe, Papua New Guinea",earthquake,,7.1,,,reviewed,us,gcmt
+2011-04-15T08:54:10.360Z,-6.106,153.776,10,4.8,mb,70,61.8,,0.83,us,usp000j003,2014-11-07T01:44:33.727Z,"190 km W of Panguna, Papua New Guinea",earthquake,,,,27,reviewed,us,us
+2011-04-15T08:49:33.260Z,-4.249,35.735,10,4.9,mb,126,56.2,,0.82,us,usp000j002,2022-07-19T12:25:08.095Z,"3 km SSW of Babati, Tanzania",earthquake,,,,40,reviewed,us,us
+2011-04-15T07:44:50.640Z,26.686,103.058,46.8,4.8,mb,111,50.9,,0.85,us,usp000hzzy,2022-04-08T21:43:17.604Z,"95 km SW of Zhaotong, China",earthquake,,5.8,,68,reviewed,us,us
+2011-04-15T07:08:35.820Z,-54.036,-2.003,10,5.1,mb,20,44.7,,0.71,us,usp000hzzu,2014-11-07T01:44:33.692Z,"southern Mid-Atlantic Ridge",earthquake,,,,6,reviewed,us,us
+2011-04-15T06:50:29.140Z,50.673,-175.203,26.1,5.1,mwc,488,70.2,,,us,usp000hzzt,2025-12-22T16:01:15.654Z,"166 km SE of Adak, Alaska",earthquake,,,,,reviewed,aeic,gcmt
+2011-04-15T05:02:15.750Z,-55.619,-28.1,55.1,5.1,mwc,154,28.3,,0.82,us,usp000hzzp,2025-12-22T16:01:14.963Z,"South Sandwich Islands region",earthquake,,7.3,,,reviewed,us,gcmt
+2011-04-15T03:18:29.200Z,36.614,22.873,5.8,4.5,mb,178,38.5,,,us,usp000hzzh,2014-11-07T01:44:33.608Z,"southern Greece",earthquake,,,,42,reviewed,the,us
+2011-04-15T03:10:31.820Z,-6.922,129.945,94.9,4.8,mb,92,30.7,,1,us,usp000hzzg,2014-11-07T01:44:33.601Z,"Banda Sea",earthquake,,6.7,,34,reviewed,us,us
+2011-04-15T02:06:28.420Z,-15.281,-173.238,17,5.8,mww,419,44.8,,0.86,us,usp000hzze,2022-07-19T12:22:03.218Z,"95 km NE of Hihifo, Tonga",earthquake,,,,,reviewed,us,us
+2011-04-15T00:59:46.130Z,-37.092,-73.585,10,4.8,mb,53,65.1,,1.14,us,usp000hzzc,2022-07-19T12:20:34.250Z,"29 km NW of Arauco, Chile",earthquake,,,,29,reviewed,us,us
+2011-04-15T00:56:27.150Z,36.448,142.549,30.5,4.8,mb,137,32.3,,0.93,us,usp000hzzb,2014-11-07T01:44:33.537Z,"163 km ESE of Iwaki, Japan",earthquake,,9.9,,78,reviewed,us,us
+2011-04-15T00:53:32.000Z,-36.482,-73.385,13.7,4.8,mb,57,49.5,,,us,usp000hzza,2014-11-07T01:44:33.532Z,"36 km NW of Talcahuano, Chile",earthquake,,,,22,reviewed,guc,us
+2011-04-15T00:28:01.820Z,30.084,-42.147,10,4.7,mb,38,85.9,,0.75,us,usp000hzz4,2014-11-07T01:44:33.334Z,"northern Mid-Atlantic Ridge",earthquake,,,,14,reviewed,us,us
+2011-04-14T23:51:11.760Z,-32.661,-178.704,35,4.5,mb,12,137.1,,0.67,us,usp000hzz2,2014-11-07T01:44:33.265Z,"south of the Kermadec Islands",earthquake,,,,5,reviewed,us,us
+2011-04-14T23:50:24.010Z,37.291,140.933,94.2,4.8,mb,119,49.8,,1.22,us,usp000hzz1,2014-11-07T01:44:33.231Z,"22 km SSW of Namie, Japan",earthquake,,7,,77,reviewed,us,us
+2011-04-14T23:45:21.860Z,-1.829,100.484,58.7,4.9,mb,82,49.8,,0.96,us,usp000hzz0,2014-11-07T01:44:33.176Z,"98 km S of Padang, Indonesia",earthquake,,6.1,,37,reviewed,us,us
+2011-04-14T23:31:50.560Z,38.916,142.533,40.8,4.8,mb,37,123,,0.92,us,usp000hzyz,2014-11-07T01:44:33.173Z,"70 km SE of Kamaishi, Japan",earthquake,,6.9,,5,reviewed,us,us
+2011-04-14T22:41:53.800Z,-10.646,161.373,50.7,5,mwc,144,40.1,,0.93,us,usp000hzyv,2022-04-08T21:43:16.361Z,"63 km WSW of Kirakira, Solomon Islands",earthquake,,6.5,,,reviewed,us,gcmt
+2011-04-14T22:12:51.290Z,-3.338,131.408,33.6,4.5,mb,63,31.3,,0.76,us,usp000hzys,2014-11-07T01:44:33.141Z,"Ceram Sea, Indonesia",earthquake,,11.4,,26,reviewed,us,us
+2011-04-14T21:42:47.830Z,-32.754,-178.311,35,4.6,mb,19,174.4,,0.77,us,usp000hzyp,2014-11-07T01:44:33.134Z,"south of the Kermadec Islands",earthquake,,,,2,reviewed,us,us
+2011-04-14T20:50:15.080Z,11.237,-86.337,22,5.7,mww,358,54.5,,1.2,us,usp000hzym,2022-07-19T12:19:05.831Z,"48 km WSW of Tola, Nicaragua",earthquake,,,,,reviewed,us,us
+2011-04-14T18:12:32.510Z,38.609,144.473,35,4.5,mb,35,135.2,,1.11,us,usp000hzyg,2014-11-07T01:44:33.084Z,"237 km ESE of Kamaishi, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-14T17:34:34.650Z,38.627,144.42,19.9,4.5,mb,44,135.9,,0.88,us,usp000hzyf,2014-11-07T01:44:33.080Z,"232 km ESE of Kamaishi, Japan",earthquake,,17.3,,9,reviewed,us,us
+2011-04-14T16:11:55.320Z,5.892,126.221,157,5.3,mwc,197,47.8,,0.97,us,usp000hzyb,2025-12-22T15:19:26.993Z,"52 km S of Pondaguitan, Philippines",earthquake,,4.6,,,reviewed,us,gcmt
+2011-04-14T15:52:05.720Z,75.355,7.866,10,4.5,mb,106,41,,1.26,us,usp000hzya,2014-11-07T01:44:33.043Z,"Greenland Sea",earthquake,,,,49,reviewed,us,us
+2011-04-14T14:43:12.370Z,-6.962,155.603,81.2,4.5,mb,28,70.3,,0.74,us,usp000hzy8,2014-11-07T01:44:33.039Z,"72 km S of Panguna, Papua New Guinea",earthquake,,9.8,,3,reviewed,us,us
+2011-04-14T11:24:32.810Z,37.062,140.856,25.4,4.5,mb,35,114.3,,1.09,us,usp000hzxz,2014-11-07T01:44:33.014Z,"2 km WNW of Iwaki, Japan",earthquake,,15.4,,3,reviewed,us,us
+2011-04-14T11:02:30.440Z,36.768,140.634,35,4.6,mb,30,112.8,,1.31,us,usp000hzxy,2014-11-07T01:44:32.999Z,"9 km NW of Takahagi, Japan",earthquake,,,,3,reviewed,us,us
+2011-04-14T10:32:33.690Z,39.699,143.311,21.5,4.8,mwc,228,114.6,,0.71,us,usp000hzxx,2014-11-07T01:44:32.982Z,"117 km E of Miyako, Japan",earthquake,,8.1,,,reviewed,us,gcmt
+2011-04-14T08:47:14.750Z,36.57,141.718,35.9,4.6,mb,95,116.9,,0.91,us,usp000hzxt,2014-11-07T01:44:32.961Z,"89 km ESE of Kitaibaraki, Japan",earthquake,,5.7,,41,reviewed,us,us
+2011-04-14T07:54:20.060Z,-33.222,-178.475,35,4.6,mb,13,149.9,,1.07,us,usp000hzxp,2014-11-07T01:44:32.954Z,"south of the Kermadec Islands",earthquake,,,,7,reviewed,us,us
+2011-04-14T06:08:47.340Z,35.56,141.881,10,5.7,mww,197,55,,1.11,us,usp000hzxk,2022-04-08T21:43:07.744Z,"96 km ESE of Hasaki, Japan",earthquake,,,,,reviewed,us,us
+2011-04-14T06:07:09.450Z,36.686,141.58,36.2,5.1,mb,126,91.2,,0.69,us,usp000hzxj,2014-11-07T01:44:32.902Z,"74 km ESE of Iwaki, Japan",earthquake,,4,,48,reviewed,us,us
+2011-04-14T05:45:17.300Z,-33.049,-178.526,18.6,5.5,mwb,98,55.4,,0.97,us,usp000hzxg,2025-12-22T16:02:07.300Z,"south of the Kermadec Islands",earthquake,,4.6,,,reviewed,us,us
+2011-04-14T04:46:33.820Z,39.665,143.013,35.6,4.8,mb,117,133.4,,1.01,us,usp000hzxe,2014-11-07T01:44:32.865Z,"92 km E of Miyako, Japan",earthquake,,6.1,,83,reviewed,us,us
+2011-04-14T04:13:41.830Z,36.069,142.184,12.7,4.6,mb,52,118.2,,0.98,us,usp000hzxd,2014-11-07T01:44:32.861Z,"127 km ENE of Hasaki, Japan",earthquake,,16.3,,13,reviewed,us,us
+2011-04-14T03:34:19.190Z,-2.027,140.924,25.2,4.5,mb,25,96.4,,0.87,us,usp000hzxa,2014-11-07T01:44:32.854Z,"60 km NNE of Jayapura, Indonesia",earthquake,,11.8,,4,reviewed,us,us
+2011-04-14T03:08:57.990Z,36.985,140.602,10,5.1,mwc,369,31.8,,0.73,us,usp000hzx5,2022-07-19T12:16:11.094Z,"22 km SE of Ishikawa, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-14T01:33:26.600Z,40.013,142.868,37.6,4.7,mb,104,144.6,,1.25,us,usp000hzww,2014-11-07T01:44:32.775Z,"89 km ENE of Miyako, Japan",earthquake,,7.1,,49,reviewed,us,us
+2011-04-14T00:10:06.630Z,38.288,142.217,24,4.5,mb,38,127.3,,0.84,us,usp000hzws,2014-11-07T01:44:32.764Z,"81 km E of Ishinomaki, Japan",earthquake,,12.6,,9,reviewed,us,us
+2011-04-13T23:58:07.650Z,-3.364,146.821,49.1,5,mwc,19,108.4,,0.96,us,usp000hzwq,2025-12-22T16:03:01.284Z,"155 km SSW of Lorengau, Papua New Guinea",earthquake,,12.4,,,reviewed,us,gcmt
+2011-04-13T22:35:53.300Z,36.797,140.372,25,5,mwc,293,48.5,,0.98,us,usp000hzwk,2022-04-08T22:16:36.340Z,"near the east coast of Honshu, Japan",earthquake,,4.9,,,reviewed,us,gcmt
+2011-04-13T22:05:07.330Z,36.487,142.632,35,4.7,mb,35,127.5,,1.02,us,usp000hzwf,2014-11-07T01:44:32.688Z,"168 km ESE of Iwaki, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-13T21:43:10.750Z,36.956,140.488,39.1,4.5,mb,28,128.4,,0.57,us,usp000hzwe,2014-11-07T01:44:32.686Z,"21 km S of Ishikawa, Japan",earthquake,,8,,3,reviewed,us,us
+2011-04-13T21:36:55.420Z,39.515,143.2,18.5,4.8,mb,115,134.9,,0.96,us,usp000hzwd,2014-11-07T01:44:32.677Z,"off the east coast of Honshu, Japan",earthquake,,4.7,,52,reviewed,us,us
+2011-04-13T21:21:49.170Z,39.482,143.351,20.3,4.7,mb,50,130.8,,0.85,us,usp000hzwc,2014-11-07T01:44:32.673Z,"120 km E of Yamada, Japan",earthquake,,11.9,,18,reviewed,us,us
+2011-04-13T20:57:35.500Z,0.834,-26.74,10,5.1,mwc,42,63.8,,0.86,us,usp000hzwa,2026-02-04T20:26:21.650Z,"central Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,gcmt
+2011-04-13T20:32:21.420Z,39.619,143.191,18.5,5.5,mwc,348,39.9,,0.9,us,usp000hzw7,2022-04-08T21:43:05.380Z,"107 km E of Miyako, Japan",earthquake,,1.7,,,reviewed,us,gcmt
+2011-04-13T20:20:05.030Z,39.556,143.428,35.8,4.7,mb,32,130.9,,0.87,us,usp000hzw6,2014-11-07T01:44:32.633Z,"127 km E of Yamada, Japan",earthquake,,9.1,,5,reviewed,us,us
+2011-04-13T20:03:49.700Z,39.497,143.365,6.9,5,mb,25,130.3,,1.02,us,usp000hzw4,2014-11-07T01:44:32.627Z,"121 km E of Yamada, Japan",earthquake,,26.3,,4,reviewed,us,us
+2011-04-13T20:02:30.980Z,39.568,143.414,14.7,5,mb,45,125.3,,0.96,us,usp000hzw2,2014-11-07T01:44:32.622Z,"126 km E of Yamada, Japan",earthquake,,20.1,,3,reviewed,us,us
+2011-04-13T19:57:25.420Z,39.583,143.34,22,6,mww,427,33.7,,0.88,us,usp000hzw1,2022-07-19T12:14:41.974Z,"120 km E of Yamada, Japan",earthquake,,,,,reviewed,us,us
+2011-04-13T19:54:18.020Z,45.404,98.607,16,5.3,mb,153,45,,0.88,us,usp000hzw0,2022-04-08T21:42:53.049Z,"central Mongolia",earthquake,,,,78,reviewed,us,us
+2011-04-13T17:34:06.510Z,37.95,144.099,35,4.8,mb,16,157.8,,1.42,us,usp000hzvu,2014-11-07T01:44:32.561Z,"242 km ESE of ?funato, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-13T15:14:43.030Z,-33.75,-71.838,34,5.4,mwc,220,60.9,,0.78,us,usp000hzvm,2022-07-19T12:12:45.682Z,"27 km SW of San Antonio, Chile",earthquake,,8.2,,,reviewed,us,gcmt
+2011-04-13T12:58:21.680Z,37.085,141.291,35,4.5,mb,33,128.4,,1.14,us,usp000hzvg,2014-11-07T01:44:32.510Z,"36 km E of Iwaki, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-13T12:51:24.170Z,-17.664,176.283,35,5.2,mwc,56,85.5,,1.12,us,usp000hzve,2025-12-22T16:01:13.367Z,"121 km W of Nadi, Fiji",earthquake,,,,,reviewed,us,gcmt
+2011-04-13T12:05:36.760Z,38.055,143.101,31.1,4.6,mb,53,121.1,,0.63,us,usp000hzvd,2014-11-07T01:44:32.499Z,"162 km ESE of Ishinomaki, Japan",earthquake,,10.5,,11,reviewed,us,us
+2011-04-13T11:03:45.320Z,4.855,-82.557,10,4.5,mwr,108,73.5,,0.81,us,usp000hzva,2025-12-22T16:02:28.014Z,"south of Panama",earthquake,,,,,reviewed,us,us
+2011-04-13T09:57:00.920Z,-4.606,126.675,401.6,4.7,mb,105,24.7,,0.82,us,usp000hzv8,2014-11-07T01:44:32.475Z,"195 km WSW of Ambon, Indonesia",earthquake,,3.9,,42,reviewed,us,us
+2011-04-13T09:06:08.030Z,39.892,143.091,35,4.5,mb,29,126.7,,0.81,us,usp000hzv6,2014-11-07T01:44:32.471Z,"102 km ENE of Miyako, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-13T07:32:32.960Z,39.059,142.502,35,4.5,mb,32,130.5,,1.37,us,usp000hzv3,2014-11-07T01:44:32.462Z,"59 km ESE of Kamaishi, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-13T06:15:53.730Z,-6.372,151.267,62.5,4.5,mb,17,110.5,,0.78,us,usp000hzv1,2014-11-07T01:44:32.458Z,"154 km SE of Kimbe, Papua New Guinea",earthquake,,15.9,,2,reviewed,us,us
+2011-04-13T05:41:05.900Z,37.043,142.348,35,4.7,mb,152,94.2,,0.73,us,usp000hzuz,2014-11-07T01:44:32.445Z,"129 km ESE of Namie, Japan",earthquake,,,,85,reviewed,us,us
+2011-04-13T04:28:57.680Z,18.959,-64.264,31.1,5,mwr,266,24.6,,,us,usp000hzur,2022-07-19T12:11:17.421Z,"89 km NE of Cruz Bay, U.S. Virgin Islands",earthquake,,,,,reviewed,rspr,us
+2011-04-13T04:18:32.030Z,-5.233,151.458,114.7,4.9,mb,79,63.7,,0.99,us,usp000hzuq,2014-11-07T01:44:32.389Z,"133 km SW of Kokopo, Papua New Guinea",earthquake,,6.6,,35,reviewed,us,us
+2011-04-13T03:17:00.400Z,35.933,141.074,42.5,4.5,mb,34,120.8,,1.15,us,usp000hzun,2014-11-07T01:44:32.381Z,"31 km NE of Hasaki, Japan",earthquake,,12.2,,7,reviewed,us,us
+2011-04-13T01:51:42.610Z,-12.62,166.473,80.8,5,mwc,101,34.5,,0.91,us,usp000hzuk,2025-12-22T16:02:05.804Z,"181 km NW of Sola, Vanuatu",earthquake,,7.9,,,reviewed,us,gcmt
+2011-04-13T01:08:02.190Z,36.953,140.418,32,5.3,mwc,276,57.9,,0.85,us,usp000hzug,2022-04-08T22:16:37.253Z,"21 km NNE of Daigo, Japan",earthquake,,7.8,,,reviewed,us,gcmt
+2011-04-13T00:13:02.590Z,37.363,142.235,37,4.6,mb,41,120.4,,0.69,us,usp000hzuf,2014-11-07T01:44:32.332Z,"110 km E of Namie, Japan",earthquake,,7.1,,11,reviewed,us,us
+2011-04-13T00:06:45.930Z,20.754,144.795,118.5,4.5,mb,29,67.9,,0.98,us,usp000hzue,2014-11-07T01:44:32.329Z,"Maug Islands region, Northern Mariana Islands",earthquake,,13.6,,6,reviewed,us,us
+2011-04-12T23:54:15.930Z,38.264,141.797,69.9,4.7,mb,44,96.1,,0.95,us,usp000hzud,2014-11-07T01:44:32.324Z,"46 km ESE of Ishinomaki, Japan",earthquake,,8.6,,8,reviewed,us,us
+2011-04-12T23:36:21.520Z,35.376,140.678,19,5.1,mwc,286,50.8,,1.09,us,usp000hzuc,2022-04-08T21:42:44.688Z,"29 km ENE of ?hara, Japan",earthquake,,13.7,,,reviewed,us,gcmt
+2011-04-12T21:52:08.820Z,36.341,141.761,22.6,4.9,mb,181,60.7,,0.88,us,usp000hzu3,2014-11-07T01:44:32.265Z,"102 km ESE of Takahagi, Japan",earthquake,,14.6,,112,reviewed,us,us
+2011-04-12T21:44:38.860Z,-23.855,-66.652,187.8,5.1,mwc,178,60.3,,0.94,us,usp000hzu2,2025-12-22T15:19:40.346Z,"52 km NW of San Antonio de los Cobres, Argentina",earthquake,,4,,,reviewed,us,gcmt
+2011-04-12T21:07:59.370Z,13.395,145.719,45.2,5,mwc,119,52.2,,0.95,us,usp000hzu0,2025-12-22T16:01:14.050Z,"91 km E of Yigo Village, Guam",earthquake,,10.6,,,reviewed,us,gcmt
+2011-04-12T19:37:48.290Z,39.368,141.895,45,5.6,mww,394,73.9,,0.95,us,usp000hztx,2022-04-08T21:42:43.838Z,"0 km WNW of ?tsuchi, Japan",earthquake,,,,,reviewed,us,us
+2011-04-12T19:02:20.060Z,36.979,140.46,43.4,4.6,mb,107,104.1,,0.97,us,usp000hztv,2014-11-07T01:44:32.147Z,"18 km S of Ishikawa, Japan",earthquake,,5.6,,41,reviewed,us,us
+2011-04-12T18:02:28.540Z,37.494,143.105,24.7,4.5,mb,46,141.4,,0.71,us,usp000hztu,2014-11-07T01:44:32.143Z,"186 km E of Namie, Japan",earthquake,,13.7,,12,reviewed,us,us
+2011-04-12T15:41:41.880Z,37.023,142.494,41.7,4.5,mb,22,134.9,,0.66,us,usp000hzts,2014-11-07T01:44:32.139Z,"off the east coast of Honshu, Japan",earthquake,,11.8,,4,reviewed,us,us
+2011-04-12T14:03:43.790Z,45.221,150.754,75.1,4.6,mb,16,191.3,,0.73,us,usp000hztr,2014-11-07T01:44:32.137Z,"225 km E of Kuril’sk, Russia",earthquake,,8,,8,reviewed,us,us
+2011-04-12T13:21:17.050Z,9.926,-104.211,10,4.5,mb,35,209.5,,1.06,us,usp000hztq,2014-11-07T01:44:32.134Z,"northern East Pacific Rise",earthquake,,,,20,reviewed,us,us
+2011-04-12T10:15:40.330Z,37.119,140.659,52.2,4.5,mb,82,120.6,,0.94,us,usp000hztk,2014-11-07T01:44:32.120Z,"18 km E of Ishikawa, Japan",earthquake,,5.9,,29,reviewed,us,us
+2011-04-12T08:48:30.300Z,37.075,140.429,40.8,4.8,mb,280,78.5,,0.77,us,usp000hztd,2014-11-07T01:44:32.091Z,"8 km SSW of Ishikawa, Japan",earthquake,,4.3,,186,reviewed,us,us
+2011-04-12T07:47:22.380Z,37.09,140.674,58.6,4.5,mb,39,121.4,,1.05,us,usp000hztc,2014-11-07T01:44:32.087Z,"19 km WNW of Iwaki, Japan",earthquake,,7.5,,9,reviewed,us,us
+2011-04-12T07:44:02.440Z,5.299,-82.458,10,4.7,mwr,257,53,,0.92,us,usp000hztb,2025-12-22T16:01:17.190Z,"289 km SW of Arenas, Panama",earthquake,,,,,reviewed,us,us
+2011-04-12T07:42:47.770Z,36.717,141.397,63.3,4.6,mb,73,72.9,,0.79,us,usp000hzta,2014-11-07T01:44:32.060Z,"58 km E of Kitaibaraki, Japan",earthquake,,7.6,,31,reviewed,us,us
+2011-04-12T07:15:02.300Z,36.757,138.326,17.4,4.7,mb,110,95,,1.26,us,usp000hzt9,2014-11-07T01:44:32.052Z,"3 km WNW of Nakano, Japan",earthquake,,6.6,,53,reviewed,us,us
+2011-04-12T05:26:36.400Z,37.061,140.646,35,4.7,mb,104,110.8,,1.02,us,usp000hzt6,2014-11-07T01:44:32.038Z,"20 km ESE of Ishikawa, Japan",earthquake,,,,40,reviewed,us,us
+2011-04-12T05:07:41.860Z,37.107,140.368,11,5.9,mww,515,25.2,,0.77,us,usp000hzt4,2022-07-19T12:09:14.214Z,"8 km WSW of Ishikawa, Japan",earthquake,,,,,reviewed,us,us
+2011-04-12T02:13:50.310Z,36.979,140.403,10,4.6,mb,86,73.4,,0.7,us,usp000hzsy,2014-11-07T01:44:31.971Z,"19 km SSW of Ishikawa, Japan",earthquake,,,,41,reviewed,us,us
+2011-04-12T01:33:11.820Z,37.29,141.368,56.2,4.6,mb,45,120.6,,0.72,us,usp000hzsw,2014-11-07T01:44:31.964Z,"39 km ESE of Namie, Japan",earthquake,,6.4,,11,reviewed,us,us
+2011-04-12T01:23:53.300Z,35.305,140.921,35,4.5,mb,32,110.8,,0.88,us,usp000hzsv,2014-11-07T01:44:31.961Z,"48 km S of Hasaki, Japan",earthquake,,,,8,reviewed,us,us
+2011-04-12T01:08:57.080Z,39.959,143.656,35.9,4.7,mb,88,134.8,,0.86,us,usp000hzst,2014-11-07T01:44:31.950Z,"150 km ENE of Miyako, Japan",earthquake,,5.8,,41,reviewed,us,us
+2011-04-12T00:09:28.240Z,37,140.484,7.6,4.5,mb,34,120.5,,0.55,us,usp000hzsr,2014-11-07T01:44:31.945Z,"16 km S of Ishikawa, Japan",earthquake,,9.4,,8,reviewed,us,us
+2011-04-12T00:02:42.620Z,5.529,-32.707,10,4.8,mb,52,50.1,,1.07,us,usp000hzsq,2014-11-07T01:44:31.941Z,"central Mid-Atlantic Ridge",earthquake,,,,17,reviewed,us,us
+2011-04-11T23:48:19.300Z,37,140.517,46.6,4.8,mb,47,91.4,,0.62,us,usp000hzsp,2014-11-07T01:44:31.937Z,"17 km SSE of Ishikawa, Japan",earthquake,,8.9,,12,reviewed,us,us
+2011-04-11T23:24:25.430Z,36.577,138.481,35,4.5,mb,16,133,,1.23,us,usp000hzsn,2014-11-07T01:44:31.935Z,"16 km ESE of Suzaka, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-11T23:08:16.870Z,35.417,140.575,15,6.2,mww,514,15.4,,1.23,us,usp000hzsk,2022-07-19T12:07:36.600Z,"23 km SE of T?gane, Japan",earthquake,,,,,reviewed,us,us
+2011-04-11T22:45:34.020Z,38.606,141.858,66.4,4.7,mb,43,130.1,,0.75,us,usp000hzsj,2014-11-07T01:44:31.869Z,"53 km ENE of Ishinomaki, Japan",earthquake,,7.3,,9,reviewed,us,us
+2011-04-11T22:32:55.900Z,36.722,138.488,35,4.7,mb,32,106.5,,0.83,us,usp000hzsg,2014-11-07T01:44:31.861Z,"11 km ESE of Nakano, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-11T22:26:20.030Z,36.809,138.284,17.1,5.5,mwc,238,34.9,,0.96,us,usp000hzsf,2022-04-08T21:42:35.407Z,"8 km WSW of Iiyama, Japan",earthquake,,5.9,,,reviewed,us,gcmt
+2011-04-11T22:03:23.040Z,36.976,140.402,53.9,4.5,mb,48,115,,0.63,us,usp000hzse,2014-11-07T01:44:31.831Z,"19 km SSW of Ishikawa, Japan",earthquake,,6.2,,11,reviewed,us,us
+2011-04-11T21:21:17.020Z,38.775,141.858,33.5,4.7,mb,55,130.3,,0.84,us,usp000hzsd,2014-11-07T01:44:31.826Z,"35 km SSE of ?funato, Japan",earthquake,,14.2,,25,reviewed,us,us
+2011-04-11T21:03:38.800Z,38.382,141.809,72.4,4.7,mb,72,121.8,,0.86,us,usp000hzsc,2014-11-07T01:44:31.820Z,"44 km E of Ishinomaki, Japan",earthquake,,6.2,,27,reviewed,us,us
+2011-04-11T20:14:50.220Z,-55.451,-25.705,35,4.6,mb,13,95.7,,0.65,us,usp000hzs8,2014-11-07T01:44:31.814Z,"South Sandwich Islands region",earthquake,,,,1,reviewed,us,us
+2011-04-11T20:03:47.720Z,36.985,140.575,36.9,4.5,mb,49,116.4,,0.74,us,usp000hzs7,2014-11-07T01:44:31.809Z,"21 km SSE of Ishikawa, Japan",earthquake,,7,,9,reviewed,us,us
+2011-04-11T18:24:05.480Z,35.195,143.053,35,4.6,mb,25,121.6,,1.31,us,usp000hzs4,2014-11-07T01:44:31.802Z,"210 km ESE of Hasaki, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-11T17:53:32.050Z,37.643,144.47,12,5.4,mwb,462,42.7,,0.85,us,usp000hzs3,2022-04-08T21:42:28.293Z,"288 km SE of ?funato, Japan",earthquake,,,,,reviewed,us,us
+2011-04-11T17:35:14.830Z,37.022,143.931,46.5,4.5,mb,20,136.6,,1.39,us,usp000hzs1,2014-11-07T01:44:31.758Z,"265 km ESE of Namie, Japan",earthquake,,18.2,,2,reviewed,us,us
+2011-04-11T17:21:05.780Z,36.998,140.479,47.5,4.5,mb,43,120.5,,1.02,us,usp000hzs0,2014-11-07T01:44:31.754Z,"17 km S of Ishikawa, Japan",earthquake,,8.8,,8,reviewed,us,us
+2011-04-11T16:05:11.810Z,-49.212,127.268,10,4.9,mb,25,88.9,,1.29,us,usp000hzrw,2014-11-07T01:44:31.741Z,"western Indian-Antarctic Ridge",earthquake,,,,6,reviewed,us,us
+2011-04-11T15:58:01.690Z,37.061,140.383,46.1,4.9,mb,214,87.2,,0.81,us,usp000hzrv,2014-11-07T01:44:31.726Z,"11 km SSW of Ishikawa, Japan",earthquake,,5,,133,reviewed,us,us
+2011-04-11T15:55:17.230Z,36.973,140.713,47,4.5,mb,32,128.3,,0.76,us,usp000hzru,2014-11-07T01:44:31.723Z,"17 km WSW of Iwaki, Japan",earthquake,,7.2,,5,reviewed,us,us
+2011-04-11T15:21:43.810Z,36.9,140.264,40.7,4.7,mb,161,120.4,,0.74,us,usp000hzrs,2014-11-07T01:44:31.705Z,"16 km NNW of Daigo, Japan",earthquake,,4.6,,94,reviewed,us,us
+2011-04-11T15:08:08.780Z,37.619,142.547,34.9,4.5,mb,55,121.6,,0.95,us,usp000hzrr,2014-11-07T01:44:31.698Z,"137 km E of Namie, Japan",earthquake,,2.9,,11,reviewed,us,us
+2011-04-11T14:23:46.740Z,-5.395,154.21,173.3,4.8,mb,17,109.2,,0.84,us,usp000hzrp,2014-11-07T01:44:31.635Z,"174 km NW of Panguna, Papua New Guinea",earthquake,,8.8,,8,reviewed,us,us
+2011-04-11T13:33:42.630Z,-29.556,-177.372,38.9,5.2,mwc,109,56.5,,1.17,us,usp000hzrk,2025-12-22T16:01:12.665Z,"Kermadec Islands, New Zealand",earthquake,,8.1,,,reviewed,us,gcmt
+2011-04-11T13:24:10.640Z,38.141,142.405,18.5,4.5,mb,71,121.4,,0.81,us,usp000hzrj,2014-11-07T01:44:31.613Z,"101 km ESE of Ishinomaki, Japan",earthquake,,12.8,,23,reviewed,us,us
+2011-04-11T13:05:44.710Z,37.073,140.488,42.3,4.8,mb,179,118.2,,0.79,us,usp000hzrh,2014-11-07T01:44:31.601Z,"9 km SSE of Ishikawa, Japan",earthquake,,4.6,,104,reviewed,us,us
+2011-04-11T12:47:24.410Z,36.962,140.566,35,4.6,mb,29,120.4,,0.84,us,usp000hzre,2014-11-07T01:44:31.593Z,"23 km SSE of Ishikawa, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-11T11:42:35.130Z,36.98,140.356,10,5.5,mwr,465,31.6,,0.75,us,usp000hzrb,2022-07-19T12:04:10.849Z,"20 km SSW of Ishikawa, Japan",earthquake,,,,,reviewed,us,us
+2011-04-11T11:27:34.010Z,37.083,140.53,35.6,4.7,mb,163,110.8,,0.81,us,usp000hzra,2014-11-07T01:44:31.537Z,"10 km SE of Ishikawa, Japan",earthquake,,4.7,,92,reviewed,us,us
+2011-04-11T11:00:27.340Z,36.939,140.636,35,4.5,mb,30,113.2,,0.71,us,usp000hzr8,2014-11-07T01:44:31.530Z,"19 km NNW of Kitaibaraki, Japan",earthquake,,,,2,reviewed,us,us
+2011-04-11T10:25:52.030Z,37.036,140.677,51.2,4.5,mb,35,120.5,,1.01,us,usp000hzr4,2014-11-07T01:44:31.519Z,"18 km W of Iwaki, Japan",earthquake,,9.7,,1,reviewed,us,us
+2011-04-11T10:19:03.980Z,37.041,140.584,35,4.7,mb,41,120.5,,1.03,us,usp000hzr2,2014-11-07T01:44:31.514Z,"16 km SE of Ishikawa, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-11T10:00:08.760Z,36.932,140.606,36.3,4.7,mb,102,113.1,,0.84,us,usp000hzqz,2022-07-19T11:56:39.411Z,"20 km NW of Kitaibaraki, Japan",earthquake,,4.8,,38,reviewed,us,us
+2011-04-11T09:48:16.370Z,37.043,140.623,26.5,4.8,mb,46,116.4,,0.84,us,usp000hzqx,2014-11-07T01:44:31.495Z,"19 km SE of Ishikawa, Japan",earthquake,,11.9,,7,reviewed,us,us
+2011-04-11T09:36:25.140Z,36.951,140.422,37,4.8,mb,161,60.7,,0.76,us,usp000hzqw,2014-11-07T01:44:31.482Z,"21 km NNE of Daigo, Japan",earthquake,,5,,83,reviewed,us,us
+2011-04-11T09:30:38.350Z,37,140.468,36.7,4.7,mb,113,88.7,,0.87,us,usp000hzqv,2014-11-07T01:44:31.465Z,"16 km S of Ishikawa, Japan",earthquake,,5.1,,51,reviewed,us,us
+2011-04-11T09:17:14.560Z,37.743,142.546,35,4.7,mb,146,72.2,,0.86,us,usp000hzqs,2014-11-07T01:44:31.449Z,"132 km SE of Ishinomaki, Japan",earthquake,,,,70,reviewed,us,us
+2011-04-11T09:12:35.070Z,36.888,140.503,35,4.7,mb,114,103.9,,1,us,usp000hzqr,2014-11-07T01:44:31.440Z,"19 km NE of Daigo, Japan",earthquake,,,,45,reviewed,us,us
+2011-04-11T09:05:23.710Z,37.033,140.452,48.4,4.9,mb,252,60.9,,0.79,us,usp000hzqq,2014-11-07T01:44:31.422Z,"12 km S of Ishikawa, Japan",earthquake,,4.5,,141,reviewed,us,us
+2011-04-11T08:59:50.700Z,37.079,140.595,50.2,4.7,mb,63,61.4,,0.76,us,usp000hzqn,2014-11-07T01:44:31.414Z,"15 km ESE of Ishikawa, Japan",earthquake,,6.2,,25,reviewed,us,us
+2011-04-11T08:58:07.210Z,37.03,140.369,38.1,5,mb,208,102.4,,0.76,us,usp000hzqm,2022-07-19T11:58:10.980Z,"15 km SSW of Ishikawa, Japan",earthquake,,4.5,,134,reviewed,us,us
+2011-04-11T08:48:14.570Z,36.755,140.666,35,4.5,mb,17,128.1,,1.26,us,usp000hzqh,2014-11-07T01:44:31.391Z,"6 km NW of Takahagi, Japan",earthquake,,,,3,reviewed,us,us
+2011-04-11T08:45:42.190Z,37.147,140.435,40.5,4.7,mb,63,116.7,,1.06,us,usp000hzqg,2014-11-07T01:44:31.385Z,"1 km WSW of Ishikawa, Japan",earthquake,,7.4,,23,reviewed,us,us
+2011-04-11T08:45:15.730Z,36.898,140.775,33.6,4.5,mb,48,111.9,,0.97,us,usp000hzqf,2014-11-07T01:44:31.381Z,"12 km N of Kitaibaraki, Japan",earthquake,,13.9,,14,reviewed,us,us
+2011-04-11T08:33:57.320Z,37.015,140.442,52.6,4.7,mb,54,118.2,,1.08,us,usp000hzqd,2014-11-07T01:44:31.374Z,"14 km S of Ishikawa, Japan",earthquake,,8.7,,18,reviewed,us,us
+2011-04-11T08:26:35.300Z,37.061,140.353,48.9,5.2,mb,169,89.6,,0.76,us,usp000hzqa,2022-07-19T12:01:14.190Z,"13 km SW of Ishikawa, Japan",earthquake,,4.8,,97,reviewed,us,us
+2011-04-11T08:16:50.910Z,37.791,140.812,10,5.8,mb,31,117.1,,1.43,us,usp000hzq9,2020-09-21T17:28:01.201Z,"14 km SSE of Marumori, Japan",earthquake,,,,24,reviewed,us,us
+2011-04-11T08:16:12.730Z,37.001,140.401,11,6.6,mww,586,10.1,,0.78,us,usp000hzq8,2022-08-14T00:22:13.684Z,"17 km SSW of Ishikawa, Japan",earthquake,,,,,reviewed,us,us
+2011-04-11T08:10:14.980Z,42.693,143.413,79.3,4.7,mb,39,133.9,,0.66,us,usp000hzq7,2014-11-07T01:44:31.282Z,"30 km SE of Obihiro, Japan",earthquake,,5,,7,reviewed,us,us
+2011-04-11T07:55:08.980Z,-23.922,-66.654,179.5,5,mb,266,43.7,,0.82,us,usp000hzq6,2014-11-07T01:44:31.262Z,"47 km NW of San Antonio de los Cobres, Argentina",earthquake,,3.6,,178,reviewed,us,us
+2011-04-11T05:38:10.830Z,-36.582,177.278,268.1,4.8,m,91,156.6,,,us,usp000hzq4,2014-11-07T01:44:31.253Z,"136 km ENE of Tairua, New Zealand",earthquake,,,,,reviewed,wel,wel
+2011-04-11T04:51:46.930Z,37.503,141.216,40.5,4.9,mwc,225,104.7,,0.84,us,usp000hzq0,2014-11-07T01:44:31.230Z,"19 km E of Namie, Japan",earthquake,,4.5,,,reviewed,us,gcmt
+2011-04-11T04:01:55.950Z,10.107,125.3,66.7,5,mwc,42,131.1,,0.89,us,usp000hzpw,2025-12-22T16:02:22.038Z,"16 km ENE of San Francisco, Philippines",earthquake,,8.9,,,reviewed,us,gcmt
+2011-04-11T02:01:19.320Z,-17.798,-178.501,533.1,5.4,mwc,146,44.9,,1.01,us,usp000hzpq,2025-12-22T15:19:44.206Z,"233 km E of Levuka, Fiji",earthquake,,,,,reviewed,us,gcmt
+2011-04-11T00:33:59.900Z,-40.28,176.38,34,5.1,mb,134,43.2,,,us,usp000hzpm,2014-11-07T01:44:31.180Z,"65 km E of Palmerston North, New Zealand",earthquake,,,,4,reviewed,wel,us
+2011-04-10T23:44:06.080Z,15.363,-60.122,33,4.6,mb,177,73.4,,,us,usp000hzpd,2014-11-07T01:44:31.124Z,"113 km NE of Sainte-Marie, Martinique",earthquake,,,,114,reviewed,trn,us
+2011-04-10T21:35:52.590Z,36.774,140.987,35,5.1,mwc,311,47.7,,0.83,us,usp000hzp9,2022-07-19T11:59:40.484Z,"21 km E of Kitaibaraki, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-10T21:33:10.190Z,3.969,-82.697,10,5,mwc,50,78.3,,1.02,us,usp000hzp8,2025-12-22T16:03:00.607Z,"south of Panama",earthquake,,,,,reviewed,us,gcmt
+2011-04-10T20:24:22.000Z,-36.19,-73.767,23.8,5.2,mwc,136,114.7,,,us,usp000hzp5,2025-12-22T16:01:11.847Z,"83 km NW of Talcahuano, Chile",earthquake,,,,,reviewed,guc,gcmt
+2011-04-10T20:04:23.740Z,9.896,126.179,65.8,5,mwc,130,87.3,,1.21,us,usp000hzp3,2022-04-08T21:42:09.028Z,"9 km ENE of Pilar, Philippines",earthquake,,7.8,,,reviewed,us,gcmt
+2011-04-10T20:02:57.230Z,28.109,139.858,379.8,4.5,mb,165,44.2,,1.15,us,usp000hzp2,2014-11-07T01:44:31.038Z,"Bonin Islands, Japan region",earthquake,,6,,89,reviewed,us,us
+2011-04-10T19:57:15.680Z,35.378,142.869,39.8,4.5,mb,42,126.1,,0.73,us,usp000hzp1,2014-11-07T01:44:31.035Z,"188 km ESE of Hasaki, Japan",earthquake,,8.4,,8,reviewed,us,us
+2011-04-10T19:23:56.350Z,39.787,142.342,59.5,4.7,mb,54,131.3,,0.91,us,usp000hzp0,2014-11-07T01:44:31.030Z,"37 km ENE of Miyako, Japan",earthquake,,5.8,,14,reviewed,us,us
+2011-04-10T17:54:09.490Z,37.186,142.288,15.9,4.6,mb,37,120.2,,0.86,us,usp000hzny,2014-11-07T01:44:31.024Z,"118 km ESE of Namie, Japan",earthquake,,19.5,,7,reviewed,us,us
+2011-04-10T17:44:56.560Z,37.207,141.493,45.9,4.5,mb,83,117,,1.32,us,usp000hznx,2014-11-07T01:44:31.017Z,"53 km SE of Namie, Japan",earthquake,,8.3,,32,reviewed,us,us
+2011-04-10T16:34:02.950Z,36.417,141.074,43.1,4.5,mb,44,127.5,,0.88,us,usp000hznv,2014-11-07T01:44:31.012Z,"43 km ESE of Hitachi, Japan",earthquake,,7.1,,14,reviewed,us,us
+2011-04-10T16:21:39.310Z,38.288,141.823,63.1,4.5,mb,41,129.7,,0.97,us,usp000hznt,2014-11-07T01:44:31.005Z,"47 km ESE of Ishinomaki, Japan",earthquake,,7,,9,reviewed,us,us
+2011-04-10T16:18:18.450Z,-23.604,179.839,517.6,5.3,mwc,234,38.4,,0.83,us,usp000hzns,2025-12-22T16:01:10.965Z,"south of the Fiji Islands",earthquake,,,,,reviewed,us,gcmt
+2011-04-10T15:07:06.130Z,38.344,141.837,66.8,4.6,mb,81,121.8,,0.75,us,usp000hznp,2014-11-07T01:44:30.977Z,"47 km E of Ishinomaki, Japan",earthquake,,5.7,,36,reviewed,us,us
+2011-04-10T12:03:00.090Z,46.405,152.968,37.7,4.8,mb,132,102.7,,0.81,us,usp000hzng,2014-11-07T01:44:30.955Z,"Kuril Islands",earthquake,,6.1,,66,reviewed,us,us
+2011-04-10T12:01:54.740Z,36.617,141.869,43.7,4.7,mb,55,104.8,,1.13,us,usp000hznf,2014-11-07T01:44:30.950Z,"100 km ESE of Iwaki, Japan",earthquake,,11.2,,23,reviewed,us,us
+2011-04-10T11:22:19.960Z,37.112,140.632,35,4.7,mb,47,98.5,,0.69,us,usp000hznc,2014-11-07T01:44:30.943Z,"16 km ESE of Ishikawa, Japan",earthquake,,,,9,reviewed,us,us
+2011-04-10T10:33:33.990Z,-15.337,-173.803,94.5,4.9,mb,35,70,,0.7,us,usp000hzna,2014-11-07T01:44:30.936Z,"68 km N of Hihifo, Tonga",earthquake,,9.4,,7,reviewed,us,us
+2011-04-10T09:02:47.380Z,31.373,100.757,42.7,5.4,mwc,143,52.8,,0.97,us,usp000hzn5,2022-04-08T21:42:07.359Z,"190 km NW of Kangding, China",earthquake,,6.3,,,reviewed,us,gcmt
+2011-04-10T05:23:28.370Z,36.934,143.43,21.2,4.7,mb,119,119.6,,0.8,us,usp000hzn0,2014-11-07T01:44:30.893Z,"224 km ESE of Namie, Japan",earthquake,,11,,60,reviewed,us,us
+2011-04-10T05:19:50.680Z,-28.939,-176.783,35,4.5,mb,28,117.9,,0.91,us,usp000hzmz,2014-11-07T01:44:30.890Z,"Kermadec Islands region",earthquake,,,,2,reviewed,us,us
+2011-04-10T05:09:52.430Z,-28.662,-176.905,35,4.8,mb,15,133.2,,1.02,us,usp000hzmy,2014-11-07T01:44:30.888Z,"Kermadec Islands region",earthquake,,,,2,reviewed,us,us
+2011-04-10T04:49:36.620Z,-28.85,-176.806,36.2,4.6,mb,40,75,,1.19,us,usp000hzmx,2014-11-07T01:44:30.885Z,"Kermadec Islands region",earthquake,,16.5,,10,reviewed,us,us
+2011-04-10T04:45:24.380Z,-28.769,-176.982,51.5,5.2,mwc,131,63.5,,0.88,us,usp000hzmw,2025-12-22T16:01:10.178Z,"Kermadec Islands region",earthquake,,8,,,reviewed,us,gcmt
+2011-04-10T04:14:09.760Z,-9.886,108.298,12,4.5,mb,31,126.7,,0.92,us,usp000hzmu,2014-11-07T01:44:30.868Z,"270 km SSW of Kroya, Indonesia",earthquake,,17.6,,9,reviewed,us,us
+2011-04-10T04:12:31.370Z,36.262,141.165,33.9,4.5,mb,71,127.4,,0.75,us,usp000hzmt,2014-11-07T01:44:30.861Z,"52 km E of ?arai, Japan",earthquake,,4.4,,31,reviewed,us,us
+2011-04-10T03:59:35.650Z,-30.533,-68.604,82.3,4.8,mb,156,102.6,,0.86,us,usp000hzms,2014-11-07T01:44:30.849Z,"35 km SSE of San José de Jáchal, Argentina",earthquake,,4.9,,67,reviewed,us,us
+2011-04-10T00:50:48.820Z,36.709,140.633,72.2,4.6,mb,106,58.9,,1.12,us,usp000hzmm,2014-11-07T01:44:30.829Z,"7 km W of Takahagi, Japan",earthquake,,6,,48,reviewed,us,us
+2011-04-10T00:00:56.760Z,35.761,141.516,46.6,4.8,mb,77,56,,0.76,us,usp000hzmj,2014-11-07T01:44:30.820Z,"61 km E of Hasaki, Japan",earthquake,,5,,34,reviewed,us,us
+2011-04-09T22:40:49.040Z,-13.288,167.603,10,4.5,mb,12,159.3,,0.68,us,usp000hzmd,2014-11-07T01:44:30.809Z,"65 km N of Sola, Vanuatu",earthquake,,,,3,reviewed,us,us
+2011-04-09T21:23:05.860Z,35.655,140.043,67.6,4.9,mb,122,30.7,,0.7,us,usp000hzmb,2014-11-07T01:44:30.790Z,"7 km SE of Honch?, Japan",earthquake,,3.5,,55,reviewed,us,us
+2011-04-09T20:33:29.750Z,38.366,146.52,10,4.5,mb,18,187,,1.49,us,usp000hzm8,2014-11-07T01:44:30.785Z,"off the east coast of Honshu, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-09T18:51:15.860Z,37.701,143.568,28.3,4.6,mb,63,135.7,,0.82,us,usp000hzm7,2014-11-07T01:44:30.779Z,"214 km ESE of Ishinomaki, Japan",earthquake,,14.1,,17,reviewed,us,us
+2011-04-09T16:57:27.120Z,38.239,142.923,60.8,4.7,mb,31,129.5,,0.99,us,usp000hzm4,2014-11-07T01:44:30.772Z,"139 km SE of ?funato, Japan",earthquake,,10.9,,5,reviewed,us,us
+2011-04-09T15:16:54.620Z,1.689,128.657,56.8,4.5,mb,26,116.6,,1.14,us,usp000hzm2,2014-11-07T01:44:30.767Z,"72 km E of Tobelo, Indonesia",earthquake,,13.7,,7,reviewed,us,us
+2011-04-09T14:53:28.700Z,36.231,141.771,43.1,4.5,mb,42,127.3,,0.73,us,usp000hzm1,2014-11-07T01:44:30.764Z,"100 km ENE of Hasaki, Japan",earthquake,,9.2,,10,reviewed,us,us
+2011-04-09T13:40:04.100Z,17.049,-94.151,154.8,4.6,mb,12,90.1,,,us,usp000hzm0,2014-11-07T01:44:30.762Z,"18 km SSE of La Horqueta (Poblado Doce), Mexico",earthquake,,,,3,reviewed,unm,us
+2011-04-09T13:32:41.000Z,-36.469,-73.189,14.5,4.7,mb,42,146,,,us,usp000hzkz,2014-11-07T01:44:30.758Z,"26 km NW of Tomé, Chile",earthquake,,,,11,reviewed,guc,us
+2011-04-09T12:57:47.820Z,29.999,131.78,11,5.9,mww,319,12.6,,0.73,us,usp000hzky,2022-07-19T11:55:11.109Z,"110 km SE of Nishinoomote, Japan",earthquake,,,,,reviewed,us,us
+2011-04-09T12:42:32.370Z,-58.807,-159.494,10,4.9,mb,21,64.6,,1.07,us,usp000hzkx,2014-11-07T01:44:30.720Z,"Pacific-Antarctic Ridge",earthquake,,,,3,reviewed,us,us
+2011-04-09T12:30:25.650Z,42.067,74.819,14.4,4.9,mb,58,80.1,,0.99,us,usp000hzkv,2014-11-07T01:44:30.713Z,"91 km SSE of Bishkek, Kyrgyzstan",earthquake,,9.1,,11,reviewed,us,us
+2011-04-09T09:42:21.890Z,38.28,141.701,65.3,5.3,mwc,353,48.7,,0.71,us,usp000hzkk,2022-04-08T21:41:59.096Z,"38 km ESE of Ishinomaki, Japan",earthquake,,3.4,,,reviewed,us,gcmt
+2011-04-09T08:53:30.530Z,36.66,141.138,20.2,4.5,mb,56,91.1,,0.72,us,usp000hzkh,2014-11-07T01:44:30.658Z,"37 km ESE of Kitaibaraki, Japan",earthquake,,10.4,,21,reviewed,us,us
+2011-04-09T06:29:42.540Z,38.918,142.652,39.2,4.6,mb,28,134.9,,0.81,us,usp000hzkb,2014-11-07T01:44:30.620Z,"78 km ESE of Kamaishi, Japan",earthquake,,8.3,,6,reviewed,us,us
+2011-04-09T02:59:34.070Z,38.621,141.81,35,4.6,mb,63,98.1,,1.13,us,usp000hzk6,2014-11-07T01:44:30.607Z,"49 km ENE of Ishinomaki, Japan",earthquake,,,,30,reviewed,us,us
+2011-04-09T02:33:50.310Z,39.756,143.297,34.5,4.7,mb,70,105,,0.86,us,usp000hzk4,2014-11-07T01:44:30.599Z,"116 km E of Miyako, Japan",earthquake,,12,,32,reviewed,us,us
+2011-04-09T02:31:04.440Z,39.896,143.168,29.3,4.7,mb,107,93,,0.75,us,usp000hzk3,2014-11-07T01:44:30.591Z,"108 km ENE of Miyako, Japan",earthquake,,8.8,,53,reviewed,us,us
+2011-04-09T01:25:26.660Z,36.75,142.049,18.7,5.1,mwc,374,32.5,,0.7,us,usp000hzjy,2025-12-22T16:12:28.483Z,"109 km ESE of Iwaki, Japan",earthquake,,9.1,,,reviewed,us,gcmt
+2011-04-08T22:30:04.400Z,-36.819,177.393,169.8,4.5,m,28,223.2,,,us,usp000hzjw,2014-11-07T01:44:30.546Z,"131 km NNE of Whakatane, New Zealand",earthquake,,,,,reviewed,wel,wel
+2011-04-08T21:30:12.170Z,36.642,143.204,37.5,4.8,mb,162,38,,0.83,us,usp000hzjr,2014-11-07T01:44:30.526Z,"211 km ESE of Iwaki, Japan",earthquake,,4.9,,94,reviewed,us,us
+2011-04-08T19:42:21.360Z,-59.006,-25.616,103.7,4.8,mb,50,64.9,,1,us,usp000hzjh,2014-11-07T01:44:30.505Z,"South Sandwich Islands region",earthquake,,13.5,,4,reviewed,us,us
+2011-04-08T19:13:29.160Z,38.386,143.868,24.2,4.7,mb,122,129.5,,0.8,us,usp000hzjg,2014-11-07T01:44:30.496Z,"199 km ESE of Kamaishi, Japan",earthquake,,10.3,,42,reviewed,us,us
+2011-04-08T19:06:59.200Z,37.22,141.625,30.2,4.7,mb,44,123.9,,0.81,us,usp000hzjf,2014-11-07T01:44:30.492Z,"62 km ESE of Namie, Japan",earthquake,,14.9,,4,reviewed,us,us
+2011-04-08T18:56:56.470Z,36.118,140.07,58.6,4.6,mb,49,115.8,,0.95,us,usp000hzje,2014-11-07T01:44:30.488Z,"9 km E of Ishige, Japan",earthquake,,5.9,,5,reviewed,us,us
+2011-04-08T18:42:28.950Z,43.721,147.481,54.4,5.3,mwc,371,50.1,,0.76,us,usp000hzjc,2025-12-22T16:01:09.264Z,"61 km E of Shikotan, Russia",earthquake,,2.7,,,reviewed,us,gcmt
+2011-04-08T18:29:20.330Z,13.872,120.126,64.4,5.2,mwc,174,60.5,,0.92,us,usp000hzjb,2022-07-19T11:50:53.443Z,"1 km N of Lubang, Philippines",earthquake,,4.3,,,reviewed,us,gcmt
+2011-04-08T18:25:04.850Z,-23.998,179.779,300,4.6,mb,19,130.3,,1.25,us,usp000hzj9,2014-11-07T01:44:30.426Z,"south of the Fiji Islands",earthquake,,,,9,reviewed,us,us
+2011-04-08T17:05:58.030Z,-5.531,147.232,200.6,4.8,mb,68,47.3,,0.98,us,usp000hzj5,2014-11-07T01:44:30.416Z,"132 km NNW of Finschhafen, Papua New Guinea",earthquake,,5.8,,26,reviewed,us,us
+2011-04-08T14:13:12.320Z,-7.479,156.176,54.4,4.7,mb,34,66.2,,1.07,us,usp000hzhz,2014-11-07T01:44:30.391Z,"100 km NW of Gizo, Solomon Islands",earthquake,,12.1,,7,reviewed,us,us
+2011-04-08T13:20:28.190Z,37.909,142.249,35,4.5,mb,35,135.8,,1.2,us,usp000hzhy,2014-11-07T01:44:30.388Z,"100 km SE of Ishinomaki, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-08T13:00:18.000Z,-31.254,-68.638,105,4.5,md,9,91.9,,,us,usp000hzhw,2014-11-07T01:44:30.385Z,"22 km NNW of Albardón, Argentina",earthquake,,,,,reviewed,sja,sja
+2011-04-08T12:38:02.120Z,-14.191,166.583,63.3,4.8,mb,41,70.7,,1.23,us,usp000hzhu,2014-11-07T01:44:30.379Z,"107 km NNW of Port-Olry, Vanuatu",earthquake,,11.4,,13,reviewed,us,us
+2011-04-08T12:10:54.580Z,37.881,143.962,10,4.6,mb,43,127.6,,0.8,us,usp000hzhs,2014-11-07T01:44:30.370Z,"236 km SE of ?funato, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-08T10:04:15.900Z,37.939,143.922,10,4.6,mb,73,133.7,,0.71,us,usp000hzhm,2014-11-07T01:44:30.354Z,"229 km SE of ?funato, Japan",earthquake,,,,21,reviewed,us,us
+2011-04-08T09:08:36.870Z,36.975,144.346,10,4.6,mb,57,119.4,,0.9,us,usp000hzhj,2014-11-07T01:44:30.348Z,"off the east coast of Honshu, Japan",earthquake,,,,14,reviewed,us,us
+2011-04-08T07:07:39.110Z,37.932,143.971,10,4.6,mb,37,135.9,,0.77,us,usp000hzhb,2014-11-07T01:44:30.330Z,"233 km ESE of ?funato, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-08T06:05:24.590Z,-42.46,120.156,10,5,mwc,75,52.8,,1.09,us,usp000hzh5,2025-12-22T16:01:08.567Z,"south of Australia",earthquake,,,,,reviewed,us,gcmt
+2011-04-08T05:39:38.470Z,21.654,94.679,103.9,4.5,mb,43,68.9,,0.79,us,usp000hzh3,2014-11-07T01:44:30.306Z,"54 km NW of Pakokku, Myanmar",earthquake,,7.7,,9,reviewed,us,us
+2011-04-08T05:26:13.810Z,-16.741,-178.44,35,4.6,mb,15,136.2,,0.83,us,usp000hzh2,2014-11-07T01:44:30.304Z,"236 km E of Labasa, Fiji",earthquake,,,,5,reviewed,us,us
+2011-04-08T05:09:06.300Z,37.821,143.629,35,4.7,mb,24,126.2,,0.99,us,usp000hzh1,2014-11-07T01:44:30.301Z,"214 km ESE of Ishinomaki, Japan",earthquake,,,,6,reviewed,us,us
+2011-04-08T04:40:31.310Z,27.115,143.478,11.4,4.5,mb,61,57.2,,0.62,us,usp000hzh0,2014-11-07T01:44:30.296Z,"Bonin Islands, Japan region",earthquake,,21.9,,24,reviewed,us,us
+2011-04-08T03:45:41.460Z,37.127,143.525,22.1,4.6,mb,50,97.5,,0.85,us,usp000hzgw,2014-11-07T01:44:30.281Z,"227 km E of Namie, Japan",earthquake,,16.6,,18,reviewed,us,us
+2011-04-08T02:57:20.550Z,36.788,141.028,40.1,4.9,mb,137,61.3,,0.74,us,usp000hzgu,2014-11-07T01:44:30.264Z,"24 km E of Kitaibaraki, Japan",earthquake,,5.3,,71,reviewed,us,us
+2011-04-08T02:26:52.360Z,-5.495,153.576,72.2,4.7,mb,31,94.3,,0.69,us,usp000hzgs,2014-11-07T01:44:30.259Z,"192 km SE of Kokopo, Papua New Guinea",earthquake,,10.5,,12,reviewed,us,us
+2011-04-08T02:21:06.290Z,38.288,141.914,40.3,4.5,mb,34,126.1,,0.69,us,usp000hzgr,2014-11-07T01:44:30.255Z,"55 km ESE of Ishinomaki, Japan",earthquake,,7.8,,10,reviewed,us,us
+2011-04-08T00:56:53.330Z,-7.822,123.418,250.2,5,mb,125,34.7,,0.92,us,usp000hzgh,2014-11-07T01:44:30.225Z,"159 km ENE of Maumere, Indonesia",earthquake,,3.6,,42,reviewed,us,us
+2011-04-08T00:56:24.470Z,36.678,142.135,42.7,4.7,mb,62,118.8,,0.76,us,usp000hzgg,2014-11-07T01:44:30.219Z,"119 km ESE of Iwaki, Japan",earthquake,,5.7,,22,reviewed,us,us
+2011-04-07T23:20:48.900Z,-13.804,166.655,35,4.6,mb,17,72.3,,0.6,us,usp000hzga,2014-11-07T01:44:30.203Z,"97 km W of Sola, Vanuatu",earthquake,,,,10,reviewed,us,us
+2011-04-07T23:07:48.330Z,35.486,140.965,28.2,4.6,mb,37,111.5,,0.6,us,usp000hzg8,2014-11-07T01:44:30.191Z,"29 km SSE of Hasaki, Japan",earthquake,,11.4,,9,reviewed,us,us
+2011-04-07T22:12:44.050Z,-39.617,174.44,135.6,4.6,m,107,65,,,us,usp000hzg4,2014-11-07T01:44:30.177Z,"13 km ESE of Hawera, New Zealand",earthquake,,,,,reviewed,wel,wel
+2011-04-07T22:02:19.880Z,39.142,142.893,40.9,5.1,mb,145,77,,1.06,us,usp000hzg2,2014-11-07T01:44:30.153Z,"88 km ESE of Yamada, Japan",earthquake,,5.6,,82,reviewed,us,us
+2011-04-07T21:13:37.840Z,36.597,142.901,6.5,4.6,mb,40,119.3,,0.88,us,usp000hzfz,2014-11-07T01:44:30.142Z,"186 km ESE of Iwaki, Japan",earthquake,,19.2,,9,reviewed,us,us
+2011-04-07T21:06:03.880Z,17.147,-85.078,8.4,5,mb,222,44.6,,1.02,us,usp000hzfx,2022-07-19T11:33:45.123Z,"112 km NE of Savannah Bight, Honduras",earthquake,,9.1,,150,reviewed,us,us
+2011-04-07T20:41:51.470Z,17.107,-85.078,7,5.8,mww,256,36.2,,0.96,us,usp000hzfv,2022-07-19T11:32:17.567Z,"109 km NE of Savannah Bight, Honduras",earthquake,,3.5,,,reviewed,us,us
+2011-04-07T20:17:31.890Z,36.568,141.544,35,4.6,mb,26,142.6,,0.83,us,usp000hzft,2014-11-07T01:44:30.062Z,"75 km ESE of Kitaibaraki, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-07T19:15:42.280Z,37.53,144.32,35,4.6,mb,14,136.2,,1.02,us,usp000hzfq,2014-11-07T01:44:30.056Z,"282 km ESE of Ishinomaki, Japan",earthquake,,,,2,reviewed,us,us
+2011-04-07T19:11:14.600Z,36.703,142.043,42.1,4.7,mb,76,127.8,,1.02,us,usp000hzfp,2014-11-07T01:44:30.047Z,"110 km ESE of Iwaki, Japan",earthquake,,8,,31,reviewed,us,us
+2011-04-07T17:40:03.060Z,27.058,143.37,35,4.5,mb,19,146,,0.54,us,usp000hzfm,2014-11-07T01:44:30.042Z,"Bonin Islands, Japan region",earthquake,,,,5,reviewed,us,us
+2011-04-07T17:39:12.430Z,27.074,143.363,27.7,4.7,mb,36,129.6,,0.92,us,usp000hzfk,2014-11-07T01:44:30.038Z,"Bonin Islands, Japan region",earthquake,,24.4,,6,reviewed,us,us
+2011-04-07T16:21:42.230Z,5.221,94.194,57.6,4.5,mb,15,207.6,,0.86,us,usp000hzfg,2014-11-07T01:44:30.016Z,"131 km WSW of Banda Aceh, Indonesia",earthquake,,17.6,,2,reviewed,us,us
+2011-04-07T15:31:27.410Z,38.216,142.254,69.9,4.6,mb,18,170.3,,0.95,us,usp000hzff,2014-11-07T01:44:30.014Z,"86 km ESE of Ishinomaki, Japan",earthquake,,9,,6,reviewed,us,us
+2011-04-07T15:25:14.270Z,38.207,141.841,74.5,4.5,mb,77,121.6,,0.77,us,usp000hzfe,2014-11-07T01:44:30.007Z,"52 km ESE of Ishinomaki, Japan",earthquake,,4.7,,20,reviewed,us,us
+2011-04-07T15:14:51.450Z,37.295,141.753,35,4.5,mb,33,128.6,,1.34,us,usp000hzfd,2014-11-07T01:44:30.003Z,"69 km ESE of Namie, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-07T15:13:37.080Z,-23.534,-175.896,35,4.9,mb,11,151.1,,0.21,us,usp000hzfc,2014-11-07T01:44:30.001Z,"Tonga region",earthquake,,,,7,reviewed,us,us
+2011-04-07T15:06:45.580Z,38.07,142.374,72.5,4.7,mb,35,164.3,,1.49,us,usp000hzfb,2014-11-07T01:44:29.997Z,"101 km ESE of Ishinomaki, Japan",earthquake,,10,,6,reviewed,us,us
+2011-04-07T15:02:25.640Z,27.14,143.302,35,4.8,mb,27,76.1,,0.79,us,usp000hzfa,2014-11-07T01:44:29.994Z,"Bonin Islands, Japan region",earthquake,,,,4,reviewed,us,us
+2011-04-07T14:49:36.760Z,38.119,141.737,74.3,4.6,mb,43,121.5,,0.67,us,usp000hzf8,2014-11-07T01:44:29.957Z,"50 km SE of Ishinomaki, Japan",earthquake,,7,,5,reviewed,us,us
+2011-04-07T14:47:25.000Z,38.181,141.829,82.7,4.7,mb,23,142.4,,1.24,us,usp000hzf7,2014-11-07T01:44:29.948Z,"53 km ESE of Ishinomaki, Japan",earthquake,,16.4,,2,reviewed,us,us
+2011-04-07T14:32:43.290Z,38.276,141.588,42,7.1,mww,446,17.7,,0.94,us,usp000hzf6,2025-09-13T19:51:20.598Z,"29 km ESE of Ishinomaki, Japan",earthquake,,,,,reviewed,us,us
+2011-04-07T13:46:28.080Z,36.56,141.084,35,4.5,mb,24,119.7,,0.61,us,usp000hzf5,2014-11-07T01:44:29.896Z,"37 km ESE of Takahagi, Japan",earthquake,,,,2,reviewed,us,us
+2011-04-07T13:11:22.400Z,17.208,-94.338,166.2,6.6,mww,518,37.2,,,us,usp000hzf3,2024-11-02T21:23:16.652Z,"7 km SW of Helio García Alfaro, Mexico",earthquake,,,,,reviewed,unm,us
+2011-04-07T11:52:33.100Z,38.607,144.281,23.7,4.8,mb,36,135.8,,0.73,us,usp000hzf1,2014-11-07T01:44:29.831Z,"222 km ESE of Kamaishi, Japan",earthquake,,14.9,,5,reviewed,us,us
+2011-04-07T11:48:22.410Z,39.084,142.377,35,4.6,mb,39,134.7,,1.27,us,usp000hzf0,2014-11-07T01:44:29.827Z,"48 km ESE of Kamaishi, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-07T10:52:12.530Z,35.608,140.61,35,4.8,mb,61,110.1,,1.07,us,usp000hzex,2014-11-07T01:44:29.816Z,"11 km SSE of Y?kaichiba, Japan",earthquake,,,,19,reviewed,us,us
+2011-04-07T09:33:16.730Z,38.219,144.012,24.1,4.6,mb,26,94.8,,0.7,us,usp000hzet,2014-11-07T01:44:29.803Z,"off the east coast of Honshu, Japan",earthquake,,16.4,,3,reviewed,us,us
+2011-04-07T08:25:07.250Z,37.661,141.857,38.5,4.5,mb,42,129,,0.94,us,usp000hzes,2014-11-07T01:44:29.799Z,"78 km ENE of Namie, Japan",earthquake,,7.1,,11,reviewed,us,us
+2011-04-07T07:16:11.240Z,-42.244,177.644,10,4.7,mwr,161,89.3,,0.93,us,usp000hzeq,2014-11-07T01:44:29.783Z,"190 km SE of Castlepoint, New Zealand",earthquake,,,,,reviewed,us,us
+2011-04-07T07:03:26.670Z,-33.962,179.224,214.6,4.7,mb,23,137.9,,1.5,us,usp000hzep,2014-11-07T01:44:29.780Z,"south of the Kermadec Islands",earthquake,,16.3,,7,reviewed,us,us
+2011-04-07T06:34:24.570Z,37.992,142.437,27.6,4.6,mb,52,112.7,,0.69,us,usp000hzek,2014-11-07T01:44:29.753Z,"110 km ESE of Ishinomaki, Japan",earthquake,,10.6,,9,reviewed,us,us
+2011-04-07T06:31:31.920Z,-31.052,-178.344,35,4.7,mb,18,173.7,,0.64,us,usp000hzej,2014-11-07T01:44:29.750Z,"Kermadec Islands region",earthquake,,,,1,reviewed,us,us
+2011-04-07T06:22:44.510Z,-59.445,-29.228,10,4.7,mb,23,81.6,,0.97,us,usp000hzeh,2014-11-07T01:44:29.747Z,"South Sandwich Islands region",earthquake,,,,3,reviewed,us,us
+2011-04-07T04:47:36.400Z,34.36,45.57,17.8,4.6,mb,53,49.6,,,us,usp000hzed,2020-04-16T16:43:27.297Z,"29 km WSW of Sarpol-e Z?ah?b, Iran",earthquake,,,,14,reviewed,thr,us
+2011-04-07T04:00:04.450Z,27.223,143.354,35,4.6,mb,25,105.7,,0.91,us,usp000hzea,2014-11-07T01:44:29.719Z,"Bonin Islands, Japan region",earthquake,,,,2,reviewed,us,us
+2011-04-07T02:40:48.230Z,36.593,140.705,53.2,4.9,mb,191,96.1,,0.86,us,usp000hze7,2014-11-07T01:44:29.696Z,"4 km E of Hitachi, Japan",earthquake,,4.9,,111,reviewed,us,us
+2011-04-07T02:02:20.980Z,42.21,144.435,38,4.5,mb,21,136.2,,1.15,us,usp000hze5,2014-11-07T01:44:29.687Z,"85 km S of Kushiro, Japan",earthquake,,14.9,,2,reviewed,us,us
+2011-04-07T01:12:57.660Z,35.607,141.881,35,4.5,mb,39,116.1,,1.03,us,usp000hze3,2014-11-07T01:44:29.679Z,"near the east coast of Honshu, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-07T00:26:45.720Z,-41.605,-16.353,10,5,mwc,31,87.1,,1.05,us,usp000hze2,2026-02-04T20:26:17.401Z,"southern Mid-Atlantic Ridge",earthquake,,,,,reviewed,us,gcmt
+2011-04-07T00:16:41.590Z,27.229,143.387,35,4.8,mb,34,57.3,,0.74,us,usp000hze1,2014-11-07T01:44:29.671Z,"Bonin Islands, Japan region",earthquake,,,,5,reviewed,us,us
+2011-04-06T23:49:41.690Z,3.068,126.976,61,5,mwc,126,67.9,,1.23,us,usp000hzdz,2025-12-22T16:01:07.797Z,"187 km NW of Tobelo, Indonesia",earthquake,,7.6,,,reviewed,us,gcmt
+2011-04-06T23:49:32.330Z,37.295,141.479,35,4.7,mb,42,134.7,,0.76,us,usp000hzdy,2014-11-07T01:44:29.637Z,"47 km ESE of Namie, Japan",earthquake,,,,9,reviewed,us,us
+2011-04-06T23:34:53.250Z,-28.721,20.32,5,4.6,mb,26,79,,0.79,us,usp000hzdw,2020-09-21T17:27:38.279Z,"South Africa",earthquake,,,,9,reviewed,us,us
+2011-04-06T23:14:42.820Z,27.195,143.454,35,4.9,mb,43,105.7,,0.98,us,usp000hzdv,2014-11-07T01:44:29.624Z,"Bonin Islands, Japan region",earthquake,,,,3,reviewed,us,us
+2011-04-06T22:26:03.260Z,-10.185,107.768,10,4.7,mb,22,113.5,,0.93,us,usp000hzdu,2014-11-07T01:44:29.612Z,"south of Java, Indonesia",earthquake,,,,2,reviewed,us,us
+2011-04-06T21:49:27.270Z,36.417,143.362,35,4.6,mb,24,133,,1.11,us,usp000hzdt,2014-11-07T01:44:29.609Z,"232 km ESE of Iwaki, Japan",earthquake,,8.2,,5,reviewed,us,us
+2011-04-06T20:16:28.930Z,-3.67,130.884,36.2,4.8,mb,48,48.9,,1.04,us,usp000hzdq,2014-11-07T01:44:29.348Z,"221 km E of Amahai, Indonesia",earthquake,,7.4,,18,reviewed,us,us
+2011-04-06T19:20:20.210Z,39.319,143.523,35,4.9,mb,66,127,,1.01,us,usp000hzdp,2014-11-07T01:44:29.342Z,"136 km E of Yamada, Japan",earthquake,,,,15,reviewed,us,us
+2011-04-06T19:18:05.750Z,37.378,143.768,35,4.6,mb,18,149.4,,0.98,us,usp000hzdn,2014-11-07T01:44:29.333Z,"245 km E of Namie, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-06T18:40:09.320Z,-6.15,130.017,149,4.5,mb,10,123.7,,1.44,us,usp000hzdj,2014-11-07T01:44:29.246Z,"Banda Sea",earthquake,,15.5,,2,reviewed,us,us
+2011-04-06T16:25:41.200Z,38.323,142.163,45.3,4.8,mb,77,121.1,,0.87,us,usp000hzdf,2014-11-07T01:44:29.188Z,"76 km E of Ishinomaki, Japan",earthquake,,5.8,,30,reviewed,us,us
+2011-04-06T16:06:04.790Z,38.167,144.175,35,4.6,mb,46,129.2,,0.99,us,usp000hzde,2014-11-07T01:44:29.184Z,"235 km ESE of Kamaishi, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-06T14:51:05.460Z,-33.132,-72.286,10,4.8,mb,8,160.7,,0.54,us,usp000hzda,2014-11-07T01:44:29.173Z,"62 km W of Valparaíso, Chile",earthquake,,,,1,reviewed,us,us
+2011-04-06T14:11:59.960Z,36.625,70.975,77.2,4.7,mb,33,92.8,,1,us,usp000hzd8,2014-11-07T01:44:29.149Z,"29 km SSE of Jurm, Afghanistan",earthquake,,,,2,reviewed,us,us
+2011-04-06T14:01:42.560Z,1.612,97.086,20,6,mww,336,17.2,,0.96,us,usp000hzd7,2022-04-08T21:41:41.152Z,"108 km SW of Singkil, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-06T13:54:52.200Z,37.654,141.425,59.6,5.3,mwb,366,32.8,,0.69,us,usp000hzd6,2022-07-19T11:23:03.888Z,"42 km ENE of Namie, Japan",earthquake,,2.9,,,reviewed,us,us
+2011-04-06T13:13:25.970Z,-33.755,-72.705,19.9,4.8,mb,10,157.4,,1.44,us,usp000hzd3,2014-11-07T01:44:29.055Z,"Off the coast of Valparaiso, Chile",earthquake,,6.9,,1,reviewed,us,us
+2011-04-06T12:56:54.700Z,36.738,140.364,36,4.9,mb,208,111.7,,0.8,us,usp000hzd1,2014-11-07T01:44:29.036Z,"3 km SSE of Daigo, Japan",earthquake,,5.1,,55,reviewed,us,us
+2011-04-06T11:25:51.220Z,-31.427,-177.103,2.9,5.2,mwc,177,38,,0.88,us,usp000hzd0,2025-12-22T15:19:26.317Z,"Kermadec Islands region",earthquake,,14.2,,,reviewed,us,gcmt
+2011-04-06T07:12:12.250Z,27.164,143.324,37,5.1,mb,90,57.1,,0.74,us,usp000hzcw,2014-11-07T01:44:29.007Z,"Bonin Islands, Japan region",earthquake,,6.7,,30,reviewed,us,us
+2011-04-06T06:14:30.500Z,39.647,142.771,47.1,4.5,mb,41,131.1,,1.08,us,usp000hzcu,2014-11-07T01:44:29.001Z,"71 km E of Miyako, Japan",earthquake,,8.8,,5,reviewed,us,us
+2011-04-06T06:07:02.450Z,37.341,142.363,39.8,4.9,mb,139,72.9,,0.91,us,usp000hzct,2014-11-07T01:44:28.991Z,"121 km E of Namie, Japan",earthquake,,5.8,,30,reviewed,us,us
+2011-04-06T05:54:26.590Z,38.347,142.166,45.8,4.6,mb,60,121.7,,0.91,us,usp000hzcs,2014-11-07T01:44:28.986Z,"76 km E of Ishinomaki, Japan",earthquake,,6.6,,17,reviewed,us,us
+2011-04-06T03:14:08.540Z,37.359,144.548,10,4.8,mb,102,126.5,,1.03,us,usp000hzcp,2014-11-07T01:44:28.974Z,"off the east coast of Honshu, Japan",earthquake,,,,46,reviewed,us,us
+2011-04-06T03:13:03.010Z,36.714,142.071,42,4.7,mb,45,135.8,,0.75,us,usp000hzcn,2014-11-07T01:44:28.970Z,"112 km ESE of Iwaki, Japan",earthquake,,6.6,,2,reviewed,us,us
+2011-04-06T01:51:25.240Z,37.651,144.57,16.1,4.7,mb,100,103.5,,0.75,us,usp000hzcm,2014-11-07T01:44:28.962Z,"295 km ESE of ?funato, Japan",earthquake,,12.8,,44,reviewed,us,us
+2011-04-06T01:23:47.990Z,36.385,141.911,45,4.5,mb,29,127.4,,0.43,us,usp000hzch,2014-11-07T01:44:28.955Z,"113 km ESE of Takahagi, Japan",earthquake,,8.1,,5,reviewed,us,us
+2011-04-06T00:17:17.450Z,38.838,144.77,35,4.5,mb,20,132.9,,1.36,us,usp000hzcf,2014-11-07T01:44:28.950Z,"253 km ESE of Yamada, Japan",earthquake,,,,6,reviewed,us,us
+2011-04-05T23:38:33.790Z,37.715,144.432,10,4.5,mb,33,132,,0.71,us,usp000hzce,2014-11-07T01:44:28.947Z,"280 km ESE of ?funato, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-05T23:35:39.310Z,37.81,144.395,35,4.7,mb,50,99,,0.96,us,usp000hzcd,2014-11-07T01:44:28.942Z,"272 km ESE of ?funato, Japan",earthquake,,,,16,reviewed,us,us
+2011-04-05T23:30:24.230Z,12.86,-90.151,63,4.5,mb,38,184.9,,1.19,us,usp000hzcc,2014-11-07T01:44:28.938Z,"off the coast of Central America",earthquake,,11,,25,reviewed,us,us
+2011-04-05T23:13:45.570Z,37.983,143.551,35,4.6,mb,29,129.1,,0.72,us,usp000hzcb,2014-11-07T01:44:28.935Z,"200 km SE of ?funato, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-05T22:01:59.330Z,38.372,142.104,16.3,5,mwc,196,61,,1.08,us,usp000hzc8,2025-12-22T16:01:05.410Z,"70 km E of Ishinomaki, Japan",earthquake,,12.8,,,reviewed,us,gcmt
+2011-04-05T21:24:02.330Z,36.199,140.895,46.7,4.7,mb,64,127.3,,0.97,us,usp000hzc3,2014-11-07T01:44:28.887Z,"30 km ESE of ?arai, Japan",earthquake,,8.6,,5,reviewed,us,us
+2011-04-05T19:47:28.970Z,35.443,142.927,15.3,4.8,mwc,228,47.3,,0.74,us,usp000hzc0,2014-11-07T01:44:28.858Z,"192 km E of Hasaki, Japan",earthquake,,9.2,,,reviewed,us,gcmt
+2011-04-05T19:43:41.420Z,39.762,142.186,64.2,4.7,mb,86,131.4,,0.9,us,usp000hzbz,2014-11-07T01:44:28.851Z,"24 km ENE of Miyako, Japan",earthquake,,5,,33,reviewed,us,us
+2011-04-05T19:11:32.320Z,37.747,144.537,40,4.5,mb,24,116.6,,1.3,us,usp000hzbx,2014-11-07T01:44:28.846Z,"286 km ESE of ?funato, Japan",earthquake,,11.1,,9,reviewed,us,us
+2011-04-05T18:57:50.810Z,-19.785,-173.598,35,5.1,mb,85,76.5,,0.96,us,usp000hzbw,2014-11-07T01:44:28.839Z,"79 km E of Pangai, Tonga",earthquake,,,,32,reviewed,us,us
+2011-04-05T17:53:45.680Z,3.044,127.127,22.2,5,mwc,71,77.6,,1.03,us,usp000hzbs,2025-12-22T16:01:06.144Z,"175 km NW of Tobelo, Indonesia",earthquake,,20.9,,,reviewed,us,gcmt
+2011-04-05T17:09:57.550Z,36.612,142.443,35,4.5,mb,29,145.2,,1.32,us,usp000hzbr,2014-11-07T01:44:28.820Z,"147 km ESE of Iwaki, Japan",earthquake,,,,7,reviewed,us,us
+2011-04-05T15:27:29.010Z,12.195,-87.742,56.9,4.5,mb,32,141.9,,1,us,usp000hzbj,2014-11-07T01:44:28.807Z,"68 km SSW of Jiquilillo, Nicaragua",earthquake,,9.4,,12,reviewed,us,us
+2011-04-05T15:01:27.250Z,39.283,142.217,74.2,4.6,mb,42,134.5,,0.93,us,usp000hzbh,2014-11-07T01:44:28.804Z,"28 km ESE of ?tsuchi, Japan",earthquake,,6.6,,16,reviewed,us,us
+2011-04-05T14:41:43.350Z,36.176,140.695,18,4.7,mb,51,137.7,,1.21,us,usp000hzbg,2014-11-07T01:44:28.799Z,"18 km SSE of ?arai, Japan",earthquake,,6,,14,reviewed,us,us
+2011-04-05T14:14:55.760Z,13.995,-90.325,114.3,4.6,mb,55,77.9,,1.19,us,usp000hzbe,2014-11-07T01:44:28.792Z,"11 km SSW of San Juan Tecuaco, Guatemala",earthquake,,7.1,,17,reviewed,us,us
+2011-04-05T13:57:27.350Z,-4.428,101.287,18.3,4.9,mb,76,188.2,,0.86,us,usp000hzbc,2014-11-07T01:44:28.784Z,"128 km WSW of Bengkulu, Indonesia",earthquake,,14.7,,20,reviewed,us,us
+2011-04-05T13:46:39.130Z,-23.562,-174.294,35,4.8,mb,14,165,,1.31,us,usp000hzb9,2014-11-07T01:44:28.779Z,"255 km SSE of ‘Ohonua, Tonga",earthquake,,,,2,reviewed,us,us
+2011-04-05T12:11:56.850Z,2.895,126.861,10,4.8,mb,13,137.2,,0.33,us,usp000hzb4,2014-11-07T01:44:28.770Z,"181 km NW of Tobelo, Indonesia",earthquake,,,,3,reviewed,us,us
+2011-04-05T11:48:50.040Z,3.114,127.332,10,4.5,mb,32,135.2,,1.38,us,usp000hzb2,2014-11-07T01:44:28.758Z,"170 km NNW of Tobelo, Indonesia",earthquake,,,,12,reviewed,us,us
+2011-04-05T11:14:15.340Z,3.029,126.94,20,5.9,mww,170,35.9,,0.97,us,usp000hzb1,2022-04-08T21:41:34.329Z,"186 km NW of Tobelo, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-05T11:00:02.330Z,38.377,142.18,40.6,4.6,mb,26,135.7,,0.77,us,usp000hzb0,2014-11-07T01:44:28.721Z,"77 km E of Ishinomaki, Japan",earthquake,,7.6,,4,reviewed,us,us
+2011-04-05T10:59:42.280Z,22.747,143.366,79.6,4.8,mb,106,28.2,,0.87,us,usp000hzaz,2014-11-07T01:44:28.712Z,"Volcano Islands, Japan region",earthquake,,,,63,reviewed,us,us
+2011-04-05T09:57:13.730Z,-9.594,159.733,25.9,5.1,mb,78,96.4,,0.78,us,usp000hzax,2022-07-19T11:20:02.063Z,"11 km N of Malango, Solomon Islands",earthquake,,5.3,,41,reviewed,us,us
+2011-04-05T09:08:53.660Z,36.76,140.413,37.9,4.5,mb,66,111.9,,0.94,us,usp000hzav,2014-11-07T01:44:28.695Z,"5 km E of Daigo, Japan",earthquake,,6.2,,25,reviewed,us,us
+2011-04-05T08:57:46.600Z,3.007,127.02,10,4.7,mb,33,116.6,,1.18,us,usp000hzat,2014-11-07T01:44:28.690Z,"179 km NW of Tobelo, Indonesia",earthquake,,,,14,reviewed,us,us
+2011-04-05T07:53:28.780Z,2.948,126.872,10,4.7,mb,35,94.1,,0.81,us,usp000hzar,2014-11-07T01:44:28.685Z,"184 km NW of Tobelo, Indonesia",earthquake,,,,15,reviewed,us,us
+2011-04-05T07:46:18.490Z,3.051,127.078,11,5.4,mwb,141,47.3,,1.08,us,usp000hzaq,2022-04-08T21:41:32.864Z,"179 km NW of Tobelo, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-05T06:18:03.890Z,3.382,126.932,53.4,4.7,mb,19,107,,1.25,us,usp000hzae,2014-11-07T01:44:28.626Z,"218 km NNW of Tobelo, Indonesia",earthquake,,19.8,,1,reviewed,us,us
+2011-04-05T05:41:59.440Z,2.954,127.081,10,4.7,mb,29,134,,1.09,us,usp000hza9,2014-11-07T01:44:28.616Z,"170 km NW of Tobelo, Indonesia",earthquake,,,,7,reviewed,us,us
+2011-04-05T05:38:05.860Z,3.349,128.669,85.6,4.5,mb,26,75.8,,0.83,us,usp000hza8,2014-11-07T01:44:28.613Z,"193 km NNE of Tobelo, Indonesia",earthquake,,11.9,,2,reviewed,us,us
+2011-04-05T04:34:46.260Z,-6.93,106.22,82.7,5.2,mwc,155,23,,1,us,usp000hza4,2025-12-30T18:04:43.220Z,"55 km W of Pelabuhanratu, Indonesia",earthquake,,5.9,,,reviewed,us,gcmt
+2011-04-05T04:25:29.770Z,38.894,142.402,51.6,4.7,mb,147,84,,0.81,us,usp000hza2,2014-11-07T01:44:28.571Z,"62 km ESE of ?funato, Japan",earthquake,,5.1,,78,reviewed,us,us
+2011-04-05T04:10:07.190Z,-17.662,-178.595,552.4,5.8,mwb,344,21.7,,0.79,us,usp000hza0,2022-04-08T21:41:27.427Z,"225 km ENE of Levuka, Fiji",earthquake,,,,,reviewed,us,us
+2011-04-05T01:37:41.250Z,1.665,-102.434,10,4.6,mb,12,195.4,,1.3,us,usp000hz9v,2014-11-07T01:44:28.517Z,"Galapagos Triple Junction region",earthquake,,,,2,reviewed,us,us
+2011-04-05T01:29:14.030Z,39.71,142.037,74.1,4.8,mb,65,134.3,,0.92,us,usp000hz9s,2014-11-07T01:44:28.509Z,"10 km NE of Miyako, Japan",earthquake,,5.8,,25,reviewed,us,us
+2011-04-05T00:59:09.800Z,1.937,-101.983,10,5.2,mwc,127,105.2,,0.89,us,usp000hz9m,2025-12-22T16:01:07.097Z,"Galapagos Triple Junction region",earthquake,,,,,reviewed,us,gcmt
+2011-04-05T00:43:13.470Z,24.683,122.854,83.9,4.7,mb,26,81.8,,0.88,us,usp000hz9k,2014-11-07T01:44:28.487Z,"28 km NNW of Yonakuni, Japan",earthquake,,5.1,,6,reviewed,us,us
+2011-04-04T23:11:04.000Z,-9.251,114.008,61.1,4.6,mb,53,145,,0.99,us,usp000hz9c,2014-11-07T01:44:28.458Z,"96 km S of Gambiran Satu, Indonesia",earthquake,,,,13,reviewed,us,us
+2011-04-04T22:49:20.110Z,38.237,144.755,14,4.5,mb,34,136.8,,0.63,us,usp000hz9b,2014-11-07T01:44:28.455Z,"276 km ESE of Kamaishi, Japan",earthquake,,19.1,,8,reviewed,us,us
+2011-04-04T22:41:15.670Z,26.806,143.732,35,4.5,mb,31,115,,1.15,us,usp000hz9a,2014-11-07T01:44:28.452Z,"Bonin Islands, Japan region",earthquake,,,,5,reviewed,us,us
+2011-04-04T21:52:55.900Z,38.251,141.872,47.7,4.7,mb,35,127.6,,0.73,us,usp000hz99,2014-11-07T01:44:28.448Z,"53 km ESE of Ishinomaki, Japan",earthquake,,6.4,,12,reviewed,us,us
+2011-04-04T21:36:59.630Z,36.815,140.69,8.8,4.7,mb,33,142.1,,0.63,us,usp000hz98,2014-11-07T01:44:28.444Z,"6 km WNW of Kitaibaraki, Japan",earthquake,,24.2,,10,reviewed,us,us
+2011-04-04T20:43:56.890Z,36.284,140.9,27.6,4.6,mb,47,112.9,,0.84,us,usp000hz97,2014-11-07T01:44:28.440Z,"28 km E of ?arai, Japan",earthquake,,13.7,,17,reviewed,us,us
+2011-04-04T19:17:51.370Z,37.737,144.116,13.9,4.6,mb,29,136.1,,0.78,us,usp000hz92,2014-11-07T01:44:28.427Z,"256 km SE of ?funato, Japan",earthquake,,20.9,,4,reviewed,us,us
+2011-04-04T18:20:48.287Z,58.9225,-153.1317,69.4,4.6,mw,,,,0.64,ak,ak0114brctcs,2022-07-19T11:17:06.969Z,"84 km SW of Nanwalek, Alaska",earthquake,,0.1,,,reviewed,ak,ak
+2011-04-04T18:00:00.430Z,12.02,125.726,54.8,4.5,mb,29,135.3,,0.9,us,usp000hz8z,2014-11-07T01:44:28.410Z,"26 km E of Dapdap, Philippines",earthquake,,35.5,,7,reviewed,us,us
+2011-04-04T17:56:43.280Z,11.639,-87.32,39.6,4.7,mb,24,117.9,,1.34,us,usp000hz8y,2014-11-07T01:44:28.407Z,"89 km W of Masachapa, Nicaragua",earthquake,,15.1,,13,reviewed,us,us
+2011-04-04T17:45:14.220Z,36.011,141.31,54.9,4.5,mb,32,114.2,,0.96,us,usp000hz8x,2014-11-07T01:44:28.404Z,"52 km NE of Hasaki, Japan",earthquake,,9.5,,5,reviewed,us,us
+2011-04-04T16:55:33.860Z,-19.531,-172.967,35,5,mb,33,143.9,,1.18,us,usp000hz8v,2014-11-07T01:44:28.399Z,"144 km SE of Neiafu, Tonga",earthquake,,,,11,reviewed,us,us
+2011-04-04T16:37:21.430Z,27.463,142.996,23.8,4.6,mb,20,115.3,,0.91,us,usp000hz8u,2014-11-07T01:44:28.397Z,"Bonin Islands, Japan region",earthquake,,16.3,,3,reviewed,us,us
+2011-04-04T15:47:06.330Z,37.528,141.601,61.3,4.6,mb,31,131.5,,0.92,us,usp000hz8t,2014-11-07T01:44:28.394Z,"53 km E of Namie, Japan",earthquake,,5.3,,4,reviewed,us,us
+2011-04-04T14:22:02.820Z,-15.687,-173.907,100.8,4.8,mb,28,134.9,,0.7,us,usp000hz8r,2014-11-07T01:44:28.390Z,"31 km NNW of Hihifo, Tonga",earthquake,,7.6,,6,reviewed,us,us
+2011-04-04T13:48:27.860Z,36.6,143.331,29.6,4.9,mb,14,144.5,,1.01,us,usp000hz8q,2014-11-07T01:44:28.388Z,"224 km ESE of Iwaki, Japan",earthquake,,48.7,,2,reviewed,us,us
+2011-04-04T13:11:31.170Z,39.236,142.75,40.1,4.9,mb,119,126.7,,0.87,us,usp000hz8p,2014-11-07T01:44:28.379Z,"73 km ESE of Yamada, Japan",earthquake,,2.6,,48,reviewed,us,us
+2011-04-04T11:31:43.050Z,29.698,80.754,26.1,5.3,mwb,278,31.1,,0.92,us,usp000hz8k,2025-12-22T16:13:19.001Z,"24 km SE of D?rchul?, Nepal",earthquake,,7.7,,,reviewed,us,us
+2011-04-04T09:39:12.850Z,37.049,142.046,35,5.1,mwc,235,120.1,,0.91,us,usp000hz8g,2025-12-22T15:19:25.595Z,"103 km E of Iwaki, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-04T08:49:45.050Z,1.799,127.487,138.9,4.9,mb,15,125.9,,0.49,us,usp000hz8d,2014-11-07T01:44:28.310Z,"58 km W of Tobelo, Indonesia",earthquake,,7.7,,5,reviewed,us,us
+2011-04-04T08:42:31.690Z,37.828,142.473,36.6,5,mwc,193,72.9,,0.75,us,usp000hz8c,2025-12-22T16:01:00.296Z,"121 km ESE of Ishinomaki, Japan",earthquake,,4.6,,,reviewed,us,gcmt
+2011-04-04T08:38:23.980Z,37.817,142.403,35,5.1,mwc,163,96.9,,1.12,us,usp000hz8b,2025-12-22T16:00:59.423Z,"117 km SE of Ishinomaki, Japan",earthquake,,,,,reviewed,us,gcmt
+2011-04-04T07:54:35.940Z,-45.719,-76.612,26.6,5.3,mwc,133,108.6,,0.95,us,usp000hz89,2025-12-22T16:02:11.133Z,"297 km W of Puerto Chacabuco, Chile",earthquake,,16.2,,,reviewed,us,gcmt
+2011-04-04T07:50:45.960Z,-48.696,-86.839,10,5,mb,52,90.4,,0.82,us,usp000hz88,2014-11-07T01:44:28.254Z,"southern Pacific Ocean",earthquake,,,,22,reviewed,us,us
+2011-04-04T07:44:02.820Z,38.303,142.164,45.8,4.7,mb,23,129.7,,0.86,us,usp000hz87,2014-11-07T01:44:28.251Z,"76 km E of Ishinomaki, Japan",earthquake,,9,,1,reviewed,us,us
+2011-04-04T07:41:01.980Z,-10.035,107.552,10,4.7,mb,30,55.4,,1.05,us,usp000hz86,2014-11-07T01:44:28.247Z,"south of Java, Indonesia",earthquake,,,,8,reviewed,us,us
+2011-04-04T06:12:57.310Z,39.079,143.392,35.1,4.6,mb,82,125.8,,1.01,us,usp000hz85,2014-11-07T01:44:28.240Z,"131 km ESE of Yamada, Japan",earthquake,,7,,38,reviewed,us,us
+2011-04-04T06:02:09.310Z,37.046,144.214,10,4.7,mb,67,127.6,,0.93,us,usp000hz84,2014-11-07T01:44:28.235Z,"289 km E of Namie, Japan",earthquake,,,,23,reviewed,us,us
+2011-04-04T04:43:46.570Z,36.866,140.642,11.2,4.5,mb,35,113.1,,0.82,us,usp000hz82,2014-11-07T01:44:28.230Z,"12 km NW of Kitaibaraki, Japan",earthquake,,15.6,,4,reviewed,us,us
+2011-04-04T04:30:06.060Z,35.286,141.112,14.9,4.5,mb,40,111.7,,1.05,us,usp000hz81,2014-11-07T01:44:28.226Z,"55 km SSE of Hasaki, Japan",earthquake,,19.4,,7,reviewed,us,us
+2011-04-04T03:56:25.820Z,37.254,143.046,42.2,4.6,mb,23,135.6,,0.37,us,usp000hz80,2014-11-07T01:44:28.222Z,"183 km E of Namie, Japan",earthquake,,10.5,,2,reviewed,us,us
+2011-04-04T03:45:56.180Z,-4.467,101.23,18.1,4.8,mb,34,182,,0.77,us,usp000hz7z,2014-11-07T01:44:28.219Z,"136 km WSW of Bengkulu, Indonesia",earthquake,,17.9,,6,reviewed,us,us
+2011-04-03T23:54:28.880Z,39.545,143.119,27.7,4.5,mb,44,122.9,,1.07,us,usp000hz7s,2014-11-07T01:44:28.177Z,"100 km E of Yamada, Japan",earthquake,,15.3,,4,reviewed,us,us
+2011-04-03T23:53:38.900Z,35.64,21.9,12,4.5,mb,80,47.5,,,us,usp000hz7r,2014-11-07T01:44:28.160Z,"113 km WSW of Kýthira, Greece",earthquake,,,,13,reviewed,ath,us
+2011-04-03T23:03:21.290Z,2.536,-79.759,38.8,4.8,mb,232,64.4,,0.84,us,usp000hz7n,2014-11-07T01:44:28.135Z,"134 km WNW of Salahonda, Colombia",earthquake,,4.7,,158,reviewed,us,us
+2011-04-03T20:06:40.390Z,-9.848,107.693,14,6.7,mww,270,20.3,,1.11,us,usp000hz7h,2022-07-19T11:12:40.083Z,"278 km SSW of Kawalu, Indonesia",earthquake,,,,,reviewed,us,us
+2011-04-03T19:07:36.770Z,37.473,144.58,35.9,4.7,mb,81,120,,1.04,us,usp000hz7f,2014-11-07T01:44:28.075Z,"off the east coast of Honshu, Japan",earthquake,,8.7,,31,reviewed,us,us
+2011-04-03T18:28:26.040Z,13.173,119.991,50.2,4.8,mb,53,111.3,,0.93,us,usp000hz7d,2014-11-07T01:44:28.065Z,"56 km WSW of Harrison, Philippines",earthquake,,14.4,,18,reviewed,us,us
+2011-04-03T16:52:47.190Z,36.687,142.316,8.9,4.7,mb,35,119.6,,0.74,us,usp000hz7a,2014-11-07T01:44:28.055Z,"133 km ESE of Iwaki, Japan",earthquake,,15.2,,4,reviewed,us,us
+2011-04-03T16:50:38.940Z,38.172,143.635,9,4.7,mb,22,135.6,,1,us,usp000hz79,2014-11-07T01:44:28.051Z,"194 km ESE of ?funato, Japan",earthquake,,28,,4,reviewed,us,us
+2011-04-03T14:55:30.440Z,37.805,142.162,50.9,5,mb,43,116,,0.62,us,usp000hz75,2014-11-07T01:44:28.033Z,"101 km SE of Ishinomaki, Japan",earthquake,,6.1,,4,reviewed,us,us
+2011-04-03T14:53:26.470Z,37.881,142.095,48.7,4.9,mb,207,68.6,,0.75,us,usp000hz74,2014-11-07T01:44:28.015Z,"91 km SE of Ishinomaki, Japan",earthquake,,4,,120,reviewed,us,us
+2011-04-03T14:09:05.460Z,64.355,-17.57,10,4.5,mb,11,129.1,,1.34,us,usp000hz70,2014-11-07T01:44:28.008Z,"114 km W of Höfn, Iceland",earthquake,,0,,1,reviewed,us,us
+2011-04-03T14:07:09.330Z,-17.642,-178.585,551.7,6.4,mww,539,21.7,,0.87,us,usp000hz6z,2022-04-08T21:48:26.971Z,"227 km ENE of Levuka, Fiji",earthquake,,,,,reviewed,us,us
+2011-04-03T13:18:08.040Z,36.762,142.142,35.8,5.1,mwc,202,32.6,,0.82,us,usp000hz6y,2025-12-22T16:12:27.342Z,"116 km ESE of Iwaki, Japan",earthquake,,4.5,,,reviewed,us,gcmt
+2011-04-03T13:07:37.900Z,37.148,142.407,11.6,4.8,mb,29,120.5,,0.77,us,usp000hz6x,2014-11-07T01:44:27.928Z,"130 km ESE of Namie, Japan",earthquake,,19,,2,reviewed,us,us
+2011-04-03T12:57:41.410Z,37.276,141.298,59,4.9,mb,129,120.6,,0.89,us,usp000hz6w,2014-11-07T01:44:27.916Z,"35 km SE of Namie, Japan",earthquake,,5.1,,69,reviewed,us,us
+2011-04-03T12:43:19.270Z,35.451,142.937,22.7,4.8,mb,136,100.8,,0.68,us,usp000hz6u,2014-11-07T01:44:27.902Z,"193 km E of Hasaki, Japan",earthquake,,8.9,,76,reviewed,us,us
+2011-04-03T11:40:16.620Z,36.94,143.933,10,4.5,mb,19,135.2,,1.28,us,usp000hz6q,2014-11-07T01:44:27.885Z,"267 km ESE of Namie, Japan",earthquake,,,,4,reviewed,us,us
+2011-04-03T08:42:06.520Z,38.363,142.084,35,4.7,mb,26,120.9,,0.73,us,usp000hz6j,2014-11-07T01:44:27.871Z,"68 km E of Ishinomaki, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-03T07:53:05.400Z,37.667,141.644,35,4.5,mb,52,95.6,,0.93,us,usp000hz6g,2014-11-07T01:44:27.864Z,"60 km ENE of Namie, Japan",earthquake,,,,10,reviewed,us,us
+2011-04-03T07:51:05.340Z,35.851,141.728,37.6,4.6,mb,66,115.8,,0.73,us,usp000hz6f,2014-11-07T01:44:27.858Z,"near the east coast of Honshu, Japan",earthquake,,5.7,,13,reviewed,us,us
+2011-04-03T07:38:46.480Z,37.635,141.451,59.3,5.2,mwc,328,66.4,,0.75,us,usp000hz6e,2022-04-08T22:16:53.776Z,"43 km ENE of Namie, Japan",earthquake,,3.5,,,reviewed,us,gcmt
+2011-04-03T07:22:12.940Z,54.208,163.103,35,4.6,mb,67,84.1,,1.05,us,usp000hz6c,2014-11-07T01:44:27.799Z,"228 km S of Ust’-Kamchatsk Staryy, Russia",earthquake,,,,25,reviewed,us,us
+2011-04-03T07:21:12.830Z,35.399,143.082,10,4.5,mb,47,117.7,,0.69,us,usp000hz6b,2014-11-07T01:44:27.794Z,"off the east coast of Honshu, Japan",earthquake,,,,11,reviewed,us,us
+2011-04-03T07:17:09.530Z,35.385,143.083,14.2,4.7,mb,51,121.9,,0.71,us,usp000hz69,2014-11-07T01:44:27.786Z,"207 km ESE of Hasaki, Japan",earthquake,,15.2,,10,reviewed,us,us
+2011-04-03T04:37:59.500Z,-3.635,29.601,10,4.7,mb,54,70.2,,1.48,us,usp000hz64,2022-07-19T11:10:58.819Z,"17 km SW of Mwaro, Burundi",earthquake,,,,27,reviewed,us,us
+2011-04-03T03:09:08.020Z,36.776,142.081,11.6,4.9,mwc,220,94.8,,1,us,usp000hz62,2014-11-07T01:44:27.746Z,"110 km ESE of Iwaki, Japan",earthquake,,15.1,,,reviewed,us,gcmt
+2011-04-02T23:14:20.363Z,56.2072,-151.8922,10,4.6,mb,,,,0.83,ak,ak01148j7xxw,2018-07-06T23:02:58.341Z,"140 km SE of Old Harbor, Alaska",earthquake,,0,,,reviewed,ak,ak
+2011-04-02T20:28:44.480Z,-39.87,176.92,38.8,4.5,mb,105,83.6,,,us,usp000hz5e,2014-11-07T01:44:27.634Z,"26 km SSE of Hastings, New Zealand",earthquake,,,,4,reviewed,wel,us
+2011-04-02T19:06:21.530Z,39.719,143.981,30.7,4.6,mb,74,135.2,,0.59,us,usp000hz5c,2014-11-07T01:44:27.622Z,"175 km E of Miyako, Japan",earthquake,,10.3,,25,reviewed,us,us
+2011-04-02T18:50:22.580Z,-24.506,-179.69,487.8,5.1,mb,129,50.2,,1.07,us,usp000hz5a,2014-11-07T01:44:27.600Z,"south of the Fiji Islands",earthquake,,6.6,,43,reviewed,us,us
+2011-04-02T18:32:46.110Z,55.9748,-156.8994,24.3,4.9,mb,,,,0.66,ak,ak01148gcosj,2018-07-06T23:02:54.106Z,"100 km ESE of Chignik, Alaska",earthquake,,0.3,,,reviewed,ak,ak
+2011-04-02T17:55:46.270Z,-19.51,167.765,10,4.8,mb,18,154.3,,0.8,us,usp000hz55,2014-11-07T01:44:27.548Z,"159 km W of Isangel, Vanuatu",earthquake,,,,5,reviewed,us,us
+2011-04-02T17:30:06.710Z,6.778,-72.957,151.2,4.9,mb,312,28.6,,0.85,us,usp000hz54,2022-07-19T11:07:35.709Z,"3 km NE of Cepitá, Colombia",earthquake,,2.9,,202,reviewed,us,us
+2011-04-02T17:07:37.230Z,-24.672,-177.997,418.6,4.8,mb,24,144.4,,1.16,us,usp000hz53,2014-11-07T01:44:27.509Z,"south of the Fiji Islands",earthquake,,14.9,,13,reviewed,us,us
+2011-04-02T16:43:28.990Z,36.819,140.846,39.2,4.6,mb,30,113.8,,1.11,us,usp000hz51,2014-11-07T01:44:27.502Z,"9 km ENE of Kitaibaraki, Japan",earthquake,,10.7,,4,reviewed,us,us
+2011-04-02T16:26:51.000Z,-34.735,-71.821,43.5,4.7,mb,47,114.6,,,us,usp000hz50,2022-07-19T11:06:09.528Z,"43 km WSW of Santa Cruz, Chile",earthquake,,,,10,reviewed,guc,us
+2011-04-02T15:53:06.800Z,37.386,143.571,35,4.6,mb,18,140.4,,1.05,us,usp000hz4y,2014-11-07T01:44:27.491Z,"227 km E of Namie, Japan",earthquake,,0,,1,reviewed,us,us
+2011-04-02T15:21:48.110Z,37.917,143.354,35,4.8,mb,84,129,,1.1,us,usp000hz4w,2014-11-07T01:44:27.477Z,"188 km ESE of Ishinomaki, Japan",earthquake,,,,35,reviewed,us,us
+2011-04-02T15:05:05.090Z,34.433,141.253,35,4.6,mb,27,110.6,,1.2,us,usp000hz4v,2014-11-07T01:44:27.473Z,"116 km SE of Katsuura, Japan",earthquake,,,,3,reviewed,us,us
+2011-04-02T15:02:50.120Z,39.136,143.066,34.6,4.7,mb,124,77,,1.09,us,usp000hz4u,2014-11-07T01:44:27.457Z,"103 km ESE of Yamada, Japan",earthquake,,5.7,,63,reviewed,us,us
+2011-04-02T14:38:09.440Z,37.089,140.703,14.2,4.8,mb,140,115.1,,1.08,us,usp000hz4r,2014-11-07T01:44:27.433Z,"16 km WNW of Iwaki, Japan",earthquake,,14.6,,70,reviewed,us,us
+2011-04-02T12:25:19.390Z,36.229,141.667,35,4.6,mb,50,116.1,,1.41,us,usp000hz4n,2014-11-07T01:44:27.416Z,"93 km NE of Hasaki, Japan",earthquake,,,,10,reviewed,us,us
+2011-04-02T11:24:08.710Z,37.049,144.252,35,4.6,mb,33,136.1,,1,us,usp000hz4m,2014-11-07T01:44:27.411Z,"292 km E of Namie, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-02T10:59:40.380Z,-19.543,-69.014,110,5.9,mww,358,25.7,,0.88,us,usp000hz4k,2022-07-19T11:04:39.569Z,"140 km ENE of Iquique, Chile",earthquake,,,,,reviewed,us,us
+2011-04-02T10:22:59.060Z,36.83,140.451,35,4.6,mb,74,120.3,,0.79,us,usp000hz4h,2014-11-07T01:44:27.310Z,"11 km NE of Daigo, Japan",earthquake,,,,28,reviewed,us,us
+2011-04-02T09:49:29.990Z,37.12,144.191,37.3,4.7,mb,85,128,,0.83,us,usp000hz4g,2014-11-07T01:44:27.296Z,"285 km E of Namie, Japan",earthquake,,6.3,,38,reviewed,us,us
+2011-04-02T09:05:13.580Z,36.958,140.443,35,4.5,mb,64,112.5,,0.9,us,usp000hz4f,2014-11-07T01:44:27.286Z,"near the east coast of Honshu, Japan",earthquake,,,,19,reviewed,us,us
+2011-04-02T07:55:55.120Z,36.205,139.766,68.8,4.8,mb,240,57.2,,0.69,us,usp000hz4d,2022-07-19T11:03:14.900Z,"5 km ENE of Koga, Japan",earthquake,,3.8,,156,reviewed,us,us
+2011-04-02T06:43:33.940Z,7.498,127.441,63.8,4.7,mb,109,91.4,,0.99,us,usp000hz4b,2014-11-07T01:44:27.225Z,"94 km E of Baculin, Philippines",earthquake,,8.9,,57,reviewed,us,us
+2011-04-02T06:38:57.320Z,38.017,72.895,131.3,4.6,mb,109,99.7,,0.81,us,usp000hz49,2014-11-07T01:44:27.203Z,"95 km W of Murghob, Tajikistan",earthquake,,4.6,,46,reviewed,us,us
+2011-04-02T06:05:00.730Z,-5.574,153.964,55,5.5,mwb,209,15.6,,0.95,us,usp000hz47,2025-12-22T16:00:57.471Z,"187 km WNW of Panguna, Papua New Guinea",earthquake,,,,,reviewed,us,us
+2011-04-02T05:51:27.280Z,40.691,143.788,33.3,4.6,mb,71,123,,0.7,us,usp000hz46,2014-11-07T01:44:27.134Z,"194 km E of Hachinohe, Japan",earthquake,,10.7,,29,reviewed,us,us
+2011-04-02T05:32:57.250Z,39.123,142.25,60.9,4.7,mb,79,134.6,,0.77,us,usp000hz45,2014-11-07T01:44:27.121Z,"37 km ESE of Kamaishi, Japan",earthquake,,5,,36,reviewed,us,us
+2011-04-02T05:08:03.180Z,36.397,141.041,43.3,4.7,mb,216,90,,0.79,us,usp000hz41,2014-11-07T01:44:27.060Z,"41 km ESE of Hitachi, Japan",earthquake,,4.5,,131,reviewed,us,us
+2011-04-02T05:00:51.950Z,36.068,143.403,10.9,4.5,mb,69,126.9,,0.51,us,usp000hz40,2014-11-07T01:44:27.048Z,"234 km E of Hasaki, Japan",earthquake,,12.4,,19,reviewed,us,us
+2011-04-02T04:47:04.790Z,36.055,143.399,14.2,4.5,mb,36,123.8,,0.7,us,usp000hz3z,2014-11-07T01:44:27.040Z,"234 km E of Hasaki, Japan",earthquake,,18.5,,11,reviewed,us,us
+2011-04-02T04:24:49.510Z,36.606,76.714,87.4,4.6,mb,88,86.8,,0.95,us,usp000hz3y,2014-11-07T01:44:27.023Z,"174 km NE of Skardu, Pakistan",earthquake,,5.6,,33,reviewed,us,us
+2011-04-02T04:08:06.750Z,38.744,141.924,31.6,5.2,mwc,357,33.2,,0.74,us,usp000hz3x,2022-04-08T21:41:04.706Z,"40 km SSE of ?funato, Japan",earthquake,,7.4,,,reviewed,us,gcmt
+2011-04-02T03:25:45.890Z,35.413,142.947,35,4.5,mb,39,121.2,,0.86,us,usp000hz3u,2014-11-07T01:44:26.937Z,"194 km E of Hasaki, Japan",earthquake,,,,10,reviewed,us,us
+2011-04-02T02:48:30.180Z,-49.55,126.21,10,4.9,mwc,12,83.4,,1.4,us,usp000hz3t,2014-11-07T01:44:26.933Z,"western Indian-Antarctic Ridge",earthquake,,,,,reviewed,us,gcmt
+2011-04-02T01:54:35.000Z,-34.107,-72.203,14.2,4.6,mb,39,114.2,,,us,usp000hz3q,2014-11-07T01:44:26.917Z,"79 km SW of San Antonio, Chile",earthquake,,,,8,reviewed,guc,us
+2011-04-02T00:28:52.000Z,-34.082,-72.25,17.2,4.8,mb,99,112.7,,,us,usp000hz3p,2022-07-19T11:01:44.604Z,"80 km SW of San Antonio, Chile",earthquake,,,,31,reviewed,guc,us
+2011-04-02T00:03:44.000Z,-34.084,-72.207,15.1,4.8,mb,72,114.2,,,us,usp000hz3n,2014-11-07T01:44:26.886Z,"77 km SW of San Antonio, Chile",earthquake,,,,36,reviewed,guc,us
+2011-04-01T23:57:25.630Z,-17.194,-174.494,196.5,4.5,mb,158,77.3,,0.71,us,usp000hz3k,2014-11-07T01:44:26.856Z,"156 km SSW of Hihifo, Tonga",earthquake,,8.4,,93,reviewed,us,us
+2011-04-01T22:19:01.850Z,7.601,-80.617,39.2,4.5,mb,24,75.2,,1,us,usp000hz3h,2014-11-07T01:44:26.845Z,"6 km S of La Mesa, Panama",earthquake,,8.3,,3,reviewed,us,us
+2011-04-01T21:17:49.660Z,-56.395,-24.205,26.2,5.1,mwc,96,47,,0.79,us,usp000hz3d,2025-12-22T16:05:02.707Z,"South Sandwich Islands region",earthquake,,13.3,,,reviewed,us,gcmt
+2011-04-01T19:59:51.170Z,38.874,141.847,60.8,4.8,mb,228,122.2,,0.86,us,usp000hz3c,2014-11-07T01:44:26.764Z,"24 km SSE of ?funato, Japan",earthquake,,3.6,,138,reviewed,us,us
+2011-04-01T19:44:12.260Z,-15.255,167.444,130.9,5,mb,66,131.3,,0.92,us,usp000hz3b,2014-11-07T01:44:26.752Z,"42 km NE of Luganville, Vanuatu",earthquake,,11.3,,36,reviewed,us,us
+2011-04-01T18:26:15.670Z,6.969,-81.406,10,4.6,mb,31,133.8,,1.21,us,usp000hz34,2014-11-07T01:44:26.710Z,"74 km SW of Arenas, Panama",earthquake,,,,10,reviewed,us,us
+2011-04-01T18:01:01.520Z,38.299,142.266,45.2,4.5,mb,28,122.8,,0.85,us,usp000hz33,2014-11-07T01:44:26.705Z,"85 km E of Ishinomaki, Japan",earthquake,,8.1,,3,reviewed,us,us
+2011-04-01T17:03:46.390Z,40.282,143.209,20.5,5.5,mwb,318,65.2,,0.89,us,usp000hz30,2022-04-08T21:41:03.357Z,"129 km ENE of Miyako, Japan",earthquake,,3.3,,,reviewed,us,us
+2011-04-01T16:27:43.560Z,6.669,-72.932,167.2,4.6,mb,100,53.8,,0.82,us,usp000hz2y,2014-11-07T01:44:26.555Z,"9 km ESE of Aratoca, Colombia",earthquake,,5.4,,77,reviewed,us,us
+2011-04-01T16:13:25.560Z,34.621,141.237,35,4.7,mb,16,121,,0.63,us,usp000hz2x,2014-11-07T01:44:26.550Z,"102 km SE of Katsuura, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-01T16:06:43.000Z,-23.749,-179.779,495.5,4.8,mb,22,122.1,,0.98,us,usp000hz2w,2014-11-07T01:44:26.543Z,"south of the Fiji Islands",earthquake,,12.9,,5,reviewed,us,us
+2011-04-01T15:22:45.870Z,36.906,142.392,35,4.5,mb,17,135.4,,1.27,us,usp000hz2u,2014-11-07T01:44:26.534Z,"135 km E of Iwaki, Japan",earthquake,,,,2,reviewed,us,us
+2011-04-01T14:50:53.660Z,-21.533,-68.117,107.8,4.8,mb,39,62.3,,1.09,us,usp000hz2t,2014-11-07T01:44:26.520Z,"131 km NE of Calama, Chile",earthquake,,6.2,,9,reviewed,us,us
+2011-04-01T14:44:35.130Z,36.234,141.501,30.8,5.3,mwc,318,25.6,,1,us,usp000hz2s,2025-12-22T16:00:56.811Z,"81 km NE of Hasaki, Japan",earthquake,,3.3,,,reviewed,us,gcmt
+2011-04-01T14:12:57.970Z,-49.768,117.837,10,4.9,mb,34,56.2,,1.27,us,usp000hz2r,2014-11-07T01:44:26.406Z,"western Indian-Antarctic Ridge",earthquake,,,,8,reviewed,us,us
+2011-04-01T14:12:12.010Z,35.723,140.696,60,4.6,mb,20,126.8,,0.62,us,usp000hz2q,2014-11-07T01:44:26.400Z,"4 km E of Asahi, Japan",earthquake,,9.6,,1,reviewed,us,us
+2011-04-01T13:50:52.910Z,36.486,70.984,180.4,4.8,mb,81,59.1,,0.96,us,usp000hz2n,2022-07-19T11:00:17.703Z,"44 km SSE of Jurm, Afghanistan",earthquake,,5.9,,24,reviewed,us,us
+2011-04-01T13:30:24.880Z,38.4,142.356,10,4.6,mb,24,126.8,,1.05,us,usp000hz2j,2014-11-07T01:44:26.340Z,"92 km E of Ishinomaki, Japan",earthquake,,,,5,reviewed,us,us
+2011-04-01T13:29:10.690Z,35.662,26.56,59.9,6,mww,395,23.9,,,us,usp000hz2h,2022-07-19T10:57:23.397Z,"42 km NW of Fry, Greece",earthquake,,,,,reviewed,ath,us
+2011-04-01T12:47:03.180Z,-60.488,159.638,10,4.8,mb,14,143.4,,1.39,us,usp000hz2d,2014-11-07T01:44:26.152Z,"Macquarie Island region",earthquake,,,,7,reviewed,us,us
+2011-04-01T12:15:06.040Z,36.723,141.825,24.3,5.1,mwc,102,119.7,,1,us,usp000hz2c,2025-12-22T15:19:24.814Z,"91 km ESE of Iwaki, Japan",earthquake,,13,,,reviewed,us,gcmt
+2011-04-01T11:57:54.390Z,39.323,141.95,41,5.9,mww,494,66.8,,0.7,us,usp000hz2b,2022-07-19T10:55:35.957Z,"6 km SE of ?tsuchi, Japan",earthquake,,,,,reviewed,us,us
+2011-04-01T10:49:49.070Z,40.304,140.208,40.4,5,mwc,234,119.5,,0.77,us,usp000hz2a,2022-04-08T21:41:00.034Z,"16 km NW of Takanosu, Japan",earthquake,,4.7,,,reviewed,us,gcmt
+2011-04-01T10:39:56.350Z,-6.841,-122.25,10,4.8,mb,52,155.4,,0.87,us,usp000hz29,2014-11-07T01:44:25.840Z,"South Pacific Ocean",earthquake,,,,35,reviewed,us,us
+2011-04-01T09:57:35.020Z,36.967,143.408,22.7,4.8,mb,144,73,,0.71,us,usp000hz28,2014-11-07T01:44:25.787Z,"221 km ESE of Namie, Japan",earthquake,,9.9,,80,reviewed,us,us
+2011-04-01T09:48:48.970Z,36.972,143.458,10,4.8,mb,143,119.6,,0.67,us,usp000hz27,2014-11-07T01:44:25.734Z,"225 km ESE of Namie, Japan",earthquake,,,,79,reviewed,us,us
+2011-04-01T08:10:21.460Z,-19.972,168.108,10,4.5,mb,11,118.2,,1.07,us,usp000hz25,2014-11-07T01:44:25.720Z,"131 km WSW of Isangel, Vanuatu",earthquake,,,,3,reviewed,us,us
+2011-04-01T06:43:40.760Z,-19.825,168.273,10,4.5,mb,15,131.2,,1,us,usp000hz22,2014-11-07T01:44:25.686Z,"110 km WSW of Isangel, Vanuatu",earthquake,,,,5,reviewed,us,us
+2011-04-01T06:32:31.540Z,-32.677,-176.411,35,4.6,mb,16,132.6,,1.11,us,usp000hz20,2014-11-07T01:44:25.665Z,"south of the Kermadec Islands",earthquake,,,,4,reviewed,us,us
+2011-04-01T06:17:39.850Z,-0.825,137.259,8.5,4.8,mb,55,60.4,,1.05,us,usp000hz1y,2014-11-07T01:44:25.611Z,"136 km ENE of Biak, Indonesia",earthquake,,23.7,,24,reviewed,us,us
+2011-04-01T06:04:34.000Z,34.919,141.574,34,4.8,mb,93,113.4,,1,us,usp000hz1x,2014-11-07T01:44:25.571Z,"112 km SE of Hasaki, Japan",earthquake,,13.2,,40,reviewed,us,us
+2011-04-01T05:55:22.190Z,-20.826,-179.276,632.2,4.5,mb,92,76.2,,0.68,us,usp000hz1w,2014-11-07T01:44:25.529Z,"Fiji region",earthquake,,7.1,,61,reviewed,us,us
+2011-04-01T05:38:06.260Z,-39.579,-75.092,23.1,4.6,mb,38,127.9,,0.93,us,usp000hz1v,2022-07-19T10:54:03.471Z,"146 km WNW of Corral, Chile",earthquake,,26,,12,reviewed,us,us
+2011-04-01T05:07:13.600Z,31.563,104.159,24.8,4.7,mb,62,48.5,,0.81,us,usp000hz1t,2022-07-19T10:52:39.387Z,"50 km WNW of Mianyang, China",earthquake,,7.5,,22,reviewed,us,us
+2011-04-01T04:14:19.160Z,38.411,142.199,35,4.5,mb,15,135.7,,1.07,us,usp000hz1r,2014-11-07T01:44:25.430Z,"78 km E of Ishinomaki, Japan",earthquake,,,,1,reviewed,us,us
+2011-04-01T03:36:23.150Z,38.409,142.256,19.2,4.6,mb,37,99.4,,0.58,us,usp000hz1q,2014-11-07T01:44:25.408Z,"83 km E of Ishinomaki, Japan",earthquake,,14.6,,8,reviewed,us,us
+2011-04-01T03:23:20.310Z,37.621,143.342,33.2,4.9,mb,215,29,,0.66,us,usp000hz1p,2014-11-07T01:44:25.267Z,"199 km ESE of Ishinomaki, Japan",earthquake,,2.7,,142,reviewed,us,us
+2011-04-01T01:48:15.320Z,-16.467,-177.648,21.2,4.5,mb,14,111.6,,1.17,us,usp000hz1h,2014-11-07T01:44:25.100Z,"243 km SSE of Alo, Wallis and Futuna",earthquake,,51.6,,1,reviewed,us,us
+2011-04-01T01:27:52.360Z,6.988,-77.918,11.6,4.7,mb,123,53.4,,0.96,us,usp000hz1e,2014-11-07T01:44:24.927Z,"21 km SW of Juradó, Colombia",earthquake,,12,,79,reviewed,us,us

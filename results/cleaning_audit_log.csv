@@ -1,0 +1,5 @@
+step,rows_remaining,rows_removed
+01_merged_monthly_csvs,181601,0
+02_valid_utc_window_2000_2025,181601,0
+03_event_type_mag45_and_nonnull_core,181600,1
+04_deduplicate_by_event_id,181600,0

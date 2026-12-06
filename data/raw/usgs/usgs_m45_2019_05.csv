@@ -1,0 +1,553 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2019-05-31T22:58:10.553Z,35.2909,140.3966,33.25,4.5,mwr,,112,1.917,1,us,us70003tzd,2019-08-24T21:17:42.040Z,"4 km N of ?hara, Japan",earthquake,5.5,4.6,0.066,22,reviewed,us,us
+2019-05-31T21:02:41.820Z,33.8374,-39.032,10,4.6,mb,,119,20.744,0.8,us,us70003ty7,2019-08-24T21:17:41.040Z,"northern Mid-Atlantic Ridge",earthquake,13.1,1.9,0.083,43,reviewed,us,us
+2019-05-31T20:58:01.453Z,-4.9096,151.4307,10,4.5,mb,,152,1.021,0.79,us,us70003wsc,2019-08-24T21:17:41.040Z,"112 km SW of Kokopo, Papua New Guinea",earthquake,8,1.9,0.191,9,reviewed,us,us
+2019-05-31T19:59:52.417Z,-6.6469,142.9325,10,4.9,mb,,40,4.667,0.87,us,us70003tw9,2019-08-24T21:17:41.040Z,"88 km S of Tari, Papua New Guinea",earthquake,4.6,1.8,0.061,84,reviewed,us,us
+2019-05-31T19:58:07.018Z,-21.1709,-178.9825,602.53,4.5,mb,,65,4.408,0.69,us,us70003ws9,2019-08-24T21:17:40.040Z,"Fiji region",earthquake,10.9,6.3,0.051,113,reviewed,us,us
+2019-05-31T19:35:16.025Z,-20.6961,173.4047,10,4.8,mb,,148,5.282,0.43,us,us70003ws8,2019-08-24T21:17:40.040Z,"Vanuatu region",earthquake,5.6,1.9,0.144,15,reviewed,us,us
+2019-05-31T19:29:07.979Z,10.6905,-62.5334,67.6,4.6,mb,,132,1.672,0.65,us,us70003tvh,2019-08-24T21:17:40.040Z,"28 km WNW of Güiria, Venezuela",earthquake,9.4,7.8,0.194,8,reviewed,us,us
+2019-05-31T17:50:29.791Z,-4.9414,151.4526,9.28,5.4,mww,,39,1.028,0.66,us,us70003tue,2025-12-22T18:10:07.846Z,"112 km SW of Kokopo, Papua New Guinea",earthquake,5.9,3.7,0.065,23,reviewed,us,us
+2019-05-31T16:01:33.047Z,36.8669,75.8543,35,4.5,mb,,119,3.413,1.37,us,us70003tqw,2019-08-24T21:17:40.040Z,"120 km ENE of Barishal, Pakistan",earthquake,8.9,2,0.113,23,reviewed,us,us
+2019-05-31T15:53:17.529Z,22.8809,120.4814,10,4.6,mb,,59,0.439,0.64,us,us70003tqt,2019-08-24T21:17:40.040Z,"27 km S of Yujing, Taiwan",earthquake,2.5,1.9,0.077,51,reviewed,us,us
+2019-05-31T14:39:06.982Z,-15.593,-172.6537,10,4.5,mb,,67,1.876,0.54,us,us70003tpx,2019-08-24T21:17:40.040Z,"128 km ENE of Hihifo, Tonga",earthquake,10.5,1.9,0.06,82,reviewed,us,us
+2019-05-31T14:06:38.402Z,1.1677,97.1918,30.42,4.6,mwr,,154,0.406,0.71,us,us70003tph,2019-08-24T21:17:40.040Z,"140 km SSW of Singkil, Indonesia",earthquake,7.9,5.7,0.089,12,reviewed,us,us
+2019-05-31T13:55:32.800Z,-6.078,122.4128,10,4.9,mb,,59,2.547,0.86,us,us70003tpb,2019-08-24T21:17:40.040Z,"127 km S of Katabu, Indonesia",earthquake,5.4,1.7,0.08,49,reviewed,us,us
+2019-05-31T12:22:22.001Z,-47.5312,-75.4752,10,4.6,mwr,,141,1.979,0.8,us,us70003tn8,2019-08-24T21:17:40.040Z,"221 km W of Cochrane, Chile",earthquake,8.6,1.9,,,reviewed,us,guc
+2019-05-31T11:57:24.661Z,18.7604,-107.1447,10,5.8,mww,,68,3.361,0.72,us,us70003tn5,2025-12-22T18:10:05.302Z,"224 km SW of La Cruz de Loreto, Mexico",earthquake,8.2,1.8,0.034,84,reviewed,us,us
+2019-05-31T11:56:02.875Z,-25.3986,70.0417,10,4.6,mb,,64,39.861,0.91,us,us70003wru,2019-08-24T21:17:39.040Z,"Mid-Indian Ridge",earthquake,13.8,1.9,0.125,19,reviewed,us,us
+2019-05-31T10:12:32.876Z,6.2795,126.479,98.72,6.1,mww,,26,1.189,0.74,us,us70003tl7,2025-12-22T18:10:03.995Z,"34 km ESE of Pondaguitan, Philippines",earthquake,6.2,4.6,0.048,41,reviewed,us,us
+2019-05-31T07:36:50.327Z,15.3963,-104.8104,10,4.6,mb,,207,3.889,0.89,us,us70003tkb,2025-12-22T18:10:03.295Z,"off the coast of Michoacan, Mexico",earthquake,10.1,2,0.056,94,reviewed,us,us
+2019-05-31T07:25:09.790Z,-18.6753,-69.3507,120.16,4.8,mb,,83,0.369,0.57,us,us70003tk2,2019-08-24T21:17:39.040Z,"102 km ESE of Arica, Chile",earthquake,5.7,5.1,0.072,59,reviewed,us,us
+2019-05-31T06:37:53.792Z,-7.218,117.5097,571.99,5.4,mww,,41,3.124,0.87,us,us70003tjb,2025-12-22T18:10:02.554Z,"132 km N of Pototano, Indonesia",earthquake,8.2,7.6,0.069,20,reviewed,us,us
+2019-05-31T04:08:53.690Z,23.5479,142.2553,150.32,4.5,mb,,171,3.533,0.79,us,us70003tir,2019-08-24T21:17:38.040Z,"Volcano Islands, Japan region",earthquake,13.9,8.6,0.097,31,reviewed,us,us
+2019-05-30T22:33:10.339Z,36.2337,141.9393,10,4.5,mb,,138,1.873,1.14,us,us70003tgt,2019-08-24T21:17:37.040Z,"114 km ENE of Hasaki, Japan",earthquake,3.7,1.9,0.096,32,reviewed,us,us
+2019-05-30T20:59:21.901Z,-7.018,129.4003,200.11,4.5,mb,,131,2.112,0.82,us,us70003wpn,2019-08-24T21:17:37.040Z,"Kepulauan Babar, Indonesia",earthquake,11.4,5.4,0.204,8,reviewed,us,us
+2019-05-30T18:55:18.247Z,-15.0669,-72.1194,114.07,4.7,mb,,141,3.565,0.88,us,us70003tc3,2019-08-24T21:17:37.040Z,"32 km NE of Orcopampa, Peru",earthquake,10.9,7.7,0.045,149,reviewed,us,us
+2019-05-30T18:17:04.713Z,0.3006,122.1073,169.99,4.5,mb,,83,1.489,0.76,us,us70003wpk,2019-08-24T21:17:37.040Z,"109 km WSW of Gorontalo, Indonesia",earthquake,7.6,6.2,0.102,28,reviewed,us,us
+2019-05-30T17:04:44.709Z,-6.376,130.1579,132.01,4.5,mb,,152,1.956,0.66,us,us70003wpi,2019-08-24T21:17:37.040Z,"298 km WSW of Tual, Indonesia",earthquake,13.6,15.1,0.27,4,reviewed,us,us
+2019-05-30T15:38:01.451Z,-21.7541,-176.3171,177.85,6,mww,,25,6.557,0.82,us,us70003t7v,2025-12-22T17:54:40.594Z,"132 km WSW of Haveluloto, Tonga",earthquake,9.5,3.5,0.046,46,reviewed,us,us
+2019-05-30T09:20:36.409Z,-15.2231,-75.8572,10,4.8,mb,,168,3.355,1.01,us,us70003t32,2019-08-24T21:17:36.040Z,"76 km WNW of San Juan, Peru",earthquake,8.1,1.7,0.116,23,reviewed,us,us
+2019-05-30T09:03:32.337Z,13.1994,-89.3056,57.92,6.6,mww,,22,1.193,0.83,us,us70003t2n,2025-12-22T18:54:47.868Z,"32 km S of La Libertad, El Salvador",earthquake,1.7,5.5,0.073,18,reviewed,us,us
+2019-05-30T07:04:41.825Z,-7.5214,127.5813,153,4.5,mb,,42,3.712,0.52,us,us70003t22,2019-08-24T21:17:36.040Z,"127 km NNE of Lospalos, Timor Leste",earthquake,8.7,7.4,0.089,37,reviewed,us,us
+2019-05-30T03:34:56.841Z,-23.4265,-68.8672,98.05,4.9,mwr,,37,0.79,0.77,us,us70003t0w,2019-08-24T21:17:36.040Z,"88 km SW of San Pedro de Atacama, Chile",earthquake,4.8,3.3,0.048,41,reviewed,us,us
+2019-05-30T03:34:40.809Z,-58.1559,-24.7791,10,4.6,mb,,77,7.59,0.84,us,us70003wpa,2019-08-24T21:17:35.040Z,"South Sandwich Islands region",earthquake,11,1.9,0.133,17,reviewed,us,us
+2019-05-30T02:26:52.595Z,-21.3078,132.0076,10,4.9,mww,,40,2.593,0.65,us,us70003t0e,2019-08-24T21:17:35.040Z,"292 km SW of Tennant Creek, Australia",earthquake,6.5,1.7,0.083,14,reviewed,us,us
+2019-05-30T02:13:57.505Z,-26.7219,-115.3005,10,4.5,mb,,118,37.509,0.38,us,us70003wp4,2019-08-24T21:17:35.040Z,"southern East Pacific Rise",earthquake,10.8,1.7,0.104,27,reviewed,us,us
+2019-05-29T23:40:23.847Z,-4.7289,-75.2549,150.87,4.8,mb,,67,3.913,0.77,us,us70003sz7,2019-08-24T21:17:35.040Z,"72 km NE of Lagunas, Peru",earthquake,6.2,6.5,0.051,120,reviewed,us,us
+2019-05-29T22:13:43.709Z,2.1521,128.4076,73.33,5.2,mb,,68,1.721,0.81,us,us70003sy0,2019-08-24T21:17:34.040Z,"64 km NE of Tobelo, Indonesia",earthquake,6.4,1.8,0.053,115,reviewed,us,us
+2019-05-29T18:40:43.336Z,40.4623,63.6253,10,4.7,mb,,125,4.533,0.84,us,us70003stv,2019-08-24T21:17:34.040Z,"39 km NNE of Gazli, Uzbekistan",earthquake,6.7,1.9,0.066,70,reviewed,us,us
+2019-05-29T18:37:34.140Z,-5.2532,129.3183,226.18,4.6,mb,,78,3.35,0.89,us,us70003wdh,2019-08-24T21:17:34.040Z,"213 km SE of Ambon, Indonesia",earthquake,10.4,12.1,0.207,10,reviewed,us,us
+2019-05-29T18:33:27.995Z,-21.1029,170.1183,78.13,4.9,mb,,79,2.901,1.19,us,us70003stq,2019-08-24T21:17:34.040Z,"193 km SSE of Isangel, Vanuatu",earthquake,11.7,4.3,0.07,64,reviewed,us,us
+2019-05-29T18:21:52.558Z,-31.6566,-178.7822,86.55,5,mb,,72,2.514,0.78,us,us70003stl,2025-12-22T17:54:31.889Z,"Kermadec Islands region",earthquake,12,3.9,0.064,81,reviewed,us,us
+2019-05-29T18:08:32.139Z,-56.2798,-26.8742,51.06,4.6,mb,,127,5.846,0.69,us,us70003wdp,2019-08-24T21:17:34.040Z,"South Sandwich Islands region",earthquake,12.1,9.6,0.114,23,reviewed,us,us
+2019-05-29T18:01:19.448Z,-4.0905,153.0498,19.84,4.6,mb,,122,0.889,0.54,us,us70003wd7,2019-08-24T21:17:34.040Z,"91 km ENE of Kokopo, Papua New Guinea",earthquake,7.8,7.9,0.181,9,reviewed,us,us
+2019-05-29T17:57:39.426Z,33.9592,-38.9107,10,4.5,mb,,98,28.434,0.71,us,us70003wd8,2019-08-24T21:17:33.040Z,"northern Mid-Atlantic Ridge",earthquake,12.9,1.9,0.087,39,reviewed,us,us
+2019-05-29T14:54:26.215Z,33.9662,-38.9515,10,5.1,mb,,51,11.534,0.53,us,us60003tmh,2025-12-22T18:10:01.029Z,"northern Mid-Atlantic Ridge",earthquake,6.1,1.8,0.054,111,reviewed,us,us
+2019-05-29T14:43:39.990Z,33.8364,-38.9,10,4.9,mb,,83,11.546,0.51,us,us60003tn2,2019-08-24T21:17:32.040Z,"northern Mid-Atlantic Ridge",earthquake,10.1,1.9,0.052,117,reviewed,us,us
+2019-05-29T14:15:36.828Z,-3.1935,140.4332,35,4.5,mb,,53,7.019,0.81,us,us60003tlr,2019-08-24T21:17:32.040Z,"69 km SSW of Abepura, Indonesia",earthquake,6.5,2,0.07,59,reviewed,us,us
+2019-05-29T13:49:14.378Z,15.1469,-92.6854,107.55,4.6,mb,,137,0.47,0.89,us,us60003tl3,2019-08-24T21:17:32.040Z,"3 km SSE of El Arenal, Mexico",earthquake,6.1,5.3,0.077,51,reviewed,us,us
+2019-05-29T13:06:53.932Z,52.5048,-31.2587,10,4.7,mb,,133,11.609,0.9,us,us60003tkp,2019-08-24T21:17:31.040Z,"northern Mid-Atlantic Ridge",earthquake,8.1,1.8,0.056,97,reviewed,us,us
+2019-05-29T12:22:02.357Z,-60.7857,-26.275,10,4.5,mb,,79,14.295,0.77,us,us70003wd6,2019-08-24T21:17:31.040Z,"South Sandwich Islands region",earthquake,7.8,1.9,0.106,26,reviewed,us,us
+2019-05-29T10:14:15.773Z,-52.3511,27.4872,10,4.6,mb,,88,16.895,0.7,us,us70003wcy,2019-08-24T21:17:31.040Z,"south of Africa",earthquake,14.4,1.9,0.151,13,reviewed,us,us
+2019-05-29T06:36:25.828Z,-33.7959,56.1124,10,4.7,mb,,116,11.855,0.49,us,us70003wcu,2019-08-24T21:17:30.040Z,"Southwest Indian Ridge",earthquake,10.9,1.7,0.195,8,reviewed,us,us
+2019-05-29T01:54:23.829Z,23.9515,94.7518,95.69,4.5,mb,,134,0.496,0.99,us,us70003wcv,2019-08-24T21:17:30.040Z,"49 km NE of Mawlaik, Myanmar",earthquake,3,5.5,0.11,24,reviewed,us,us
+2019-05-29T01:43:06.336Z,6.3225,93.767,35,5,mb,,190,3.345,0.64,us,us70003wcs,2019-08-24T21:17:30.040Z,"178 km WNW of Sabang, Indonesia",earthquake,6,2,0.121,22,reviewed,us,us
+2019-05-28T17:10:51.382Z,5.0841,146.4391,10,4.5,mb,,49,7.14,0.7,us,us60003t6j,2019-08-24T21:17:29.040Z,"State of Yap, Federated States of Micronesia",earthquake,6,1.8,0.071,60,reviewed,us,us
+2019-05-28T15:35:39.592Z,48.7258,153.3984,122.23,4.8,mb,,63,5.161,0.84,us,us60003t2r,2019-08-24T21:17:29.040Z,"292 km SW of Severo-Kuril’sk, Russia",earthquake,3,5.8,0.028,388,reviewed,us,us
+2019-05-28T15:00:26.603Z,-8.6701,108.6861,95.34,4.7,mb,,79,1.967,0.7,us,us60003t22,2019-08-24T21:17:29.040Z,"130 km SSW of Kroya, Indonesia",earthquake,7.2,8.2,0.11,25,reviewed,us,us
+2019-05-28T14:41:44.330Z,-8.9022,-74.557,140.81,4.5,mb,,78,2.171,0.47,us,us60003t1j,2019-08-24T21:17:29.040Z,"16 km E of Tournavista, Peru",earthquake,8.7,11,0.127,18,reviewed,us,us
+2019-05-28T14:34:15.892Z,-14.557,167.3279,160.89,4.6,mb,,55,7.521,0.53,us,us60003t1i,2019-08-24T21:17:29.040Z,"60 km NNE of Port-Olry, Vanuatu",earthquake,9.6,6.8,0.069,62,reviewed,us,us
+2019-05-28T13:43:48.317Z,-1.9286,-13.1147,10,4.6,mb,,92,6.092,0.67,us,us70003wb1,2019-08-24T21:17:29.040Z,"north of Ascension Island",earthquake,10.6,1.9,0.244,8,reviewed,us,us
+2019-05-28T13:00:47.716Z,-23.1901,-179.7937,563.88,4.5,mb,,68,5.781,0.81,us,us60003t0u,2019-08-24T21:17:29.040Z,"south of the Fiji Islands",earthquake,5.1,8.4,0.069,61,reviewed,us,us
+2019-05-28T11:05:45.318Z,-21.3703,68.5592,10,4.7,mb,,61,5.12,0.96,us,us70003waz,2019-08-24T21:17:29.040Z,"Mid-Indian Ridge",earthquake,11,1.8,0.074,56,reviewed,us,us
+2019-05-28T10:53:18.580Z,-12.8711,45.4983,10,4.6,mb,,65,5.895,0.49,us,us60003szu,2019-08-24T21:17:28.040Z,"25 km ESE of Pamandzi, Mayotte",earthquake,9.8,1.9,0.097,32,reviewed,us,us
+2019-05-28T10:35:55.930Z,-8.5845,128.497,10,4.6,mb,,102,2.836,0.64,us,us70003wax,2019-08-24T21:17:28.040Z,"165 km E of Lospalos, Timor Leste",earthquake,11.7,1.9,0.109,25,reviewed,us,us
+2019-05-28T07:06:36.544Z,-9.0728,158.9682,10,4.6,mb,,66,1.032,0.32,us,us70003wau,2019-08-24T21:17:28.040Z,"107 km NW of Malango, Solomon Islands",earthquake,5.8,1.8,0.111,24,reviewed,us,us
+2019-05-28T05:27:47.890Z,36.9423,27.6236,10,4.6,mb,,36,0.83,0.78,us,us60003sy2,2019-08-30T22:07:12.857Z,"20 km ESE of Bodrum, Turkey",earthquake,4.2,1.8,0.049,124,reviewed,us,us
+2019-05-28T03:38:58.960Z,-3.6908,101.3647,35,4.5,mb,,119,1.72,0.45,us,us70003waw,2019-08-24T21:17:27.040Z,"100 km W of Bengkulu, Indonesia",earthquake,7.1,2,0.135,16,reviewed,us,us
+2019-05-28T03:28:18.479Z,-15.7317,-74.9938,35,4.8,mb,,131,4.132,0.7,us,us60003sxc,2019-08-24T21:17:27.040Z,"44 km SSE of San Juan, Peru",earthquake,8.4,1.9,0.038,209,reviewed,us,us
+2019-05-28T03:17:39.301Z,-19.2297,-172.9593,10,4.7,mb,,87,2.87,0.8,us,us70003wam,2019-08-24T21:17:27.040Z,"125 km ESE of Neiafu, Tonga",earthquake,11.4,1.9,0.126,19,reviewed,us,us
+2019-05-28T03:14:36.020Z,-12.2949,-77.5612,35,4.6,mb,,153,0.766,0.98,us,us60003sx9,2019-08-24T21:17:27.040Z,"54 km WSW of Callao, Peru",earthquake,4.3,1.9,0.064,74,reviewed,us,us
+2019-05-28T00:56:38.209Z,-5.068,100.729,10,4.7,mb,,104,2.327,1.17,us,us60003swi,2019-08-24T21:17:27.040Z,"220 km SW of Bengkulu, Indonesia",earthquake,8.3,1.9,0.11,25,reviewed,us,us
+2019-05-28T00:28:40.024Z,-7.1991,129.5089,136.71,4.6,mb,,47,1.937,1.03,us,us60003sw6,2019-08-24T21:17:26.040Z,"Kepulauan Babar, Indonesia",earthquake,5.6,7.3,0.103,28,reviewed,us,us
+2019-05-27T23:44:02.131Z,-6.0614,147.0124,88.73,4.7,mb,,75,3.324,0.93,us,us60003svg,2019-08-13T14:30:43.040Z,"73 km N of Lae, Papua New Guinea",earthquake,8.9,7.7,0.065,72,reviewed,us,us
+2019-05-27T23:29:32.371Z,-56.3368,-27.7782,115.32,5.7,mww,,21,5.383,0.84,us,us60003sv9,2025-12-22T18:10:42.871Z,"South Sandwich Islands region",earthquake,8.6,3,0.056,31,reviewed,us,us
+2019-05-27T14:21:44.258Z,-46.5057,165.9424,15.24,4.5,mb,,209,0.613,0.93,us,us60003sq2,2019-08-13T14:30:42.040Z,"160 km W of Riverton, New Zealand",earthquake,8.5,6.4,0.192,8,reviewed,us,us
+2019-05-27T13:34:00.054Z,0.3837,122.079,190.4,4.6,mb,,82,1.484,0.59,us,us60003spu,2019-08-13T14:30:42.040Z,"110 km W of Gorontalo, Indonesia",earthquake,6.6,7.7,0.105,27,reviewed,us,us
+2019-05-27T10:55:41.662Z,-19.6201,-172.8806,10,4.7,mb,,90,2.84,0.87,us,us70003vac,2019-08-13T14:30:51.040Z,"155 km E of Pangai, Tonga",earthquake,7.6,1.8,0.127,19,reviewed,us,us
+2019-05-27T10:14:20.477Z,-4.6415,152.8885,57.53,5,mb,,36,0.849,0.88,us,us60003sp3,2019-08-13T14:30:42.040Z,"76 km ESE of Kokopo, Papua New Guinea",earthquake,8.1,5.2,0.042,179,reviewed,us,us
+2019-05-27T09:52:21.782Z,58.8565,-152.3581,64,5.8,ml,,,,0.9,ak,ak0196r9o3rq,2025-12-22T18:14:42.047Z,"61 km SSW of Nanwalek, Alaska",earthquake,,0.3,,,reviewed,ak,ak
+2019-05-27T09:25:19.033Z,-8.174,158.6247,102,5.5,mww,,19,1.813,1.02,us,us60003snl,2025-12-22T18:10:00.288Z,"106 km W of Buala, Solomon Islands",earthquake,8.6,1.9,0.065,23,reviewed,us,us
+2019-05-27T04:45:50.914Z,-20.8819,-113.6599,10,4.5,mb,,91,39.264,0.7,us,us60003smb,2019-08-13T14:30:41.040Z,"southern East Pacific Rise",earthquake,16,1.9,0.079,47,reviewed,us,us
+2019-05-27T01:56:18.492Z,-21.052,-178.7849,580.84,4.9,mb,,26,4.441,0.91,us,us60003sla,2019-08-13T14:30:41.040Z,"Fiji region",earthquake,9,5.9,0.029,387,reviewed,us,us
+2019-05-27T00:25:07.298Z,19.0256,145.7072,135.39,4.6,mb,,78,3.764,0.95,us,us60003sl1,2019-08-13T14:30:41.040Z,"Maug Islands region, Northern Mariana Islands",earthquake,10,7.4,0.033,281,reviewed,us,us
+2019-05-26T22:10:21.953Z,50.2772,156.5335,61.84,4.5,mb,,101,2.926,0.61,us,us60003sj7,2019-08-13T14:30:41.040Z,"52 km SSE of Severo-Kuril’sk, Russia",earthquake,10,6.3,0.046,142,reviewed,us,us
+2019-05-26T21:31:25.632Z,-10.661,124.6844,10,4.5,mb,,127,0.989,0.85,us,us70003v9w,2019-08-13T14:30:51.040Z,"98 km SSE of Soe, Indonesia",earthquake,5.3,2,0.22,6,reviewed,us,us
+2019-05-26T20:57:34.519Z,-23.9932,179.3652,531.87,4.6,mb,,120,6.337,1.02,us,us60003sik,2019-08-13T14:30:40.040Z,"south of the Fiji Islands",earthquake,9.4,6.2,0.087,39,reviewed,us,us
+2019-05-26T19:04:15.830Z,36.7627,140.6833,20.11,4.5,mb,,156,1.107,0.98,us,us60003sh4,2019-08-13T14:30:40.040Z,"5 km NNW of Takahagi, Japan",earthquake,5.5,6.2,0.145,14,reviewed,us,us
+2019-05-26T17:00:04.396Z,2.2012,128.4401,24.66,4.7,mb,,114,1.779,0.83,us,us60003sgj,2019-08-13T14:30:40.040Z,"70 km NE of Tobelo, Indonesia",earthquake,3.6,5.9,0.088,39,reviewed,us,us
+2019-05-26T15:47:24.067Z,28.8768,130.5556,11.68,4.8,mb,,71,2.866,0.46,us,us60003sg5,2019-08-13T14:30:39.040Z,"119 km ENE of Naze, Japan",earthquake,7.1,1.7,0.059,90,reviewed,us,us
+2019-05-26T15:22:53.662Z,-3.7769,151.8679,10,4.5,mb,,121,0.506,1.38,us,us70003v9q,2019-08-13T14:30:51.040Z,"57 km NW of Rabaul, Papua New Guinea",earthquake,8,1.4,0.156,12,reviewed,us,us
+2019-05-26T15:18:36.218Z,-4.0516,152.826,20.23,4.5,mb,,101,0.675,1.06,us,us70003v9p,2019-08-13T14:30:51.040Z,"69 km ENE of Kokopo, Papua New Guinea",earthquake,8.7,6.3,0.136,16,reviewed,us,us
+2019-05-26T14:33:14.970Z,-10.274,165.4293,36.92,5.1,mb,,72,5.465,0.65,us,us60003sfi,2019-08-13T14:30:39.040Z,"64 km NW of Lata, Solomon Islands",earthquake,7.6,6.4,0.038,219,reviewed,us,us
+2019-05-26T12:07:11.990Z,37.2303,28.0226,10,4.5,mb,,44,1.017,0.86,us,us60003sex,2019-08-13T14:30:39.040Z,"15 km SW of Bozarmut, Turkey",earthquake,4.3,1.8,0.14,15,reviewed,us,us
+2019-05-26T10:41:15.701Z,-13.2249,-75.0452,79.84,4.5,mb,,114,2.142,0.76,us,us60003sed,2019-08-13T14:30:39.040Z,"12 km NNW of Pilpichaca, Peru",earthquake,7.9,6.2,0.074,54,reviewed,us,us
+2019-05-26T10:33:41.327Z,0.3449,125.4166,63.25,4.8,mb,,49,1.995,1.21,us,us60003seb,2019-08-13T14:30:39.040Z,"120 km SSE of Tondano, Indonesia",earthquake,7.5,7.6,0.076,54,reviewed,us,us
+2019-05-26T07:41:15.073Z,-5.8119,-75.2697,122.57,8,mww,,17,3.18,0.84,us,us60003sc0,2026-12-02T21:02:10.935Z,"2019 Northern Peru Earthquake",earthquake,7,4,0.036,75,reviewed,us,us
+2019-05-26T07:12:07.064Z,-4.5346,139.0597,64.35,4.9,mb,,48,6.983,0.62,us,us60003sbv,2019-08-13T14:30:38.040Z,"276 km SW of Abepura, Indonesia",earthquake,8.5,4.2,0.046,150,reviewed,us,us
+2019-05-26T05:37:57.531Z,-3.3431,140.8283,17.73,4.8,mb,,55,0.832,0.7,us,us60003sbf,2019-08-13T14:30:38.040Z,"85 km SSE of Abepura, Indonesia",earthquake,7.6,4.8,0.057,96,reviewed,us,us
+2019-05-26T05:09:10.629Z,23.2123,86.8925,10,4.7,mb,,99,6.208,0.66,us,us60003sb2,2020-07-10T17:28:32.242Z,"18 km W of B?nkura, India",earthquake,6.5,1.9,0.066,69,reviewed,us,us
+2019-05-26T04:58:08.703Z,-19.3528,169.2028,118.7,4.7,mb,,111,3.635,0.47,us,us60003saz,2019-08-13T14:30:38.040Z,"22 km NNW of Isangel, Vanuatu",earthquake,6.1,8.7,0.079,49,reviewed,us,us
+2019-05-26T02:33:58.540Z,-19.2434,-177.3525,565.67,4.6,mb,,90,4.607,0.85,us,us60003sa1,2019-08-13T14:30:38.040Z,"Fiji region",earthquake,9.8,8.2,0.098,31,reviewed,us,us
+2019-05-26T02:19:45.642Z,8.8566,93.7306,10,4.6,mb,,70,5.81,1.31,us,us60003s9g,2019-08-13T14:30:37.040Z,"Nicobar Islands, India region",earthquake,8.9,1.8,0.09,37,reviewed,us,us
+2019-05-26T02:09:27.242Z,30.3347,87.5686,10,4.8,mb,,66,2.458,1.26,us,us60003s9b,2019-08-13T14:30:37.040Z,"174 km NW of Rikaze, China",earthquake,6.9,1.8,0.045,154,reviewed,us,us
+2019-05-26T01:44:55.302Z,30.3288,87.661,10,4.7,mb,,51,2.475,1.34,us,us60003s91,2019-08-13T14:30:37.040Z,"168 km NW of Rikaze, China",earthquake,8.4,1.9,0.06,84,reviewed,us,us
+2019-05-26T00:26:23.134Z,29.3902,130.6729,37.09,4.7,mb,,110,3.312,0.77,us,us60003s8g,2019-08-13T14:30:37.040Z,"94 km S of Koshima, Japan",earthquake,6.8,7.3,0.061,82,reviewed,us,us
+2019-05-25T23:58:51.427Z,39.8379,143.2545,24.64,4.6,mb,,119,1.925,0.57,us,us60003s84,2019-08-13T14:30:37.040Z,"114 km E of Miyako, Japan",earthquake,6.7,5.5,0.073,56,reviewed,us,us
+2019-05-25T18:14:01.903Z,11.6015,125.8923,33.12,4.7,mb,,130,5.434,1.07,us,us70003tt8,2019-08-13T14:30:50.040Z,"42 km NE of Hernani, Philippines",earthquake,8.5,5.8,0.079,48,reviewed,us,us
+2019-05-25T16:18:29.915Z,-6.4772,129.0989,10,4.8,mww,,44,2.645,1.21,us,us60003s4d,2019-08-13T14:30:37.040Z,"Banda Sea",earthquake,5.7,1.5,0.071,19,reviewed,us,us
+2019-05-25T13:08:03.413Z,-12.7987,45.4435,10,4.6,mb,,89,6.417,1.37,us,us70003tsy,2019-08-13T14:30:50.040Z,"17 km E of Pamandzi, Mayotte",earthquake,8.5,1.9,0.151,13,reviewed,us,us
+2019-05-25T12:56:26.919Z,-8.484,-79.5318,48.34,4.7,mb,,151,4.373,0.77,us,us60003s39,2019-08-13T14:30:36.040Z,"64 km SW of Huanchaquito Alto, Peru",earthquake,9,7.4,0.049,124,reviewed,us,us
+2019-05-25T10:31:10.827Z,-18.9971,169.0424,145,5.7,mww,,39,3.78,0.64,us,us60003s2g,2025-12-22T18:09:58.818Z,"Vanuatu",earthquake,8.4,1.9,0.042,55,reviewed,us,us
+2019-05-25T08:22:13.220Z,-18.0081,-174.9936,166.62,4.5,mb,,77,4.922,0.75,us,us60003s1l,2019-08-13T14:30:36.040Z,"128 km NW of Neiafu, Tonga",earthquake,12.8,4.7,0.098,30,reviewed,us,us
+2019-05-25T06:20:46.279Z,35.3002,140.3329,30.01,4.9,mww,,83,1.871,0.95,us,us60003s0e,2025-12-22T19:02:03.438Z,"7 km NW of ?hara, Japan",earthquake,5.7,4.4,0.086,13,reviewed,us,us
+2019-05-25T05:17:24.276Z,27.6468,86.3425,10,4.5,mb,,147,4.676,0.64,us,us60003s00,2019-08-13T14:30:35.040Z,"40 km WSW of Namche Bazar, Nepal",earthquake,9.8,1.9,0.075,52,reviewed,us,us
+2019-05-25T05:11:32.518Z,-11.1433,162.312,10,4.7,mb,,47,2.878,0.72,us,us60003s04,2019-08-13T14:30:35.040Z,"87 km SSE of Kirakira, Solomon Islands",earthquake,7.9,1.9,0.078,50,reviewed,us,us
+2019-05-25T04:50:10.944Z,-16.5505,177.6175,10,4.6,mb,,99,1.258,1.08,us,us70003tst,2019-08-13T14:30:50.040Z,"109 km N of Ba, Fiji",earthquake,9.1,1.8,0.244,8,reviewed,us,us
+2019-05-25T03:29:01.121Z,49.1666,156.2207,35.27,4.8,mb,,136,4.055,0.99,us,us60003rzd,2019-08-13T14:30:35.040Z,"167 km S of Severo-Kuril’sk, Russia",earthquake,9.2,3.6,0.034,271,reviewed,us,us
+2019-05-24T23:19:53.388Z,10.8163,91.6187,10,4.7,mb,,99,7.657,0.51,us,us70003ts3,2019-08-13T14:30:50.040Z,"154 km SW of Bamboo Flat, India",earthquake,10.8,1.9,0.117,22,reviewed,us,us
+2019-05-24T22:34:05.640Z,43.0555,47.1834,10,4.5,mb,,39,3.393,0.81,us,us60003rxg,2019-08-13T14:30:35.040Z,"9 km WNW of Korkmaskala, Russia",earthquake,7,1.9,0.046,140,reviewed,us,us
+2019-05-24T22:09:19.402Z,-20.6288,169.8094,130.99,5,mb,,74,2.954,0.73,us,us60003rxb,2019-08-13T14:30:35.040Z,"132 km SSE of Isangel, Vanuatu",earthquake,9,5.7,0.043,171,reviewed,us,us
+2019-05-24T21:52:15.490Z,-11.2547,112.2516,10,4.5,mb,,105,3.341,0.92,us,us70003ts0,2019-08-13T14:30:50.040Z,"south of Java, Indonesia",earthquake,5.3,1.9,0.204,7,reviewed,us,us
+2019-05-24T21:23:34.749Z,13.8733,92.9509,10,5,mb,,36,7.235,0.77,us,us60003rwt,2025-12-22T18:09:58.167Z,"241 km N of Bamboo Flat, India",earthquake,7.2,1.8,0.039,212,reviewed,us,us
+2019-05-24T20:15:59.385Z,-27.8854,-66.6429,148.84,5.2,mww,,26,2.446,0.91,us,us60003rvz,2025-12-22T18:09:57.434Z,"46 km SW of Andalgalá, Argentina",earthquake,6.1,3.6,0.042,55,reviewed,us,us
+2019-05-24T19:27:48.152Z,-33.4325,77.7533,10,4.5,mb,,71,4.356,0.86,us,us70003trw,2019-08-13T14:30:50.040Z,"Mid-Indian Ridge",earthquake,11.8,1.9,0.099,31,reviewed,us,us
+2019-05-24T16:12:45.126Z,6.9952,-77.5132,10,4.9,mb,,94,3.154,1.06,us,us60003rpc,2019-08-13T14:30:34.040Z,"30 km ESE of Juradó, Colombia",earthquake,7,1.9,0.046,147,reviewed,us,us
+2019-05-24T09:50:45.731Z,-21.6962,169.6215,10,4.8,mb,,110,2.213,0.92,us,us60003rn4,2019-08-13T14:30:34.040Z,"181 km E of Tadine, New Caledonia",earthquake,9.9,1.8,0.091,37,reviewed,us,us
+2019-05-24T09:36:17.702Z,-16.4554,178.0574,10,5.1,mww,,83,1.282,0.92,us,us60003rlu,2025-12-22T18:09:56.091Z,"126 km NNE of Ba, Fiji",earthquake,8.3,1.8,0.103,9,reviewed,us,us
+2019-05-24T06:16:17.088Z,-44.6681,-80.5208,10,5,mww,,110,5.192,1.2,us,us60003rka,2025-12-22T18:09:55.394Z,"Off the coast of Aisen, Chile",earthquake,6.5,1.8,0.063,24,reviewed,us,us
+2019-05-24T05:28:22.218Z,-22.1076,-176.2646,108.8,4.5,mb,,108,6.658,1.13,us,us70003trd,2019-08-13T14:30:49.040Z,"151 km SW of Vaini, Tonga",earthquake,13.6,8.3,0.106,26,reviewed,us,us
+2019-05-24T03:40:17.053Z,36.0091,139.3309,110.56,4.6,mb,,140,1.056,0.84,us,us60003rjg,2019-08-13T14:30:33.040Z,"7 km SE of Ogawa, Japan",earthquake,6.1,7,0.116,23,reviewed,us,us
+2019-05-23T20:53:41.304Z,19.1843,146.4391,35,4.6,mb,,158,3.97,0.75,us,us70003tap,2019-08-13T14:30:49.040Z,"Mariana Islands region",earthquake,15.7,2,0.136,16,reviewed,us,us
+2019-05-23T18:52:45.804Z,18.3786,-106.4572,10,4.5,mb,,211,2.957,1.35,us,us60003rd3,2025-12-22T17:54:30.594Z,"192 km SW of Emiliano Zapata, Mexico",earthquake,10.9,2,0.045,147,reviewed,us,us
+2019-05-23T18:17:46.910Z,-56.0779,-143.9308,10,4.9,mb,,185,27.54,0.78,us,us70003tak,2025-12-22T18:09:54.720Z,"Pacific-Antarctic Ridge",earthquake,7.8,2,0.115,24,reviewed,us,us
+2019-05-23T16:15:03.380Z,-2.3668,-11.9534,10,4.6,mb,,65,6.026,0.78,us,us70003taq,2019-08-13T14:30:49.040Z,"north of Ascension Island",earthquake,9.7,1.5,0.117,24,reviewed,us,us
+2019-05-23T15:56:41.272Z,-2.5649,-12.2083,10,5.1,mb,,30,5.746,0.65,us,us60003r8l,2026-02-04T20:35:08.093Z,"north of Ascension Island",earthquake,8.7,1.8,0.041,189,reviewed,us,us
+2019-05-23T15:23:30.343Z,-2.5466,-12.1599,10,4.7,mb,,49,5.781,0.6,us,us70003tag,2019-08-13T14:30:49.040Z,"north of Ascension Island",earthquake,10.2,1.9,0.069,64,reviewed,us,us
+2019-05-23T15:02:18.599Z,-21.6535,169.7938,19,5.7,mww,,28,2.376,1,us,us60003r7u,2025-12-22T18:09:53.284Z,"198 km E of Tadine, New Caledonia",earthquake,7.6,1.7,0.049,40,reviewed,us,us
+2019-05-23T12:34:34.006Z,-6.2566,142.3715,10,5.2,mb,,34,4.072,0.94,us,us60003r5c,2019-08-13T14:30:32.040Z,"78 km SW of Tari, Papua New Guinea",earthquake,3.7,1.8,0.052,123,reviewed,us,us
+2019-05-23T11:31:44.332Z,1.4943,127.3666,109.49,4.5,mb,,134,0.717,0.57,us,us60003r52,2019-08-13T14:30:31.040Z,"76 km WSW of Tobelo, Indonesia",earthquake,6.6,7.5,0.106,26,reviewed,us,us
+2019-05-23T10:01:48.188Z,-7.03,144.9885,34.33,4.7,mb,,112,3.191,0.88,us,us60003r48,2019-08-13T14:30:31.040Z,"111 km S of Kundiawa, Papua New Guinea",earthquake,9.5,5.4,0.092,36,reviewed,us,us
+2019-05-23T09:13:49.130Z,1.2995,98.8721,105.52,4.7,mb,,82,1.296,0.56,us,us70003taa,2019-08-13T14:30:49.040Z,"45 km WSW of Padangsidempuan, Indonesia",earthquake,7.1,8.6,0.112,24,reviewed,us,us
+2019-05-23T08:45:17.746Z,51.3078,-178.2387,30,6,mww,,53,0.436,1.05,us,us60003r2r,2025-12-22T18:09:52.463Z,"127 km WSW of Adak, Alaska",earthquake,5.2,1.8,0.021,217,reviewed,us,us
+2019-05-23T06:57:17.422Z,-34.7,-178.5203,10,4.8,mb,,144,3.841,0.42,us,us60003r1c,2019-08-13T14:30:31.040Z,"south of the Kermadec Islands",earthquake,6.8,1.9,0.114,24,reviewed,us,us
+2019-05-23T06:30:19.159Z,-13.8506,48.8868,10,4.7,mb,,53,4.968,0.66,us,us60003r15,2019-08-13T14:30:31.040Z,"38 km S of Ambarakaraka, Madagascar",earthquake,8.1,1.9,0.096,33,reviewed,us,us
+2019-05-23T06:12:49.115Z,24.0176,121.5482,16.6,4.7,mb,,72,0.161,0.73,us,us60003r0x,2019-08-13T14:30:31.040Z,"7 km NW of Hualien City, Taiwan",earthquake,3.2,4.5,0.043,161,reviewed,us,us
+2019-05-23T05:13:49.506Z,27.8336,128.9825,35,4.5,mb,,94,1.177,0.87,us,us70003tad,2019-08-13T14:30:49.040Z,"76 km SW of Naze, Japan",earthquake,4.8,1.9,0.089,37,reviewed,us,us
+2019-05-23T03:32:29.077Z,-0.3954,99.2069,57,4.6,mb,,75,1.967,0.66,us,us60003qzy,2019-08-13T14:30:30.040Z,"104 km WNW of Pariaman, Indonesia",earthquake,7.5,7.7,0.112,24,reviewed,us,us
+2019-05-23T02:11:41.548Z,-24.1053,-175.5951,10,4.6,mb,,98,5.528,0.94,us,us70003ta3,2019-08-13T14:30:48.040Z,"south of Tonga",earthquake,6.7,1.9,0.132,17,reviewed,us,us
+2019-05-22T22:05:19.465Z,-53.4419,23.9575,10,4.5,mb,,80,20.232,0.57,us,us70003t9g,2019-08-13T14:30:48.040Z,"south of Africa",earthquake,11.2,1.9,0.15,13,reviewed,us,us
+2019-05-22T21:55:31.696Z,18.7369,-107.166,10,4.7,mb,,118,2.626,0.81,us,us60003qyp,2025-12-22T18:09:51.688Z,"228 km SW of La Cruz de Loreto, Mexico",earthquake,7.7,1.9,0.055,101,reviewed,us,us
+2019-05-22T21:16:31.541Z,15.2792,-94.5443,36.55,4.7,mb,,121,1.346,1.03,us,us60003qxv,2019-08-13T14:30:30.040Z,"105 km S of San Francisco del Mar Viejo, Mexico",earthquake,5.1,7.8,0.062,79,reviewed,us,us
+2019-05-22T19:41:05.600Z,-57.8819,-23.355,10,4.9,mb,,110,8.18,1.38,us,us70003t9c,2019-08-13T14:30:48.040Z,"South Sandwich Islands region",earthquake,11.6,1.9,0.092,37,reviewed,us,us
+2019-05-22T18:10:06.142Z,-15.2367,-173.1717,10,5.1,mb,,103,1.887,1.28,us,us60003qsv,2025-12-22T18:09:51.021Z,"103 km NE of Hihifo, Tonga",earthquake,12.5,1.8,0.033,291,reviewed,us,us
+2019-05-22T17:36:14.523Z,-36.098,-100.7443,10,5.4,mww,,92,21.846,0.78,us,us60003qs2,2025-12-22T18:09:50.241Z,"southeast of Easter Island",earthquake,14.8,1.8,0.048,42,reviewed,us,us
+2019-05-22T14:08:56.535Z,-27.6285,-177.9751,143.8,4.5,mb,,189,1.611,0.95,us,us70003t94,2019-08-13T14:30:48.040Z,"Kermadec Islands region",earthquake,11.9,8.3,0.15,13,reviewed,us,us
+2019-05-22T11:53:14.161Z,-24.4608,-179.5713,490.74,4.6,mb,,96,7.04,0.96,us,us60003qk9,2019-08-13T14:30:29.040Z,"south of the Fiji Islands",earthquake,11.9,7.8,0.071,59,reviewed,us,us
+2019-05-22T11:50:44.871Z,-10.2381,108.5971,10,4.7,mb,,85,2.907,0.69,us,us60003qk5,2019-08-13T14:30:29.040Z,"296 km SSW of Kroya, Indonesia",earthquake,7.3,1.9,0.093,35,reviewed,us,us
+2019-05-22T10:52:19.771Z,4.3837,126.876,35,4.8,mb,,80,2.964,0.6,us,us60003qjs,2019-08-13T14:30:29.040Z,"193 km SE of Sarangani, Philippines",earthquake,7.4,2,0.045,152,reviewed,us,us
+2019-05-22T10:10:38.370Z,-55.2017,-28.6129,10,4.6,mb,,102,4.655,0.43,us,us70003t91,2019-08-13T14:30:48.040Z,"South Sandwich Islands region",earthquake,13.3,1.9,0.129,18,reviewed,us,us
+2019-05-22T08:17:56.903Z,-16.44,167.9374,35,4.5,mb,,187,5.776,0.66,us,us70003t8z,2019-08-13T14:30:48.040Z,"67 km SE of Lakatoro, Vanuatu",earthquake,15.6,2,0.163,11,reviewed,us,us
+2019-05-22T07:41:30.931Z,-5.5122,103.773,103.01,4.5,mb,,158,1.404,0.67,us,us70003t8x,2019-08-13T14:30:48.040Z,"144 km WSW of Kotabumi, Indonesia",earthquake,9.8,10.7,0.163,11,reviewed,us,us
+2019-05-22T05:13:23.378Z,-12.5759,46.3916,10,4.7,mb,,129,6.009,0.73,us,us60003qhm,2019-08-13T14:30:29.040Z,"123 km ENE of Pamandzi, Mayotte",earthquake,14.1,1.9,0.142,15,reviewed,us,us
+2019-05-22T04:23:12.270Z,-40.4404,-72.9471,61.14,4.6,mww,,121,0.669,0.56,us,us60003qhg,2019-08-13T14:30:29.040Z,"11 km S of Río Bueno, Chile",earthquake,3.8,4.3,0.117,7,reviewed,us,us
+2019-05-22T04:13:28.605Z,14.0378,-91.3177,63.03,4.5,mb,,177,0.606,0.74,us,us60003qhe,2019-08-13T14:30:29.040Z,"18 km S of Nueva Concepción, Guatemala",earthquake,8.5,9.1,0.057,91,reviewed,us,us
+2019-05-22T02:24:45.321Z,-22.4933,-66.0093,250.67,4.5,mb,,36,3.495,0.89,us,us60003qh3,2019-08-13T14:30:29.040Z,"40 km NW of Abra Pampa, Argentina",earthquake,7.6,7,0.051,111,reviewed,us,us
+2019-05-22T01:39:56.047Z,-7.1561,129.1339,168.08,4.7,mb,,50,2.298,1.09,us,us60003qgi,2019-08-13T14:30:28.040Z,"279 km ENE of Lospalos, Timor Leste",earthquake,7.9,6,0.075,54,reviewed,us,us
+2019-05-22T00:39:34.963Z,13.8921,92.9916,29,5.6,mww,,21,7.195,1.05,us,us60003qg7,2025-12-22T18:14:41.284Z,"244 km N of Bamboo Flat, India",earthquake,7.3,1.8,0.048,41,reviewed,us,us
+2019-05-21T22:06:25.220Z,-3.1814,126.3804,10,4.6,mb,,74,4.048,0.57,us,us60003qfc,2019-08-13T14:30:28.040Z,"208 km WNW of Ambon, Indonesia",earthquake,8,1.9,0.125,19,reviewed,us,us
+2019-05-21T21:19:51.114Z,1.0888,-85.1082,10,5.3,mww,,158,6.71,0.45,us,us60003qf5,2025-12-22T18:09:49.543Z,"off the coast of Ecuador",earthquake,8.1,1.9,0.054,33,reviewed,us,us
+2019-05-21T20:54:51.905Z,19.0341,146.0567,88.95,4.6,mb,,58,3.781,0.65,us,us60003qel,2019-08-13T14:30:28.040Z,"Mariana Islands region",earthquake,7.7,5.3,0.055,99,reviewed,us,us
+2019-05-21T20:47:18.255Z,22.1858,145.005,24.41,4.6,mb,,69,5.52,0.84,us,us70003t5f,2019-08-13T14:30:47.040Z,"Volcano Islands, Japan region",earthquake,10.4,4.9,0.073,59,reviewed,us,us
+2019-05-21T20:17:55.435Z,-52.5099,12.976,10,4.6,mb,,84,20.908,0.54,us,us70003t58,2019-08-13T14:30:47.040Z,"southwest of Africa",earthquake,13,1.8,0.12,21,reviewed,us,us
+2019-05-21T19:05:58.336Z,-34.6333,-179.8415,38.66,4.9,mb,,139,3.285,0.74,us,us60003qcc,2019-08-13T14:30:28.040Z,"south of the Kermadec Islands",earthquake,13.8,6.9,0.104,29,reviewed,us,us
+2019-05-21T18:49:55.236Z,-8.3088,160.0199,59.57,4.7,mb,,98,1.125,0.61,us,us60003qcr,2019-08-13T14:30:28.040Z,"50 km ESE of Buala, Solomon Islands",earthquake,11.1,7.1,0.054,104,reviewed,us,us
+2019-05-21T18:42:47.381Z,0.9859,122.0922,49.03,5.1,mww,,27,1.316,0.96,us,us70003p1q,2025-12-22T18:09:48.781Z,"118 km WNW of Gorontalo, Indonesia",earthquake,5.1,4.3,0.075,17,reviewed,us,us
+2019-05-21T16:36:50.506Z,-14.0941,167.3694,146.12,4.5,mb,,159,8.613,0.92,us,us70003p00,2019-08-13T14:30:46.040Z,"31 km SW of Sola, Vanuatu",earthquake,16.4,8.3,0.104,27,reviewed,us,us
+2019-05-21T13:37:39.241Z,-15.8258,-72.0107,8.33,4.9,mww,,147,2.992,0.7,us,us70003nxk,2019-08-13T14:30:46.040Z,"14 km SE of Huambo, Peru",earthquake,7.7,4.9,0.066,22,reviewed,us,us
+2019-05-21T12:55:31.213Z,-15.7813,-72.0183,10,4.7,mb,,136,3.025,0.78,us,us70003nx8,2019-08-13T14:30:46.040Z,"11 km ESE of Huambo, Peru",earthquake,9.2,1.8,0.046,142,reviewed,us,us
+2019-05-21T09:33:50.739Z,-12.3152,166.7433,105.27,4.7,mb,,67,7.26,1.16,us,us70003nvw,2019-08-13T14:30:45.040Z,"193 km NNW of Sola, Vanuatu",earthquake,9.5,5.7,0.078,50,reviewed,us,us
+2019-05-21T08:58:20.125Z,37.8985,21.2172,10,4.7,mb,,40,0.912,0.69,us,us70003nvj,2019-08-13T14:30:45.040Z,"1 km SE of Neochóri, Greece",earthquake,2.4,1.9,0.048,132,reviewed,us,us
+2019-05-21T08:09:58.284Z,-5.5821,153.4146,10,4.7,mb,,109,1.86,0.45,us,us70003t4s,2019-08-13T14:30:47.040Z,"186 km SE of Kokopo, Papua New Guinea",earthquake,8.7,1.9,0.093,35,reviewed,us,us
+2019-05-21T07:18:59.868Z,-23.1389,-66.689,195.81,5,mww,,32,1.384,1.01,us,us70003nut,2025-12-22T18:09:47.938Z,"103 km W of El Aguilar, Argentina",earthquake,8,6.6,0.059,28,reviewed,us,us
+2019-05-21T06:33:04.236Z,-41.3215,-88.593,10,5,mww,,47,12.117,0.77,us,us70003nun,2019-08-13T14:30:45.040Z,"West Chile Rise",earthquake,11.7,1.8,0.059,28,reviewed,us,us
+2019-05-21T04:18:26.488Z,3.3886,64.2134,10,4.5,mb,,192,9.235,0.78,us,us70003t4l,2019-08-13T14:30:47.040Z,"Carlsberg Ridge",earthquake,15.1,2,0.132,17,reviewed,us,us
+2019-05-21T04:04:39.598Z,-2.7063,150.1329,10,4.9,mb,,98,2.506,0.66,us,us70003nu3,2019-08-13T14:30:45.040Z,"75 km WSW of Kavieng, Papua New Guinea",earthquake,8.3,1.9,0.046,151,reviewed,us,us
+2019-05-21T03:45:11.918Z,75.493,110.1978,10,4.8,mb,,43,6.534,0.78,us,us70003ntt,2025-12-22T18:09:47.014Z,"near the coast of central Siberia, Russia",earthquake,9.2,1.9,0.032,308,reviewed,us,us
+2019-05-21T02:31:14.252Z,-11.1656,162.332,10,4.5,mb,,135,2.907,1,us,us70003t4j,2019-08-13T14:30:47.040Z,"90 km SSE of Kirakira, Solomon Islands",earthquake,6.7,1.9,0.14,15,reviewed,us,us
+2019-05-21T01:14:28.457Z,16.1472,122.348,35,4.5,mb,,104,2.447,0.98,us,us70003t4f,2019-08-13T14:30:47.040Z,"67 km SE of Minuri, Philippines",earthquake,10.6,1.4,0.124,19,reviewed,us,us
+2019-05-20T20:34:46.565Z,7.5563,94.1608,10,4.5,mb,,143,3.607,0.89,us,us70003npw,2019-08-07T22:03:56.040Z,"224 km NW of Sabang, Indonesia",earthquake,10,1.9,0.091,35,reviewed,us,us
+2019-05-20T19:50:00.131Z,-2.9059,150.5408,10,4.6,mb,,102,2.062,0.73,us,us60003t5w,2019-08-07T22:03:32.040Z,"46 km SW of Kavieng, Papua New Guinea",earthquake,4.5,1.9,0.086,40,reviewed,us,us
+2019-05-20T19:12:10.270Z,9.084,125.5975,35,4.6,mb,,123,2.001,1.29,us,us70003nmw,2019-08-07T22:03:56.040Z,"2 km S of Calamba, Philippines",earthquake,11.1,2,0.079,48,reviewed,us,us
+2019-05-20T18:23:19.160Z,-6.0421,147.5397,73.4,4.5,mb,,82,3.362,0.69,us,us70003nm3,2019-08-07T22:03:55.040Z,"66 km NNW of Finschhafen, Papua New Guinea",earthquake,8.1,7.1,0.1,29,reviewed,us,us
+2019-05-20T14:06:07.833Z,23.0125,143.8579,34.74,4.6,mb,,105,4.339,0.52,us,us60003t5m,2019-08-07T22:03:32.040Z,"Volcano Islands, Japan region",earthquake,7.2,6.2,0.116,22,reviewed,us,us
+2019-05-20T11:18:33.131Z,-31.4782,-70.0028,108,5.5,mww,,28,0.867,1.1,us,us70003nha,2025-12-22T17:54:29.303Z,"57 km WSW of Calingasta, Argentina",earthquake,5.8,1.8,0.068,21,reviewed,us,us
+2019-05-20T10:18:04.263Z,52.8017,-172.4524,166.71,4.5,mb,,152,1.224,1.24,us,us70003ngw,2019-08-07T22:03:55.040Z,"136 km ENE of Atka, Alaska",earthquake,8.7,9.9,0.035,233,reviewed,us,us
+2019-05-20T09:27:33.070Z,7.6399,-37.3799,10,4.8,mb,,84,13.46,0.77,us,us70003ngr,2019-08-07T22:03:54.040Z,"central Mid-Atlantic Ridge",earthquake,10,1.3,0.076,54,reviewed,us,us
+2019-05-20T08:24:59.384Z,-9.4217,108.6276,10,4.5,mb,,73,2.4,0.8,us,us60003t5e,2019-08-07T22:03:31.040Z,"209 km SSW of Kroya, Indonesia",earthquake,4.8,1.9,0.205,7,reviewed,us,us
+2019-05-20T08:14:57.789Z,10.1197,126.7576,10,4.6,mb,,93,3.246,1.07,us,us60003t5j,2019-08-07T22:03:31.040Z,"77 km ENE of Pilar, Philippines",earthquake,6.3,2,0.141,15,reviewed,us,us
+2019-05-20T07:34:11.576Z,-18.1971,167.7427,10,4.6,mb,,112,4.043,0.62,us,us70003nn6,2019-08-07T22:03:56.040Z,"79 km SW of Port-Vila, Vanuatu",earthquake,12.7,1.9,0.136,16,reviewed,us,us
+2019-05-20T06:20:33.619Z,18.9984,120.5079,10,4.9,mb,,64,3.837,1.16,us,us70003nf7,2019-08-07T22:03:54.040Z,"56 km NNW of Pagudpud, Philippines",earthquake,4.2,1.9,0.044,160,reviewed,us,us
+2019-05-20T06:02:14.900Z,-6.8633,154.6067,10,5.2,mww,,35,3.599,0.74,us,us70003nf1,2025-12-22T18:09:46.205Z,"114 km WSW of Panguna, Papua New Guinea",earthquake,7.7,1.5,0.069,20,reviewed,us,us
+2019-05-20T05:00:39.223Z,-25.5298,-176.4543,35,4.6,mb,,119,9.277,0.75,us,us60003t5a,2019-08-07T22:03:31.040Z,"south of the Fiji Islands",earthquake,13,2,0.152,13,reviewed,us,us
+2019-05-20T04:15:54.245Z,-25.9814,-175.2329,10,4.9,mb,,199,8.44,0.55,us,us70003neh,2019-08-07T22:03:54.040Z,"south of Tonga",earthquake,13.5,1.9,0.104,29,reviewed,us,us
+2019-05-20T03:29:16.159Z,-60.5565,-26.6691,10,4.5,mb,,121,14.591,0.52,us,us60003t5g,2019-08-07T22:03:31.040Z,"South Sandwich Islands region",earthquake,10.5,1.9,0.164,11,reviewed,us,us
+2019-05-20T01:28:08.769Z,-6.5125,154.5949,10,4.7,mb,,120,3.343,1.04,us,us70003ndm,2019-08-07T22:03:53.040Z,"100 km WSW of Panguna, Papua New Guinea",earthquake,12.2,1.9,0.096,33,reviewed,us,us
+2019-05-20T01:15:48.150Z,-6.7185,154.7272,10,5.2,mww,,36,3.579,1.11,us,us70003ndj,2025-12-22T18:09:45.494Z,"94 km WSW of Panguna, Papua New Guinea",earthquake,9.3,1.8,0.071,19,reviewed,us,us
+2019-05-19T22:48:53.475Z,34.982,140.24,7.36,4.5,mb,,133,1.719,0.74,us,us60003t4q,2019-08-07T22:03:30.040Z,"18 km SE of Kamogawa, Japan",earthquake,5.6,4.8,0.115,22,reviewed,us,us
+2019-05-19T22:45:19.500Z,12.1067,123.5413,35,4.5,mb,,126,5.393,0.75,us,us70003ncg,2019-08-07T22:03:53.040Z,"7 km SW of Tigbaw, Philippines",earthquake,10.9,2,0.088,38,reviewed,us,us
+2019-05-19T18:51:05.396Z,-19.418,-177.3,383.91,4.7,mb,,84,4.711,0.97,us,us70003nar,2019-08-07T22:03:53.040Z,"290 km NW of Nuku‘alofa, Tonga",earthquake,11.4,6.3,0.052,114,reviewed,us,us
+2019-05-19T16:35:31.310Z,2.4129,-84.2012,10,4.6,mb,,96,5.502,1.05,us,us70003n9w,2019-08-07T22:03:53.040Z,"off the coast of Central America",earthquake,7.8,1.9,0.107,26,reviewed,us,us
+2019-05-19T16:08:22.015Z,-21.6361,169.8639,20.25,4.5,mb,,128,2.443,0.39,us,us60003t4g,2019-08-07T22:03:30.040Z,"205 km E of Tadine, New Caledonia",earthquake,14.2,6.7,0.157,14,reviewed,us,us
+2019-05-19T15:52:44.020Z,-22.2049,-173.5083,10,4.5,mb,,138,4.575,1.3,us,us60003t4l,2019-08-07T22:03:30.040Z,"177 km ESE of ‘Ohonua, Tonga",earthquake,8.9,1.9,0.221,10,reviewed,us,us
+2019-05-19T15:47:54.318Z,54.9812,165.8788,10,4.9,mb,,98,4.693,0.72,us,us70003n9m,2019-08-07T22:03:52.040Z,"255 km SE of Ust’-Kamchatsk Staryy, Russia",earthquake,9.1,1.8,0.028,411,reviewed,us,us
+2019-05-19T15:08:19.183Z,-24.2816,-67.0671,178.97,4.7,mwr,,59,1.67,0.89,us,us70003n99,2019-08-07T22:03:52.040Z,"76 km W of San Antonio de los Cobres, Argentina",earthquake,9.1,9.6,,,reviewed,us,guc
+2019-05-19T15:06:17.202Z,-21.6301,169.7368,10,4.9,mb,,94,2.338,1.29,us,us70003n9b,2019-08-07T22:03:52.040Z,"192 km E of Tadine, New Caledonia",earthquake,12.1,1.9,0.095,35,reviewed,us,us
+2019-05-19T15:01:48.135Z,-21.6697,169.6875,10,5.1,mb,,144,2.279,1.34,us,us60003t4d,2019-08-07T22:03:30.040Z,"187 km E of Tadine, New Caledonia",earthquake,11.5,1.9,0.122,24,reviewed,us,us
+2019-05-19T14:56:50.691Z,-21.6074,169.4692,20,6.3,mww,,75,2.125,1.07,us,us70003n96,2025-12-22T18:09:44.851Z,"164 km E of Tadine, New Caledonia",earthquake,8.2,1.9,0.049,40,reviewed,us,us
+2019-05-19T14:41:14.924Z,-21.6819,169.6669,21.14,4.7,mb,,81,2.257,0.64,us,us60003t49,2019-08-07T22:03:30.040Z,"185 km E of Tadine, New Caledonia",earthquake,12,6.4,0.143,15,reviewed,us,us
+2019-05-19T14:27:11.826Z,-21.7313,169.5758,16,6,mww,,53,2.159,1.03,us,us70003n8z,2025-12-22T18:20:32.889Z,"176 km E of Tadine, New Caledonia",earthquake,6.7,1.8,0.052,35,reviewed,us,us
+2019-05-19T11:48:33.440Z,-60.4342,-26.7517,10,5.1,mb,,62,8.1,0.65,us,us70003n8j,2025-12-22T18:09:43.982Z,"South Sandwich Islands region",earthquake,6.2,1.8,0.078,54,reviewed,us,us
+2019-05-19T11:31:12.056Z,-18.1797,-177.861,551.53,4.6,mb,,125,3.913,1.44,us,us60003t43,2019-08-07T22:03:29.040Z,"298 km E of Levuka, Fiji",earthquake,14.6,9.2,0.125,19,reviewed,us,us
+2019-05-19T11:01:07.567Z,10.9052,124.7947,10,4.5,mb,,136,3.889,0.63,us,us60003t42,2019-08-07T22:03:29.040Z,"6 km SSW of San Pedro, Philippines",earthquake,8.4,1.7,0.14,15,reviewed,us,us
+2019-05-19T10:23:49.367Z,-1.6608,137.097,35,4.5,mb,,65,3.703,1.22,us,us70003n7v,2019-08-07T22:03:51.040Z,"near the north coast of Papua, Indonesia",earthquake,8.9,2,0.102,28,reviewed,us,us
+2019-05-19T08:47:01.810Z,-9.7666,119.0432,10,4.5,mb,,82,3.347,0.54,us,us70003n73,2019-08-07T22:03:51.040Z,"134 km W of Waingapu, Indonesia",earthquake,7.6,1.9,0.118,21,reviewed,us,us
+2019-05-19T07:31:34.687Z,-7.5288,128.3054,125.26,4.5,mb,,56,4.564,0.74,us,us70003n6v,2019-08-07T22:03:51.040Z,"181 km NE of Lospalos, Timor Leste",earthquake,8.4,7.6,0.118,21,reviewed,us,us
+2019-05-19T06:32:43.609Z,-4.0979,152.7201,14.68,4.6,mb,,117,0.562,0.71,us,us60003t41,2019-08-07T22:03:29.040Z,"56 km ENE of Kokopo, Papua New Guinea",earthquake,5.2,5.1,0.094,34,reviewed,us,us
+2019-05-19T06:16:06.222Z,-10.292,119.1795,10,4.8,mww,,84,3.436,0.58,us,us70003n65,2019-08-07T22:03:50.040Z,"138 km WSW of Waingapu, Indonesia",earthquake,6.8,1.3,0.086,13,reviewed,us,us
+2019-05-19T04:51:07.736Z,-23.8702,-175.4557,10,4.6,mb,,132,7.017,1.19,us,us60003t3v,2019-08-07T22:03:29.040Z,"285 km S of ‘Ohonua, Tonga",earthquake,5.2,1.9,0.142,15,reviewed,us,us
+2019-05-19T01:59:51.308Z,31.6524,131.8515,35,4.5,mb,,254,1.684,0.96,us,us60003t3s,2019-08-07T22:03:29.040Z,"46 km E of Nichinan, Japan",earthquake,2.8,2,0.204,7,reviewed,us,us
+2019-05-19T01:37:23.935Z,-21.9694,169.6664,10,4.9,mb,,117,2.153,1.09,us,us60003t3r,2019-08-07T22:03:29.040Z,"190 km ESE of Tadine, New Caledonia",earthquake,4.3,1.9,0.162,12,reviewed,us,us
+2019-05-19T01:23:29.151Z,-21.6619,169.7779,20,6.3,mww,,18,2.359,1.18,us,us70003n4z,2025-12-22T18:09:43.278Z,"196 km E of Tadine, New Caledonia",earthquake,7.9,1.8,0.042,54,reviewed,us,us
+2019-05-19T00:42:45.434Z,-17.5351,167.7024,10,4.5,mb,,201,4.666,0.53,us,us60003t3y,2019-08-07T22:03:29.040Z,"68 km WNW of Port-Vila, Vanuatu",earthquake,13.9,1.6,0.164,11,reviewed,us,us
+2019-05-18T20:35:31.077Z,-2.9251,129.9853,10,4.9,mb,,56,2.26,0.63,us,us70003n3j,2019-08-07T22:03:50.040Z,"127 km ENE of Amahai, Indonesia",earthquake,6.5,1.8,0.056,100,reviewed,us,us
+2019-05-18T17:56:24.977Z,43.323,146.9227,50.49,4.5,mb,,167,3.069,0.47,us,us70003n2g,2019-08-07T22:03:49.040Z,"55 km SSE of Shikotan, Russia",earthquake,9.1,5,0.055,98,reviewed,us,us
+2019-05-18T16:38:31.258Z,23.9346,122.2551,10,4.6,mb,,103,0.649,0.77,us,us70003n1l,2019-08-07T22:03:49.040Z,"66 km E of Hualien City, Taiwan",earthquake,2.3,1.9,0.077,50,reviewed,us,us
+2019-05-18T14:58:30.250Z,-5.2579,152.6424,10,5.1,mww,,39,1.162,1.22,us,us70003n15,2025-12-22T18:10:41.576Z,"109 km SSE of Kokopo, Papua New Guinea",earthquake,8.8,1.8,0.08,15,reviewed,us,us
+2019-05-18T08:16:09.817Z,48.2678,154.313,47.49,4.5,mb,,167,5.302,0.72,us,us70003mys,2019-08-07T22:03:47.040Z,"298 km SSW of Severo-Kuril’sk, Russia",earthquake,10.3,5.1,0.078,48,reviewed,us,us
+2019-05-18T07:48:18.197Z,29.6815,52.0303,10,4.6,mb,,45,6.002,0.86,us,us70003my9,2019-08-07T22:03:47.040Z,"37 km E of K?zer?n, Iran",earthquake,3,1.9,0.071,58,reviewed,us,us
+2019-05-18T05:33:59.375Z,-4.5294,153.1619,10,4.5,mb,,120,1.05,0.46,us,us60003rr7,2019-08-07T22:03:26.040Z,"101 km ESE of Kokopo, Papua New Guinea",earthquake,8.1,1.9,0.124,19,reviewed,us,us
+2019-05-18T04:39:01.453Z,11.6061,125.6121,35,4.5,mb,,128,4.507,0.8,us,us60003rr5,2019-08-07T22:03:26.040Z,"15 km E of Lalawigan, Philippines",earthquake,10.9,2,0.157,12,reviewed,us,us
+2019-05-18T03:55:39.611Z,-4.7728,-74.9872,35,4.5,mb,,88,3.711,1.1,us,us70003mxi,2019-08-07T22:03:47.040Z,"91 km ENE of Lagunas, Peru",earthquake,8.1,2,0.102,31,reviewed,us,us
+2019-05-18T03:43:29.699Z,-34.7728,76.1562,10,4.6,mb,,147,3.226,0.99,us,us60003rr4,2019-08-07T22:03:26.040Z,"Mid-Indian Ridge",earthquake,15.3,1.9,0.183,9,reviewed,us,us
+2019-05-18T03:00:09.574Z,-21.1202,-178.6639,603.84,4.5,mb,,114,4.568,1.07,us,us60003rr3,2019-08-07T22:03:26.040Z,"Fiji region",earthquake,17,11.9,0.139,15,reviewed,us,us
+2019-05-18T01:51:29.831Z,-9.5083,108.5971,8,5.6,mww,,33,2.477,1.19,us,us70003mw2,2025-12-22T18:09:42.507Z,"219 km SSW of Kroya, Indonesia",earthquake,6.7,1.7,0.06,27,reviewed,us,us
+2019-05-18T01:29:33.062Z,-16.9155,-174.1315,51.12,4.6,mb,,72,3.753,0.8,us,us60003rqz,2019-08-07T22:03:26.040Z,"112 km SSW of Hihifo, Tonga",earthquake,7.7,5.5,0.122,20,reviewed,us,us
+2019-05-18T01:18:03.160Z,38.9596,141.6795,75.21,4.8,mb,,133,1.293,0.83,us,usd000a26m,2019-08-07T22:04:02.040Z,"12 km SSW of ?funato, Japan",earthquake,7.6,7.3,0.052,116,reviewed,us,us
+2019-05-17T23:02:32.774Z,-3.2468,139.8705,35,5,mb,,48,7.582,0.65,us,us70003mv5,2019-08-07T22:03:46.040Z,"111 km SW of Abepura, Indonesia",earthquake,4.2,1.9,0.064,78,reviewed,us,us
+2019-05-17T22:37:47.788Z,-4.5834,153.0098,21,5.9,mww,,19,0.929,0.64,us,us70003mus,2025-12-22T18:10:40.398Z,"86 km ESE of Kokopo, Papua New Guinea",earthquake,6.7,1.8,0.06,27,reviewed,us,us
+2019-05-17T22:24:52.461Z,45.202,124.6154,16.45,4.8,mb,,30,3.584,0.79,us,us70003mum,2025-12-22T18:10:16.356Z,"15 km W of Fuyu, China",earthquake,7.2,4.2,0.038,207,reviewed,us,us
+2019-05-17T19:05:19.114Z,7.6041,94.3069,10,5.1,mb,,53,3.528,0.88,us,usd000a22m,2025-12-22T18:09:41.740Z,"220 km NNW of Sabang, Indonesia",earthquake,7.4,1.8,0.067,72,reviewed,us,us
+2019-05-17T18:29:24.184Z,7.6875,94.4424,10,4.7,mb,,78,4.283,0.68,us,us60003rqj,2019-08-07T22:03:25.040Z,"221 km NNW of Sabang, Indonesia",earthquake,9.8,1.8,0.09,40,reviewed,us,us
+2019-05-17T16:49:05.104Z,-26.0421,70.7636,10,4.5,mb,,97,18.598,0.57,us,us60003rqd,2019-08-07T22:03:25.040Z,"Indian Ocean Triple Junction",earthquake,15.5,1.9,0.125,19,reviewed,us,us
+2019-05-17T16:21:34.782Z,7.5086,94.2948,10,4.5,mb,,129,11.786,0.99,us,us70003mmn,2019-08-07T22:03:45.040Z,"211 km NNW of Sabang, Indonesia",earthquake,12.4,1.9,0.132,17,reviewed,us,us
+2019-05-17T15:18:17.418Z,2.7063,128.7345,206.79,4.7,mb,,136,2.358,1.04,us,us70003mk2,2019-08-07T22:03:45.040Z,"134 km NE of Tobelo, Indonesia",earthquake,10.9,7.9,0.085,42,reviewed,us,us
+2019-05-17T15:14:30.444Z,7.5825,94.3969,10,4.5,mb,,158,3.448,0.87,us,us70003mk1,2019-08-07T22:03:45.040Z,"213 km NNW of Sabang, Indonesia",earthquake,11,1.9,0.135,16,reviewed,us,us
+2019-05-17T14:16:24.296Z,-19.8024,-70.2795,69.47,5,mww,,83,0.588,0.96,us,us70003mi2,2025-12-22T18:09:40.991Z,"47 km NNW of Iquique, Chile",earthquake,5.1,2.7,0.071,19,reviewed,us,us
+2019-05-17T14:00:41.509Z,27.9368,139.833,446.81,4.5,mb,,60,2.25,0.76,us,us70003mhw,2019-08-07T22:03:45.040Z,"Bonin Islands, Japan region",earthquake,8.9,7.6,0.039,197,reviewed,us,us
+2019-05-17T11:23:38.539Z,11.9015,46.0336,10,4.6,mb,,145,3.143,0.74,us,us70003mh5,2025-12-22T18:10:06.580Z,"145 km SE of Aden, Yemen",earthquake,6.9,1.9,0.085,41,reviewed,us,us
+2019-05-17T11:14:09.584Z,-59.6216,-26.5593,35,4.6,mb,,104,7.616,0.93,us,us60003rq2,2019-08-07T22:03:25.040Z,"South Sandwich Islands region",earthquake,6.1,1.9,0.084,42,reviewed,us,us
+2019-05-17T09:09:31.780Z,-20.5264,-175.7208,168.7,4.5,mb,,96,5.642,1.26,us,us70003mgt,2019-08-07T22:03:44.040Z,"86 km NW of Nuku‘alofa, Tonga",earthquake,9.6,6.1,0.071,58,reviewed,us,us
+2019-05-17T08:23:37.430Z,27.9487,84.7453,10,4.7,mb,,167,1.828,0.98,us,us70003mg6,2019-08-07T22:03:44.040Z,"42 km NE of Bharatpur, Nepal",earthquake,9.1,1.9,0.083,44,reviewed,us,us
+2019-05-17T05:27:28.234Z,-35.0632,-74.0153,10,5.2,mww,,106,1.809,0.98,us,us70003mev,2025-12-22T18:10:39.070Z,"149 km WNW of Constitución, Chile",earthquake,5.1,1.8,0.054,33,reviewed,us,us
+2019-05-17T03:27:04.095Z,-3.8197,152.8253,10,4.8,mb,,140,0.756,1.1,us,us60003rpw,2019-08-07T22:03:25.040Z,"84 km NE of Kokopo, Papua New Guinea",earthquake,8.3,2,0.168,12,reviewed,us,us
+2019-05-16T22:52:43.961Z,-4.5846,-105.7328,10,5.9,mww,,72,15.91,0.75,us,us70003mbq,2025-12-22T18:09:39.527Z,"central East Pacific Rise",earthquake,12.4,1.8,0.052,36,reviewed,us,us
+2019-05-16T22:30:55.318Z,12.0142,-89.0699,10,4.8,mb,,98,2.113,0.75,us,us70003mbd,2019-08-07T22:03:43.040Z,"151 km SSW of Puerto El Triunfo, El Salvador",earthquake,7.5,1.9,0.032,304,reviewed,us,us
+2019-05-16T16:28:37.563Z,12.5829,-87.9456,62.8,4.9,mb,,90,0.909,1.09,us,us60003rbt,2019-08-07T22:03:24.040Z,"56 km WSW of Jiquilillo, Nicaragua",earthquake,9.3,6.9,0.062,80,reviewed,us,us
+2019-05-16T16:22:17.474Z,12.6436,-87.8168,71.96,5.9,mww,,42,1.501,1.35,us,us70003m2q,2025-12-22T19:01:46.730Z,"41 km WSW of Jiquilillo, Nicaragua",earthquake,7.9,4.4,0.039,63,reviewed,us,us
+2019-05-16T14:39:02.534Z,-8.8569,112.5209,86.74,4.7,mb,,99,1.658,0.85,us,usd000a1ka,2019-08-07T22:04:01.040Z,"75 km SSW of Dampit, Indonesia",earthquake,9.2,7.4,0.102,29,reviewed,us,us
+2019-05-16T14:32:49.949Z,-17.7629,-70.076,107.03,5.1,mww,,79,0.593,1.09,us,us70003m17,2025-12-22T17:54:28.066Z,"12 km W of Palca, Peru",earthquake,7.4,4.3,0.086,13,reviewed,us,us
+2019-05-16T14:32:49.376Z,-17.8136,-70.1711,114.14,5.1,mww,,136,0.577,1.16,us,usd000a1k6,2022-08-08T13:45:15.753Z,"14 km N of Calana, Peru",earthquake,7.7,3.8,0.071,19,reviewed,us,us
+2019-05-16T13:14:40.101Z,-4.4121,152.9525,10,4.6,mb,,205,0.816,1.09,us,us60003rbi,2019-08-07T22:03:23.040Z,"76 km E of Kokopo, Papua New Guinea",earthquake,6.6,1.9,0.129,18,reviewed,us,us
+2019-05-16T12:09:44.001Z,-5.169,152.9943,10,5,mb,,152,1.276,0.88,us,us70003m0r,2019-08-07T22:03:42.040Z,"121 km SE of Kokopo, Papua New Guinea",earthquake,10.3,1.9,0.046,155,reviewed,us,us
+2019-05-16T11:46:46.903Z,46.8204,98.9818,10,4.6,mb,,82,5.149,0.86,us,us70003m0n,2019-08-07T22:03:42.040Z,"150 km WNW of Bayanhongor, Mongolia",earthquake,4.7,1.9,0.145,14,reviewed,us,us
+2019-05-16T10:17:13.726Z,-4.2792,152.8148,10,4.9,mb,,100,0.655,0.52,us,usd000a1im,2019-08-07T22:04:00.040Z,"61 km E of Kokopo, Papua New Guinea",earthquake,7.8,1.9,0.089,40,reviewed,us,us
+2019-05-16T09:37:16.343Z,-3.7678,152.1583,10,4.6,mb,,121,0.42,1.31,us,us60003rb9,2019-08-07T22:03:23.040Z,"47 km N of Rabaul, Papua New Guinea",earthquake,7.7,1.9,0.109,25,reviewed,us,us
+2019-05-16T09:29:10.944Z,-28.8191,-176.9247,35,4.6,mb,,187,11.948,0.72,us,us60003rbm,2019-08-07T22:03:23.040Z,"Kermadec Islands region",earthquake,11,2,0.164,11,reviewed,us,us
+2019-05-16T06:52:00.006Z,7.4625,94.3045,10,4.9,mb,,112,3.438,0.79,us,usd000a1hw,2019-08-07T22:03:59.040Z,"206 km NNW of Sabang, Indonesia",earthquake,2.8,1.9,0.08,49,reviewed,us,us
+2019-05-16T06:39:46.253Z,-3.7799,152.0763,10,4.5,mb,,121,0.417,0.51,us,us60003rb2,2019-08-07T22:03:22.040Z,"47 km NNW of Rabaul, Papua New Guinea",earthquake,6.2,1.9,0.09,36,reviewed,us,us
+2019-05-16T04:04:56.085Z,-2.3498,-76.8933,136.43,4.9,mb,,79,3.005,0.78,us,us70003lz2,2025-12-22T18:09:37.903Z,"134 km NNW of Alianza Cristiana, Peru",earthquake,6.1,7.3,0.033,283,reviewed,us,us
+2019-05-16T03:56:19.867Z,1.625,125.9761,48.01,4.7,mb,,95,9.064,0.79,us,us70003lz5,2019-08-07T22:03:40.040Z,"112 km E of Laikit, Laikit II (Dimembe), Indonesia",earthquake,12.7,7.6,0.089,38,reviewed,us,us
+2019-05-16T01:23:58.718Z,-5.2554,152.6305,21,5.7,mww,,25,1.155,0.82,us,us70003ly5,2025-12-22T18:10:37.859Z,"108 km SSE of Kokopo, Papua New Guinea",earthquake,6.7,1.8,0.069,20,reviewed,us,us
+2019-05-16T00:32:13.592Z,-31.456,-69.3931,105.45,5.1,mww,,20,0.612,0.89,us,us70003lxa,2025-12-22T18:09:37.257Z,"13 km S of Calingasta, Argentina",earthquake,4.9,3.2,0.052,35,reviewed,us,us
+2019-05-16T00:29:14.216Z,-60.8693,-51.3275,10,4.5,mb,,76,3.676,0.94,us,us60003rb0,2019-08-07T22:03:22.040Z,"Scotia Sea",earthquake,8.2,1.9,0.172,10,reviewed,us,us
+2019-05-16T00:02:41.874Z,-21.4314,-68.4662,123.28,4.5,mb,,84,0.808,0.76,us,us70003lx4,2019-08-07T22:03:40.040Z,"122 km NNE of Calama, Chile",earthquake,6.1,5.8,0.099,30,reviewed,us,us
+2019-05-15T20:33:33.555Z,28.1354,103.603,10,4.9,mb,,30,5.573,0.77,us,usd0009i8f,2022-08-08T13:44:32.251Z,"91 km N of Zhaotong, China",earthquake,7.7,1.9,0.042,30,reviewed,us,us
+2019-05-15T20:10:11.668Z,-29.0315,-176.6036,10,4.6,mb,,215,35.989,0.49,us,us60003r7h,2019-08-07T22:03:22.040Z,"Kermadec Islands region",earthquake,12.9,1.9,0.182,10,reviewed,us,us
+2019-05-15T19:31:43.296Z,57.4439,120.7088,10,4.6,mb,,38,6.456,0.68,us,usd0009i8e,2019-08-07T22:03:59.040Z,"159 km ENE of Chara, Russia",earthquake,3.2,1.9,0.035,250,reviewed,us,us
+2019-05-15T16:53:46.251Z,32.806,32.6513,10,4.8,mb,,49,2.222,0.83,us,us70003lna,2019-08-07T22:03:39.040Z,"162 km NNE of ‘Izbat al Burj, Egypt",earthquake,6.1,1.8,0.039,209,reviewed,us,us
+2019-05-15T15:03:44.408Z,-2.8844,126.9256,10,4.5,mb,,62,3.658,0.81,us,us70003ljx,2019-08-07T22:03:39.040Z,"166 km WNW of Ambon, Indonesia",earthquake,4.5,1.9,0.115,22,reviewed,us,us
+2019-05-15T14:56:51.595Z,9.5273,126.5649,35,4.5,mb,,124,2.629,0.57,us,us60003r79,2019-08-07T22:03:21.040Z,"49 km ENE of Cortes, Philippines",earthquake,4.6,2,0.084,41,reviewed,us,us
+2019-05-15T14:49:34.655Z,19.6342,-109.0277,10,4.6,mb,,186,4.121,1.35,us,usd000a19r,2025-12-22T18:09:36.502Z,"Revilla Gigedo Islands region",earthquake,10.3,1.9,0.061,81,reviewed,us,us
+2019-05-15T14:08:57.990Z,-28.5409,-176.7579,18.28,5.4,mww,,70,28.795,0.68,us,us70003lj3,2025-12-22T18:09:35.801Z,"Kermadec Islands region",earthquake,13.3,3.8,0.055,32,reviewed,us,us
+2019-05-15T13:28:22.980Z,4.2027,126.7047,39.15,4.6,mb,,86,3.06,0.89,us,us70003lin,2019-08-07T22:03:39.040Z,"191 km SE of Sarangani, Philippines",earthquake,7.7,6.1,0.069,63,reviewed,us,us
+2019-05-15T12:11:00.413Z,12.1472,46.162,10,5.1,mww,,31,3.303,0.72,us,us70003lhd,2025-12-22T18:09:35.046Z,"137 km SE of Zinjib?r, Yemen",earthquake,3.6,1.8,0.069,20,reviewed,us,us
+2019-05-15T10:54:42.944Z,37.8314,21.2285,10,4.6,mb,,45,0.855,0.87,us,us70003lge,2019-08-07T22:03:38.040Z,"2 km SW of Gastoúni, Greece",earthquake,5.4,1.9,0.049,125,reviewed,us,us
+2019-05-15T08:54:40.130Z,25.7331,125.6718,102.43,4.6,mb,,82,2.58,0.99,us,us70003lf8,2019-08-07T22:03:38.040Z,"109 km NNE of Hirara, Japan",earthquake,8.2,8.6,0.048,127,reviewed,us,us
+2019-05-15T07:22:16.930Z,-24.099,-67.0714,226.76,4.7,mb,,64,1.528,1.12,us,us70003le5,2019-08-07T22:03:38.040Z,"77 km W of San Antonio de los Cobres, Argentina",earthquake,9.6,12.9,0.208,7,reviewed,us,us
+2019-05-15T05:24:31.606Z,29.7216,130.7116,29,5.7,mww,,38,3.395,1.3,us,us70003ld5,2025-12-22T18:09:38.849Z,"59 km SSE of Koshima, Japan",earthquake,6.4,1.8,0.055,32,reviewed,us,us
+2019-05-15T03:45:44.465Z,20.2219,146.9149,10,4.5,mb,,154,5.068,0.57,us,us60003r6k,2019-08-07T22:03:20.040Z,"Mariana Islands region",earthquake,7.5,1.9,0.121,20,reviewed,us,us
+2019-05-15T03:14:43.229Z,-9.8596,154.3135,10,4.8,mb,,52,7.068,0.65,us,us70003lbu,2019-08-07T22:03:37.040Z,"D'Entrecasteaux Islands region",earthquake,12.1,1.9,0.068,67,reviewed,us,us
+2019-05-15T02:29:35.937Z,2.059,96.3647,10,4.5,mb,,207,1.423,0.79,us,us70003lbi,2019-08-07T22:03:36.040Z,"46 km S of Sinabang, Indonesia",earthquake,8.1,1.9,0.092,34,reviewed,us,us
+2019-05-15T01:25:40.090Z,-60.5726,-26.0946,10,4.5,mb,,152,17.609,0.88,us,us60003r6q,2019-08-07T22:03:20.040Z,"South Sandwich Islands region",earthquake,11.9,1.8,0.15,13,reviewed,us,us
+2019-05-15T00:59:59.081Z,27.5866,142.8159,10,4.7,mb,,74,0.744,0.88,us,us70003laz,2019-08-07T22:03:36.040Z,"Bonin Islands, Japan region",earthquake,8.2,1.8,0.057,94,reviewed,us,us
+2019-05-15T00:42:48.927Z,-3.1589,149.2658,10,4.7,mb,,84,2.197,0.56,us,us70003lat,2025-12-22T18:09:34.240Z,"181 km WSW of Kavieng, Papua New Guinea",earthquake,6,1.9,0.104,28,reviewed,us,us
+2019-05-15T00:33:45.948Z,-3.2352,148.9957,10,5.5,mww,,81,2.012,0.72,us,us70003lam,2025-12-22T18:15:39.256Z,"213 km WSW of Kavieng, Papua New Guinea",earthquake,7.9,1.8,0.155,4,reviewed,us,us
+2019-05-14T23:44:40.492Z,-7.425,121.1315,538.76,4.5,mb,,78,1.627,0.8,us,us60003qmq,2019-08-07T22:03:19.040Z,"150 km NNE of Ruteng, Indonesia",earthquake,7.4,8.4,0.222,6,reviewed,us,us
+2019-05-14T21:50:09.089Z,19.683,-108.8873,10,4.9,mb,,180,4.102,0.87,us,us70003l8i,2025-12-22T17:54:26.825Z,"Revilla Gigedo Islands region",earthquake,7.9,1.9,0.047,144,reviewed,us,us
+2019-05-14T20:55:26.801Z,43.8717,147.9466,39.12,5.2,mww,,54,3.871,0.92,us,us70003l7d,2025-12-22T17:55:13.541Z,"98 km E of Shikotan, Russia",earthquake,7.1,4.2,0.093,11,reviewed,us,us
+2019-05-14T20:09:33.213Z,-3.7543,151.8851,10,4.7,mb,,116,0.515,0.71,us,us70003l6p,2019-08-07T22:03:35.040Z,"58 km NNW of Rabaul, Papua New Guinea",earthquake,3.7,1.9,0.055,99,reviewed,us,us
+2019-05-14T20:01:07.028Z,-35.7036,-103.8318,10,5,mb,,150,24.289,0.74,us,us70003l67,2019-08-07T22:03:35.040Z,"southeast of Easter Island",earthquake,13.9,1.9,0.037,228,reviewed,us,us
+2019-05-14T17:51:53.943Z,-3.6971,152.6479,10,4.5,mb,,210,0.688,0.78,us,us60003qm7,2019-08-07T22:03:19.040Z,"77 km NE of Rabaul, Papua New Guinea",earthquake,5,1.9,0.132,18,reviewed,us,us
+2019-05-14T17:25:06.666Z,-4.1813,152.7625,16.23,4.5,mb,,101,0.597,0.97,us,us60003qn0,2019-08-07T22:03:19.040Z,"57 km ENE of Kokopo, Papua New Guinea",earthquake,4.9,5.6,0.132,19,reviewed,us,us
+2019-05-14T16:14:29.351Z,12.5013,-87.036,151.77,4.5,mb,,131,0.194,0.92,us,us70003l2h,2019-08-07T22:03:35.040Z,"7 km SW of Posoltega, Nicaragua",earthquake,6.8,3.2,0.054,101,reviewed,us,us
+2019-05-14T16:06:29.437Z,-4.1531,151.8585,10.03,4.5,mb,,100,0.306,0.32,us,us60003qm2,2019-08-07T22:03:18.040Z,"34 km W of Rabaul, Papua New Guinea",earthquake,6.6,2.5,0.14,15,reviewed,us,us
+2019-05-14T15:37:11.147Z,-4.1894,152.827,10,4.7,mb,,101,0.661,0.92,us,us60003qmu,2019-08-07T22:03:19.040Z,"64 km ENE of Kokopo, Papua New Guinea",earthquake,6.8,1.9,0.11,25,reviewed,us,us
+2019-05-14T14:56:12.772Z,-4.804,153.0517,10,4.5,mb,,194,1.074,0.66,us,us60003qlz,2019-08-07T22:03:18.040Z,"100 km ESE of Kokopo, Papua New Guinea",earthquake,10.4,1.9,0.15,13,reviewed,us,us
+2019-05-14T14:54:17.529Z,-4.0877,152.55,10,4.6,mb,,127,0.398,0.54,us,us60003qme,2019-08-07T22:03:19.040Z,"42 km NE of Kokopo, Papua New Guinea",earthquake,6.6,1.7,0.123,20,reviewed,us,us
+2019-05-14T14:36:34.481Z,-3.7803,152.0114,12.09,5,mb,,93,0.435,1.1,us,us70003l0z,2019-08-07T22:03:35.040Z,"49 km NNW of Rabaul, Papua New Guinea",earthquake,6.2,4.8,0.047,148,reviewed,us,us
+2019-05-14T14:33:15.848Z,-3.7583,152.4881,10,4.8,mb,,97,0.538,0.64,us,us60003qly,2019-08-07T22:03:18.040Z,"60 km NE of Rabaul, Papua New Guinea",earthquake,5.6,1.9,0.16,18,reviewed,us,us
+2019-05-14T14:30:45.918Z,-3.9688,152.8493,10,4.8,mb,,84,0.718,0.89,us,us60003qlv,2019-08-07T22:03:18.040Z,"76 km ENE of Kokopo, Papua New Guinea",earthquake,3.7,1.9,0.196,11,reviewed,us,us
+2019-05-14T14:25:05.716Z,-4.2919,152.9489,10,4.7,mb,,131,0.789,0.43,us,us60003qlx,2019-08-07T22:03:18.040Z,"75 km E of Kokopo, Papua New Guinea",earthquake,6.2,1.3,0.114,23,reviewed,us,us
+2019-05-14T14:04:38.526Z,-17.5789,167.8864,10.72,4.5,mb,,147,4.671,0.36,us,us60003qlr,2019-08-07T22:03:18.040Z,"48 km WNW of Port-Vila, Vanuatu",earthquake,11.9,7,0.163,11,reviewed,us,us
+2019-05-14T14:01:18.186Z,-4.2329,152.5772,10,4.5,mb,,153,0.414,0.64,us,us60003qls,2019-08-07T22:03:18.040Z,"36 km ENE of Kokopo, Papua New Guinea",earthquake,7.2,1.9,0.171,10,reviewed,us,us
+2019-05-14T13:38:20.687Z,-4.21,152.6618,10,5,mb,,49,0.497,1.24,us,us70003l05,2022-08-08T13:42:26.191Z,"46 km ENE of Kokopo, Papua New Guinea",earthquake,6.3,1.7,0.077,54,reviewed,us,us
+2019-05-14T13:31:57.211Z,-3.786,152.5753,10,4.5,mb,,147,0.575,0.59,us,us60003qn6,2019-08-07T22:03:20.040Z,"64 km NE of Rabaul, Papua New Guinea",earthquake,7.6,2,0.243,5,reviewed,us,us
+2019-05-14T13:27:11.648Z,-4.6009,152.5182,10,4.5,mb,,120,0.539,0.49,us,us60003qm4,2019-08-07T22:03:19.040Z,"39 km SE of Kokopo, Papua New Guinea",earthquake,4.9,1.9,0.205,7,reviewed,us,us
+2019-05-14T13:26:06.378Z,-4.1347,152.2903,10,4.8,mb,,157,0.138,0.66,us,us60003qn1,2019-08-07T22:03:19.040Z,"15 km ENE of Rabaul, Papua New Guinea",earthquake,7.4,1.9,0.391,8,reviewed,us,us
+2019-05-14T13:17:08.714Z,-3.8404,152.5247,10,4.7,mb,,179,0.501,0.26,us,us60003qlk,2019-08-07T22:03:18.040Z,"56 km NE of Rabaul, Papua New Guinea",earthquake,9.1,2,0.319,5,reviewed,us,us
+2019-05-14T13:13:49.884Z,-4.0079,151.6778,10,4.9,mb,,88,0.517,0.59,us,us60003qlm,2019-08-07T22:03:18.040Z,"57 km WNW of Rabaul, Papua New Guinea",earthquake,4.6,1.8,0.177,16,reviewed,us,us
+2019-05-14T12:58:25.939Z,-4.051,152.5967,10,7.6,mww,,16,0.453,1,us,us70003kyy,2025-12-22T18:09:33.553Z,"48 km NE of Kokopo, Papua New Guinea",earthquake,3.8,1.6,0.046,45,reviewed,us,us
+2019-05-14T11:16:36.968Z,-39.4368,178.3629,10,5.1,mww,,73,1.353,0.99,us,us70003kxm,2025-12-22T18:09:32.693Z,"92 km SSE of Gisborne, New Zealand",earthquake,5.1,1.8,0.078,16,reviewed,us,us
+2019-05-14T09:48:31.942Z,47.6033,86.586,10,4.5,mb,,136,3.038,0.7,us,us70003kxa,2019-08-07T22:03:34.040Z,"119 km WSW of Altay, China",earthquake,9.3,1.9,0.072,57,reviewed,us,us
+2019-05-14T09:30:46.907Z,27.3483,142.9189,10,4.7,mb,,142,0.7,0.89,us,us70003kx1,2019-08-07T22:03:34.040Z,"Bonin Islands, Japan region",earthquake,7.5,1.9,0.055,101,reviewed,us,us
+2019-05-14T00:20:38.406Z,-12.8392,45.4533,10,5,mww,,39,6.376,0.71,us,us70003krt,2019-08-07T22:03:33.040Z,"19 km ESE of Pamandzi, Mayotte",earthquake,8.5,1.8,0.11,8,reviewed,us,us
+2019-05-13T23:23:45.035Z,-51.5688,139.298,10,4.9,mb,,76,14.666,0.87,us,us70003krl,2025-12-22T18:09:31.937Z,"western Indian-Antarctic Ridge",earthquake,14.7,1.9,0.126,20,reviewed,us,us
+2019-05-13T21:27:32.114Z,37.6421,21.1564,10,4.5,mb,,94,0.767,1.02,us,us70003knu,2019-08-01T17:15:17.040Z,"21 km SW of Kardamás, Greece",earthquake,2.4,1.9,0.069,61,reviewed,us,us
+2019-05-13T19:03:40.384Z,13.8279,-92.7709,10,4.5,mb,,173,1.18,1.28,us,us70003kiy,2019-08-01T17:15:17.040Z,"97 km SW of Ocós, Guatemala",earthquake,6.1,2,0.044,152,reviewed,us,us
+2019-05-13T18:00:19.422Z,0.6489,-78.0096,15.17,4.6,mb,,92,0.601,0.92,us,us70003khl,2019-08-01T17:15:17.040Z,"8 km WNW of El Ángel, Ecuador",earthquake,5,1.9,0.039,197,reviewed,us,us
+2019-05-13T16:57:16.605Z,37.6753,21.267,10,4.9,mb,,45,0.721,0.68,us,us70003kgm,2019-08-01T17:15:17.040Z,"12 km SSW of Kardamás, Greece",earthquake,5.2,1.8,0.039,211,reviewed,us,us
+2019-05-13T16:53:01.112Z,-2.9911,130.372,10,4.8,mww,,61,1.875,0.6,us,us70003kgl,2019-08-01T17:15:17.040Z,"165 km ENE of Amahai, Indonesia",earthquake,6.8,1.9,0.083,14,reviewed,us,us
+2019-05-13T16:41:26.250Z,-23.2739,-179.0795,412.84,4.5,mb,,107,6.122,0.78,us,us70003kgf,2019-08-01T17:15:17.040Z,"south of the Fiji Islands",earthquake,12.1,8.2,0.062,77,reviewed,us,us
+2019-05-13T16:01:05.521Z,-20.6791,169.3292,35,4.6,mb,,179,2.602,0.55,us,us70003p0n,2019-08-01T17:15:24.040Z,"126 km S of Isangel, Vanuatu",earthquake,15.8,1.9,0.193,8,reviewed,us,us
+2019-05-13T15:31:27.988Z,37.6494,21.2205,10,4.5,mb,,97,1.626,0.75,us,us70003kf8,2019-08-01T17:15:17.040Z,"16 km SW of Kardamás, Greece",earthquake,4.3,1.9,0.093,34,reviewed,us,us
+2019-05-13T12:54:20.722Z,-6.3928,150.9821,10,4.9,mww,,42,2.483,0.96,us,us70003kdc,2025-12-22T18:09:31.128Z,"131 km SE of Kimbe, Papua New Guinea",earthquake,6.9,1.3,0.117,7,reviewed,us,us
+2019-05-13T12:41:53.105Z,-14.0399,-74.4259,80.13,5,mb,,131,3.115,1,us,us70003kct,2025-12-22T18:09:30.239Z,"16 km SW of Sacsamarca, Peru",earthquake,7.8,4.5,0.039,214,reviewed,us,us
+2019-05-13T12:24:36.421Z,-6.2922,154.2395,10,4.6,mb,,225,2.937,0.77,us,us70003p0m,2019-08-01T17:15:24.040Z,"137 km W of Panguna, Papua New Guinea",earthquake,13.8,2,0.165,11,reviewed,us,us
+2019-05-13T12:01:10.894Z,-23.3599,-174.7275,10,5.2,mb,,43,6.181,1.38,us,us70003kcb,2025-12-22T18:19:24.284Z,"225 km S of ‘Ohonua, Tonga",earthquake,9.7,1.8,0.031,336,reviewed,us,us
+2019-05-13T11:38:14.256Z,-23.8999,-179.5676,501.84,4.7,mb,,116,6.515,0.78,us,us70003kc7,2019-08-01T17:15:16.040Z,"south of the Fiji Islands",earthquake,12.9,7.8,0.078,50,reviewed,us,us
+2019-05-13T10:53:20.047Z,5.3296,125.6437,167.14,4.6,mb,,82,1.729,1.06,us,us70003kbs,2019-08-01T17:15:16.040Z,"21 km ESE of Sarangani, Philippines",earthquake,8.2,7.6,0.107,26,reviewed,us,us
+2019-05-13T09:59:35.733Z,37.212,141.2367,10,4.6,mb,,138,0.746,0.96,us,us70003kbd,2022-08-08T13:39:39.272Z,"36 km ENE of Iwaki, Japan",earthquake,5.8,1.9,0.046,140,reviewed,us,us
+2019-05-13T07:10:31.700Z,-12.1597,-74.8826,89.72,5.2,mww,,39,1.924,0.79,us,us70003k8m,2025-12-22T18:09:29.560Z,"11 km WNW of Salcabamba, Peru",earthquake,6.5,2.7,0.047,43,reviewed,us,us
+2019-05-13T05:01:50.113Z,30.4352,143.1814,10,4.9,mb,,70,3.44,0.75,us,us70003k7k,2019-08-01T17:15:16.040Z,"Izu Islands, Japan region",earthquake,8.3,1.9,0.033,288,reviewed,us,us
+2019-05-13T03:59:42.719Z,5.6675,125.7266,140.47,4.5,mb,,55,1.4,0.9,us,us70003k75,2019-08-01T17:15:16.040Z,"Mindanao, Philippines",earthquake,8.5,5.6,0.059,85,reviewed,us,us
+2019-05-13T03:48:48.321Z,-24.5773,-115.5611,10,4.6,mb,,158,39.455,1.13,us,us70003p06,2019-08-01T17:15:24.040Z,"southern East Pacific Rise",earthquake,13.3,1.9,0.132,17,reviewed,us,us
+2019-05-13T03:20:27.907Z,-4.0049,142.2528,120.53,4.7,mb,,48,2.14,0.76,us,us70003k6v,2019-08-01T17:15:15.040Z,"67 km WNW of Ambunti, Papua New Guinea",earthquake,8.8,5.8,0.045,149,reviewed,us,us
+2019-05-13T02:58:47.346Z,25.5854,141.4223,74.82,4.5,mb,,100,1.652,0.84,us,us70003k6n,2019-08-01T17:15:15.040Z,"Volcano Islands, Japan region",earthquake,10.5,5.7,0.05,117,reviewed,us,us
+2019-05-13T02:11:05.043Z,-32.9308,-178.8633,35,5.1,mb,,85,27.244,0.64,us,us70003k6k,2019-08-01T17:15:15.040Z,"south of the Kermadec Islands",earthquake,12.3,1.9,0.104,30,reviewed,us,us
+2019-05-13T01:01:53.932Z,9.6696,-84.33,40.73,4.5,mb,,149,0.328,0.85,us,us70003k5w,2019-08-01T17:15:15.040Z,"13 km SW of Tejar, Costa Rica",earthquake,6.8,7.5,0.059,84,reviewed,us,us
+2019-05-13T00:43:33.365Z,79.4127,123.9058,10,5.4,mww,,20,7.916,0.72,us,us70003k5r,2025-12-22T17:55:56.814Z,"east of Severnaya Zemlya",earthquake,7,1.8,0.039,62,reviewed,us,us
+2019-05-12T22:55:31.051Z,6.5626,126.9891,31.83,4.5,mb,,93,1.488,0.58,us,us70003nk4,2019-08-01T17:15:24.040Z,"79 km SE of Lukatan, Philippines",earthquake,8,6.1,0.144,14,reviewed,us,us
+2019-05-12T22:45:53.359Z,-7.9389,107.6706,47.15,4.5,mb,,59,2.825,0.84,us,us70003nk5,2019-08-01T17:15:24.040Z,"81 km SW of Singaparna, Indonesia",earthquake,5.1,7.8,0.156,12,reviewed,us,us
+2019-05-12T22:33:48.001Z,-34.1458,179.6742,70.33,4.5,mb,,152,4.961,0.8,us,us70003njy,2019-08-01T17:15:24.040Z,"south of the Kermadec Islands",earthquake,14.3,10.6,0.172,10,reviewed,us,us
+2019-05-12T21:57:11.646Z,-24.9166,-179.878,486.06,4.6,mb,,113,7.392,0.72,us,us70003njx,2019-08-01T17:15:24.040Z,"south of the Fiji Islands",earthquake,9.1,8.7,0.1,30,reviewed,us,us
+2019-05-12T21:52:10.778Z,-17.6393,-69.504,158.32,4.5,mb,,104,0.054,0.96,us,us70003k4p,2019-08-01T17:15:15.040Z,"50 km ENE of Palca, Peru",earthquake,4.1,6.8,0.105,27,reviewed,us,us
+2019-05-12T21:17:14.066Z,-5.8349,151.0883,35,5,mb,,76,1.952,0.66,us,us70003k4j,2019-08-01T17:15:15.040Z,"109 km ESE of Kimbe, Papua New Guinea",earthquake,9.2,1.9,0.078,53,reviewed,us,us
+2019-05-12T21:11:39.319Z,14.8677,-45.035,10,4.8,mb,,66,12.255,0.72,us,us70003k4c,2019-08-01T17:15:14.040Z,"northern Mid-Atlantic Ridge",earthquake,10.7,1.9,0.038,209,reviewed,us,us
+2019-05-12T21:08:30.417Z,-11.8972,165.442,10,4.9,mb,,169,5.927,0.53,us,us70003k4f,2019-08-01T17:15:15.040Z,"135 km SSW of Lata, Solomon Islands",earthquake,14.8,2,0.051,123,reviewed,us,us
+2019-05-12T19:24:50.373Z,8.625,-82.8298,19,6,mww,,53,0.218,1.09,us,us70003k3p,2025-12-22T19:01:45.474Z,"1 km W of Breñón, Panama",earthquake,5,1.7,0.036,75,reviewed,us,us
+2019-05-12T18:45:48.330Z,-1.052,-13.056,11,4.97,mw,,,,,iscgem,iscgem616310442,2025-12-22T18:15:38.365Z,"north of Ascension Island",earthquake,,0.6,0.1,,reviewed,iscgem,iscgem
+2019-05-12T17:08:42.980Z,-15.6525,167.0636,35,4.7,mb,,83,6.412,1.12,us,us70003njs,2019-08-01T17:15:24.040Z,"18 km SW of Luganville, Vanuatu",earthquake,13.6,2,0.147,14,reviewed,us,us
+2019-05-12T15:25:40.404Z,-11.9894,165.4604,10,5.1,mb,,75,5.981,0.78,us,us70003k28,2019-08-01T17:15:14.040Z,"144 km SSW of Lata, Solomon Islands",earthquake,11.3,1.9,0.037,240,reviewed,us,us
+2019-05-12T15:01:01.234Z,-53.4092,23.8907,10,4.6,mb,,112,20.203,0.33,us,us70003njk,2019-08-01T17:15:23.040Z,"south of Africa",earthquake,15.5,1.9,0.132,17,reviewed,us,us
+2019-05-12T14:56:04.944Z,-27.6723,-176.5124,10,4.9,mb,,109,10.474,0.73,us,us70003njl,2019-08-01T17:15:23.040Z,"Kermadec Islands region",earthquake,12.8,1.9,0.187,12,reviewed,us,us
+2019-05-12T12:52:51.703Z,-56.1306,-26.5017,35,4.5,mb,,88,6.009,0.38,us,us70003njp,2019-08-01T17:15:24.040Z,"South Sandwich Islands region",earthquake,12.7,1.9,0.113,23,reviewed,us,us
+2019-05-12T10:00:01.281Z,19.2585,121.0519,10,4.7,mb,,105,3.541,1,us,us70003k0v,2019-08-01T17:15:13.040Z,"72 km N of Claveria, Philippines",earthquake,3.7,1.9,0.066,70,reviewed,us,us
+2019-05-12T08:59:54.662Z,19.4101,121.0201,30.44,5.4,mww,,46,3.391,0.9,us,us70003k0h,2025-12-22T18:09:28.881Z,"89 km N of Claveria, Philippines",earthquake,7,4.3,0.048,41,reviewed,us,us
+2019-05-12T08:51:41.504Z,-6.5488,104.6291,35,5,mb,,78,2.738,1.04,us,us70003k07,2019-08-01T17:15:13.040Z,"134 km W of Labuan, Indonesia",earthquake,6.9,2,0.064,78,reviewed,us,us
+2019-05-12T08:18:38.163Z,15.4758,-78.145,10,4.5,mb,,36,2.796,1.08,us,us70003jzx,2021-11-05T07:51:02.085Z,"271 km SSW of Rocky Point, Jamaica",earthquake,7.2,1.9,0.041,175,reviewed,us,us
+2019-05-12T07:28:08.579Z,3.9341,-73.9292,10,4.5,mb,,65,0.985,1.14,us,us70003jzm,2019-08-01T17:15:13.040Z,"18 km NNW of Cubarral, Colombia",earthquake,5.7,1.9,0.087,39,reviewed,us,us
+2019-05-12T06:07:45.616Z,32.7081,132.3075,38.84,4.7,mb,,101,1.273,0.55,us,us70003jzi,2019-08-01T17:15:13.040Z,"46 km SE of Saiki, Japan",earthquake,7.6,8.8,0.092,36,reviewed,us,us
+2019-05-12T02:47:44.636Z,-17.838,-178.5957,567.38,4.6,mb,,80,3.194,1.2,us,us70003jxr,2019-08-01T17:15:13.040Z,"222 km E of Levuka, Fiji",earthquake,12.1,7,0.028,386,reviewed,us,us
+2019-05-12T01:58:39.265Z,4.6632,-82.7798,10,4.7,mb,,141,3.761,1.31,us,us70003jxc,2025-12-22T18:09:28.232Z,"south of Panama",earthquake,9.1,1.9,0.074,55,reviewed,us,us
+2019-05-11T23:43:42.029Z,0.5778,122.3185,112.67,4.6,mb,,54,1.625,1.24,us,us70003jx1,2019-08-01T17:15:12.040Z,"82 km W of Gorontalo, Indonesia",earthquake,6.6,7.5,0.089,38,reviewed,us,us
+2019-05-11T20:13:01.521Z,-6.053,149.3607,68.56,5,mww,,52,3.348,0.57,us,us70003jvq,2025-12-22T17:54:25.577Z,"26 km NW of Kandrian, Papua New Guinea",earthquake,7.3,6.6,0.11,8,reviewed,us,us
+2019-05-11T18:51:01.960Z,28.8684,81.5715,31.28,4.5,mb,,82,4.703,0.74,us,us70003jv2,2019-08-01T17:15:11.040Z,"13 km W of Dailekh, Nepal",earthquake,7.7,3.8,0.062,77,reviewed,us,us
+2019-05-11T17:20:41.649Z,-1.6646,99.941,45.43,4.5,mb,,102,2.262,1.21,us,us70003jul,2019-08-01T17:15:11.040Z,"91 km SSW of Padang, Indonesia",earthquake,7.9,6.7,0.121,21,reviewed,us,us
+2019-05-11T16:06:16.459Z,-34.6032,179.7741,86,5.5,mww,,69,16.861,0.88,us,us70003jtm,2025-12-22T18:09:27.499Z,"south of the Kermadec Islands",earthquake,13.2,1.9,0.06,27,reviewed,us,us
+2019-05-11T13:32:43.654Z,-4.9878,133.9785,10,4.7,mb,,170,2.683,0.88,us,us70003jsx,2019-08-01T17:15:10.040Z,"153 km ENE of Tual, Indonesia",earthquake,10.5,1.8,0.158,12,reviewed,us,us
+2019-05-11T12:49:22.277Z,-12.1145,166.0092,10,4.6,mb,,121,9.91,0.53,us,us70003mm6,2019-08-01T17:15:22.040Z,"155 km S of Lata, Solomon Islands",earthquake,11.4,1.9,0.125,19,reviewed,us,us
+2019-05-11T10:28:59.929Z,34.9557,45.7333,10,5.2,mww,,50,0.161,0.7,us,us70003jrw,2025-12-22T18:09:26.851Z,"33 km SW of ?alabja, Iraq",earthquake,8.4,1.9,0.066,22,reviewed,us,us
+2019-05-11T05:23:23.537Z,-30.2975,-179.8741,366.72,4.5,mb,,118,7.402,0.47,us,us70003jp1,2019-08-01T17:15:10.040Z,"Kermadec Islands region",earthquake,13.7,6.8,0.104,27,reviewed,us,us
+2019-05-11T05:04:21.959Z,-21.7625,168.9003,10,4.9,mb,,93,1.591,0.77,us,us70003jnv,2025-12-22T18:09:26.029Z,"108 km ESE of Tadine, New Caledonia",earthquake,7.2,1.8,0.085,44,reviewed,us,us
+2019-05-11T01:30:23.985Z,-1.8217,122.5925,10,4.6,mb,,106,0.795,0.74,us,us70003jm9,2019-08-01T17:15:09.040Z,"98 km SSW of Luwuk, Indonesia",earthquake,6.2,1.9,0.173,10,reviewed,us,us
+2019-05-11T00:48:52.245Z,29.9776,142.4918,10,4.5,mb,,132,2.884,0.81,us,us70003mlt,2019-08-01T17:15:22.040Z,"Izu Islands, Japan region",earthquake,9.5,1.9,0.124,19,reviewed,us,us
+2019-05-10T23:59:41.068Z,32.6908,132.3375,35,4.8,mww,,36,1.302,0.77,us,us70003jl5,2019-08-01T17:15:09.040Z,"45 km SW of Sukumo, Japan",earthquake,5.7,1.9,0.086,13,reviewed,us,us
+2019-05-10T23:05:52.574Z,8.9094,126.5839,35,4.7,mb,,147,2.081,0.66,us,us70003mlg,2019-08-01T17:15:22.040Z,"30 km E of Aras-asan, Philippines",earthquake,12,2,0.092,36,reviewed,us,us
+2019-05-10T22:56:47.225Z,-24.5987,179.7566,517.54,4.5,mb,,193,7.002,0.68,us,us70003mlf,2019-08-01T17:15:22.040Z,"south of the Fiji Islands",earthquake,13.2,10.5,0.121,20,reviewed,us,us
+2019-05-10T18:27:37.040Z,-15.3407,167.723,117.21,4.9,mb,,86,6.803,0.82,us,us70003mlh,2019-08-01T17:15:22.040Z,"63 km ENE of Luganville, Vanuatu",earthquake,11.2,6,0.076,55,reviewed,us,us
+2019-05-10T18:10:11.128Z,-7.0346,104.3782,10,4.6,mb,,161,3.01,1.19,us,us70003ml9,2019-08-01T17:15:22.040Z,"176 km WSW of Labuan, Indonesia",earthquake,7.9,1.9,0.128,19,reviewed,us,us
+2019-05-10T14:53:05.377Z,-12.0233,165.4625,10,5,mww,,62,10.036,1.01,us,us70003ja2,2025-12-22T18:09:25.243Z,"148 km SSW of Lata, Solomon Islands",earthquake,7.1,1.6,0.089,12,reviewed,us,us
+2019-05-10T14:05:44.709Z,-23.9898,-179.6118,530.25,4.6,mb,,109,6.585,0.72,us,us70003j9p,2019-08-01T17:15:09.040Z,"south of the Fiji Islands",earthquake,6.4,6.6,0.051,115,reviewed,us,us
+2019-05-10T11:40:32.697Z,31.7411,131.7783,10,4.9,mb,,71,1.576,0.98,us,us70003j8n,2025-12-22T18:09:24.385Z,"39 km ESE of Miyazaki, Japan",earthquake,7.1,1.9,0.038,222,reviewed,us,us
+2019-05-10T08:44:53.554Z,-19.74,169.1328,105,5.8,mww,,45,3.263,0.69,us,us70003j7l,2025-12-22T18:09:23.599Z,"26 km SW of Isangel, Vanuatu",earthquake,7.1,1.9,0.043,52,reviewed,us,us
+2019-05-10T06:41:04.658Z,-28.5343,-176.8148,10,4.8,mb,,117,11.201,0.7,us,us70003mkx,2019-08-01T17:15:22.040Z,"Kermadec Islands region",earthquake,5.1,1.9,0.097,33,reviewed,us,us
+2019-05-10T05:46:42.369Z,-23.8404,-63.8171,35.2,4.7,mb,,40,4.103,0.85,us,us70003j6v,2019-08-01T17:15:08.040Z,"51 km ENE of Palma Sola, Argentina",earthquake,5.2,5.9,0.067,68,reviewed,us,us
+2019-05-10T05:14:02.058Z,-36.7603,-93.9003,10,4.5,mb,,226,12.713,0.65,us,us70003mku,2019-08-01T17:15:21.040Z,"West Chile Rise",earthquake,7.3,2,0.091,35,reviewed,us,us
+2019-05-10T04:53:48.007Z,31.4099,131.6633,10,4.6,mb,,118,1.835,1.08,us,us70003j6g,2019-08-01T17:15:08.040Z,"Kyushu, Japan",earthquake,7.4,1.9,0.07,60,reviewed,us,us
+2019-05-10T03:43:17.634Z,-28.5642,-177.0228,10,5,mb,,133,11.077,0.98,us,us70003mks,2019-08-01T17:15:21.040Z,"Kermadec Islands region",earthquake,15.7,1.9,0.157,13,reviewed,us,us
+2019-05-10T03:38:29.805Z,-10.2394,161.5277,77.57,4.6,mb,,101,1.748,0.8,us,us70003mkt,2019-08-01T17:15:21.040Z,"49 km WNW of Kirakira, Solomon Islands",earthquake,11.6,7.8,0.065,71,reviewed,us,us
+2019-05-10T03:31:37.180Z,-28.9792,-176.5941,10,4.9,mb,,133,11.661,1.16,us,us70003mkw,2019-08-01T17:15:22.040Z,"Kermadec Islands region",earthquake,13.4,1.9,0.187,10,reviewed,us,us
+2019-05-10T03:23:33.007Z,-28.6675,-176.7791,10,5.7,mww,,76,11.107,1.03,us,us70003j5p,2025-12-22T18:10:53.588Z,"Kermadec Islands region",earthquake,10,1.8,0.06,27,reviewed,us,us
+2019-05-10T00:32:25.362Z,2.2111,127.086,90.83,4.5,mb,,235,1.457,0.54,us,us70003mkp,2019-08-01T17:15:21.040Z,"115 km WNW of Tobelo, Indonesia",earthquake,7,16.8,0.242,5,reviewed,us,us
+2019-05-10T00:07:34.725Z,31.6869,131.7848,10,5.1,mb,,59,1.626,0.6,us,us70003j4s,2019-08-01T17:15:08.040Z,"40 km ENE of Nichinan, Japan",earthquake,6.2,1.8,0.031,339,reviewed,us,us
+2019-05-09T23:48:42.779Z,31.7772,131.8483,22,6.2,mww,,17,1.575,0.67,us,us70003j46,2025-12-22T18:01:02.170Z,"43 km ESE of Miyazaki, Japan",earthquake,5,1.8,0.055,32,reviewed,us,us
+2019-05-09T23:06:50.760Z,-17.0383,-174.0031,93.61,5.2,mb,,51,4.375,0.66,us,us70003j3p,2025-12-22T18:09:22.737Z,"121 km S of Hihifo, Tonga",earthquake,8.1,4.8,0.025,540,reviewed,us,us
+2019-05-09T22:43:23.033Z,31.8013,131.8869,22,5.6,mww,,24,1.572,0.73,us,us70003j3g,2025-12-22T18:09:22.075Z,"46 km ESE of Miyazaki, Japan",earthquake,6.1,1.8,0.057,30,reviewed,us,us
+2019-05-09T22:21:39.400Z,-21.2067,-70.0716,50.13,4.5,mwr,,160,0.569,0.54,us,us70003j37,2019-08-01T17:15:07.040Z,"98 km N of Tocopilla, Chile",earthquake,3.7,12.4,,,reviewed,us,guc
+2019-05-09T21:46:45.102Z,-8.4269,150.0732,77.86,4.9,mb,,86,3.038,0.56,us,us70003j2y,2019-08-01T17:15:07.040Z,"206 km E of Popondetta, Papua New Guinea",earthquake,10.3,6.4,0.047,145,reviewed,us,us
+2019-05-09T21:37:13.908Z,49.7139,155.8933,42.71,5.2,mww,,55,3.582,0.65,us,us70003j2t,2025-12-22T18:09:21.424Z,"108 km S of Severo-Kuril’sk, Russia",earthquake,7.6,4.5,0.083,14,reviewed,us,us
+2019-05-09T19:15:57.206Z,45.125,80.4968,10,4.5,mb,,58,1.974,0.88,us,us70003j0b,2019-08-01T17:15:07.040Z,"55 km SE of Sarkand, Kazakhstan",earthquake,4.9,1.8,0.078,49,reviewed,us,us
+2019-05-09T18:35:10.494Z,-26.621,-179.8907,452.08,4.6,mb,,128,11.015,0.97,us,us70003mjh,2019-08-01T17:15:21.040Z,"south of the Fiji Islands",earthquake,14.6,9.2,0.078,49,reviewed,us,us
+2019-05-09T18:23:59.669Z,13.9108,-92.6577,10,4.7,mb,,134,1.061,1.09,us,us70003izk,2019-08-01T17:15:07.040Z,"83 km SW of Ocós, Guatemala",earthquake,5.8,1.9,0.03,347,reviewed,us,us
+2019-05-09T17:23:23.993Z,11.8233,-86.5256,87.43,4.5,mb,,129,0.381,0.92,us,us70003iy3,2019-08-01T17:15:07.040Z,"4 km NNW of Masachapa, Nicaragua",earthquake,5.9,4.8,0.044,152,reviewed,us,us
+2019-05-09T12:15:22.105Z,-10.2893,161.1767,45.3,4.9,mb,,105,1.477,0.58,us,us70003iss,2019-08-01T17:15:07.040Z,"83 km WNW of Kirakira, Solomon Islands",earthquake,11.2,7.7,0.065,73,reviewed,us,us
+2019-05-09T06:44:21.527Z,-17.6051,-173.6839,35,4.6,mb,,191,3.856,0.38,us,us70003mj0,2019-08-01T17:15:21.040Z,"119 km NNE of Neiafu, Tonga",earthquake,11.6,2,0.136,16,reviewed,us,us
+2019-05-09T04:44:16.591Z,-23.9461,-179.7733,525.06,4.5,mb,,124,6.496,0.48,us,us70003ipu,2019-08-01T17:15:06.040Z,"south of the Fiji Islands",earthquake,14.6,9.3,0.06,82,reviewed,us,us
+2019-05-09T03:36:58.940Z,-6.5558,129.9731,124.66,4.7,mb,,97,1.933,0.57,us,us70003miu,2019-08-01T17:15:20.040Z,"Banda Sea",earthquake,7.8,8.2,0.224,6,reviewed,us,us
+2019-05-09T00:39:42.369Z,8.8423,126.9943,10,4.5,mb,,143,2.25,0.66,us,us70003mir,2019-08-01T17:15:20.040Z,"75 km E of Aras-asan, Philippines",earthquake,6.6,1.9,0.145,14,reviewed,us,us
+2019-05-08T20:06:10.284Z,-20.1489,-178.1185,566.8,4.7,mb,,121,4.341,1.26,us,us70003m4e,2019-08-01T17:15:20.040Z,"Fiji region",earthquake,12,8.3,0.121,21,reviewed,us,us
+2019-05-08T19:06:00.031Z,6.2987,127.0136,107.99,4.8,mb,,117,1.617,0.98,us,us70003ij5,2019-08-01T17:15:06.040Z,"92 km E of Pondaguitan, Philippines",earthquake,9.6,8.7,0.084,44,reviewed,us,us
+2019-05-08T18:04:26.458Z,8.9937,126.6271,39.78,4.6,mb,,136,2.175,0.83,us,us70003iig,2019-08-01T17:15:06.040Z,"36 km ENE of Aras-asan, Philippines",earthquake,7,8.8,0.119,21,reviewed,us,us
+2019-05-08T16:58:55.127Z,-6.5912,154.8433,10,5,mb,,63,3.577,0.94,us,us70003iha,2019-08-01T17:15:05.040Z,"77 km WSW of Panguna, Papua New Guinea",earthquake,8.1,1.8,0.074,59,reviewed,us,us
+2019-05-08T14:57:00.132Z,-19.0639,167.5072,10,5.2,mb,,75,3.154,0.88,us,us70003ic7,2025-12-22T17:54:22.443Z,"169 km SSW of Port-Vila, Vanuatu",earthquake,8.7,1.8,0.094,37,reviewed,us,us
+2019-05-08T13:47:19.701Z,-15.7761,-75.0959,15.34,5.7,mww,,131,4.13,0.73,us,us70003ib5,2025-12-22T18:09:15.099Z,"46 km S of San Juan, Peru",earthquake,6.6,3,0.048,42,reviewed,us,us
+2019-05-08T12:15:16.781Z,-1.7853,122.6272,10,4.7,mb,,49,0.752,0.97,us,us70003ia5,2019-08-01T17:15:04.040Z,"93 km S of Luwuk, Indonesia",earthquake,3.5,1.9,0.096,33,reviewed,us,us
+2019-05-08T07:38:35.670Z,-17.6383,-173.2789,89.59,4.7,mb,,133,3.489,1.28,us,us70003i85,2019-08-01T17:15:04.040Z,"134 km NNE of Neiafu, Tonga",earthquake,12.9,8.2,0.113,24,reviewed,us,us
+2019-05-08T05:34:33.780Z,8.8696,126.5725,42.29,4.7,mb,,119,2.041,0.76,us,us70003i7p,2019-08-01T17:15:04.040Z,"28 km E of Aras-asan, Philippines",earthquake,6.3,8.4,0.079,49,reviewed,us,us
+2019-05-08T03:01:08.020Z,11.6594,125.4688,76.41,4.6,mb,,111,5.042,0.42,us,us70003i6i,2025-12-22T18:09:14.333Z,"2 km ENE of Maypangdan, Philippines",earthquake,11.1,7.4,0.067,67,reviewed,us,us
+2019-05-08T01:42:41.034Z,-19.9981,169.564,97.41,4.7,mb,,112,3.266,0.96,us,us70003i5u,2019-08-01T17:15:04.040Z,"58 km SSE of Isangel, Vanuatu",earthquake,10.8,6.1,0.102,29,reviewed,us,us
+2019-05-08T00:20:01.575Z,40.0432,142.0574,55.79,4.6,mb,,142,1.063,0.88,us,us70003i5b,2019-08-01T17:15:04.040Z,"45 km NNE of Miyako, Japan",earthquake,5.9,7.1,0.052,109,reviewed,us,us
+2019-05-07T21:39:36.748Z,9.7895,126.7824,10,4.5,mb,,139,2.953,0.58,us,us70003m24,2019-08-01T17:15:19.040Z,"73 km E of Union, Philippines",earthquake,9.7,1.9,0.131,17,reviewed,us,us
+2019-05-07T18:01:20.889Z,8.8385,126.818,35,4.5,mb,,115,2.143,0.86,us,us70003m1w,2019-08-01T17:15:19.040Z,"56 km E of Aras-asan, Philippines",earthquake,8,1.9,0.097,32,reviewed,us,us
+2019-05-07T17:58:32.147Z,44.524,148.1467,62.92,4.7,mb,,126,4.006,0.81,us,us70003hyq,2019-08-01T17:15:03.040Z,"80 km SSE of Kuril’sk, Russia",earthquake,8.5,5.8,0.035,251,reviewed,us,us
+2019-05-07T17:33:28.597Z,-28.7692,-176.8508,10,4.9,mb,,86,9.66,0.88,us,us70003hz0,2019-08-01T17:15:03.040Z,"Kermadec Islands region",earthquake,12.6,1.8,0.08,49,reviewed,us,us
+2019-05-07T16:20:06.991Z,-7.9194,120.2241,206.48,4.6,mb,,77,2.116,1.08,us,us70003m1q,2019-08-01T17:15:19.040Z,"73 km NNE of Labuan Bajo, Indonesia",earthquake,6.1,10.7,0.193,8,reviewed,us,us
+2019-05-07T14:42:23.155Z,35.3217,142.6237,10,4.8,mww,,102,2.939,0.62,us,us70003hwt,2019-08-01T17:15:03.040Z,"168 km ESE of Hasaki, Japan",earthquake,8.2,1.8,0.071,19,reviewed,us,us
+2019-05-07T08:24:12.464Z,10.737,93.5702,77.47,4.6,mb,,94,1.221,0.95,us,us70003hv8,2019-08-01T17:15:03.040Z,"136 km SE of Port Blair, India",earthquake,9.1,6,0.083,43,reviewed,us,us
+2019-05-07T07:19:11.801Z,2.6519,122.4557,514.31,4.7,mb,,75,2.267,0.85,us,us70003huw,2019-08-01T17:15:03.040Z,"243 km NNW of Gorontalo, Indonesia",earthquake,10.1,6.1,0.042,172,reviewed,us,us
+2019-05-07T06:28:13.002Z,49.4351,155.7932,43.01,5.1,mww,,70,3.867,0.89,us,us70003huq,2025-12-22T18:09:13.632Z,"140 km S of Severo-Kuril’sk, Russia",earthquake,8.4,5,0.117,7,reviewed,us,us
+2019-05-07T03:09:51.098Z,-38.0672,-94.1954,10,4.6,mb,,161,16.258,0.96,us,us70003htw,2019-08-01T17:15:03.040Z,"West Chile Rise",earthquake,14.5,1.9,0.083,43,reviewed,us,us
+2019-05-07T01:22:55.589Z,-1.3049,138.0788,29.84,4.5,mb,,220,2.886,1,us,us70003m29,2019-08-01T17:15:19.040Z,"222 km E of Biak, Indonesia",earthquake,14.1,11.5,0.15,13,reviewed,us,us
+2019-05-06T23:19:08.252Z,-15.4449,167.4518,141.07,5,mb,,156,6.66,0.84,us,us70003hsv,2019-07-25T18:54:28.040Z,"32 km ENE of Luganville, Vanuatu",earthquake,11.5,8.4,0.097,34,reviewed,us,us
+2019-05-06T23:09:08.139Z,4.8923,128.0424,10,4.6,mb,,136,15.03,1.01,us,us70003hsq,2019-07-25T18:54:28.040Z,"262 km SE of Pondaguitan, Philippines",earthquake,11.2,1.9,0.1,30,reviewed,us,us
+2019-05-06T21:19:37.983Z,-6.9746,146.4494,146,7.1,mww,,16,2.514,1.02,us,us70003hqb,2025-12-22T17:54:41.705Z,"32 km NW of Bulolo, Papua New Guinea",earthquake,6.6,1.6,0.032,93,reviewed,us,us
+2019-05-06T21:03:18.806Z,-25.0493,179.9261,495.42,4.8,mb,,119,7.474,1.09,us,us70003hpz,2019-07-25T18:54:27.040Z,"south of the Fiji Islands",earthquake,8,6.7,0.08,48,reviewed,us,us
+2019-05-06T19:07:14.140Z,-6.6822,130.7055,75.64,4.6,mb,,67,1.419,1.23,us,us70003hm1,2019-07-25T18:54:27.040Z,"254 km WSW of Tual, Indonesia",earthquake,8.9,9.1,0.108,26,reviewed,us,us
+2019-05-06T18:56:32.594Z,6.991,-76.2643,20.21,4.5,mb,,88,2.877,0.98,us,us70003hlq,2019-07-25T18:54:27.040Z,"1 km SSE of Dabeiba, Colombia",earthquake,5.4,7.2,0.18,9,reviewed,us,us
+2019-05-06T17:56:03.896Z,26.2457,129.5528,10,4.7,mb,,169,1.288,0.81,us,us70003hl3,2019-07-25T18:54:27.040Z,"161 km ESE of Nago, Japan",earthquake,5.7,1.8,0.072,58,reviewed,us,us
+2019-05-06T16:11:29.954Z,-3.2596,-12.0948,10,5,mb,,56,12.228,0.72,us,us70003hgx,2019-07-25T18:54:27.040Z,"north of Ascension Island",earthquake,11.7,1.9,0.064,78,reviewed,us,us
+2019-05-06T15:47:48.256Z,-22.858,-69.0094,103.24,4.6,mb,,34,0.54,0.6,us,us70003hg0,2019-07-25T18:54:26.040Z,"45 km S of Calama, Chile",earthquake,6.5,1.3,0.049,126,reviewed,us,us
+2019-05-06T15:04:59.208Z,14.7757,55.5583,10,4.7,mb,,115,8.905,0.69,us,us70003hf2,2025-12-22T18:09:11.407Z,"288 km NE of Hadibu, Yemen",earthquake,11.4,1.9,0.12,21,reviewed,us,us
+2019-05-06T14:47:28.111Z,14.5766,55.8604,10,4.9,mb,,105,9.005,0.76,us,us70003hdf,2025-12-22T18:09:12.088Z,"291 km NE of Hadibu, Yemen",earthquake,11.1,1.9,0.086,43,reviewed,us,us
+2019-05-06T14:46:58.521Z,-56.9864,-25.0834,10,4.8,mb,,129,7,0.54,us,us70003lm6,2019-07-25T18:54:26.040Z,"South Sandwich Islands region",earthquake,12,1.9,0.135,19,reviewed,us,us
+2019-05-06T14:32:28.397Z,7.1364,-72.1693,36.16,4.5,mb,,101,1.533,0.54,us,us70003llx,2019-07-25T18:54:26.040Z,"16 km NNW of Cubará, Colombia",earthquake,6.7,8.8,0.108,25,reviewed,us,us
+2019-05-06T14:18:26.521Z,19.7263,90.8861,10,4.9,mb,,115,3.019,0.93,us,us70003hcx,2019-07-25T18:54:26.040Z,"193 km SW of Tekn?f, Bangladesh",earthquake,4.4,1.9,0.099,32,reviewed,us,us
+2019-05-06T14:13:48.707Z,-6.2299,154.8151,62.81,5.2,mww,,37,3.327,0.78,us,us70003hcu,2025-12-22T17:54:21.743Z,"74 km W of Panguna, Papua New Guinea",earthquake,7.9,6.2,0.078,16,reviewed,us,us
+2019-05-06T13:47:12.027Z,-17.7153,-172.6721,10,4.5,mb,,107,2.936,0.89,us,us70003lll,2019-07-25T18:54:25.040Z,"173 km NE of Neiafu, Tonga",earthquake,9.6,1.9,0.221,6,reviewed,us,us
+2019-05-06T13:23:08.813Z,-3.1732,-12.281,10,5.4,mb,,39,12.27,0.6,us,us70003hc9,2025-12-22T18:09:12.822Z,"north of Ascension Island",earthquake,9.7,1.9,0.037,244,reviewed,us,us
+2019-05-06T13:07:01.934Z,-17.2635,-172.355,10,4.5,mb,,220,2.928,0.91,us,us70003llj,2019-07-25T18:54:25.040Z,"211 km SE of Hihifo, Tonga",earthquake,13.2,2,0.222,10,reviewed,us,us
+2019-05-06T12:16:48.304Z,9.84,126.5173,35,4.5,mb,,131,2.904,0.83,us,us70003hc1,2019-07-25T18:54:25.040Z,"45 km ENE of Union, Philippines",earthquake,11.3,2,0.108,25,reviewed,us,us
+2019-05-06T11:22:25.562Z,-29.0919,-177.6024,10,4.8,mb,,104,9.113,0.51,us,us70003hbh,2019-07-25T18:54:25.040Z,"Kermadec Islands, New Zealand",earthquake,7.7,1.9,0.075,55,reviewed,us,us
+2019-05-06T08:20:22.326Z,-5.3992,102.0257,35,5.1,mww,,44,1.386,1.32,us,us70003h9n,2025-12-22T17:54:20.976Z,"178 km S of Bengkulu, Indonesia",earthquake,7,1.9,0.083,14,reviewed,us,us
+2019-05-06T06:26:40.067Z,-37.455,-179.6169,10,4.8,mb,,123,1.654,0.74,us,us70003h8u,2019-07-25T18:54:24.040Z,"247 km ENE of Gisborne, New Zealand",earthquake,9.7,1,0.135,17,reviewed,us,us
+2019-05-06T04:38:35.122Z,49.3457,154.7915,78.5,4.6,mb,,49,4.187,0.88,us,us70003h81,2019-07-25T18:54:23.040Z,"176 km SSW of Severo-Kuril’sk, Russia",earthquake,8.9,5.7,0.037,215,reviewed,us,us
+2019-05-06T03:56:50.896Z,-19.251,169.4262,219.36,5,mb,,53,3.822,1.03,us,us70003h7n,2025-12-22T18:09:09.777Z,"35 km NNE of Isangel, Vanuatu",earthquake,9.9,5.5,0.03,359,reviewed,us,us
+2019-05-06T03:26:47.576Z,-49.0832,121.3171,10,4.9,mb,,63,16.427,1.29,us,us70003h7f,2019-07-25T18:54:23.040Z,"western Indian-Antarctic Ridge",earthquake,12.3,1.8,0.112,25,reviewed,us,us
+2019-05-06T02:48:42.702Z,18.7345,120.8764,35,5.5,mww,,46,4.067,1.02,us,us70003h71,2025-12-22T18:09:10.445Z,"21 km NNE of Pagudpud, Philippines",earthquake,6.8,1.9,0.045,48,reviewed,us,us
+2019-05-05T23:59:57.061Z,1.4372,126.4107,50.5,4.7,mb,,88,1.162,1.11,us,us70003h5t,2019-07-25T18:54:23.040Z,"129 km WNW of Ternate, Indonesia",earthquake,7.6,7.3,0.065,71,reviewed,us,us
+2019-05-05T20:12:43.092Z,12.7893,-88.5215,73.3,4.6,mb,,153,1.466,1,us,us70003h3p,2022-08-08T13:32:31.293Z,"54 km S of Puerto El Triunfo, El Salvador",earthquake,8.1,9.8,0.043,161,reviewed,us,us
+2019-05-05T16:25:52.874Z,-1.9922,122.5255,10,4.7,mb,,43,0.975,0.7,us,us70003h27,2019-07-25T18:54:22.040Z,"118 km SSW of Luwuk, Indonesia",earthquake,6.8,1.9,0.123,20,reviewed,us,us
+2019-05-05T15:16:22.348Z,-6.9193,129.912,143.86,4.6,mb,,40,1.734,0.56,us,us70003h1e,2019-07-25T18:54:21.040Z,"Banda Sea",earthquake,8.7,8.7,0.095,33,reviewed,us,us
+2019-05-05T13:55:33.349Z,4.1275,126.7054,40.86,4.6,mb,,93,3.13,0.76,us,us70003h0u,2019-07-25T18:54:21.040Z,"197 km SE of Sarangani, Philippines",earthquake,8,7.3,0.083,43,reviewed,us,us
+2019-05-05T13:28:35.110Z,18.9025,146.5173,86.42,4.6,mb,,143,5.515,0.57,us,us70003l1k,2019-07-25T18:54:21.040Z,"Pagan region, Northern Mariana Islands",earthquake,10.5,7.8,0.09,37,reviewed,us,us
+2019-05-05T09:40:03.934Z,-6.0023,128.8337,315.56,5,mww,,31,3.139,0.67,us,us70003gz1,2025-12-22T18:09:08.046Z,"265 km SSE of Ambon, Indonesia",earthquake,8.2,7.1,0.089,12,reviewed,us,us
+2019-05-05T08:42:48.142Z,-6.2848,145.7713,116.26,5.1,mww,,20,3.391,0.95,us,us70003gyq,2025-12-22T18:10:52.377Z,"10 km W of Kainantu, Papua New Guinea",earthquake,6.8,4.4,0.054,33,reviewed,us,us
+2019-05-05T06:54:48.885Z,41.9458,78.5404,10,4.6,mb,,110,0.563,0.73,us,us70003gxg,2019-07-25T18:54:20.040Z,"61 km S of Ak-Suu, Kyrgyzstan",earthquake,6.4,1.9,0.073,56,reviewed,us,us
+2019-05-05T06:46:57.006Z,40.6203,-127.3338,10,5,mww,,252,2.287,0.69,us,us70003gxb,2025-12-22T18:09:08.819Z,"259 km W of Ferndale, California",earthquake,8.8,2,0.033,86,reviewed,us,us
+2019-05-05T04:42:02.723Z,4.116,126.7151,35,4.6,mb,,113,3.385,0.78,us,us70003gw2,2019-07-25T18:54:20.040Z,"198 km SE of Sarangani, Philippines",earthquake,9,2,0.116,22,reviewed,us,us
+2019-05-05T03:19:26.319Z,-35.0784,179.8316,35,4.7,mb,,166,2.767,1.22,us,us70003l1c,2019-07-25T18:54:19.040Z,"off the east coast of the North Island of New Zealand",earthquake,5.4,2,0.207,9,reviewed,us,us
+2019-05-05T03:07:16.049Z,4.191,126.6952,35,4.5,mb,,85,3.462,0.8,us,us70003l1b,2019-07-25T18:54:19.040Z,"191 km SE of Sarangani, Philippines",earthquake,10.4,2,0.127,18,reviewed,us,us
+2019-05-05T01:56:04.205Z,8.9601,126.9512,10,5,mb,,100,2.318,1.24,us,us70003gv1,2025-12-22T18:09:07.419Z,"70 km E of Aras-asan, Philippines",earthquake,9.4,1.9,0.04,197,reviewed,us,us
+2019-05-04T23:51:59.017Z,4.2548,126.7295,35,4.6,mb,,115,6.711,1.03,us,us70003kww,2019-07-25T18:54:18.040Z,"189 km SE of Sarangani, Philippines",earthquake,11.1,2,0.129,18,reviewed,us,us
+2019-05-04T23:51:05.345Z,4.1023,126.7345,46.05,4.7,mb,,87,3.164,0.85,us,us70003gui,2019-07-25T18:54:18.040Z,"201 km SE of Sarangani, Philippines",earthquake,7.2,3,0.074,55,reviewed,us,us
+2019-05-04T23:39:20.954Z,5.1451,146.4213,10,4.6,mb,,99,7.202,0.46,us,us70003gum,2019-07-25T18:54:18.040Z,"State of Yap, Federated States of Micronesia",earthquake,11.1,1.9,0.083,43,reviewed,us,us
+2019-05-04T22:32:12.878Z,8.7418,126.7186,42.07,4.6,mb,,128,2.008,0.72,us,us70003gu3,2019-07-25T18:54:18.040Z,"46 km E of Marihatag, Philippines",earthquake,10,7.9,0.074,54,reviewed,us,us
+2019-05-04T21:34:12.571Z,43.8887,148.1114,35,4.5,mb,,135,3.988,1.07,us,us70003gta,2019-07-25T18:54:17.040Z,"112 km E of Shikotan, Russia",earthquake,9.1,2,0.063,74,reviewed,us,us
+2019-05-04T21:02:10.594Z,1.9846,123.6614,327,5.7,mww,,29,3.006,1.14,us,us70003gse,2025-12-22T18:10:51.225Z,"143 km WNW of Manado, Indonesia",earthquake,7.3,1.8,0.041,57,reviewed,us,us
+2019-05-04T19:51:44.208Z,38.7342,142.3235,37.24,4.6,mwr,,132,1.484,0.78,us,us70003gqx,2019-07-25T18:54:17.040Z,"64 km SE of ?funato, Japan",earthquake,6.5,5.9,0.057,30,reviewed,us,us
+2019-05-04T19:09:16.370Z,21.0265,145.7936,35,4.6,mb,,106,6.882,0.79,us,us70003gq3,2019-07-25T18:54:17.040Z,"Mariana Islands region",earthquake,10.1,2,0.078,49,reviewed,us,us
+2019-05-04T17:57:30.906Z,-18.1538,-172.0072,10,4.9,mb,,52,2.175,0.84,us,us70003gpy,2019-07-25T18:54:16.040Z,"215 km ENE of Neiafu, Tonga",earthquake,10.7,1.8,0.053,113,reviewed,us,us
+2019-05-04T16:40:24.294Z,43.3501,146.347,35.97,5.1,mww,,105,4.69,1.07,us,us70003gpe,2025-12-22T18:14:40.612Z,"58 km SSW of Shikotan, Russia",earthquake,9.7,5,0.062,25,reviewed,us,us
+2019-05-04T16:18:55.997Z,13.7493,145.1916,102.89,4.5,mb,,162,0.352,1.02,us,us70003gpb,2019-07-25T18:54:16.040Z,"40 km NE of Yigo Village, Guam",earthquake,14.6,3.5,0.051,114,reviewed,us,us
+2019-05-04T11:51:23.664Z,21.6666,119.7696,26.51,4.5,mb,,99,1.669,0.63,us,us70003gmc,2019-07-25T18:54:15.040Z,"107 km WSW of Hengchun, Taiwan",earthquake,6.1,5.1,0.078,48,reviewed,us,us
+2019-05-04T11:04:01.133Z,26.2288,95.7216,85.93,5.2,mww,,16,2.37,0.94,us,us70003gm1,2025-12-22T18:09:06.546Z,"86 km SE of Mon, India",earthquake,7.3,4.7,0.063,24,reviewed,us,us
+2019-05-04T07:58:09.905Z,-1.3552,69.5626,10,4.6,mb,,66,3.892,0.95,us,us70003gl6,2019-07-25T18:54:15.040Z,"Carlsberg Ridge",earthquake,9.9,1.9,0.101,29,reviewed,us,us
+2019-05-04T05:53:03.586Z,36.382,68.2985,43.3,4.6,mwr,,82,1.186,0.93,us,us70003gkj,2019-07-25T18:54:15.040Z,"28 km ENE of A?bak, Afghanistan",earthquake,5.7,6.3,0.08,15,reviewed,us,us
+2019-05-04T04:33:43.090Z,-24.1519,-115.9052,10,5,mb,,67,38.926,0.86,us,us70003gk1,2019-07-25T18:54:15.040Z,"southern East Pacific Rise",earthquake,13.9,1.8,0.04,198,reviewed,us,us
+2019-05-04T02:41:30.894Z,38.2752,141.8705,35,4.6,mb,,71,0.944,0.91,us,us70003gj5,2019-07-25T18:54:14.040Z,"52 km ESE of Ishinomaki, Japan",earthquake,6.3,2,0.063,75,reviewed,us,us
+2019-05-04T01:05:09.527Z,12.3713,120.9321,10,5.7,mww,,88,1.72,1.39,us,us70003gig,2025-12-22T17:54:20.185Z,"8 km SW of San Agustin, Philippines",earthquake,6.4,1.7,0.041,56,reviewed,us,us
+2019-05-04T00:19:03.599Z,39.0476,142.2482,50.79,4.8,mb,,129,1.641,0.77,us,us70003ghz,2019-07-25T18:54:14.040Z,"41 km SE of Kamaishi, Japan",earthquake,7.7,7.7,0.066,71,reviewed,us,us
+2019-05-04T00:07:47.061Z,-24.4878,-115.8471,10,5.5,mww,,64,39.73,0.69,us,us70003ghv,2025-12-22T18:09:05.742Z,"southern East Pacific Rise",earthquake,12.3,1.8,0.052,35,reviewed,us,us
+2019-05-03T22:46:14.106Z,4.4282,126.999,35,4.7,mb,,106,2.98,0.68,us,us70003ghk,2019-07-25T18:54:13.040Z,"201 km ESE of Sarangani, Philippines",earthquake,7.7,2,0.092,36,reviewed,us,us
+2019-05-03T22:28:15.252Z,4.1406,126.7819,35,4.7,mb,,113,3.146,0.85,us,us70003ghj,2019-07-25T18:54:13.040Z,"202 km SE of Sarangani, Philippines",earthquake,7.6,2,0.075,53,reviewed,us,us
+2019-05-03T22:22:37.076Z,4.1072,126.6448,35,5.1,mww,,54,3.128,0.89,us,us70003ghh,2025-12-22T18:09:04.781Z,"194 km SE of Sarangani, Philippines",earthquake,7.1,1.9,0.071,19,reviewed,us,us
+2019-05-03T21:30:43.116Z,9.2998,-83.2187,10,4.6,mb,,122,0.668,1.27,us,us70003ggz,2019-07-25T18:54:13.040Z,"19 km NE of Buenos Aires, Costa Rica",earthquake,4.3,1.9,0.076,51,reviewed,us,us
+2019-05-03T18:01:38.959Z,-59.126,148.9746,10,4.7,mb,,88,16.271,0.61,us,us70003ge1,2019-07-25T18:54:13.040Z,"west of Macquarie Island",earthquake,6.7,1.9,0.1,31,reviewed,us,us
+2019-05-03T17:41:57.327Z,-4.1568,136.3547,28.18,4.7,mb,,77,4.278,0.77,us,us70003gdm,2019-07-25T18:54:13.040Z,"129 km SE of Nabire, Indonesia",earthquake,4.3,6.1,0.07,63,reviewed,us,us
+2019-05-03T15:07:37.404Z,-14.8271,168.1383,62.49,4.5,mb,,147,7.382,0.6,us,us70003kew,2019-07-25T18:54:12.040Z,"117 km ENE of Port-Olry, Vanuatu",earthquake,7.8,15.8,0.171,10,reviewed,us,us
+2019-05-03T14:48:24.523Z,-21.2031,-68.7325,113.05,4.5,mb,,54,0.722,0.74,us,us70003g9n,2019-07-25T18:54:12.040Z,"140 km N of Calama, Chile",earthquake,5.5,5.5,0.102,28,reviewed,us,us
+2019-05-03T10:04:00.792Z,-55.6032,-30.0708,10,4.5,mb,,78,3.929,1.12,us,us70003kf6,2019-07-25T18:54:11.040Z,"South Sandwich Islands region",earthquake,13.2,1.3,0.163,11,reviewed,us,us
+2019-05-03T07:25:31.787Z,-6.9478,160.1125,27,6.2,mww,,35,2.48,0.66,us,us70003g5a,2025-12-22T18:10:50.059Z,"144 km NNE of Buala, Solomon Islands",earthquake,8.1,1.8,0.044,50,reviewed,us,us
+2019-05-03T07:18:26.114Z,-12.8305,45.4252,10,4.8,mb,,65,5.954,0.79,us,us70003g5d,2019-07-25T18:54:11.040Z,"16 km ESE of Pamandzi, Mayotte",earthquake,9,1.9,0.119,22,reviewed,us,us
+2019-05-03T06:55:27.428Z,-24.2675,-115.9506,10,5,mb,,71,6.544,0.59,us,us70003g4y,2019-07-25T18:54:11.040Z,"southern East Pacific Rise",earthquake,11.6,1.9,0.07,66,reviewed,us,us
+2019-05-03T04:57:06.739Z,5.4389,126.1263,105.44,4.6,mb,,103,1.709,1.35,us,us70003g3z,2019-07-25T18:54:11.040Z,"73 km E of Sarangani, Philippines",earthquake,8.5,6.6,0.103,28,reviewed,us,us
+2019-05-03T03:42:41.410Z,-29.9504,-177.9267,10,5.1,mb,,77,8.213,0.86,us,us70003g3h,2025-12-22T18:10:48.917Z,"Kermadec Islands, New Zealand",earthquake,11.4,1.1,0.085,45,reviewed,us,us
+2019-05-03T00:37:35.274Z,-20.7967,-178.6801,608.03,4.6,mb,,64,4.328,1.01,us,us70003kee,2019-07-25T18:54:10.040Z,"Fiji region",earthquake,15.3,12.5,0.129,18,reviewed,us,us
+2019-05-02T23:59:01.794Z,18.1865,120.0961,10,4.5,mb,,117,4.699,0.58,us,us70003g1u,2019-07-25T18:54:10.040Z,"43 km WNW of Callaguip, Philippines",earthquake,11.3,1.9,0.075,52,reviewed,us,us
+2019-05-02T21:31:19.957Z,14.4572,55.9309,10,5,mb,,99,10.437,0.75,us,us70003fzr,2025-12-22T18:09:00.337Z,"287 km NE of Hadibu, Yemen",earthquake,9.8,1.9,0.051,123,reviewed,us,us
+2019-05-02T21:07:33.195Z,-17.8151,-178.5432,542.77,4.5,mb,,85,3.244,0.92,us,us70003jdz,2019-07-25T18:54:10.040Z,"228 km E of Levuka, Fiji",earthquake,13.7,7.8,0.081,44,reviewed,us,us
+2019-05-02T19:41:41.731Z,-22.6877,-179.5995,576.63,4.6,mb,,103,5.389,0.93,us,us70003fx7,2019-07-25T18:54:10.040Z,"south of the Fiji Islands",earthquake,12.4,7.6,0.043,162,reviewed,us,us
+2019-05-02T17:13:23.228Z,-21.3161,-70.7396,39.55,4.5,mb,,165,0.911,0.95,us,us70003fuq,2019-07-25T18:54:09.040Z,"102 km NNW of Tocopilla, Chile",earthquake,4.9,9.7,0.135,16,reviewed,us,us
+2019-05-02T16:53:25.491Z,-6.3352,127.7832,54.67,4.6,mb,,32,3.853,1.17,us,us70003ftz,2019-07-25T18:54:09.040Z,"256 km NNE of Lospalos, Timor Leste",earthquake,7,8.6,0.089,40,reviewed,us,us
+2019-05-02T12:20:54.861Z,-21.3405,-176.9013,164.7,4.5,mb,,108,5.952,0.57,us,us70003jdr,2019-07-25T18:54:08.040Z,"176 km W of Haveluloto, Tonga",earthquake,13.7,8.1,0.1,29,reviewed,us,us
+2019-05-02T11:34:01.943Z,9.7347,126.5808,19.04,4.5,mb,,131,2.827,0.66,us,us70003fn4,2019-07-25T18:54:08.040Z,"51 km E of Union, Philippines",earthquake,7.5,5.2,0.108,25,reviewed,us,us
+2019-05-02T11:12:00.928Z,46.4552,115.2073,10,4.6,mb,,97,4.152,1.44,us,us70003fmv,2019-07-25T18:54:08.040Z,"149 km E of Baruun-Urt, Mongolia",earthquake,4.7,1.9,0.052,111,reviewed,us,us
+2019-05-02T11:06:08.573Z,-5.2425,-77.2531,31.79,4.5,mb,,146,4.651,0.6,us,us70003fmr,2019-07-25T18:54:08.040Z,"78 km SW of Barranca, Peru",earthquake,7.2,7.2,0.064,71,reviewed,us,us
+2019-05-02T10:44:42.235Z,24.4715,121.9866,35,4.5,mb,,115,0.464,1.15,us,us70003fmk,2019-07-25T18:54:07.040Z,"39 km SE of Yilan, Taiwan",earthquake,3.3,2,0.058,86,reviewed,us,us
+2019-05-02T07:57:58.857Z,30.4709,103.1619,10,4.7,mb,,34,5.475,0.62,us,us70003fk8,2019-07-25T18:54:07.040Z,"29 km WNW of Linqiong, China",earthquake,8.1,1.9,0.055,102,reviewed,us,us
+2019-05-02T07:03:22.608Z,14.7763,55.987,10,4.5,mb,,132,10.118,0.54,us,us70003jdi,2019-07-25T18:54:07.040Z,"Owen Fracture Zone region",earthquake,14.3,2,0.163,11,reviewed,us,us
+2019-05-02T03:48:53.739Z,29.3629,142.3312,10,4.5,mb,,139,2.262,0.64,us,us70003jde,2019-07-25T18:54:06.040Z,"Izu Islands, Japan region",earthquake,9,1.8,0.135,16,reviewed,us,us
+2019-05-02T02:29:26.953Z,-6.507,148.7389,35,4.9,mb,,78,3.276,0.67,us,us70003fgy,2025-12-22T18:08:59.145Z,"95 km WSW of Kandrian, Papua New Guinea",earthquake,6.9,2,0.06,88,reviewed,us,us
+2019-05-02T01:38:05.301Z,54.8453,164.6626,10,4.9,mb,,127,3.994,0.64,us,us70003fgl,2019-07-25T18:54:06.040Z,"206 km SE of Ust’-Kamchatsk Staryy, Russia",earthquake,8.9,1.9,0.026,465,reviewed,us,us
+2019-05-01T23:33:14.535Z,-4.6068,153.1202,57.15,4.9,mb,,120,1.039,0.65,us,us70003ff8,2019-07-25T18:54:05.040Z,"98 km ESE of Kokopo, Papua New Guinea",earthquake,8.5,6.2,0.078,51,reviewed,us,us
+2019-05-01T21:50:53.947Z,40.5072,-29.3991,10,4.6,mb,,90,4.071,0.6,us,us70003jb4,2019-07-25T18:54:05.040Z,"188 km NE of Santa Cruz das Flores, Portugal",earthquake,5.1,1.9,0.128,18,reviewed,us,us
+2019-05-01T21:08:56.344Z,-59.0194,-25.6465,65.71,4.7,mb,,71,7.626,0.83,us,us70003jaz,2019-07-25T18:54:05.040Z,"South Sandwich Islands region",earthquake,11.4,5.9,0.102,29,reviewed,us,us
+2019-05-01T18:48:31.268Z,-7.4447,126.6778,337.23,4.6,mb,,40,3.309,1.06,us,us70003f9y,2019-07-25T18:54:05.040Z,"116 km NNE of Baukau, Timor Leste",earthquake,9.3,14,0.206,7,reviewed,us,us
+2019-05-01T17:46:16.627Z,-17.0804,-173.9756,90.59,4.5,mb,,67,3.798,0.68,us,us70003f8c,2019-07-25T18:54:05.040Z,"126 km S of Hihifo, Tonga",earthquake,10.3,7.6,0.049,127,reviewed,us,us
+2019-05-01T15:32:21.330Z,-16.9422,-171.7078,10,5,mb,,58,2.715,0.82,us,us70003f5p,2019-07-25T18:54:04.040Z,"248 km ESE of Hihifo, Tonga",earthquake,7.6,1.8,0.044,163,reviewed,us,us
+2019-05-01T14:48:12.001Z,-58.7293,-25.3632,28.24,4.9,mb,,69,15.89,0.65,us,us70003f4x,2019-07-25T18:54:04.040Z,"South Sandwich Islands region",earthquake,9.9,3.4,0.087,42,reviewed,us,us
+2019-05-01T11:31:18.190Z,13.7922,-45.5312,10,4.6,mb,,68,11.116,0.63,us,us70003f3f,2019-07-25T18:54:04.040Z,"northern Mid-Atlantic Ridge",earthquake,7.3,1.9,0.053,106,reviewed,us,us
+2019-05-01T08:52:29.532Z,-17.7069,-173.2718,35,4.6,mb,,118,3.455,1.26,us,us70003jak,2019-07-25T18:54:04.040Z,"128 km NE of Neiafu, Tonga",earthquake,6.3,2,0.151,13,reviewed,us,us
+2019-05-01T04:47:03.545Z,-1.8124,122.7231,35,4.6,mb,,93,0.767,0.6,us,us70003jah,2019-07-25T18:54:03.040Z,"95 km S of Luwuk, Indonesia",earthquake,9.5,2,0.141,15,reviewed,us,us
+2019-05-01T00:41:22.320Z,-20.2421,-175.669,194.67,4.8,mb,,36,5.533,1.16,us,us70003ez0,2025-12-22T18:10:47.607Z,"110 km NNW of Nuku‘alofa, Tonga",earthquake,3.9,6.4,0.032,312,reviewed,us,us

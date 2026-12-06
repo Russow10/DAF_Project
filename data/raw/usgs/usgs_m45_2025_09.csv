@@ -1,0 +1,803 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2025-09-30T23:29:53.887Z,-30.6419,-177.583,9.38,5.2,mww,66,113,8.697,0.66,us,us6000rdxa,2025-12-11T21:40:44.040Z,"Kermadec Islands, New Zealand",earthquake,10.49,3.88,0.098,10,reviewed,us,us
+2025-09-30T23:01:07.911Z,11.1563,123.9487,10,4.5,mb,31,130,6.559,0.65,us,us6000riq8,2025-12-11T21:40:45.040Z,"1 km S of Antipolo, Philippines",earthquake,14.95,1.914,0.106,27,reviewed,us,us
+2025-09-30T20:20:10.912Z,11.0619,124.216,10,4.6,mb,47,131,4.189,0.77,us,us6000rdys,2025-12-11T21:40:42.040Z,"18 km W of Palompon, Philippines",earthquake,13.46,1.892,0.087,39,reviewed,us,us
+2025-09-30T19:46:05.010Z,-5.6574,-11.5415,10,4.7,mb,33,71,3.597,0.6,us,us6000rdya,2025-12-11T21:40:46.040Z,"Ascension Island region",earthquake,11.02,1.878,0.114,23,reviewed,us,us
+2025-09-30T19:30:28.236Z,11.137,123.9683,10,4.7,mb,69,109,4.343,0.99,us,us6000rdvq,2025-12-11T21:40:38.040Z,"1 km NE of Medellin, Philippines",earthquake,12.02,1.886,0.066,70,reviewed,us,us
+2025-09-30T18:40:02.713Z,11.1638,124.1068,10,4.6,mb,52,73,4.32,0.58,us,us6000rdvl,2025-12-11T21:40:46.040Z,"8 km E of Calape, Philippines",earthquake,10.47,1.891,0.088,39,reviewed,us,us
+2025-09-30T18:15:26.237Z,-24.5474,179.7944,549.705,4.5,mb,62,71,8.039,0.63,us,us6000rdvc,2025-12-11T21:40:45.040Z,"south of the Fiji Islands",earthquake,10.55,6.748,0.073,59,reviewed,us,us
+2025-09-30T17:50:30.104Z,-23.1971,-175.1895,10,5.1,mb,78,128,6.397,1.02,us,us6000rdv8,2025-12-11T21:40:38.040Z,"206 km S of ‘Ohonua, Tonga",earthquake,12.96,1.833,0.06,92,reviewed,us,us
+2025-09-30T16:49:43.533Z,-7.2032,114.1844,19.498,6,mww,293,24,1.259,0.67,us,us6000rdta,2025-12-11T21:40:44.040Z,"31 km ESE of Kalianget, Indonesia",earthquake,5.28,2.837,0.093,11,reviewed,us,us
+2025-09-30T16:48:53.565Z,10.9489,124.1902,9.929,4.7,mb,57,93,20.374,0.47,us,us6000ripp,2025-12-11T21:40:49.040Z,"18 km ESE of Anonang, Philippines",earthquake,15.07,5.325,0.077,51,reviewed,us,us
+2025-09-30T16:43:08.150Z,51.6152,159.8164,29.223,5,mb,174,118,1.582,0.7,us,us6000rdt9,2025-12-11T21:40:43.040Z,"175 km SSE of Vilyuchinsk, Russia",earthquake,8.3,5.375,0.04,205,reviewed,us,us
+2025-09-30T16:34:32.976Z,11.1529,124.24,10,4.9,mb,108,32,4.267,0.66,us,us6000rdt7,2025-12-11T21:40:44.040Z,"17 km WSW of Villaba, Philippines",earthquake,9.25,1.87,0.051,125,reviewed,us,us
+2025-09-30T16:31:44.648Z,11.2615,124.0555,10,4.5,mb,55,111,6.638,0.51,us,us6000ripm,2025-12-11T21:40:48.040Z,"1 km S of Maya, Philippines",earthquake,13.36,1.911,0.078,48,reviewed,us,us
+2025-09-30T16:04:39.475Z,10.8902,123.9522,10,4.6,mb,45,122,6.302,0.62,us,us6000ripk,2025-12-11T21:40:45.040Z,"2 km SW of Ilihan, Philippines",earthquake,12.59,1.9,0.093,34,reviewed,us,us
+2025-09-30T16:01:51.128Z,10.7493,123.9835,10,4.7,mb,118,57,3.981,0.6,us,us6000rdt1,2025-12-11T21:40:46.040Z,"1 km W of Sogod, Philippines",earthquake,10,1.855,0.053,113,reviewed,us,us
+2025-09-30T15:59:03.167Z,11.1155,124.2808,10,4.5,mb,55,40,4.219,0.46,us,us6000riq4,2025-12-11T21:40:49.040Z,"13 km W of Tagbubungang Diot, Philippines",earthquake,9.45,1.886,0.08,46,reviewed,us,us
+2025-09-30T15:04:08.062Z,-18.4104,167.9108,10,4.9,mb,40,74,3.894,1.05,us,us6000ripg,2025-12-11T21:40:38.040Z,"85 km SSW of Port-Vila, Vanuatu",earthquake,8.02,1.889,0.104,29,reviewed,us,us
+2025-09-30T14:52:55.957Z,11.0538,124.0366,10,4.5,mb,42,62,4.242,0.74,us,us6000riph,2025-12-11T21:40:43.040Z,"0 km W of Nailong, Philippines",earthquake,11.59,1.901,0.1,33,reviewed,us,us
+2025-09-30T14:39:39.100Z,10.9951,124.0141,10,5,mb,105,39,4.195,0.52,us,us6000rdsi,2025-12-11T21:40:48.040Z,"1 km S of Guadalupe, Philippines",earthquake,9.55,0.3,0.055,110,reviewed,us,us
+2025-09-30T14:32:59.959Z,11.0714,124.0458,10,5,mb,56,70,4.255,0.8,us,us6000rdsg,2025-12-11T21:40:42.040Z,"2 km NNE of Nailong, Philippines",earthquake,11.03,1.885,0.075,59,reviewed,us,us
+2025-09-30T14:24:35.000Z,11.0827,124.3483,10,4.6,mb,49,83,4.169,0.55,us,us6000ripf,2025-12-11T21:40:47.040Z,"5 km NW of Palompon, Philippines",earthquake,5.57,1.904,0.092,37,reviewed,us,us
+2025-09-30T14:17:10.804Z,11.1307,124.1963,10,4.8,mb,41,102,10.516,0.58,us,us6000ripv,2025-12-11T21:40:46.040Z,"18 km ESE of Calape, Philippines",earthquake,11.98,1.894,0.107,29,reviewed,us,us
+2025-09-30T14:15:58.396Z,11.0043,124.0449,10,5.2,mb,50,86,4.193,0.47,us,us6000riqd,2025-12-11T21:40:48.040Z,"1 km ENE of Anonang, Philippines",earthquake,12.3,1.879,0.092,39,reviewed,us,us
+2025-09-30T14:14:30.729Z,11.1771,124.0974,10,4.9,mb,101,51,6.547,0.42,us,us6000ripw,2025-12-11T21:40:49.040Z,"6 km E of Calape, Philippines",earthquake,10.42,1.856,0.061,93,reviewed,us,us
+2025-09-30T14:12:58.412Z,11.2131,124.1111,10,5.2,mb,81,47,4.365,0.58,us,us6000rdsd,2025-12-11T21:40:46.040Z,"7 km ESE of Talisay, Philippines",earthquake,10.02,1.863,0.068,71,reviewed,us,us
+2025-09-30T14:08:05.552Z,11.0233,123.9682,10,5.1,mb,66,43,4.238,0.89,us,us6000ripe,2025-12-11T21:40:40.040Z,"3 km SE of Maño, Philippines",earthquake,10.22,1.872,0.073,62,reviewed,us,us
+2025-09-30T14:06:40.102Z,10.8114,123.6127,10,4.8,mb,10,166,10.039,0.62,us,us6000riqc,2025-12-11T21:40:45.040Z,"5 km ESE of Libertad, Philippines",earthquake,11.86,1.956,0.226,7,reviewed,us,us
+2025-09-30T13:59:43.328Z,11.1557,124.111,10,6.9,mww,192,15,4.311,0.71,us,us6000rdrz,2026-09-06T10:37:57.315Z,"8 km ESE of Calape, Philippines",earthquake,7.75,1.73,0.04,59,reviewed,us,us
+2025-09-30T13:53:29.967Z,52.6084,160.6588,29.872,4.8,mb,132,129,1.288,1.18,us,us6000rdry,2025-12-11T21:40:37.040Z,"145 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.02,5.623,0.047,150,reviewed,us,us
+2025-09-30T13:18:11.513Z,-2.6383,138.8898,65.572,4.8,mb,102,63,0.914,0.65,us,us6000rdrr,2025-12-11T21:40:45.040Z,"193 km W of Abepura, Indonesia",earthquake,6.73,6.464,0.051,121,reviewed,us,us
+2025-09-30T11:06:21.244Z,9.8894,-70.9702,10,4.5,mb,29,171,1.053,0.87,us,us6000rip9,2025-12-11T21:40:40.040Z,"6 km NW of Mene Grande, Venezuela",earthquake,10.89,1.935,0.118,21,reviewed,us,us
+2025-09-30T10:52:59.744Z,46.6326,153.0254,35,4.5,mb,52,144,7.055,0.56,us,us6000rip8,2025-12-11T21:40:46.040Z,"Kuril Islands",earthquake,10.31,1.906,0.094,33,reviewed,us,us
+2025-09-30T10:24:49.212Z,18.2252,145.7732,181.387,4.5,mb,127,71,2.968,0.48,us,us6000rdr2,2025-12-11T21:40:48.040Z,"Pagan region, Northern Mariana Islands",earthquake,9.27,7.305,0.045,146,reviewed,us,us
+2025-09-30T10:03:11.894Z,36.9307,21.6114,30.643,4.5,mb,67,119,0.352,0.41,us,us6000rdqw,2025-12-11T21:40:49.040Z,"7 km WNW of Pýlos, Greece",earthquake,7.28,6.016,0.084,41,reviewed,us,us
+2025-09-30T05:53:46.915Z,-8.2789,107.265,35,4.5,mb,33,91,0.896,0.96,us,us6000rinz,2025-12-11T21:40:39.040Z,"121 km S of Banjar, Indonesia",earthquake,3.84,1.881,0.118,21,reviewed,us,us
+2025-09-30T05:16:01.990Z,53.0363,161.0657,30.991,4.8,mb,123,170,1.459,0.47,us,us6000rdq1,2025-12-11T21:40:49.040Z,"163 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,12.48,6.857,0.037,229,reviewed,us,us
+2025-09-30T00:40:03.656Z,24.6798,94.7389,93.408,4.9,mb,80,49,5.602,0.94,us,us6000rdpe,2025-12-11T21:40:39.040Z,"69 km E of Wāngjing, India",earthquake,8.61,5.744,0.054,110,reviewed,us,us
+2025-09-30T00:33:23.051Z,8.846,-39.9278,10,4.6,mb,19,71,13.155,0.77,us,us6000rint,2025-12-11T21:40:42.040Z,"central Mid-Atlantic Ridge",earthquake,11.66,1.899,0.132,17,reviewed,us,us
+2025-09-29T22:48:55.474Z,-5.2422,151.7219,78.563,5,mb,56,86,1.133,0.56,us,us6000rdp3,2025-12-11T21:40:46.040Z,"116 km SSW of Kokopo, Papua New Guinea",earthquake,8.81,5.591,0.07,64,reviewed,us,us
+2025-09-29T22:30:15.681Z,-8.2455,107.3798,35,4.6,mb,42,97,0.823,0.83,us,us6000rdny,2025-12-11T21:40:40.040Z,"116 km S of Banjar, Indonesia",earthquake,5.43,1.905,0.1,31,reviewed,us,us
+2025-09-29T22:07:23.711Z,52.9637,159.9446,42,5.5,mww,101,60,0.785,0.84,us,us6000rdnq,2025-12-11T21:40:40.040Z,"89 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.76,1.892,0.062,25,reviewed,us,us
+2025-09-29T17:28:04.469Z,37.9653,144.0844,10,4.6,mb,48,138,3.664,0.59,us,us6000riha,2025-12-11T21:40:46.040Z,"237 km ESE of Onagawa Chō, Japan",earthquake,9.05,1.908,0.107,26,reviewed,us,us
+2025-09-29T15:19:02.450Z,-5.8589,146.5567,103.86,4.9,mb,69,101,3.573,0.77,us,us6000rdku,2025-12-11T21:40:42.040Z,"90 km ENE of Kainantu, Papua New Guinea",earthquake,9.71,7.172,0.072,60,reviewed,us,us
+2025-09-29T13:05:13.363Z,52.2122,160.634,16.666,4.5,mb,75,150,1.457,0.81,us,us6000rdkd,2025-12-11T21:40:41.040Z,"165 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.44,5.513,0.071,58,reviewed,us,us
+2025-09-29T12:21:57.445Z,-13.6265,167.1364,224.993,4.5,mb,116,107,7.405,0.89,us,us6000rdk7,2025-12-11T21:40:40.040Z,"52 km WNW of Sola, Vanuatu",earthquake,11.88,5.972,0.05,119,reviewed,us,us
+2025-09-29T09:36:59.143Z,-58.0205,-25.2757,35,4.5,mb,13,132,16.51,1.15,us,us6000rih1,2025-12-11T21:40:37.040Z,"South Sandwich Islands region",earthquake,14.5,1.946,0.15,13,reviewed,us,us
+2025-09-29T08:46:42.627Z,53.0468,159.5216,73.927,4.7,mb,163,125,0.527,0.71,us,us6000rdjn,2025-12-11T21:40:43.040Z,"59 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.3,6.013,0.033,272,reviewed,us,us
+2025-09-29T05:57:42.019Z,-20.9296,-173.148,10,5,mb,69,63,3.546,0.77,us,us6000rdjd,2025-12-11T21:40:42.040Z,"176 km SE of Pangai, Tonga",earthquake,11.37,1.829,0.06,88,reviewed,us,us
+2025-09-29T05:42:36.212Z,9.0498,-84.049,26.424,4.5,mwr,102,135,0.688,0.6,us,us6000rdjb,2025-12-11T21:40:46.040Z,"43 km SSE of Quepos, Costa Rica",earthquake,6.32,5.583,0.075,17,reviewed,us,us
+2025-09-29T05:00:57.057Z,-58.0191,-25.0111,35,4.6,mb,28,55,7.42,0.67,us,us6000rigx,2025-12-11T21:40:44.040Z,"South Sandwich Islands region",earthquake,8.2,1.881,0.128,18,reviewed,us,us
+2025-09-29T03:00:14.931Z,5.936,125.905,120.417,4.6,mb,81,51,1.172,0.99,us,us6000rdit,2025-12-11T21:40:38.040Z,"25 km ESE of Mangili, Philippines",earthquake,6.01,6.229,0.076,52,reviewed,us,us
+2025-09-29T01:33:04.463Z,-30.6884,-178.1748,44.899,4.7,mb,32,133,7.45,1.02,us,us6000rdih,2025-12-11T21:40:38.040Z,"Kermadec Islands, New Zealand",earthquake,13.05,6.019,0.11,25,reviewed,us,us
+2025-09-29T01:08:47.776Z,53.6353,160.3412,61.718,4.8,mb,181,117,1.185,0.58,us,us6000rdic,2025-12-11T21:40:46.040Z,"130 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.98,6.579,0.044,160,reviewed,us,us
+2025-09-28T22:48:30.654Z,39.3784,29.0045,10,4.6,mwr,32,46,1.462,0.9,us,us6000rdhv,2025-12-11T21:40:39.040Z,"22 km W of Emet, Turkey",earthquake,4.57,1.726,0.058,29,reviewed,us,us
+2025-09-28T21:23:51.219Z,24.3467,123.3229,57.98,4.5,mwr,41,66,0.308,0.79,us,us6000rdhr,2025-12-11T21:40:42.040Z,"35 km ESE of Yonakuni, Japan",earthquake,5.64,4.715,0.066,22,reviewed,us,us
+2025-09-28T18:41:23.414Z,-11.687,166.3288,68.03,5.2,mww,74,110,6.66,0.95,us,us6000rdgx,2025-12-11T21:40:39.040Z,"121 km SSE of Lata, Solomon Islands",earthquake,10.72,6.693,0.083,14,reviewed,us,us
+2025-09-28T17:21:20.435Z,-2.186,139.7404,27.907,4.5,mb,46,79,1.016,0.89,us,us6000rdgn,2025-12-11T21:40:40.040Z,"109 km WNW of Abepura, Indonesia",earthquake,6.19,5.366,0.09,36,reviewed,us,us
+2025-09-28T14:44:24.080Z,52.6705,160.6648,51.875,4.5,mb,32,188,1.272,0.83,us,us6000rdfy,2025-12-11T21:40:41.040Z,"144 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,14.92,9.486,0.091,35,reviewed,us,us
+2025-09-28T14:25:17.642Z,53.0113,160.7563,38.57,5,mb,89,120,1.273,0.81,us,us6000rdfv,2025-12-11T21:40:41.040Z,"142 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.89,6.5,0.027,438,reviewed,us,us
+2025-09-28T14:05:00.471Z,50.9034,157.1358,82.018,4.5,mb,64,134,2.236,0.68,us,us6000rdft,2025-12-11T21:40:44.040Z,"75 km ENE of Severo-Kuril’sk, Russia",earthquake,5.17,6.923,0.06,82,reviewed,us,us
+2025-09-28T09:59:16.543Z,39.238,28.9377,10,5.2,mww,123,36,1.478,0.99,us,us6000rdf2,2025-12-11T21:40:38.040Z,"16 km NNW of Simav, Turkey",earthquake,4.4,0.854,0.055,32,reviewed,us,us
+2025-09-28T08:53:01.242Z,-23.8765,178.8114,573.583,5.5,mww,58,71,6.142,0.94,us,us6000rdex,2025-12-11T21:40:39.040Z,"south of the Fiji Islands",earthquake,12.8,7.959,0.083,14,reviewed,us,us
+2025-09-28T05:25:43.609Z,-21.1444,-68.6911,117.987,4.6,mb,37,71,0.75,1.02,us,us6000rde6,2025-12-11T21:40:38.040Z,"46 km W of Ollagüe, Chile",earthquake,5.66,5.85,0.071,59,reviewed,us,us
+2025-09-28T02:37:24.164Z,49.96,155.9994,86.744,4.6,mb,65,135,3.326,0.72,us,us6000rddx,2025-12-11T21:40:43.040Z,"80 km S of Severo-Kuril’sk, Russia",earthquake,10.39,7.229,0.043,167,reviewed,us,us
+2025-09-28T01:36:38.460Z,37.8141,144.1232,10,4.5,mb,44,136,3.802,0.86,us,us6000rddu,2025-12-11T21:40:40.040Z,"244 km ESE of Onagawa Chō, Japan",earthquake,9.7,1.898,0.102,29,reviewed,us,us
+2025-09-27T23:29:02.854Z,37.7406,144.1271,10,4.5,mb,34,141,3.862,0.62,us,us6000rhx5,2025-12-11T21:40:45.040Z,"247 km ESE of Onagawa Chō, Japan",earthquake,9.56,1.922,0.121,20,reviewed,us,us
+2025-09-27T22:17:56.992Z,-41.1081,-91.2308,10,4.9,mb,35,143,15.638,0.69,us,us6000rdji,2025-12-11T21:40:44.040Z,"southeast of Easter Island",earthquake,14.64,1.876,0.098,33,reviewed,us,us
+2025-09-27T22:12:49.601Z,43.5197,-127.2051,10,5.1,mww,84,167,1.633,0.86,us,us6000rdd9,2025-12-11T21:40:40.040Z,"231 km W of Bandon, Oregon",earthquake,6.69,1.866,0.066,22,reviewed,us,us
+2025-09-27T20:25:01.432Z,34.9228,104.6734,10,4.6,mb,45,48,1.304,0.66,us,us6000rhx1,2025-12-11T21:40:44.040Z,"12 km NNW of Hualin, China",earthquake,7.56,1.877,0.086,40,reviewed,us,us
+2025-09-27T18:39:21.026Z,-56.8896,-142.2559,10,4.5,mb,12,154,28.009,0.37,us,us6000rhx7,2025-12-11T21:40:50.040Z,"Pacific-Antarctic Ridge",earthquake,13.91,1.932,0.163,14,reviewed,us,us
+2025-09-27T18:01:15.264Z,-4.7059,145.6568,10.405,4.5,mb,31,52,3.147,1.08,us,us6000rhwy,2025-12-11T21:40:37.040Z,"58 km NNW of Madang, Papua New Guinea",earthquake,6.89,4.28,0.106,26,reviewed,us,us
+2025-09-27T14:02:48.231Z,-7.3522,128.1259,162.077,4.6,mb,34,93,4.501,0.83,us,us6000rdc1,2025-12-11T21:40:41.040Z,"179 km NE of Lospalos, Timor Leste",earthquake,10.2,1.428,0.099,30,reviewed,us,us
+2025-09-27T13:37:17.571Z,37.6699,144.22,10,4.8,mb,52,123,3.963,0.73,us,us6000rdbz,2025-12-11T21:40:43.040Z,"258 km ESE of Onagawa Chō, Japan",earthquake,8.68,1.882,0.048,136,reviewed,us,us
+2025-09-27T13:02:29.320Z,14.4579,146.8575,10,4.9,mb,43,123,1.287,0.82,us,us6000rdbs,2025-12-11T21:40:41.040Z,"144 km ESE of San Jose Village, Northern Mariana Islands",earthquake,8.18,1.918,0.086,42,reviewed,us,us
+2025-09-27T12:47:03.016Z,14.481,146.9836,10,4.6,mb,44,132,1.374,0.95,us,us6000rdbp,2025-12-11T21:40:39.040Z,"155 km ESE of Saipan, Northern Mariana Islands",earthquake,9.52,1.909,0.085,41,reviewed,us,us
+2025-09-27T11:50:19.891Z,-26.3068,71.787,10,4.5,mb,33,64,41.153,0.49,us,us6000rhwm,2025-12-11T21:40:48.040Z,"Mid-Indian Ridge",earthquake,14.13,1.883,0.113,23,reviewed,us,us
+2025-09-27T10:28:16.544Z,23.5455,142.5787,57.979,4.5,mb,38,146,3.553,0.88,us,us6000rhwk,2025-12-11T21:40:40.040Z,"Volcano Islands, Japan region",earthquake,15.33,8.465,0.097,31,reviewed,us,us
+2025-09-27T10:25:15.255Z,53.6022,160.1487,51.891,4.6,mb,47,103,1.07,0.53,us,us6000rdb5,2025-12-11T21:40:47.040Z,"117 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.68,7.45,0.056,95,reviewed,us,us
+2025-09-27T09:49:27.469Z,-19.6435,169.0822,127.736,5,mb,47,123,3.326,0.61,us,us6000rdb2,2025-12-11T21:40:45.040Z,"23 km WSW of Isangel, Vanuatu",earthquake,10.62,7.49,0.042,179,reviewed,us,us
+2025-09-27T09:29:10.348Z,-2.9308,129.5978,20.9,4.5,mb,33,86,2.641,0.55,us,us6000rdaz,2025-12-11T21:40:47.040Z,"80 km ENE of Masohi, Indonesia",earthquake,8.06,5.7,0.106,26,reviewed,us,us
+2025-09-27T09:08:55.147Z,-2.9387,129.4774,19.328,5.1,mb,64,38,2.724,0.71,us,us6000rdax,2025-12-11T21:40:43.040Z,"69 km NE of Masohi, Indonesia",earthquake,7.67,4.528,0.059,95,reviewed,us,us
+2025-09-27T08:30:23.409Z,-6.6825,132.2214,10,4.6,mb,29,100,3.739,0.75,us,us6000rdas,2025-12-11T21:40:42.040Z,"130 km SSW of Tual, Indonesia",earthquake,8.44,1.882,0.119,21,reviewed,us,us
+2025-09-27T08:10:48.598Z,-13.6974,166.7322,33,5.5,mww,142,50,7.205,0.81,us,us6000rdan,2025-12-11T21:40:41.040Z,"90 km WNW of Sola, Vanuatu",earthquake,8.19,1.873,0.063,24,reviewed,us,us
+2025-09-27T07:25:00.704Z,49.1839,157.9858,10,5.1,mb,149,129,3.867,0.77,us,us6000rdal,2025-12-11T21:40:42.040Z,"212 km SE of Severo-Kuril’sk, Russia",earthquake,10.1,1.878,0.033,303,reviewed,us,us
+2025-09-27T07:17:13.507Z,-17.4331,167.6873,10,4.9,mb,34,152,4.469,0.58,us,us6000rdak,2025-12-11T21:40:46.040Z,"74 km WNW of Port-Vila, Vanuatu",earthquake,11.9,1.92,0.104,29,reviewed,us,us
+2025-09-27T04:06:08.416Z,51.0899,159.4185,10,4.5,mb,15,138,1.994,0.74,us,us6000rhw9,2025-12-11T21:40:43.040Z,"208 km ESE of Ozernovskiy, Russia",earthquake,9.19,1.825,0.18,9,reviewed,us,us
+2025-09-27T04:02:08.891Z,51.253,159.3271,26.563,4.7,mb,44,135,1.822,0.73,us,us6000rda3,2025-12-11T21:40:43.040Z,"197 km SSE of Vilyuchinsk, Russia",earthquake,11.05,6.075,0.083,44,reviewed,us,us
+2025-09-27T02:31:37.688Z,-20.594,-178.6689,614.565,4.6,mb,56,79,4.199,0.84,us,us6000rd9w,2025-12-11T21:40:40.040Z,"Fiji region",earthquake,12.78,2.508,0.033,270,reviewed,us,us
+2025-09-27T00:19:44.317Z,52.6927,160.608,30.025,4.5,mb,32,143,1.233,1.03,us,us6000rhus,2025-12-11T21:40:38.040Z,"139 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,5.69,5.63,0.121,20,reviewed,us,us
+2025-09-26T22:28:47.754Z,34.9428,104.6648,10,4.9,mb,50,143,1.284,0.65,us,us6000rhw0,2025-12-11T21:40:45.040Z,"15 km NNW of Hualin, China",earthquake,5.21,1.891,0.099,32,reviewed,us,us
+2025-09-26T22:28:24.274Z,34.9872,104.603,10,4.7,mb,63,46,1.218,0.75,us,us6000rd9g,2025-12-11T21:40:42.040Z,"22 km NW of Hualin, China",earthquake,6.86,1.884,0.06,85,reviewed,us,us
+2025-09-26T21:49:58.787Z,34.9197,104.589,10,5.2,mww,127,20,1.266,0.69,us,us6000rd99,2025-12-11T21:40:44.040Z,"18 km NW of Hualin, China",earthquake,5.42,1.69,0.058,29,reviewed,us,us
+2025-09-26T19:29:23.657Z,53.1416,160.1562,53.071,5,mb,197,52,0.916,0.82,us,us6000rd8l,2025-12-11T21:40:41.040Z,"102 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.17,5.43,0.031,332,reviewed,us,us
+2025-09-26T19:08:14.697Z,-14.6963,167.3546,120.692,4.5,mb,33,142,6.515,0.74,us,us6000rhvv,2025-12-11T21:40:43.040Z,"48 km NE of Port-Olry, Vanuatu",earthquake,13.74,8.701,0.118,26,reviewed,us,us
+2025-09-26T16:09:37.136Z,85.0643,9.0273,10,4.6,mb,46,62,4.516,0.89,us,us6000rd6h,2025-12-11T21:40:39.040Z,"north of Svalbard",earthquake,9.66,1.905,0.082,45,reviewed,us,us
+2025-09-26T14:55:02.906Z,-5.5947,104.3749,10,4.6,mb,45,113,0.811,1.17,us,us6000rd68,2025-12-11T21:40:37.040Z,"99 km W of Bandar Lampung, Indonesia",earthquake,5.73,1.863,0.092,35,reviewed,us,us
+2025-09-26T14:48:14.999Z,11.6158,140.7343,47.872,4.7,mb,44,61,4.487,0.63,us,us6000rd67,2025-12-11T21:40:45.040Z,"205 km N of Fais, Micronesia",earthquake,8.33,5.485,0.067,68,reviewed,us,us
+2025-09-26T13:44:49.372Z,-14.5097,-73.6093,88.454,4.5,mb,31,123,4.024,0.7,us,us6000rhvl,2025-12-11T21:40:44.040Z,"36 km S of Pampachiri, Peru",earthquake,8.29,7.818,0.11,24,reviewed,us,us
+2025-09-26T13:36:51.180Z,50.4351,156.4906,76.983,4.5,mb,127,128,2.78,0.63,us,us6000rd4j,2025-12-11T21:40:45.040Z,"37 km SE of Severo-Kuril’sk, Russia",earthquake,9.87,6.402,0.047,130,reviewed,us,us
+2025-09-26T11:52:44.705Z,79.4721,-17.4967,10,4.9,mb,99,34,2.15,0.8,us,us6000rd4a,2025-12-11T21:40:42.040Z,"eastern Greenland",earthquake,6.27,1.879,0.031,324,reviewed,us,us
+2025-09-26T11:51:13.421Z,-16.6946,-173.5112,38.319,4.8,mb,35,88,3.233,0.97,us,us6000rd49,2025-12-11T21:40:38.040Z,"87 km SSE of Hihifo, Tonga",earthquake,6.9,8.072,0.104,29,reviewed,us,us
+2025-09-26T11:46:58.603Z,37.6449,144.2525,10,4.5,mb,50,136,3.998,0.52,us,us6000rhvs,2025-12-11T21:40:48.040Z,"261 km ESE of Onagawa Chō, Japan",earthquake,11.35,1.922,0.092,35,reviewed,us,us
+2025-09-26T10:34:30.231Z,37.8687,144.0451,10,4.6,mb,72,126,3.721,0.68,us,us6000rd45,2025-12-11T21:40:44.040Z,"236 km ESE of Onagawa Chō, Japan",earthquake,8.56,1.896,0.081,45,reviewed,us,us
+2025-09-26T08:20:33.227Z,52.2664,160.2345,35,4.7,mb,36,140,1.228,1.37,us,us6000rd29,2025-12-11T21:40:35.040Z,"140 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.06,1.939,0.093,35,reviewed,us,us
+2025-09-26T07:49:07.037Z,53.1209,160.1547,54.757,4.6,mb,55,133,0.913,0.92,us,us6000rd28,2025-12-11T21:40:39.040Z,"102 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.24,7.632,0.066,69,reviewed,us,us
+2025-09-26T06:45:28.067Z,43.4524,-127.3203,10,5.9,mww,85,167,2.395,0.81,us,us6000rd1w,2026-09-26T06:55:30.285Z,"239 km W of Bandon, Oregon",earthquake,8.6,1.886,0.037,69,reviewed,us,us
+2025-09-26T06:32:33.959Z,-15.0755,-173.558,10,5.1,mb,37,101,2.074,0.82,us,us6000rd1t,2025-12-11T21:40:41.040Z,"100 km NNE of Hihifo, Tonga",earthquake,12,1.488,0.041,188,reviewed,us,us
+2025-09-26T05:34:00.386Z,-31.262,-176.8567,10,4.6,mb,26,133,8.908,0.8,us,us6000rhve,2025-12-11T21:40:41.040Z,"Kermadec Islands region",earthquake,14.76,1.941,0.111,24,reviewed,us,us
+2025-09-26T03:17:25.867Z,36.4699,70.9099,200.933,4.7,mb,76,64,2.227,0.93,us,us6000rd14,2025-12-11T21:40:39.040Z,"44 km S of Jurm, Afghanistan",earthquake,7.68,6.112,0.047,136,reviewed,us,us
+2025-09-26T02:51:05.495Z,51.5974,159.499,35,4.8,mb,32,137,1.52,0.76,us,us6000rd11,2025-12-11T21:40:42.040Z,"166 km SSE of Vilyuchinsk, Russia",earthquake,11.09,1.908,0.103,29,reviewed,us,us
+2025-09-26T02:41:31.119Z,-15.6368,167.9734,139.138,4.6,mb,26,255,6.014,0.77,us,us6000rd0g,2025-12-11T21:40:42.040Z,"77 km NE of Norsup, Vanuatu",earthquake,14.98,9.775,0.129,19,reviewed,us,us
+2025-09-26T02:39:09.230Z,-15.2575,-73.3321,87.16,4.9,mb,48,133,4.217,0.86,us,us6000rd0d,2025-12-11T21:40:40.040Z,"8 km SSE of Lampa, Peru",earthquake,9.19,7.141,0.039,201,reviewed,us,us
+2025-09-26T00:21:31.074Z,6.7494,-72.9982,166.636,4.5,mb,56,80,2.305,0.7,us,us6000rcz9,2025-12-11T21:40:43.040Z,"2 km WSW of Cepitá, Colombia",earthquake,8.82,8.457,0.048,128,reviewed,us,us
+2025-09-25T23:22:37.003Z,51.3345,159.5784,10,5,mb,64,139,1.786,1.27,us,usd0013tws,2025-12-11T21:40:37.040Z,"194 km SSE of Vilyuchinsk, Russia",earthquake,9.34,1.896,0.052,118,reviewed,us,us
+2025-09-25T23:16:52.037Z,-20.1733,169.0959,49.94,5.4,mww,48,67,2.873,0.75,us,us6000rcyv,2025-12-11T21:40:43.040Z,"72 km SSW of Isangel, Vanuatu",earthquake,10.14,6.125,0.068,21,reviewed,us,us
+2025-09-25T23:13:33.345Z,51.6074,158.6189,35,4.6,mb,25,208,1.418,0.82,us,us6000rcyw,2025-12-11T21:40:41.040Z,"147 km E of Ozernovskiy, Russia",earthquake,11.29,1.976,0.107,26,reviewed,us,us
+2025-09-25T23:05:59.251Z,51.5668,159.5697,35,4.8,mb,90,127,1.564,0.93,us,us6000rcyt,2025-12-11T21:40:39.040Z,"171 km SSE of Vilyuchinsk, Russia",earthquake,4.9,1.89,0.053,111,reviewed,us,us
+2025-09-25T22:48:09.212Z,12.6852,125.2951,35,4.6,mb,56,122,10.846,0.55,us,us6000rcyr,2025-12-11T21:40:47.040Z,"19 km NNE of Cabatuan, Philippines",earthquake,10.98,1.93,0.08,47,reviewed,us,us
+2025-09-25T22:38:38.906Z,51.2104,159.6003,10,4.6,mb,32,155,1.908,0.99,us,us6000rcyq,2025-12-11T21:40:38.040Z,"208 km SSE of Vilyuchinsk, Russia",earthquake,7.65,1.938,0.114,26,reviewed,us,us
+2025-09-25T21:11:06.024Z,17.6947,-94.2824,182.557,4.7,mb,82,94,0.363,0.92,us,us6000rcxw,2025-12-11T21:40:39.040Z,"27 km S of Cuichapa, Mexico",earthquake,6.58,5.794,0.04,190,reviewed,us,us
+2025-09-25T21:06:50.521Z,-23.0953,-67.9696,155.337,4.6,mb,29,46,0.24,0.93,us,us6000rcxv,2025-12-11T21:40:39.040Z,"31 km SE of San Pedro de Atacama, Chile",earthquake,7.05,3.17,0.123,20,reviewed,us,us
+2025-09-25T20:59:03.286Z,-32.6051,-178.3589,10,4.6,mb,17,212,5.65,0.55,us,us6000rhuh,2025-12-11T21:40:47.040Z,"south of the Kermadec Islands",earthquake,14.56,1.97,0.164,11,reviewed,us,us
+2025-09-25T20:05:24.801Z,52.3516,160.0326,41.261,4.7,mb,70,143,1.078,0.96,us,us6000rcxd,2025-12-11T21:40:39.040Z,"123 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.47,7.166,0.064,73,reviewed,us,us
+2025-09-25T18:11:43.774Z,-19.5368,-69.3111,108.677,5.3,mww,77,83,0.171,1.17,us,us6000rcw8,2025-12-11T21:40:37.040Z,"27 km SSE of Camiña, Chile",earthquake,5.55,3.732,0.071,19,reviewed,us,us
+2025-09-25T18:02:46.223Z,51.6311,159.6573,31.749,4.9,mb,107,132,1.525,0.77,us,us6000rcw7,2025-12-11T21:40:42.040Z,"168 km SSE of Vilyuchinsk, Russia",earthquake,10.53,5.33,0.046,151,reviewed,us,us
+2025-09-25T17:59:35.861Z,-47.4197,-13.2132,10,5.2,mb,56,74,10.366,0.6,us,us6000rcw6,2025-12-11T21:40:46.040Z,"southern Mid-Atlantic Ridge",earthquake,10.28,1.877,0.069,68,reviewed,us,us
+2025-09-25T17:02:09.520Z,-47.3231,-13.5011,10,5.1,mb,50,73,10.285,0.61,us,us6000rcvq,2025-12-11T21:40:46.040Z,"southern Mid-Atlantic Ridge",earthquake,10.62,1.886,0.075,58,reviewed,us,us
+2025-09-25T17:01:00.816Z,30.9515,140.0817,10.041,4.6,mb,66,102,2.169,0.45,us,us6000rcvr,2025-12-11T21:40:49.040Z,"Izu Islands, Japan region",earthquake,6.19,3.423,0.079,48,reviewed,us,us
+2025-09-25T15:34:16.943Z,53.0989,160.7333,29.64,4.7,mb,71,58,1.26,0.97,us,us6000rctr,2025-12-11T21:40:39.040Z,"141 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.4,5.103,0.049,128,reviewed,us,us
+2025-09-25T11:40:29.933Z,51.4243,-174.3873,15.999,4.5,mb,35,208,0.787,0.77,us,us6000rcsq,2025-12-11T21:40:42.040Z,"86 km S of Atka, Alaska",earthquake,5.63,13.33,0.052,109,reviewed,us,us
+2025-09-25T11:28:22.661Z,9.9307,-70.7656,20.305,4.5,mb,95,79,1.047,0.69,us,us6000rcta,2025-12-11T21:40:44.040Z,"19 km ENE of Mene Grande, Venezuela",earthquake,5.73,4.981,0.048,130,reviewed,us,us
+2025-09-25T10:21:20.343Z,18.0806,-105.9027,10,5.3,mww,60,128,2.336,1.03,us,us6000rcse,2025-12-11T21:40:38.040Z,"175 km SW of Emiliano Zapata, Mexico",earthquake,9.2,1.93,0.11,8,reviewed,us,us
+2025-09-25T10:16:24.902Z,17.9793,-105.8786,10,5.7,mww,82,118,2.375,1,us,us6000rcsb,2025-12-11T21:40:38.040Z,"183 km SSW of Emiliano Zapata, Mexico",earthquake,7.71,1.874,0.044,49,reviewed,us,us
+2025-09-25T10:02:37.984Z,52.2495,160.1122,46.225,4.9,mb,42,121,1.181,0.94,us,us6000rhtn,2025-12-11T21:40:39.040Z,"135 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.15,7.379,0.097,40,reviewed,us,us
+2025-09-25T09:59:51.395Z,52.0856,160.2343,35,5.2,mb,112,91,1.348,1.07,us,us6000rcsa,2025-12-11T21:40:38.040Z,"154 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.01,1.839,0.024,575,reviewed,us,us
+2025-09-25T09:30:13.490Z,53.0744,160.8581,10,4.7,mb,59,113,1.334,1.24,us,us6000rcs5,2025-12-11T21:40:37.040Z,"149 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.43,1.872,0.042,174,reviewed,us,us
+2025-09-25T09:04:11.319Z,-7.8439,114.4692,10,5.2,mww,78,40,0.697,1.08,us,us6000rcry,2025-12-11T21:40:37.040Z,"17 km NNE of Wongsorejo, Indonesia",earthquake,5.53,1.753,0.062,25,reviewed,us,us
+2025-09-25T08:53:37.644Z,-9.9392,154.9354,10,5.1,mww,67,66,4.966,0.52,us,us6000rcrx,2025-12-11T21:40:47.040Z,"291 km SW of Gizo, Solomon Islands",earthquake,8.84,1.862,0.089,12,reviewed,us,us
+2025-09-25T08:42:29.155Z,11.657,141.975,69.685,5.1,mb,149,46,3.415,0.41,us,us6000rcru,2026-09-25T08:52:40.889Z,"262 km NE of Fais, Micronesia",earthquake,7.69,4.685,0.05,130,reviewed,us,us
+2025-09-25T06:55:38.881Z,9.8621,-70.7516,12.195,5.3,mww,318,28,0.977,0.62,us,us6000rcrj,2025-12-11T21:40:45.040Z,"19 km E of Mene Grande, Venezuela",earthquake,5.68,3.838,0.069,20,reviewed,us,us
+2025-09-25T06:04:15.925Z,51.8525,158.5231,88.695,4.5,mb,57,133,1.175,0.46,us,usd0013tqu,2025-12-11T21:40:49.040Z,"120 km S of Vilyuchinsk, Russia",earthquake,11.25,7.364,0.074,53,reviewed,us,us
+2025-09-25T05:31:07.578Z,52.7253,161.0937,35,4.5,mb,33,132,1.511,0.63,us,us6000rcr6,2025-12-11T21:40:45.040Z,"170 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,12.31,1.934,0.093,34,reviewed,us,us
+2025-09-25T04:24:14.330Z,9.825,-70.7393,10,4.5,mb,37,123,0.939,0.72,us,us6000rht7,2025-12-11T21:40:43.040Z,"20 km E of Mene Grande, Venezuela",earthquake,10.97,1.916,0.099,30,reviewed,us,us
+2025-09-25T03:54:22.826Z,-9.9264,154.9737,10,5,mww,36,93,6.343,0.64,us,us6000rcqx,2025-12-11T21:40:45.040Z,"287 km SW of Gizo, Solomon Islands",earthquake,9.86,1.833,0.098,10,reviewed,us,us
+2025-09-25T03:51:39.565Z,9.9355,-70.7081,14,6.3,mww,113,27,1.048,0.94,us,us6000rcqw,2026-12-03T18:26:54.953Z,"25 km ENE of Mene Grande, Venezuela",earthquake,5.72,1.815,0.027,130,reviewed,us,us
+2025-09-25T02:42:37.878Z,9.7941,-70.7163,10,4.9,mww,59,67,0.908,0.78,us,us6000rcqq,2025-12-11T21:40:42.040Z,"23 km ESE of Mene Grande, Venezuela",earthquake,6.72,1.858,0.083,14,reviewed,us,us
+2025-09-25T02:42:14.536Z,43.2155,146.4408,61.011,4.5,mb,55,185,2.704,0.64,us,us6000rht3,2025-12-11T21:40:45.040Z,"68 km SSW of Shikotan, Russia",earthquake,10.32,6.583,0.081,44,reviewed,us,us
+2025-09-25T02:27:57.244Z,9.605,126.1838,10,4.7,mb,14,122,2.589,0.5,us,us6000rhup,2025-12-11T21:40:48.040Z,"18 km SSE of Union, Philippines",earthquake,14.08,1.928,0.208,7,reviewed,us,us
+2025-09-25T00:14:28.920Z,37.7701,144.1904,10,4.6,mb,52,134,3.869,0.68,us,us6000rcq4,2025-12-11T21:40:44.040Z,"251 km ESE of Onagawa Chō, Japan",earthquake,9.91,1.905,0.09,37,reviewed,us,us
+2025-09-24T22:52:14.775Z,9.9265,-70.8178,10,4.6,mb,42,74,1.051,1.08,us,us6000rhll,2025-12-11T21:40:37.040Z,"14 km NE of Mene Grande, Venezuela",earthquake,7.11,1.828,0.089,37,reviewed,us,us
+2025-09-24T22:33:10.557Z,9.9192,-70.6755,10,4.9,mb,61,95,1.03,1.11,us,us6000rhlk,2025-12-11T21:40:37.040Z,"28 km ENE of Mene Grande, Venezuela",earthquake,7.28,1.871,0.075,55,reviewed,us,us
+2025-09-24T22:21:55.716Z,9.8668,-70.8781,9,6.2,mww,317,17,1.006,0.67,us,us6000rcnw,2025-12-11T21:40:44.040Z,"5 km ENE of Mene Grande, Venezuela",earthquake,5.41,1.684,0.038,66,reviewed,us,us
+2025-09-24T22:15:56.283Z,53.2351,161.1971,29.913,4.6,mb,85,161,1.549,0.61,us,us6000rcnx,2025-12-11T21:40:46.040Z,"172 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.23,6.396,0.065,69,reviewed,us,us
+2025-09-24T14:53:16.216Z,-4.1858,142.5218,115.962,4.9,mww,114,58,2.46,0.6,us,us6000rcj3,2025-12-11T21:40:46.040Z,"33 km W of Ambunti, Papua New Guinea",earthquake,5.18,4.873,0.078,16,reviewed,us,us
+2025-09-24T13:36:29.955Z,-58.0427,-25.4355,69.412,5.1,mb,91,52,7.228,0.69,us,us6000rcin,2025-12-11T21:40:44.040Z,"South Sandwich Islands region",earthquake,10.33,5.683,0.062,85,reviewed,us,us
+2025-09-24T12:58:22.236Z,2.0682,96.6309,26.827,4.5,mb,43,181,1.211,0.54,us,us6000rcii,2025-12-11T21:40:47.040Z,"53 km SSE of Sinabang, Indonesia",earthquake,7.44,6.437,0.09,36,reviewed,us,us
+2025-09-24T09:32:32.141Z,37.1381,69.1917,10,4.5,mb,26,108,1.516,1.13,us,us6000rchy,2025-12-11T21:40:37.040Z,"2 km ENE of Dasht-e Archī, Afghanistan",earthquake,5.06,1.933,0.135,16,reviewed,us,us
+2025-09-24T09:19:54.349Z,-54.5726,-118.9566,10,4.7,mb,36,119,30.283,0.81,us,us6000rhky,2025-12-11T21:40:41.040Z,"southern East Pacific Rise",earthquake,14.26,1.888,0.095,34,reviewed,us,us
+2025-09-24T08:42:26.629Z,51.4024,159.5171,10,4.6,mb,48,128,1.709,0.78,us,us6000rchq,2025-12-11T21:40:42.040Z,"186 km SSE of Vilyuchinsk, Russia",earthquake,8.73,1.885,0.085,45,reviewed,us,us
+2025-09-24T08:36:06.682Z,6.3533,94.2208,59.396,4.6,mb,24,128,2.933,0.85,us,us6000rhkw,2025-12-11T21:40:40.040Z,"131 km WNW of Sabang, Indonesia",earthquake,10.07,8.786,0.157,12,reviewed,us,us
+2025-09-24T07:09:53.200Z,-40.9829,-86.9533,10,4.6,mb,45,121,9.769,1.28,us,us6000rche,2025-12-11T21:40:36.040Z,"West Chile Rise",earthquake,11.83,1.928,0.096,32,reviewed,us,us
+2025-09-24T07:05:04.515Z,56.354,-156.5619,44.5,4.6,ml,,,,0.54,ak,ak025c9oos1n,2025-12-11T21:40:41.040Z,"114 km E of Chignik, Alaska",earthquake,,0.7,,,reviewed,ak,ak
+2025-09-24T06:13:32.929Z,51.5075,159.7317,10,4.9,mb,57,128,1.657,1.17,us,us6000rcgv,2025-12-11T21:40:37.040Z,"182 km SSE of Vilyuchinsk, Russia",earthquake,8.86,1.866,0.065,74,reviewed,us,us
+2025-09-24T05:06:21.672Z,-22.1056,-68.9843,102.419,4.7,mb,52,48,0.39,1.05,us,us6000rcgf,2025-12-11T21:40:38.040Z,"39 km N of Calama, Chile",earthquake,4.71,4.989,0.05,122,reviewed,us,us
+2025-09-24T05:00:21.419Z,52.1047,160.6536,10,4.5,mb,33,121,1.53,1.06,us,us6000rhl1,2025-12-11T21:40:38.040Z,"173 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.15,1.912,0.118,24,reviewed,us,us
+2025-09-24T04:56:59.027Z,-23.8212,-69.1051,104.136,5.2,mww,85,84,1.19,0.9,us,us6000rcgd,2025-12-11T21:40:39.040Z,"132 km E of Antofagasta, Chile",earthquake,2.02,6.14,0.056,31,reviewed,us,us
+2025-09-23T22:27:50.888Z,39.2156,28.0869,27.155,4.6,mww,48,39,0.93,0.46,us,us6000rcfc,2025-12-06T16:00:09.040Z,"8 km WSW of Sındırgı, Turkey",earthquake,4.13,4.874,0.11,8,reviewed,us,us
+2025-09-23T22:03:50.873Z,3.8907,127.1954,42.911,4.5,mb,43,106,1.905,0.35,us,us6000rcf7,2025-12-06T16:00:09.040Z,"254 km SE of Sarangani, Philippines",earthquake,4.37,7.538,0.099,30,reviewed,us,us
+2025-09-23T21:52:15.004Z,11.898,-89.3433,10,5,mww,80,61,1.847,0.82,us,us6000rcf5,2025-12-06T16:00:09.040Z,"175 km SSW of Puerto El Triunfo, El Salvador",earthquake,6.08,1.79,0.058,29,reviewed,us,us
+2025-09-23T21:27:02.042Z,49.8013,155.779,82.136,4.5,mb,59,124,3.522,0.65,us,us6000rcf4,2025-12-06T16:00:09.040Z,"100 km SSW of Severo-Kuril’sk, Russia",earthquake,6.24,6.287,0.06,82,reviewed,us,us
+2025-09-23T20:35:03.837Z,51.654,159.2124,35.504,4.6,mb,74,137,1.414,0.94,us,us6000rces,2025-12-06T16:00:09.040Z,"152 km SSE of Vilyuchinsk, Russia",earthquake,11.22,7.507,0.068,64,reviewed,us,us
+2025-09-23T19:56:45.064Z,-17.2084,-174.6589,206.544,4.5,mb,25,117,4.295,0.85,us,us6000rcdy,2025-12-06T16:00:09.040Z,"166 km SSW of Hihifo, Tonga",earthquake,14.94,13.13,0.111,26,reviewed,us,us
+2025-09-23T19:54:41.517Z,-9.6123,119.5807,67.743,4.9,mb,81,53,0.709,1.16,us,us6000rcdx,2025-12-06T16:00:09.040Z,"42 km ESE of Tambolaka, Indonesia",earthquake,6.03,4.964,0.073,59,reviewed,us,us
+2025-09-23T17:39:19.799Z,-15.7737,-75.2969,12,5.6,mww,137,83,4.052,0.7,us,us6000rcdc,2025-12-06T16:00:09.040Z,"47 km SSW of San Juan, Peru",earthquake,8.47,1.772,0.073,18,reviewed,us,us
+2025-09-23T17:26:32.368Z,51.5085,159.3931,35,4.6,mb,43,132,1.585,0.87,us,us6000rcdb,2025-12-06T16:00:09.040Z,"172 km SSE of Vilyuchinsk, Russia",earthquake,11.01,1.934,0.091,36,reviewed,us,us
+2025-09-23T17:15:21.996Z,53.1767,159.5028,73.319,4.6,mb,101,107,0.537,0.58,us,us6000rcd9,2025-12-06T16:00:09.040Z,"59 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.14,6.443,0.047,137,reviewed,us,us
+2025-09-23T17:08:15.065Z,28.8164,128.5836,147.312,4.5,mb,45,66,1.992,0.77,us,us6000rcd7,2025-12-06T16:00:09.040Z,"85 km NW of Uken, Japan",earthquake,5.41,8.149,0.077,50,reviewed,us,us
+2025-09-23T17:08:10.810Z,-6.4048,128.4207,352.561,4.8,mb,103,16,5.152,0.68,us,us6000rcd3,2025-12-06T16:00:09.040Z,"281 km NE of Lospalos, Timor Leste",earthquake,7.9,2.284,0.054,105,reviewed,us,us
+2025-09-23T16:45:25.610Z,-62.2292,-154.8408,10,4.5,mb,9,176,19.74,1.05,us,us6000rhip,2025-12-06T16:00:17.040Z,"Pacific-Antarctic Ridge",earthquake,19.35,1.944,0.191,8,reviewed,us,us
+2025-09-23T16:18:07.264Z,51.5242,159.3836,33.65,4.5,mb,83,130,1.568,0.69,us,us6000rchl,2025-12-06T16:00:10.040Z,"170 km SSE of Vilyuchinsk, Russia",earthquake,10.02,5.801,0.065,70,reviewed,us,us
+2025-09-23T16:00:26.870Z,51.5538,159.2515,47.371,4.5,mb,116,135,1.518,0.6,us,us6000rcbn,2025-12-06T16:00:09.040Z,"163 km SSE of Vilyuchinsk, Russia",earthquake,9.85,7.14,0.051,113,reviewed,us,us
+2025-09-23T15:54:09.300Z,51.7212,159.2214,57.292,4.6,mb,124,124,1.351,0.72,us,us6000rcbl,2025-12-06T16:00:09.040Z,"145 km SSE of Vilyuchinsk, Russia",earthquake,9.46,6.72,0.049,128,reviewed,us,us
+2025-09-23T12:44:38.519Z,-31.5242,-178.5902,65.3,5.2,mww,60,61,6.544,0.66,us,us6000rc9h,2025-12-06T16:00:09.040Z,"Kermadec Islands region",earthquake,10.59,6.531,0.083,14,reviewed,us,us
+2025-09-23T10:50:33.281Z,34.6248,70.6489,10,4.9,mb,91,61,1.254,0.48,us,us6000rc98,2025-12-06T16:00:09.040Z,"28 km NE of Jalālābād, Afghanistan",earthquake,7.87,1.842,0.044,160,reviewed,us,us
+2025-09-23T09:40:18.260Z,51.2969,159.6096,10,4.6,mb,25,138,1.827,0.48,us,us6000rhib,2025-12-06T16:00:17.040Z,"199 km SSE of Vilyuchinsk, Russia",earthquake,7.77,1.85,0.157,12,reviewed,us,us
+2025-09-23T06:25:26.886Z,38.0774,-30.7808,10,5.2,mww,135,36,4.168,0.71,us,us6000rc8i,2025-12-06T16:00:09.040Z,"148 km SSE of Lajes das Flores, Portugal",earthquake,10.24,1.85,0.052,35,reviewed,us,us
+2025-09-23T06:19:45.746Z,52.795,160.1798,35,5,mb,130,100,0.954,0.63,us,us6000rc8g,2025-12-06T16:00:09.040Z,"108 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.95,1.858,0.023,606,reviewed,us,us
+2025-09-23T05:36:33.685Z,-58.7722,-25.3301,33.942,5.1,mb,66,69,15.843,1.02,us,us6000rc8b,2025-12-06T16:00:09.040Z,"South Sandwich Islands region",earthquake,10.87,5.665,0.068,69,reviewed,us,us
+2025-09-23T03:36:49.520Z,-40.1528,-74.99,18.248,5.2,mww,152,134,1.232,0.69,us,us6000rc7s,2025-12-06T16:00:09.040Z,"136 km WSW of Corral, Chile",earthquake,7.36,3.767,0.042,55,reviewed,us,us
+2025-09-23T01:20:36.378Z,2.8968,95.3365,10,5.1,mb,136,39,2.74,0.49,us,us6000rc7c,2025-12-06T16:00:08.040Z,"124 km WNW of Sinabang, Indonesia",earthquake,8.31,1.775,0.052,119,reviewed,us,us
+2025-09-22T22:09:28.816Z,-65.6088,-176.4487,10,4.6,mb,17,158,13.276,0.84,us,us6000rhcf,2025-12-06T16:00:16.040Z,"Pacific-Antarctic Ridge",earthquake,14.87,1.963,0.146,14,reviewed,us,us
+2025-09-22T21:51:34.178Z,36.4089,142.5801,10,4.5,mb,37,135,3.525,0.84,us,us6000rc6f,2025-12-06T16:00:08.040Z,"167 km ESE of Iwaki, Japan",earthquake,8.22,1.902,0.116,22,reviewed,us,us
+2025-09-22T21:42:04.701Z,12.0875,-88.4631,10,4.5,mb,60,176,1.38,0.69,us,us6000rc6t,2025-12-06T16:00:08.040Z,"130 km SSW of Chirilagua, El Salvador",earthquake,7.21,1.976,0.076,51,reviewed,us,us
+2025-09-22T21:29:14.148Z,-19.5761,-69.4112,104.739,4.5,mb,31,112,0.224,0.64,us,us6000rc69,2025-12-06T16:00:08.040Z,"29 km S of Camiña, Chile",earthquake,5.48,4.024,0.135,16,reviewed,us,us
+2025-09-22T20:48:23.319Z,-8.8757,-75.7111,122.573,4.6,mb,52,119,3.286,0.54,us,us6000rc64,2025-12-06T16:00:08.040Z,"55 km W of San Alejandro, Peru",earthquake,9.77,7.847,0.055,98,reviewed,us,us
+2025-09-22T20:33:00.465Z,19.0218,121.416,45.416,4.6,mb,63,120,3.79,0.79,us,us6000rc62,2025-12-06T16:00:08.040Z,"52 km NNE of Namuac, Philippines",earthquake,11.48,7.815,0.058,87,reviewed,us,us
+2025-09-22T20:11:46.813Z,51.6817,159.1515,35,4.5,mb,38,166,1.379,0.6,us,us6000rhc9,2025-12-06T16:00:16.040Z,"148 km SSE of Vilyuchinsk, Russia",earthquake,11.3,1.969,0.1,29,reviewed,us,us
+2025-09-22T19:41:02.266Z,51.5139,159.5939,10,4.9,mb,89,127,1.619,0.99,us,us6000rc5k,2025-12-06T16:00:08.040Z,"177 km SSE of Vilyuchinsk, Russia",earthquake,8.82,1.867,0.05,128,reviewed,us,us
+2025-09-22T19:31:35.353Z,51.2698,159.6813,10,4.5,mb,54,137,1.868,0.98,us,us6000rc5j,2025-12-06T16:00:08.040Z,"204 km SSE of Vilyuchinsk, Russia",earthquake,10.75,1.909,0.083,43,reviewed,us,us
+2025-09-22T19:23:35.227Z,51.4367,159.4866,31.169,4.5,mb,49,137,1.67,0.87,us,us6000rc5g,2025-12-06T16:00:08.040Z,"182 km SSE of Vilyuchinsk, Russia",earthquake,9.05,4.591,0.083,43,reviewed,us,us
+2025-09-22T19:06:29.172Z,51.7951,159.2957,35,4.6,mb,60,137,1.292,0.88,us,us6000rc5c,2025-12-06T16:00:08.040Z,"140 km SSE of Vilyuchinsk, Russia",earthquake,10.81,1.919,0.071,59,reviewed,us,us
+2025-09-22T18:46:39.476Z,-15.7324,-75.1923,19.376,5.1,mb,49,143,4.053,0.77,us,us6000rc51,2025-12-06T16:00:08.040Z,"40 km S of San Juan, Peru",earthquake,9.94,4.923,0.047,148,reviewed,us,us
+2025-09-22T18:46:30.745Z,51.4799,159.5694,22.135,5.3,mww,114,98,1.646,1.03,us,us6000rc55,2025-12-06T16:00:08.040Z,"180 km SSE of Vilyuchinsk, Russia",earthquake,8.17,4.528,0.083,14,reviewed,us,us
+2025-09-22T18:38:36.807Z,-15.9789,-75.4902,10,4.6,mb,29,139,4.179,0.62,us,us6000rhbu,2025-12-06T16:00:16.040Z,"76 km SSW of San Juan, Peru",earthquake,11.47,1.906,0.129,18,reviewed,us,us
+2025-09-22T18:31:53.036Z,-5.9761,130.804,122.091,5,mb,80,19,3.361,0.63,us,us6000rc4u,2025-12-06T16:00:07.040Z,"219 km W of Tual, Indonesia",earthquake,7.34,6.805,0.053,115,reviewed,us,us
+2025-09-22T18:18:53.733Z,51.5235,159.4482,17,5.6,mww,124,77,1.58,0.91,us,us6000rc4t,2025-12-06T16:00:07.040Z,"172 km SSE of Vilyuchinsk, Russia",earthquake,9.32,1.84,0.057,30,reviewed,us,us
+2025-09-22T17:51:47.909Z,51.5933,159.6433,49.853,4.6,mb,59,137,1.557,0.91,us,us6000rc4p,2025-12-06T16:00:07.040Z,"171 km SSE of Vilyuchinsk, Russia",earthquake,11.01,7.247,0.069,63,reviewed,us,us
+2025-09-22T17:13:41.569Z,51.5961,159.4372,22.899,5.1,mww,120,77,1.509,0.96,us,us6000rc3t,2025-12-06T16:00:07.040Z,"164 km SSE of Vilyuchinsk, Russia",earthquake,9.58,5.037,0.063,24,reviewed,us,us
+2025-09-22T16:45:04.283Z,82.025,89.1723,10,4.5,mb,46,66,12.189,1.09,us,us6000rhbp,2025-12-06T16:00:16.040Z,"north of Severnaya Zemlya",earthquake,9.74,1.901,0.089,37,reviewed,us,us
+2025-09-22T16:32:15.120Z,51.7025,159.1251,60.521,5.1,mb,58,127,1.355,0.65,us,us6000rc2x,2025-12-06T16:00:07.040Z,"145 km SSE of Vilyuchinsk, Russia",earthquake,10.95,7.016,0.071,64,reviewed,us,us
+2025-09-22T16:29:56.307Z,52.8786,161.0827,10,5.1,mb,18,129,1.479,0.53,us,us6000rhci,2025-12-06T16:00:16.040Z,"166 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.16,1.926,0.147,15,reviewed,us,us
+2025-09-22T16:28:54.550Z,51.5296,159.5182,17,5.5,mww,90,120,1.588,0.83,us,us6000rc2r,2025-12-06T16:00:07.040Z,"173 km SSE of Vilyuchinsk, Russia",earthquake,8.75,1.854,0.069,20,reviewed,us,us
+2025-09-22T15:18:13.084Z,14.1197,-92.9129,10,4.5,mb,67,206,1.189,0.81,us,us6000rc2b,2025-12-06T16:00:07.040Z,"85 km SW of Puerto Madero, Mexico",earthquake,8.57,1.987,0.054,99,reviewed,us,us
+2025-09-22T14:24:09.003Z,18.6883,-106.5503,10,5.4,mww,85,127,5.12,0.86,us,us7000qxtz,2025-12-06T16:00:28.040Z,"180 km SW of José María Morelos, Mexico",earthquake,10.47,1.885,0.042,55,reviewed,us,us
+2025-09-22T13:42:52.785Z,49.1377,156.1835,70.426,4.5,mb,36,124,4.089,0.69,us,us6000rhbh,2025-12-06T16:00:16.040Z,"171 km S of Severo-Kuril’sk, Russia",earthquake,8.13,8.094,0.087,39,reviewed,us,us
+2025-09-22T11:56:32.825Z,10.6395,-86.5681,10,4.6,mb,138,171,1.241,1.07,us,us7000qxte,2025-12-06T16:00:28.040Z,"88 km WNW of Tamarindo, Costa Rica",earthquake,7.13,1.936,0.041,172,reviewed,us,us
+2025-09-22T11:30:26.448Z,-15.5806,-69.1962,260.68,4.5,mb,161,127,1.243,0.77,us,us7000qxtc,2025-12-06T16:00:28.040Z,"27 km ESE of Putina, Peru",earthquake,9.91,6.451,0.029,351,reviewed,us,us
+2025-09-22T08:43:41.438Z,52.9804,161.3015,10,4.9,mb,116,105,1.603,0.46,us,us7000qxsu,2025-12-06T16:00:27.040Z,"179 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.82,1.867,0.057,98,reviewed,us,us
+2025-09-22T08:05:24.363Z,51.3983,159.5843,21.636,4.7,mb,62,128,1.726,1.2,us,us7000qxsq,2025-12-06T16:00:27.040Z,"188 km SSE of Vilyuchinsk, Russia",earthquake,8.84,5.503,0.077,51,reviewed,us,us
+2025-09-22T07:55:49.497Z,51.5061,159.5535,35,4.9,mb,65,127,1.618,1.14,us,us7000qxsn,2025-12-06T16:00:27.040Z,"176 km SSE of Vilyuchinsk, Russia",earthquake,8.18,1.917,0.061,83,reviewed,us,us
+2025-09-22T07:43:20.349Z,53.0514,161.5388,10,4.5,mb,57,118,1.745,0.52,us,us6000rhb8,2025-12-06T16:00:16.040Z,"195 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.39,1.853,0.082,43,reviewed,us,us
+2025-09-22T06:47:14.335Z,-6.6166,129.9257,139.142,4.7,mb,32,101,4.342,0.26,us,us7000qxsi,2025-12-06T16:00:27.040Z,"Banda Sea",earthquake,5.65,8.975,0.12,21,reviewed,us,us
+2025-09-22T06:44:40.455Z,52.578,160.2078,35,4.5,mb,23,149,1.046,0.69,us,us6000rhb4,2025-12-06T16:00:16.040Z,"119 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.91,1.878,0.157,12,reviewed,us,us
+2025-09-22T06:03:35.766Z,39.1541,33.1999,10,4.7,mb,58,49,0.664,0.53,us,us6000rhb0,2025-12-06T16:00:16.040Z,"12 km ENE of Kulu, Turkey",earthquake,4.28,1.837,0.118,22,reviewed,us,us
+2025-09-22T05:46:05.978Z,-22.5647,170.5517,10,4.9,mb,45,108,2.87,0.56,us,us7000qxsd,2025-12-06T16:00:27.040Z,"297 km ESE of Tadine, New Caledonia",earthquake,9.99,1.9,0.092,37,reviewed,us,us
+2025-09-22T04:29:25.631Z,52.3719,159.9605,67.484,4.7,mb,138,134,1.03,0.62,us,us7000qxs5,2025-12-06T16:00:27.040Z,"118 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.65,6.53,0.05,119,reviewed,us,us
+2025-09-22T03:59:10.135Z,11.9582,142.1961,35,5.1,mb,163,27,3.07,0.5,us,us7000qxs1,2026-09-22T04:09:18.552Z,"south of the Mariana Islands",earthquake,8.56,1.843,0.048,140,reviewed,us,us
+2025-09-22T03:10:41.770Z,31.7458,110.9449,10.389,4.5,mb,45,84,1.923,0.64,us,us7000qxsa,2025-12-06T16:00:27.040Z,"12 km E of Yangri, China",earthquake,9.44,5.101,0.092,35,reviewed,us,us
+2025-09-22T02:20:24.012Z,-58.8466,-25.3979,35,4.5,mb,23,100,31.393,0.43,us,us6000rhb6,2025-12-06T16:00:16.040Z,"South Sandwich Islands region",earthquake,14.68,1.935,0.125,19,reviewed,us,us
+2025-09-22T02:11:17.539Z,7.7691,122.019,10,4.6,mb,47,73,3.598,0.57,us,us6000rhaq,2025-12-06T16:00:16.040Z,"14 km WNW of Siocon, Philippines",earthquake,7.34,1.362,0.092,35,reviewed,us,us
+2025-09-22T01:20:01.419Z,40.3032,24.131,12.19,4.9,mww,83,27,1.273,0.69,us,us7000qxrh,2025-12-06T16:00:27.040Z,"10 km WNW of Karyes, Greece",earthquake,5.16,4.083,0.054,33,reviewed,us,us
+2025-09-21T22:50:53.012Z,52.81,161.0671,26.364,4.6,mb,26,120,1.479,0.89,us,us6000rh4c,2025-12-06T16:00:15.040Z,"166 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.93,4.801,0.132,17,reviewed,us,us
+2025-09-21T21:54:36.018Z,51.572,157.9773,79.269,4.5,mb,52,158,1.511,0.46,us,us7000qxr1,2025-12-06T16:00:27.040Z,"102 km E of Ozernovskiy, Russia",earthquake,7.72,7.032,0.081,46,reviewed,us,us
+2025-09-21T21:05:46.760Z,39.1842,28.1095,10,5.1,mww,53,39,0.943,0.72,us,us7000qxqv,2025-12-06T16:00:27.040Z,"8 km SW of Sındırgı, Turkey",earthquake,3.41,1.545,0.075,17,reviewed,us,us
+2025-09-21T20:17:56.883Z,6.5236,-76.2637,10,4.9,mb,64,86,2.553,1.1,us,us7000qxqs,2025-12-06T16:00:27.040Z,"25 km WSW of Abriaquí, Colombia",earthquake,7.21,1.883,0.031,319,reviewed,us,us
+2025-09-21T19:20:14.483Z,23.7674,120.9029,28.892,4.5,mb,55,53,0.051,0.63,us,us7000qxqr,2025-12-06T16:00:27.040Z,"15 km E of Lugu, Taiwan",earthquake,3.98,1.54,0.095,32,reviewed,us,us
+2025-09-21T16:59:27.246Z,29.5925,-42.5327,10,5.2,mww,39,79,23.835,0.7,us,us7000qxq0,2025-12-06T16:00:27.040Z,"northern Mid-Atlantic Ridge",earthquake,13.82,1.892,0.073,18,reviewed,us,us
+2025-09-21T15:54:58.033Z,65.8944,-37.5295,10,4.5,mb,47,131,5.365,0.88,us,us7000qxpw,2025-12-06T16:00:26.040Z,"31 km N of Tasiilaq, Greenland",earthquake,9.09,1.931,0.052,107,reviewed,us,us
+2025-09-21T15:38:47.402Z,52.8686,161.0934,10,4.7,mb,72,165,1.487,0.92,us,us7000qxpu,2025-12-06T16:00:26.040Z,"167 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.34,1.931,0.037,220,reviewed,us,us
+2025-09-21T15:19:12.910Z,83.8577,113.1236,10,4.9,mb,84,68,12.637,0.92,us,us7000qxpt,2025-12-06T16:00:26.040Z,"north of Severnaya Zemlya",earthquake,8.99,1.869,0.037,228,reviewed,us,us
+2025-09-21T14:39:53.028Z,52.6834,160.9778,10,4.7,mb,51,125,1.452,0.77,us,us7000qxpq,2025-12-06T16:00:26.040Z,"163 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.13,1.852,0.048,130,reviewed,us,us
+2025-09-21T13:28:44.880Z,65.8196,-37.5333,10,4.6,mb,55,117,5.387,0.83,us,us7000qxpg,2025-12-06T16:00:26.040Z,"23 km NNE of Tasiilaq, Greenland",earthquake,8.41,1.902,0.035,243,reviewed,us,us
+2025-09-21T11:07:33.061Z,50.9968,159.2593,10,4.5,mb,41,123,2.064,0.87,us,us7000qxpa,2025-12-06T16:00:26.040Z,"200 km ESE of Ozernovskiy, Russia",earthquake,10.47,1.924,0.088,38,reviewed,us,us
+2025-09-21T09:30:36.177Z,-1.9492,139.624,35,4.5,mb,31,111,1.216,0.95,us,us6000rh3e,2025-12-06T16:00:15.040Z,"133 km WNW of Abepura, Indonesia",earthquake,5.72,1.927,0.106,28,reviewed,us,us
+2025-09-21T09:30:27.862Z,51.1987,-178.0221,30,5.5,mww,155,42,0.563,0.99,us,us7000qxp1,2026-09-21T09:40:37.026Z,"122 km SW of Adak, Alaska",earthquake,3.92,1.808,0.046,46,reviewed,us,us
+2025-09-21T09:08:59.364Z,-31.9653,-66.9423,145.674,4.6,mb,105,51,1.53,0.89,us,us7000qxnx,2025-12-06T16:00:26.040Z,"90 km NNW of Villa General Roca, Argentina",earthquake,6.4,5.594,0.034,262,reviewed,us,us
+2025-09-21T08:17:26.299Z,53.0707,159.9801,51.152,4.6,mb,49,117,0.804,0.94,us,us7000qxnu,2025-12-06T16:00:26.040Z,"90 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.08,7.676,0.066,68,reviewed,us,us
+2025-09-21T07:34:47.919Z,-13.6971,122.3503,10,4.9,mb,35,53,4.344,0.89,us,us7000qxnl,2025-12-06T16:00:26.040Z,"northwest of Australia",earthquake,7.61,1.88,0.099,32,reviewed,us,us
+2025-09-21T07:14:21.347Z,53.218,161.1654,10,4.6,mb,54,113,1.528,0.62,us,us7000qxnj,2025-12-06T16:00:26.040Z,"170 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.15,1.89,0.068,65,reviewed,us,us
+2025-09-21T05:24:49.623Z,83.7465,112.447,10,4.9,mww,75,72,12.564,0.64,us,us7000qxn3,2025-12-06T16:00:26.040Z,"north of Severnaya Zemlya",earthquake,10.89,1.895,0.071,19,reviewed,us,us
+2025-09-21T03:35:08.176Z,52.2373,160.1504,35,4.8,mb,52,134,1.207,1.04,us,us7000qxmq,2025-12-06T16:00:26.040Z,"138 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.84,1.924,0.069,65,reviewed,us,us
+2025-09-21T03:20:53.169Z,52.2948,160.2652,27.541,5.1,mww,103,93,1.225,1.08,us,us7000qxmn,2025-12-06T16:00:26.040Z,"139 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.29,4.566,0.078,16,reviewed,us,us
+2025-09-21T01:34:10.600Z,-5.553,152.0161,35,4.5,mb,28,152,1.361,1.25,us,us7000qxmb,2025-12-06T16:00:26.040Z,"136 km SSW of Kokopo, Papua New Guinea",earthquake,9.51,1.916,0.108,25,reviewed,us,us
+2025-09-21T01:21:22.715Z,53.0029,161.1671,35,4.5,mb,23,201,1.521,1.04,us,us6000rh2q,2025-12-06T16:00:15.040Z,"170 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,13.4,1.976,0.145,14,reviewed,us,us
+2025-09-21T01:13:35.389Z,52.9362,161.0947,10,5.6,mww,112,78,1.481,1.24,us,us7000qxm7,2025-12-06T16:00:25.040Z,"166 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.77,1.782,0.045,48,reviewed,us,us
+2025-09-21T01:11:19.812Z,-55.7249,-26.8235,35,4.5,mb,18,193,5.746,0.65,us,us6000rh33,2025-12-06T16:00:15.040Z,"South Sandwich Islands region",earthquake,11.74,1.996,0.135,17,reviewed,us,us
+2025-09-20T17:49:16.924Z,49.9488,155.7143,82.536,4.5,mb,80,124,3.398,0.42,us,us7000qxl4,2025-12-06T16:00:25.040Z,"85 km SSW of Severo-Kuril’sk, Russia",earthquake,10.17,7.5,0.057,91,reviewed,us,us
+2025-09-20T17:09:22.349Z,53.0926,159.7756,75.658,4.8,mb,178,137,0.683,0.55,us,us7000qxl0,2025-12-06T16:00:25.040Z,"77 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.77,5.807,0.036,244,reviewed,us,us
+2025-09-20T16:56:17.701Z,-31.8714,-178.6489,39.236,4.6,mb,25,240,6.205,0.7,us,us7000qxkx,2025-12-06T16:00:25.040Z,"Kermadec Islands region",earthquake,14.6,7.685,0.11,25,reviewed,us,us
+2025-09-20T16:39:41.353Z,-14.9077,-177.5607,377.943,4.6,mb,118,59,3.342,0.86,us,us7000qxkv,2025-12-06T16:00:25.040Z,"88 km SE of Alo, Wallis and Futuna",earthquake,10.47,6.273,0.034,259,reviewed,us,us
+2025-09-20T16:36:42.282Z,53.104,160.9783,40.665,4.6,mb,138,106,1.407,0.82,us,us7000qxku,2025-12-06T16:00:25.040Z,"157 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.23,7.241,0.047,134,reviewed,us,us
+2025-09-20T15:41:49.042Z,-23.4484,-68.581,104.829,4.5,mb,61,100,0.617,0.92,us,us7000qxkg,2025-12-06T16:00:25.040Z,"71 km SSW of San Pedro de Atacama, Chile",earthquake,5.56,5.306,0.073,58,reviewed,us,us
+2025-09-20T15:31:09.292Z,-58.0595,-24.6223,10,5.2,mb,108,39,7.625,0.69,us,us7000qxkf,2025-12-06T16:00:25.040Z,"South Sandwich Islands region",earthquake,10.26,1.778,0.06,92,reviewed,us,us
+2025-09-20T15:05:03.865Z,53.049,159.9976,53.076,4.5,mb,111,132,0.814,0.84,us,us7000qxkd,2025-12-06T16:00:25.040Z,"91 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.54,6.926,0.054,103,reviewed,us,us
+2025-09-20T14:06:43.691Z,-7.0774,155.8402,89.869,4.9,mb,64,96,4.648,0.87,us,us7000qxk6,2025-12-06T16:00:25.040Z,"92 km SSE of Panguna, Papua New Guinea",earthquake,8.66,6.244,0.052,114,reviewed,us,us
+2025-09-20T14:06:12.912Z,52.9092,160.8801,35,4.5,mb,47,204,1.354,0.61,us,us7000qxk7,2025-12-06T16:00:25.040Z,"152 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.19,1.994,0.061,77,reviewed,us,us
+2025-09-20T13:50:44.038Z,-17.96,-178.3769,598.126,4.5,mb,81,80,2.609,1.09,us,us7000qxk3,2025-12-06T16:00:25.040Z,"244 km E of Levuka, Fiji",earthquake,6.56,7.844,0.031,297,reviewed,us,us
+2025-09-20T12:30:09.153Z,38.3847,-30.232,10,4.6,mb,34,157,3.766,0.59,us,us6000rgwn,2025-12-06T16:00:14.040Z,"133 km W of Castelo Branco, Portugal",earthquake,10.86,1.904,0.104,28,reviewed,us,us
+2025-09-20T11:23:42.761Z,25.4001,141.1153,147.669,4.6,mb,36,118,1.942,0.63,us,us6000rgwj,2025-12-06T16:00:14.040Z,"Volcano Islands, Japan region",earthquake,10.43,7.372,0.078,49,reviewed,us,us
+2025-09-20T10:18:23.628Z,51.3844,159.5559,35.688,5.1,mb,78,121,1.734,1.27,us,us7000qxjq,2025-12-06T16:00:25.040Z,"189 km SSE of Vilyuchinsk, Russia",earthquake,8.8,6.512,0.037,237,reviewed,us,us
+2025-09-20T08:36:54.549Z,52.9583,160.9558,35,4.6,mb,55,114,1.395,0.9,us,us7000qxjh,2025-12-06T16:00:25.040Z,"156 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.92,1.932,0.075,53,reviewed,us,us
+2025-09-20T08:04:38.976Z,52.7572,160.8608,29.462,4.5,mb,38,133,1.366,0.56,us,us7000qxj9,2025-12-06T16:00:25.040Z,"154 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,13.5,6.178,0.092,35,reviewed,us,us
+2025-09-20T07:46:44.361Z,38.1018,72.9591,10,4.6,mb,22,162,0.429,0.72,us,us7000qxj6,2025-12-06T16:00:25.040Z,"88 km W of Murghob, Tajikistan",earthquake,7.59,1.968,0.122,20,reviewed,us,us
+2025-09-20T07:39:07.747Z,53.304,161.252,10,4.9,mb,98,188,1.592,0.53,us,us7000qxj1,2025-12-06T16:00:25.040Z,"177 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.11,1.891,0.055,104,reviewed,us,us
+2025-09-20T07:28:15.955Z,-57.9159,-25.1758,29.662,5.1,mb,75,69,16.582,0.56,us,us7000qxiw,2025-12-06T16:00:24.040Z,"South Sandwich Islands region",earthquake,12.08,4.986,0.071,65,reviewed,us,us
+2025-09-20T06:56:07.367Z,52.9388,161.4143,10,5,mb,121,114,1.674,0.54,us,us7000qxis,2025-12-06T16:00:24.040Z,"187 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.23,1.888,0.051,121,reviewed,us,us
+2025-09-20T06:54:13.232Z,-3.7733,127.8626,10,4.9,mb,40,46,4.458,0.87,us,us7000qxir,2025-12-06T16:00:24.040Z,"36 km WSW of Ambon, Indonesia",earthquake,7.36,1.891,0.11,26,reviewed,us,us
+2025-09-20T06:49:35.357Z,13.6434,145.4782,38.77,4.9,mb,45,88,0.595,0.57,us,us7000qxiq,2025-12-06T16:00:24.040Z,"64 km E of Yigo Village, Guam",earthquake,5.52,7.634,0.086,42,reviewed,us,us
+2025-09-20T05:55:37.992Z,-21.3015,-66.6905,227.673,4.7,mb,34,55,2.145,0.86,us,us7000qxil,2025-12-06T16:00:24.040Z,"63 km SW of Atocha, Bolivia",earthquake,8.76,8.289,0.104,28,reviewed,us,us
+2025-09-20T04:46:33.888Z,24.0687,126.2927,10,4.8,mb,47,136,1.904,0.81,us,us7000qxif,2025-12-06T16:00:24.040Z,"127 km SE of Miyakojima, Japan",earthquake,8.44,1.91,0.071,63,reviewed,us,us
+2025-09-20T04:12:39.981Z,53.2248,161.5452,10,4.8,mb,70,134,1.756,0.78,us,us7000qxid,2025-12-06T16:00:24.040Z,"196 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.16,1.895,0.057,97,reviewed,us,us
+2025-09-20T04:07:11.402Z,52.8002,160.6336,31.954,4.5,mb,42,119,1.222,1.05,us,us6000rgvy,2025-12-06T16:00:14.040Z,"138 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.21,5.964,0.1,29,reviewed,us,us
+2025-09-20T02:47:49.917Z,52.9931,159.8428,69.346,5.1,mww,108,80,0.721,0.8,us,us7000qxi6,2025-12-06T16:00:24.040Z,"81 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.98,0.52,0.086,13,reviewed,us,us
+2025-09-20T02:39:48.066Z,3.7501,126.8317,35.171,4.8,mb,37,71,1.665,1.24,us,us7000qxi5,2025-12-06T16:00:24.040Z,"237 km SE of Sarangani, Philippines",earthquake,5.83,8.732,0.109,27,reviewed,us,us
+2025-09-20T02:14:57.343Z,-52.9739,22.0891,10,4.6,mb,15,114,20.603,0.75,us,us6000rgvp,2025-12-06T16:00:14.040Z,"south of Africa",earthquake,13.45,1.522,0.151,14,reviewed,us,us
+2025-09-20T01:29:52.917Z,52.5188,160.9003,10,5,mb,39,125,1.458,1.11,us,us6000rgw2,2025-12-06T16:00:14.040Z,"164 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.43,1.892,0.109,27,reviewed,us,us
+2025-09-20T01:28:36.590Z,48.3376,155.4721,10,5.1,mb,61,95,4.981,1.01,us,us7000qxhz,2025-12-06T16:00:24.040Z,"264 km S of Severo-Kuril’sk, Russia",earthquake,10.49,1.824,0.065,76,reviewed,us,us
+2025-09-20T01:27:46.471Z,48.5106,155.3889,10,4.9,mb,79,106,4.83,0.85,us,us7000qxhw,2025-12-06T16:00:24.040Z,"246 km SSW of Severo-Kuril’sk, Russia",earthquake,10.45,1.836,0.051,124,reviewed,us,us
+2025-09-20T00:10:58.516Z,51.6633,160.7923,10,4.5,mb,34,135,1.893,0.77,us,us6000rgvj,2025-12-06T16:00:14.040Z,"214 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.9,1.916,0.113,23,reviewed,us,us
+2025-09-20T00:00:59.894Z,53.8472,160.0143,81.974,4.6,mb,43,168,1.161,0.66,us,us7000qxhn,2025-12-06T16:00:24.040Z,"126 km NE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.32,9.072,0.085,45,reviewed,us,us
+2025-09-19T22:56:45.967Z,24.5342,119.3264,10,4.7,mww,45,78,1.662,0.56,us,us7000qxha,2025-12-06T16:00:24.040Z,"53 km SE of Dazuocun, China",earthquake,7.01,1.898,0.078,16,reviewed,us,us
+2025-09-19T22:33:06.743Z,-0.5341,-80.324,34.003,4.9,mb,72,138,0.512,0.73,us,us7000qxh4,2025-12-06T16:00:24.040Z,"13 km ENE of Bahía de Caráquez, Ecuador",earthquake,6.58,5.687,0.035,256,reviewed,us,us
+2025-09-19T20:46:49.564Z,53.1528,161.03,27.56,4.6,mb,105,145,1.441,0.56,us,us7000qxgc,2025-12-06T16:00:24.040Z,"161 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.91,4.488,0.059,87,reviewed,us,us
+2025-09-19T20:39:57.093Z,53.2269,160.3241,63.623,4.5,mb,63,157,1.029,0.97,us,us7000qxg9,2025-12-06T16:00:24.040Z,"114 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.03,7.011,0.071,62,reviewed,us,us
+2025-09-19T20:11:50.944Z,53.1268,161.1155,29.163,4.7,mb,143,62,1.491,0.73,us,us7000qxfh,2025-12-06T16:00:24.040Z,"166 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.75,5.062,0.044,159,reviewed,us,us
+2025-09-19T19:16:47.890Z,42.2549,81.3974,10,4.6,mb,61,81,1.769,0.81,us,us7000qxf5,2025-12-06T16:00:24.040Z,"140 km WNW of Kuqa, China",earthquake,5.67,1.888,0.089,38,reviewed,us,us
+2025-09-19T19:01:10.329Z,51.8192,159.6849,43.904,4.6,mb,93,126,1.363,0.58,us,us7000qxf1,2025-12-06T16:00:24.040Z,"151 km SE of Vilyuchinsk, Russia",earthquake,9.05,7.004,0.058,90,reviewed,us,us
+2025-09-19T18:40:43.070Z,52.8774,160.8518,20.767,4.9,mb,166,119,1.34,0.72,us,us7000qxex,2025-12-06T16:00:23.040Z,"150 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,6.68,4.544,0.033,288,reviewed,us,us
+2025-09-19T18:02:15.404Z,36.1945,140.8465,38.872,4.6,mb,67,124,2.157,0.67,us,us7000qxes,2025-12-06T16:00:23.040Z,"27 km ESE of Ōarai, Japan",earthquake,6.7,7.021,0.076,52,reviewed,us,us
+2025-09-19T17:57:48.844Z,52.9026,161.18,23.261,4.9,mb,164,55,1.535,0.7,us,us7000qxen,2025-12-06T16:00:23.040Z,"172 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.31,4.853,0.032,307,reviewed,us,us
+2025-09-19T17:41:08.804Z,-5.8142,152.5266,10,4.7,mb,74,110,1.578,0.64,us,us6000rgcn,2025-12-06T16:00:13.040Z,"165 km S of Kokopo, Papua New Guinea",earthquake,4.29,1.888,0.068,65,reviewed,us,us
+2025-09-19T17:38:32.011Z,53.1488,159.8258,64.606,4.9,mb,140,125,0.72,0.57,us,us7000qxek,2025-12-06T16:00:23.040Z,"80 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.08,6.695,0.044,160,reviewed,us,us
+2025-09-19T17:06:38.831Z,52.9309,161.1923,14.496,5.2,mb,239,51,1.54,0.66,us,us7000qxec,2025-12-06T16:00:23.040Z,"172 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.41,3.656,0.025,553,reviewed,us,us
+2025-09-19T16:11:32.162Z,53.1098,161.4868,10,4.5,mb,27,137,1.714,1.02,us,us7000qxd0,2025-12-06T16:00:23.040Z,"191 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.22,1.912,0.108,25,reviewed,us,us
+2025-09-19T15:55:36.826Z,-32.1962,-178.7431,35,4.8,mb,25,151,5.876,0.86,us,us7000qxcw,2025-12-06T16:00:23.040Z,"south of the Kermadec Islands",earthquake,5.46,1.942,0.098,32,reviewed,us,us
+2025-09-19T15:45:35.090Z,52.9112,161.2436,13,5.9,mww,110,72,1.573,0.89,us,us7000qxcr,2025-12-06T16:00:23.040Z,"176 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.1,1.815,0.048,41,reviewed,us,us
+2025-09-19T15:37:33.498Z,52.8095,160.5549,35,5.2,mb,112,42,1.173,0.78,us,us7000qxcq,2025-12-06T16:00:23.040Z,"132 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.14,1.831,0.023,599,reviewed,us,us
+2025-09-19T14:55:40.913Z,51.2463,157.8629,58.287,6,mb,121,72,1.845,0.96,us,us6000rge8,2025-12-06T16:00:14.040Z,"98 km ESE of Ozernovskiy, Russia",earthquake,11.18,6.932,0.023,692,reviewed,us,us
+2025-09-19T14:55:24.833Z,51.1828,157.9936,45,5.9,mww,87,42,1.887,1.32,us,us7000qxcd,2025-12-06T16:00:23.040Z,"109 km ESE of Ozernovskiy, Russia",earthquake,9.06,1.898,0.046,45,reviewed,us,us
+2025-09-19T14:26:05.639Z,52.7734,160.9219,10,4.5,mb,60,119,1.399,0.63,us,us6000rgd2,2025-12-06T16:00:13.040Z,"157 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.45,1.905,0.076,51,reviewed,us,us
+2025-09-19T14:23:37.226Z,52.431,160.8827,10,5.1,mb,58,144,1.482,0.88,us,us7000qxca,2025-12-06T16:00:23.040Z,"167 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.29,1.912,0.033,298,reviewed,us,us
+2025-09-19T14:07:51.403Z,52.4507,160.9395,10,5.1,mb,61,136,1.506,0.87,us,us7000qxc8,2025-12-06T16:00:23.040Z,"170 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,4.61,1.887,0.027,428,reviewed,us,us
+2025-09-19T13:44:33.143Z,52.9671,160.3815,35,4.5,mb,25,167,1.048,0.75,us,us6000rgbx,2025-12-06T16:00:12.040Z,"118 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,12.47,1.96,0.145,14,reviewed,us,us
+2025-09-19T13:41:48.131Z,52.328,160.4462,10,4.5,mb,36,139,1.297,0.73,us,us6000rgck,2025-12-06T16:00:13.040Z,"147 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.72,1.926,0.096,32,reviewed,us,us
+2025-09-19T13:41:12.454Z,51.9924,159.7692,35,4.5,mb,34,146,1.239,0.8,us,us7000qxc5,2025-12-06T16:00:23.040Z,"139 km SE of Vilyuchinsk, Russia",earthquake,9.46,1.888,0.108,25,reviewed,us,us
+2025-09-19T13:34:49.789Z,51.8474,160.5503,10,4.5,mb,13,218,1.655,0.56,us,us6000rgbz,2025-12-06T16:00:12.040Z,"188 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.78,1.982,0.313,4,reviewed,us,us
+2025-09-19T13:27:04.406Z,52.2418,160.6452,10,5.5,mww,75,126,1.446,0.7,us,us7000qxat,2025-12-06T16:00:23.040Z,"164 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.87,1.862,0.073,18,reviewed,us,us
+2025-09-19T13:24:30.773Z,-6.3591,155.1338,160.898,4.7,mb,48,95,3.659,0.51,us,us7000qxas,2025-12-06T16:00:23.040Z,"39 km W of Panguna, Papua New Guinea",earthquake,6.62,7.188,0.078,49,reviewed,us,us
+2025-09-19T13:06:05.762Z,53.0776,161.041,10,4.5,mb,45,165,1.444,0.76,us,us7000qxan,2025-12-06T16:00:23.040Z,"161 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.9,1.921,0.077,50,reviewed,us,us
+2025-09-19T12:43:19.024Z,-58.7317,-24.4711,10,4.5,mb,23,184,7.999,0.56,us,us6000rgbq,2025-12-06T16:00:12.040Z,"South Sandwich Islands region",earthquake,15.21,1.984,0.115,22,reviewed,us,us
+2025-09-19T12:40:50.319Z,52.6756,160.7157,10,4.5,mb,118,121,1.3,0.58,us,us7000qxaj,2025-12-06T16:00:23.040Z,"147 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.86,1.876,0.041,173,reviewed,us,us
+2025-09-19T12:24:58.344Z,52.7306,160.5708,34.522,5,mb,163,92,1.201,0.63,us,us7000qxaf,2025-12-06T16:00:23.040Z,"135 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.27,4.131,0.024,535,reviewed,us,us
+2025-09-19T11:53:36.232Z,-52.9299,22.0895,10,4.6,mb,25,89,20.559,0.61,us,us7000qxaa,2025-12-06T16:00:23.040Z,"south of Africa",earthquake,10.71,1.839,0.114,23,reviewed,us,us
+2025-09-19T11:36:32.387Z,53.1242,159.8913,59.651,4.6,mb,76,133,0.756,0.85,us,us6000rgbk,2025-12-06T16:00:12.040Z,"84 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.22,6.865,0.071,59,reviewed,us,us
+2025-09-19T11:33:03.946Z,52.5928,160.9969,24.31,5,mb,116,125,1.488,0.89,us,us7000qxa1,2025-12-06T16:00:22.040Z,"168 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.5,5.263,0.035,266,reviewed,us,us
+2025-09-19T11:28:18.638Z,-58.8943,-25.6228,35,4.5,mb,27,78,20.258,0.85,us,us6000rgcc,2025-12-06T16:00:13.040Z,"South Sandwich Islands region",earthquake,14.82,1.952,0.102,28,reviewed,us,us
+2025-09-19T11:26:23.059Z,52.6651,160.8439,10,4.7,mb,41,120,1.378,0.9,us,us6000rge4,2025-12-06T16:00:14.040Z,"155 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.37,1.902,0.098,32,reviewed,us,us
+2025-09-19T11:25:06.840Z,52.7885,160.5759,38.152,5.1,mb,127,100,1.19,0.65,us,us7000qx9y,2025-12-06T16:00:22.040Z,"134 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.43,5.304,0.024,586,reviewed,us,us
+2025-09-19T11:01:04.623Z,52.7099,160.8882,26.305,4.9,mb,131,151,1.393,0.83,us,us7000qx9v,2025-12-06T16:00:22.040Z,"157 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.62,6.059,0.041,188,reviewed,us,us
+2025-09-19T10:39:57.665Z,-58.767,-24.9017,10,4.5,mb,41,83,7.82,0.48,us,us6000rgbh,2025-12-06T16:00:12.040Z,"South Sandwich Islands region",earthquake,11.33,1.873,0.091,35,reviewed,us,us
+2025-09-19T10:33:48.991Z,53.1434,160.2961,43.05,4.5,mb,82,117,1,1.07,us,us7000qx9t,2025-12-06T16:00:22.040Z,"112 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.5,7.387,0.058,87,reviewed,us,us
+2025-09-19T10:23:21.773Z,53.2679,159.797,58.308,4.6,mb,107,104,0.733,0.73,us,us7000qx9q,2025-12-06T16:00:22.040Z,"81 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.53,6.989,0.046,139,reviewed,us,us
+2025-09-19T10:06:42.483Z,-58.7694,-24.8342,10,4.8,mb,66,69,7.852,0.48,us,us7000qx9k,2025-12-06T16:00:22.040Z,"South Sandwich Islands region",earthquake,10.59,1.819,0.071,62,reviewed,us,us
+2025-09-19T09:58:19.384Z,52.1616,160.6216,21.093,4.6,mb,48,75,1.48,0.74,us,us7000qx9e,2025-12-06T16:00:22.040Z,"168 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,6.98,4.185,0.091,36,reviewed,us,us
+2025-09-19T09:39:01.822Z,-28.3435,-69.177,102.507,4.6,mb,94,42,1.433,0.64,us,us7000qx9c,2025-12-06T16:00:22.040Z,"105 km WNW of Vinchina, Argentina",earthquake,6.68,6.161,0.046,141,reviewed,us,us
+2025-09-19T09:33:17.666Z,52.7075,160.8468,10,4.5,mb,63,120,1.369,0.56,us,us7000qx9b,2025-12-06T16:00:22.040Z,"154 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,5.5,1.715,0.069,62,reviewed,us,us
+2025-09-19T09:27:57.521Z,-58.636,-24.6785,10,4.6,mb,31,100,7.858,0.44,us,us7000qx9d,2025-12-06T16:00:22.040Z,"South Sandwich Islands region",earthquake,5.5,1.901,0.105,27,reviewed,us,us
+2025-09-19T09:22:34.589Z,-58.7581,-24.8316,10,4.8,mb,54,69,7.848,0.44,us,us7000qx96,2025-12-06T16:00:22.040Z,"South Sandwich Islands region",earthquake,10.83,1.895,0.076,53,reviewed,us,us
+2025-09-19T09:22:08.197Z,52.745,160.9204,10,4.9,mb,71,115,1.404,0.72,us,us7000qx94,2025-12-06T16:00:22.040Z,"158 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.03,1.864,0.044,160,reviewed,us,us
+2025-09-19T09:17:01.998Z,53.2436,159.9863,57.704,4.7,mb,102,116,0.835,0.8,us,us7000qx93,2025-12-06T16:00:22.040Z,"93 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.54,7.032,0.032,301,reviewed,us,us
+2025-09-19T09:15:30.311Z,-41.5763,84.8486,10,4.8,mb,23,116,27.063,0.35,us,us6000rgbc,2025-12-06T16:00:12.040Z,"southeast Indian Ridge",earthquake,14.76,1.906,0.124,20,reviewed,us,us
+2025-09-19T09:11:56.762Z,-58.7504,-24.6648,10,5.4,mww,81,45,7.92,0.33,us,us7000qx91,2025-12-06T16:00:22.040Z,"South Sandwich Islands region",earthquake,9.81,1.805,0.11,8,reviewed,us,us
+2025-09-19T08:36:03.712Z,52.7818,160.9545,10,4.6,mb,39,119,1.417,0.62,us,us6000rge9,2025-12-06T16:00:14.040Z,"159 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.4,1.902,0.048,131,reviewed,us,us
+2025-09-19T08:09:37.417Z,52.2378,160.6673,10,4.8,mb,46,123,1.46,1.19,us,us7000qx8j,2025-12-06T16:00:22.040Z,"165 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.77,1.893,0.075,55,reviewed,us,us
+2025-09-19T08:05:37.918Z,52.1648,160.6812,21.154,4.7,mb,49,122,1.508,1.34,us,us7000qx8i,2025-12-06T16:00:22.040Z,"171 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.65,5.576,0.067,68,reviewed,us,us
+2025-09-19T07:21:50.124Z,52.9667,161.1939,10,4.7,mb,55,118,1.539,1.07,us,us7000qx8f,2025-12-06T16:00:22.040Z,"172 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.33,1.888,0.042,172,reviewed,us,us
+2025-09-19T06:47:40.890Z,52.1441,160.4948,10,4.9,mb,60,124,1.429,0.83,us,us7000qx85,2025-12-06T16:00:22.040Z,"162 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.38,1.887,0.053,112,reviewed,us,us
+2025-09-19T05:59:47.807Z,52.568,160.714,10,4.5,mb,38,121,1.334,0.74,us,us7000qx80,2025-12-06T16:00:22.040Z,"151 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.12,1.909,0.091,35,reviewed,us,us
+2025-09-19T05:09:00.995Z,52.6663,160.7467,30.467,4.7,mb,58,119,1.321,0.63,us,us7000qx7n,2025-12-06T16:00:22.040Z,"149 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.52,5.787,0.041,183,reviewed,us,us
+2025-09-19T04:55:56.775Z,-20.2393,-69.258,96.269,5.5,mww,78,80,0.139,1.17,us,us7000qx7a,2025-12-06T16:00:21.040Z,"42 km ENE of La Tirana, Chile",earthquake,4.81,3.438,0.083,14,reviewed,us,us
+2025-09-19T04:11:31.941Z,52.9154,160.7317,35,4.5,mb,64,134,1.264,0.55,us,us7000qx89,2025-12-06T16:00:22.040Z,"142 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.6,1.888,0.073,55,reviewed,us,us
+2025-09-19T03:58:32.260Z,52.9011,161.111,10,4.8,mb,58,119,1.494,0.65,us,us7000qx75,2025-12-06T16:00:21.040Z,"167 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.84,1.88,0.034,273,reviewed,us,us
+2025-09-19T03:50:20.987Z,52.7739,161.1396,10,4.5,mb,19,212,1.529,1.35,us,us6000rgds,2025-12-06T16:00:14.040Z,"172 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,14.27,1.996,0.18,9,reviewed,us,us
+2025-09-19T03:11:53.562Z,52.7716,160.2672,35,4.7,mb,63,132,1.012,0.84,us,us7000qx6w,2025-12-06T16:00:21.040Z,"114 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.46,1.92,0.04,193,reviewed,us,us
+2025-09-19T02:19:58.490Z,-31.086,-179.303,261.252,4.5,mb,20,178,6.756,1.11,us,us7000qx6j,2025-12-06T16:00:21.040Z,"Kermadec Islands region",earthquake,8.19,10.643,0.156,13,reviewed,us,us
+2025-09-19T01:49:53.392Z,52.7248,160.5298,35,5,mb,131,94,1.178,0.79,us,us7000qx6g,2025-12-06T16:00:21.040Z,"133 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,6.68,1.856,0.028,396,reviewed,us,us
+2025-09-19T01:49:50.251Z,-1.4,-80.7338,39.893,4.6,mb,30,164,1.365,1.16,us,us7000qx6e,2025-12-06T16:00:21.040Z,"18 km WSW of Jipijapa, Ecuador",earthquake,9.4,8.549,0.105,27,reviewed,us,us
+2025-09-19T01:44:58.098Z,52.7752,161.1082,10,4.5,mb,52,120,1.51,0.93,us,us7000qx6f,2025-12-06T16:00:21.040Z,"169 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.52,1.882,0.071,60,reviewed,us,us
+2025-09-19T01:35:29.968Z,52.9721,160.6757,35,4.5,mb,21,205,1.225,0.57,us,us6000rgad,2025-12-06T16:00:12.040Z,"137 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,12.24,2.003,0.18,9,reviewed,us,us
+2025-09-19T01:18:07.374Z,53.2429,159.8177,51.794,4.6,mb,39,116,0.737,0.97,us,us6000rgb0,2025-12-06T16:00:12.040Z,"82 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.53,6.104,0.096,32,reviewed,us,us
+2025-09-19T01:12:02.623Z,53.3119,160.7704,35,5.1,mb,72,95,1.309,0.79,us,us7000qx60,2025-12-06T16:00:21.040Z,"145 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.56,1.87,0.039,214,reviewed,us,us
+2025-09-19T00:53:29.170Z,52.9957,160.9178,31.774,4.5,mb,25,137,1.371,0.76,us,us6000rgaw,2025-12-06T16:00:12.040Z,"153 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.13,5.242,0.156,12,reviewed,us,us
+2025-09-19T00:48:29.540Z,52.4951,160.8899,10,5.4,mb,99,109,1.46,1.35,us,us7000qx5t,2025-12-06T16:00:21.040Z,"165 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.04,1.728,0.029,390,reviewed,us,us
+2025-09-19T00:32:23.864Z,52.9662,160.8942,17.693,4.8,mb,86,119,1.358,1.1,us,us7000qx5r,2025-12-06T16:00:21.040Z,"152 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.93,4.717,0.05,121,reviewed,us,us
+2025-09-19T00:25:16.667Z,52.8863,159.8201,64.213,5.1,mb,94,74,0.721,0.76,us,us7000qx5q,2025-12-06T16:00:21.040Z,"82 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.55,5.384,0.045,160,reviewed,us,us
+2025-09-19T00:22:36.086Z,52.8545,161.1417,10,5.4,mb,105,119,1.517,1.2,us,us7000qx5p,2025-12-06T16:00:21.040Z,"170 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.66,1.839,0.027,464,reviewed,us,us
+2025-09-19T00:20:04.693Z,52.0431,160.2987,10,4.5,mb,30,137,1.406,1.16,us,us6000rgaj,2025-12-06T16:00:12.040Z,"160 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.06,1.903,0.121,20,reviewed,us,us
+2025-09-19T00:16:54.659Z,52.7083,161.1113,19.308,4.7,mb,71,120,1.525,0.91,us,us7000qx5n,2025-12-06T16:00:21.040Z,"171 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.12,3.983,0.053,107,reviewed,us,us
+2025-09-18T23:55:24.175Z,-24.456,-112.0681,10,4.7,mb,29,160,3.625,0.99,us,us7000qx8l,2025-12-06T16:00:22.040Z,"Easter Island region",earthquake,14.46,1.921,0.087,40,reviewed,us,us
+2025-09-18T23:41:46.674Z,52.4826,160.693,10.064,4.7,mb,18,152,1.355,0.5,us,us6000rg94,2025-12-06T16:00:11.040Z,"153 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,6.63,6.388,0.194,8,reviewed,us,us
+2025-09-18T23:40:46.174Z,52.6351,160.8157,10,4.9,mb,77,121,1.37,0.85,us,us7000qx5i,2025-12-06T16:00:21.040Z,"154 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.32,1.877,0.034,274,reviewed,us,us
+2025-09-18T23:27:44.520Z,52.8339,160.9304,10,4.8,mb,88,128,1.393,0.94,us,us7000qx5h,2025-12-06T16:00:21.040Z,"156 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.89,1.78,0.04,188,reviewed,us,us
+2025-09-18T23:14:59.697Z,52.5331,160.7241,20.89,5.2,mb,94,129,1.352,1.02,us,us7000qx5f,2025-12-06T16:00:21.040Z,"153 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.57,5.468,0.034,286,reviewed,us,us
+2025-09-18T23:10:08.638Z,52.8408,160.0032,46.784,4.8,mb,84,127,0.839,0.8,us,us7000qx5e,2025-12-06T16:00:21.040Z,"95 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.52,6.872,0.034,265,reviewed,us,us
+2025-09-18T22:59:41.003Z,52.3669,160.3972,28.123,4.6,mb,55,122,1.25,1.22,us,us7000qx5d,2025-12-06T16:00:21.040Z,"142 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.34,5.632,0.076,53,reviewed,us,us
+2025-09-18T22:53:41.772Z,-3.5765,135.5487,10,5,mb,46,32,1.313,0.83,us,us7000qx58,2025-12-06T16:00:21.040Z,"24 km SSE of Nabire, Indonesia",earthquake,6.39,1.815,0.072,62,reviewed,us,us
+2025-09-18T22:50:37.278Z,53.3934,160.7094,35,4.9,mb,74,154,1.293,0.8,us,us7000qx57,2025-12-06T16:00:21.040Z,"143 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.71,1.862,0.051,121,reviewed,us,us
+2025-09-18T22:45:46.369Z,53.0652,159.4891,91.441,4.5,mb,74,152,0.508,0.93,us,us7000qx56,2025-12-06T16:00:21.040Z,"57 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.96,7.378,0.067,66,reviewed,us,us
+2025-09-18T22:37:10.562Z,53.0067,160.8847,35,5.5,mb,111,105,1.35,0.86,us,us7000qx52,2025-12-06T16:00:21.040Z,"151 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.5,1.861,0.02,843,reviewed,us,us
+2025-09-18T22:34:32.481Z,52.5535,160.5109,31.366,4.5,mb,66,149,1.224,0.97,us,us7000qx54,2025-12-06T16:00:21.040Z,"139 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.89,6.661,0.074,54,reviewed,us,us
+2025-09-18T22:17:07.822Z,53.0361,160.8224,31.363,4.9,mb,81,129,1.312,0.67,us,us7000qx50,2025-12-06T16:00:21.040Z,"147 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.46,5.579,0.043,167,reviewed,us,us
+2025-09-18T22:10:19.821Z,52.9932,160.8329,35,4.9,mb,84,114,1.319,1.01,us,us7000qx4y,2025-12-06T16:00:21.040Z,"148 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.27,1.891,0.046,151,reviewed,us,us
+2025-09-18T22:08:06.146Z,52.7692,160.8821,10,4.9,mb,120,119,1.376,1.01,us,us7000qx4w,2025-12-06T16:00:21.040Z,"155 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.72,1.879,0.035,252,reviewed,us,us
+2025-09-18T21:42:11.627Z,53.0548,160.9982,35,4.6,mb,27,186,1.418,0.88,us,us6000rg9b,2025-12-06T16:00:11.040Z,"158 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.47,1.962,0.125,19,reviewed,us,us
+2025-09-18T21:41:06.764Z,52.9813,161.0013,10,4.9,mb,59,145,1.422,1.08,us,us7000qx8m,2025-12-06T16:00:22.040Z,"159 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.87,1.913,0.084,45,reviewed,us,us
+2025-09-18T21:37:55.577Z,52.9373,160.7052,47.898,5.7,mb,88,147,1.246,0.77,us,us7000qx4q,2025-12-06T16:00:21.040Z,"140 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.41,6.148,0.05,144,reviewed,us,us
+2025-09-18T21:36:41.130Z,52.3527,160.7563,10,5.2,mb,110,105,1.447,1.06,us,us7000qx4p,2025-12-06T16:00:20.040Z,"164 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.41,1.82,0.029,384,reviewed,us,us
+2025-09-18T21:29:25.770Z,53.0036,160.4457,58.963,4.7,mb,25,224,1.085,0.72,us,us7000qx4n,2025-12-06T16:00:20.040Z,"122 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,5.93,7.63,0.126,19,reviewed,us,us
+2025-09-18T21:21:40.510Z,23.9796,121.671,19.975,4.6,mb,47,80,0.205,0.6,us,us7000qx4l,2025-12-06T16:00:20.040Z,"6 km E of Hualien City, Taiwan",earthquake,3.81,3.572,0.089,38,reviewed,us,us
+2025-09-18T21:17:22.850Z,-10.8013,161.8095,35,4.5,mb,24,138,2.279,0.65,us,us6000rg88,2025-12-06T16:00:11.040Z,"40 km SSW of Kirakira, Solomon Islands",earthquake,11.99,1.937,0.115,23,reviewed,us,us
+2025-09-18T21:14:34.777Z,53.4274,160.8714,31.291,4.6,mb,54,84,1.396,0.84,us,us7000qx4h,2025-12-06T16:00:20.040Z,"155 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.4,3.003,0.084,42,reviewed,us,us
+2025-09-18T21:03:06.805Z,52.1919,160.1743,34,4.8,mb,60,137,1.248,1.17,us,us7000qx4e,2025-12-06T16:00:20.040Z,"142 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,5.64,5.681,0.08,51,reviewed,us,us
+2025-09-18T20:59:02.759Z,52.8343,160.6277,35,4.7,mb,72,134,1.212,0.73,us,us7000qx4c,2025-12-06T16:00:20.040Z,"136 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.77,1.917,0.065,72,reviewed,us,us
+2025-09-18T20:55:24.322Z,52.5074,160.7114,10,4.5,mb,28,137,1.355,0.91,us,us6000rg9t,2025-12-06T16:00:11.040Z,"153 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.98,1.925,0.14,15,reviewed,us,us
+2025-09-18T20:53:25.537Z,52.8721,160.8301,10,5.2,mb,76,122,1.328,0.73,us,us6000rg8z,2025-12-06T16:00:11.040Z,"149 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.22,1.872,0.041,199,reviewed,us,us
+2025-09-18T20:52:43.913Z,52.7989,161.1886,10,5.3,mb,100,131,1.554,0.8,us,us7000qx42,2025-12-06T16:00:20.040Z,"174 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.67,1.88,0.038,227,reviewed,us,us
+2025-09-18T20:50:55.643Z,52.8926,161.048,10,4.7,mb,55,134,1.457,0.69,us,us6000rg87,2025-12-06T16:00:11.040Z,"163 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.84,1.895,0.083,44,reviewed,us,us
+2025-09-18T20:49:07.782Z,51.7035,160.3373,10,4.9,mb,42,126,1.679,0.61,us,us6000rg9s,2025-12-06T16:00:11.040Z,"189 km SE of Vilyuchinsk, Russia",earthquake,9.87,1.909,0.086,42,reviewed,us,us
+2025-09-18T20:48:58.204Z,52.1232,160.5376,10,5,mb,94,134,1.463,0.76,us,us7000qx41,2025-12-06T16:00:20.040Z,"166 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.46,1.888,0.051,121,reviewed,us,us
+2025-09-18T20:43:28.235Z,52.6078,160.3815,38.482,4.8,mb,99,127,1.13,0.75,us,us7000qx3z,2025-12-06T16:00:20.040Z,"128 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.83,6.964,0.053,111,reviewed,us,us
+2025-09-18T20:30:49.233Z,53.2472,160.6744,35,4.7,mb,62,134,1.24,0.96,us,us7000qx3x,2025-12-06T16:00:20.040Z,"138 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.82,1.889,0.07,63,reviewed,us,us
+2025-09-18T20:21:01.717Z,53.1908,160.549,32.869,4.5,mb,31,134,1.157,0.72,us,us6000rg9q,2025-12-06T16:00:11.040Z,"129 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,13.12,6.497,0.131,17,reviewed,us,us
+2025-09-18T20:19:26.289Z,52.8862,160.8619,10,4.9,mb,35,134,1.345,0.46,us,us6000rg9p,2025-12-06T16:00:11.040Z,"151 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,12.01,1.914,0.116,23,reviewed,us,us
+2025-09-18T20:17:44.835Z,52.9284,160.7605,35.714,5.5,mb,123,76,1.28,0.68,us,us7000qx3d,2025-12-06T16:00:20.040Z,"144 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.97,6.466,0.029,426,reviewed,us,us
+2025-09-18T20:12:00.776Z,52.5866,160.5637,31.742,4.5,mb,93,133,1.241,0.72,us,us7000qx3c,2025-12-06T16:00:20.040Z,"140 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.34,6.065,0.06,81,reviewed,us,us
+2025-09-18T20:06:03.763Z,52.3906,160.7468,10,5.1,mb,78,134,1.425,0.99,us,us7000qx8p,2025-12-06T16:00:22.040Z,"161 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.72,1.898,0.072,62,reviewed,us,us
+2025-09-18T20:04:16.816Z,51.8525,160.4306,10,4.9,mb,34,137,1.601,0.63,us,us6000rg9n,2025-12-06T16:00:11.040Z,"182 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.96,1.922,0.125,20,reviewed,us,us
+2025-09-18T20:03:02.493Z,52.4163,160.6915,10,5.6,mb,109,102,1.383,0.95,us,us7000qx33,2025-12-06T16:00:20.040Z,"156 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.4,1.856,0.038,242,reviewed,us,us
+2025-09-18T20:02:14.743Z,53.0277,160.7846,35,4.7,mb,63,134,1.289,0.68,us,us7000qx39,2025-12-06T16:00:20.040Z,"144 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.78,1.922,0.075,54,reviewed,us,us
+2025-09-18T19:59:26.361Z,52.3144,160.15,31.091,4.5,mb,46,134,1.157,0.63,us,us6000rg7z,2025-12-06T16:00:11.040Z,"132 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.51,6.198,0.098,31,reviewed,us,us
+2025-09-18T19:55:41.938Z,52.8301,160.7388,34.384,4.6,mb,66,160,1.279,0.72,us,us7000qx3a,2025-12-06T16:00:20.040Z,"144 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,12.02,7.138,0.077,50,reviewed,us,us
+2025-09-18T19:52:10.415Z,16.8635,120.0268,35,5.4,mb,87,46,6.005,0.85,us,us7000qx2y,2025-12-06T16:00:20.040Z,"38 km WNW of Bacnotan, Philippines",earthquake,8.15,1.866,0.04,209,reviewed,us,us
+2025-09-18T19:38:03.114Z,53.5129,160.1176,66.432,4.8,mb,105,126,1.009,0.55,us,us7000qx2w,2025-12-06T16:00:20.040Z,"111 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.23,6.956,0.056,100,reviewed,us,us
+2025-09-18T19:35:22.098Z,2.624,127.2715,49.74,4.5,mb,51,74,1.842,0.88,us,us6000rg7u,2025-12-06T16:00:10.040Z,"128 km NW of Tobelo, Indonesia",earthquake,7.01,7.421,0.096,32,reviewed,us,us
+2025-09-18T19:26:37.834Z,52.7596,160.965,10,5.5,mb,119,92,1.427,0.69,us,us7000qx2s,2025-12-06T16:00:20.040Z,"160 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.02,1.783,0.039,225,reviewed,us,us
+2025-09-18T19:26:14.122Z,52.6444,160.7219,10,4.5,mb,38,119,1.313,0.81,us,us6000rgrm,2025-12-06T16:00:14.040Z,"148 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.49,1.9,0.118,21,reviewed,us,us
+2025-09-18T19:20:15.085Z,52.8522,160.8574,10,4.7,mb,25,143,1.347,1.14,us,us6000rg95,2025-12-06T16:00:11.040Z,"151 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.78,1.86,0.159,12,reviewed,us,us
+2025-09-18T19:19:23.947Z,52.9469,160.7987,32.356,5.4,mb,190,119,1.301,0.61,us,us7000qx2r,2025-12-06T16:00:20.040Z,"146 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.09,5.165,0.03,388,reviewed,us,us
+2025-09-18T19:18:15.928Z,-60.346,-31.3399,10,4.7,mb,17,70,6.685,0.35,us,us6000rg8u,2025-12-06T16:00:11.040Z,"Scotia Sea",earthquake,11.45,1.916,0.138,16,reviewed,us,us
+2025-09-18T19:11:49.523Z,53.0995,160.3259,32.405,5,mb,63,126,1.014,0.63,us,us7000qxah,2025-12-06T16:00:23.040Z,"113 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,11.65,6.036,0.083,46,reviewed,us,us
+2025-09-18T19:10:48.133Z,52.953,160.9277,10,5.3,mb,38,118,1.379,0.63,us,us7000qx8n,2025-12-06T16:00:22.040Z,"154 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.37,1.889,0.118,24,reviewed,us,us
+2025-09-18T19:08:19.904Z,52.9863,160.7735,10,5.8,mb,115,80,1.284,0.61,us,us7000qx2q,2025-12-06T16:00:20.040Z,"144 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.7,1.54,0.041,219,reviewed,us,us
+2025-09-18T19:07:47.518Z,-60.4185,-31.5333,10,5.4,mb,93,55,6.708,0.38,us,us7000qx2n,2025-12-06T16:00:20.040Z,"Scotia Sea",earthquake,10.79,1.826,0.065,80,reviewed,us,us
+2025-09-18T19:06:06.348Z,52.688,160.8695,24.19,5.2,mb,24,136,1.387,0.92,us,us6000rg7q,2025-12-06T16:00:10.040Z,"156 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,12.3,4.919,0.139,17,reviewed,us,us
+2025-09-18T18:58:14.939Z,53.1426,160.7206,27,7.8,mww,212,76,1.255,1.07,us,us7000qx2g,2025-12-06T16:41:30.345Z,"140 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.91,1.88,0.024,173,reviewed,us,us
+2025-09-18T18:52:37.875Z,51.6219,159.8177,10,4.5,mb,48,164,1.576,0.99,us,us7000qx2j,2025-12-06T16:00:20.040Z,"174 km SSE of Vilyuchinsk, Russia",earthquake,10.93,1.942,0.093,34,reviewed,us,us
+2025-09-18T18:39:21.040Z,35.4105,141.059,34.941,4.5,mb,47,137,2.511,0.82,us,us7000qx2f,2025-12-06T16:00:20.040Z,"41 km SSE of Hasaki, Japan",earthquake,7.55,6.425,0.109,25,reviewed,us,us
+2025-09-18T18:19:49.220Z,-3.5961,135.4658,28,6,mww,96,36,1.262,0.95,us,us7000qx1z,2025-12-06T16:00:20.040Z,"26 km S of Nabire, Indonesia",earthquake,6.33,1.883,0.046,46,reviewed,us,us
+2025-09-18T18:03:20.816Z,-32.8568,-69.3216,121.245,4.5,mb,51,40,0.873,0.76,us,us7000qx1v,2025-12-06T16:00:20.040Z,"46 km W of Mendoza, Argentina",earthquake,5.53,5.222,0.067,65,reviewed,us,us
+2025-09-18T17:40:37.528Z,49.8601,155.7493,73.855,4.5,mb,67,135,3.473,0.45,us,us7000qx1s,2025-12-06T16:00:19.040Z,"94 km SSW of Severo-Kuril’sk, Russia",earthquake,12.21,7.576,0.055,99,reviewed,us,us
+2025-09-18T17:08:47.760Z,1.6693,126.5186,40.741,4.5,mb,46,92,1.23,0.71,us,us7000qx1j,2025-12-06T16:00:19.040Z,"136 km NW of Ternate, Indonesia",earthquake,3.52,7.854,0.091,35,reviewed,us,us
+2025-09-18T15:25:04.596Z,8.0552,126.9205,49.894,4.5,mb,34,152,1.651,0.7,us,us7000qwza,2025-12-06T16:00:19.040Z,"52 km E of Santa Maria, Philippines",earthquake,10.73,7.142,0.1,29,reviewed,us,us
+2025-09-18T14:59:32.806Z,-10.1696,113.9017,10,4.7,mb,34,117,1.707,1.06,us,us7000qwz0,2025-12-06T16:00:19.040Z,"197 km SSW of Muncar, Indonesia",earthquake,8.11,1.916,0.088,39,reviewed,us,us
+2025-09-18T13:10:50.220Z,51.485,159.7227,35,4.5,mb,35,134,1.676,0.78,us,us7000qwyl,2025-12-06T16:00:19.040Z,"184 km SSE of Vilyuchinsk, Russia",earthquake,11.25,1.902,0.093,34,reviewed,us,us
+2025-09-18T12:48:55.449Z,1.6163,126.5285,32.622,4.6,mb,65,105,1.186,1.06,us,us7000qwxs,2025-12-06T16:00:19.040Z,"131 km NW of Ternate, Indonesia",earthquake,6.49,5.583,0.072,58,reviewed,us,us
+2025-09-18T12:41:52.979Z,12.2024,95.3077,10,4.8,mb,46,69,4.391,0.84,us,us7000qwyi,2025-12-06T16:00:19.040Z,"285 km ENE of Port Blair, India",earthquake,7.47,1.624,0.1,31,reviewed,us,us
+2025-09-18T08:19:01.931Z,-55.0778,-129.7063,10,5.3,mww,39,63,31.367,0.48,us,us7000qwwc,2025-12-06T16:00:19.040Z,"Pacific-Antarctic Ridge",earthquake,9.35,1.722,0.098,10,reviewed,us,us
+2025-09-18T07:41:50.036Z,19.2351,145.578,165.243,4.5,mb,69,122,3.977,0.69,us,us6000rg7b,2025-12-06T16:00:10.040Z,"Maug Islands region, Northern Mariana Islands",earthquake,12.42,8.049,0.068,64,reviewed,us,us
+2025-09-18T06:41:28.147Z,-23.1555,170.2002,10,4.8,mb,24,162,2.596,0.51,us,us7000qwvz,2025-12-06T16:00:19.040Z,"282 km E of Vao, New Caledonia",earthquake,11.26,1.945,0.128,19,reviewed,us,us
+2025-09-18T05:15:08.370Z,11.938,-89.3483,10,4.8,mww,112,158,1.809,0.98,us,us7000qwvk,2025-12-06T16:00:19.040Z,"171 km S of La Libertad, El Salvador",earthquake,7.67,1.92,0.046,45,reviewed,us,us
+2025-09-18T03:47:33.242Z,4.2665,127.6824,129.988,4.7,mww,93,86,2.245,0.76,us,us7000qwva,2025-12-06T16:00:19.040Z,"276 km ESE of Sarangani, Philippines",earthquake,4.99,6.967,0.086,13,reviewed,us,us
+2025-09-18T03:30:32.263Z,-0.5822,128.0835,10,4.8,mb,46,61,1.524,1.15,us,us7000qwv3,2025-12-06T16:00:19.040Z,"67 km E of Labuha, Indonesia",earthquake,5.43,1.882,0.1,31,reviewed,us,us
+2025-09-17T22:08:39.256Z,49.0998,156.215,44.781,4.5,mb,57,136,4.121,0.66,us,us6000rg6s,2025-12-06T16:00:10.040Z,"175 km S of Severo-Kuril’sk, Russia",earthquake,12.07,7.55,0.083,42,reviewed,us,us
+2025-09-17T20:57:47.240Z,52.6317,159.302,54.177,5.4,mww,165,34,0.557,0.76,us,us7000qwst,2025-12-06T16:00:19.040Z,"66 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.44,4.722,0.065,23,reviewed,us,us
+2025-09-17T16:45:05.552Z,54.5036,161.1448,49.785,4.5,mb,132,137,2.096,0.77,us,us7000qwr9,2025-12-06T16:00:18.040Z,"155 km SE of Atlasovo, Russia",earthquake,10.2,7.455,0.048,128,reviewed,us,us
+2025-09-17T16:03:28.534Z,-56.4232,-26.6999,76.216,4.5,mb,15,130,5.98,1.01,us,us6000rg6j,2025-12-06T16:00:10.040Z,"South Sandwich Islands region",earthquake,15.78,10.914,0.144,14,reviewed,us,us
+2025-09-17T14:46:40.981Z,53.0445,161.7109,10,5,mb,142,102,1.849,0.83,us,us7000qwp2,2025-12-06T16:00:18.040Z,"206 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.19,1.827,0.026,464,reviewed,us,us
+2025-09-17T13:27:29.655Z,29.7534,129.6362,10,4.6,mb,35,113,1.886,0.62,us,us6000rg6e,2025-12-06T16:00:10.040Z,"95 km SW of Kurio, Japan",earthquake,6.77,1.883,0.119,21,reviewed,us,us
+2025-09-17T13:11:55.632Z,-2.9109,128.1972,10,4.6,mb,59,40,3.675,0.63,us,us7000qwnw,2025-12-06T16:00:18.040Z,"86 km N of Ambon, Indonesia",earthquake,7.07,1.879,0.085,42,reviewed,us,us
+2025-09-17T13:00:28.911Z,29.6194,129.599,10,4.9,mww,143,61,2.022,0.46,us,us7000qwny,2025-12-06T16:00:18.040Z,"107 km SW of Kurio, Japan",earthquake,6.51,1.843,0.103,9,reviewed,us,us
+2025-09-17T12:55:02.855Z,29.5916,129.679,8.368,4.9,mb,106,70,2.025,0.53,us,us7000qwnu,2025-12-06T16:00:18.040Z,"104 km SW of Kurio, Japan",earthquake,7.46,4.688,0.052,116,reviewed,us,us
+2025-09-17T12:53:28.547Z,29.5939,129.6537,10,4.6,mb,45,84,2.03,0.47,us,us6000rg66,2025-12-06T16:00:10.040Z,"105 km SW of Kurio, Japan",earthquake,7.48,1.904,0.098,31,reviewed,us,us
+2025-09-17T12:02:39.132Z,-19.2595,168.5843,35,5.1,mww,99,102,3.502,0.68,us,us7000qwnk,2025-12-06T16:00:18.040Z,"79 km WNW of Isangel, Vanuatu",earthquake,9.3,1.9,0.083,14,reviewed,us,us
+2025-09-17T06:38:56.077Z,51.3965,159.8057,10,4.7,mb,75,128,1.778,0.66,us,us7000qwmp,2025-12-06T16:00:18.040Z,"195 km SSE of Vilyuchinsk, Russia",earthquake,8.52,1.874,0.081,55,reviewed,us,us
+2025-09-17T06:35:40.812Z,56.3453,-152.176,11.8,4.6,ml,,,,0.85,ak,ak025by3iekl,2025-12-06T16:00:18.040Z,"117 km SE of Old Harbor, Alaska",earthquake,,3.1,,,reviewed,ak,ak
+2025-09-16T19:10:30.477Z,51.7045,178.15,113.077,4.5,mb,92,82,0.331,0.51,us,us7000qwjm,2025-12-03T03:58:46.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,7.9,3.881,0.053,105,reviewed,us,us
+2025-09-16T16:59:46.550Z,-5.5179,153.7354,31,6,mww,191,21,2.047,0.95,us,us7000qwir,2025-12-09T14:18:14.040Z,"208 km SE of Kokopo, Papua New Guinea",earthquake,8.73,1.789,0.042,55,reviewed,us,us
+2025-09-16T16:11:25.787Z,14.4193,-92.8007,52.976,4.9,mww,179,139,1.959,0.68,us,us7000qwij,2025-12-03T03:58:45.040Z,"52 km SW of Puerto Madero, Mexico",earthquake,7.46,6.353,0.058,29,reviewed,us,us
+2025-09-16T09:33:02.890Z,-58.8145,-26.4439,132.969,4.7,mb,48,68,16.066,0.6,us,us6000rfug,2025-12-03T03:58:44.040Z,"South Sandwich Islands region",earthquake,12.96,5.059,0.085,42,reviewed,us,us
+2025-09-16T09:02:37.586Z,51.8776,-169.6612,26.935,5.1,mww,235,146,0.911,0.65,us,us7000qwg4,2026-09-16T09:12:44.206Z,"130 km SSW of Nikolski, Alaska",earthquake,5.13,4.603,0.05,39,reviewed,us,us
+2025-09-16T08:04:29.893Z,30.2671,69.8789,10,4.6,mb,25,172,4.282,0.9,us,us7000qwfv,2025-12-03T03:58:43.040Z,"53 km NE of Barkhan, Pakistan",earthquake,12.27,1.954,0.133,17,reviewed,us,us
+2025-09-16T06:05:58.585Z,51.5649,159.3577,35,5,mb,85,134,1.524,1.03,us,us7000qwfm,2025-12-03T03:58:43.040Z,"165 km SSE of Vilyuchinsk, Russia",earthquake,10.39,1.917,0.036,250,reviewed,us,us
+2025-09-16T03:54:49.142Z,-1.6625,-81.0281,10,4.7,mb,53,155,1.56,0.67,us,us7000qwff,2025-12-03T03:58:43.040Z,"60 km SW of Jipijapa, Ecuador",earthquake,8.89,1.908,0.089,38,reviewed,us,us
+2025-09-16T03:41:52.928Z,-5.702,-81.2004,10,5.1,mb,142,62,3.753,0.52,us,us7000qwfa,2025-12-03T03:58:43.040Z,"44 km WSW of Sechura, Peru",earthquake,11.13,4.23,0.048,140,reviewed,us,us
+2025-09-16T03:00:17.017Z,23.3055,-44.9733,10,4.7,mb,87,132,19.929,0.43,us,us6000rfu6,2025-12-03T03:58:42.040Z,"northern Mid-Atlantic Ridge",earthquake,14.07,1.912,0.063,76,reviewed,us,us
+2025-09-16T01:09:47.011Z,-52.7147,18.8986,10,4.5,mb,13,134,20.37,0.77,us,us6000rftz,2025-12-03T03:58:42.040Z,"southwest of Africa",earthquake,17.7,1.931,0.164,11,reviewed,us,us
+2025-09-15T23:21:44.659Z,-21.635,-68.4076,121.731,4.5,mb,33,90,0.792,0.83,us,us7000qwea,2025-12-03T03:58:41.040Z,"48 km SSW of Ollagüe, Chile",earthquake,5.41,6.238,0.113,23,reviewed,us,us
+2025-09-15T20:56:13.174Z,-20.0735,-69.1103,108.936,4.8,mb,64,60,0.078,0.89,us,us7000qwdr,2025-12-03T03:58:40.040Z,"64 km ENE of La Tirana, Chile",earthquake,4.81,2.907,0.032,302,reviewed,us,us
+2025-09-15T20:29:21.674Z,-17.9551,-177.8607,629.043,4.7,mb,58,80,3.027,0.65,us,us7000qwdj,2025-12-03T03:58:40.040Z,"299 km E of Levuka, Fiji",earthquake,12.83,9.057,0.054,102,reviewed,us,us
+2025-09-15T20:07:17.536Z,-17.4649,-70.8409,97.077,4.5,mb,35,128,1.018,0.76,us,us7000qwdf,2025-12-03T03:58:40.040Z,"18 km NNW of Locumba, Peru",earthquake,7.29,6.943,0.082,44,reviewed,us,us
+2025-09-15T18:01:02.112Z,19.3217,119.6961,10,4.5,mb,61,122,3.711,0.53,us,us7000qwcl,2025-12-03T03:58:39.040Z,"132 km NW of Davila, Philippines",earthquake,11.03,1.904,0.077,49,reviewed,us,us
+2025-09-15T17:15:42.652Z,49.4867,159.036,10,5,mb,99,122,3.55,0.45,us,us7000qwci,2025-12-03T03:58:39.040Z,"246 km ESE of Severo-Kuril’sk, Russia",earthquake,7.72,1.476,0.027,431,reviewed,us,us
+2025-09-15T16:34:35.213Z,52.6973,160.6791,15,6,mww,174,92,1.273,0.66,us,us7000qwch,2025-12-03T03:58:39.040Z,"144 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.1,1.78,0.069,20,reviewed,us,us
+2025-09-15T14:21:59.281Z,79.6091,4.0277,10,4.7,mb,98,60,1.638,0.49,us,us7000qwaq,2025-12-03T03:58:38.040Z,"292 km WNW of Longyearbyen, Svalbard and Jan Mayen",earthquake,8.38,1.26,0.059,89,reviewed,us,us
+2025-09-15T12:36:31.554Z,16.362,-95.1391,53.49,4.5,mb,91,131,1.345,1.19,us,us7000qwac,2025-12-03T03:58:38.040Z,"6 km NW of Santa Rosa, Mexico",earthquake,6.55,9.322,0.044,153,reviewed,us,us
+2025-09-15T12:00:50.229Z,-16.4737,176.8404,10,4.7,mb,20,105,1.715,0.87,us,us6000rfmq,2025-12-03T03:58:38.040Z,"142 km NNW of Lautoka, Fiji",earthquake,8.49,1.886,0.137,16,reviewed,us,us
+2025-09-15T09:55:12.225Z,34.3393,16.3558,10,5.1,mww,123,67,2.119,0.78,us,us7000qw9u,2025-12-03T03:58:37.040Z,"234 km SE of Birżebbuġa, Malta",earthquake,7.15,1.846,0.053,34,reviewed,us,us
+2025-09-15T09:16:21.100Z,16.6949,-61.347,59.336,5,mww,135,50,0.258,0.86,us,us7000qw9p,2025-12-03T03:58:37.040Z,"29 km NE of Anse-Bertrand, Guadeloupe",earthquake,5.23,5.24,0.083,14,reviewed,us,us
+2025-09-15T08:42:10.426Z,29.3916,104.0487,10,4.7,mb,102,64,4.813,0.66,us,us7000qw9n,2025-12-03T03:58:37.040Z,"2 km ENE of Luocheng, China",earthquake,7.82,1.867,0.057,92,reviewed,us,us
+2025-09-15T02:11:39.460Z,-5.8244,152.4463,10,4.6,mb,25,155,1.565,0.72,us,us6000rfmg,2025-12-03T03:58:35.040Z,"164 km S of Kokopo, Papua New Guinea",earthquake,4.92,1.917,0.136,16,reviewed,us,us
+2025-09-15T01:52:44.693Z,-13.6599,-74.7467,90.914,4.9,mb,119,124,2.634,0.63,us,us7000qw8g,2025-12-03T03:58:35.040Z,"23 km WSW of Vilcanchos, Peru",earthquake,7.96,4.985,0.05,126,reviewed,us,us
+2025-09-15T01:39:54.470Z,53.2241,159.8378,63.043,5.2,mww,267,96,0.744,0.56,us,us7000qw8d,2025-12-03T03:58:35.040Z,"82 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.95,5.078,0.089,12,reviewed,us,us
+2025-09-15T01:12:21.213Z,53.191,159.9222,65.918,4.5,mb,114,127,0.785,0.65,us,us7000qw8b,2025-12-03T03:58:35.040Z,"87 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,10.14,6.881,0.055,98,reviewed,us,us
+2025-09-15T01:10:10.057Z,49.5168,157.24,10,4.5,mb,56,185,3.608,0.54,us,us6000rfmk,2025-12-03T03:58:35.040Z,"151 km SSE of Severo-Kuril’sk, Russia",earthquake,12.21,1.949,0.085,41,reviewed,us,us
+2025-09-15T00:06:36.965Z,53.1002,160.0005,62.667,5.2,mww,309,67,0.819,0.64,us,us7000qw84,2025-12-03T03:58:34.040Z,"92 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.08,4.458,0.071,19,reviewed,us,us
+2025-09-14T18:57:29.007Z,12.9753,121.2449,10,4.7,mb,76,97,7.255,0.75,us,us7000qw73,2025-12-03T03:58:33.040Z,"13 km WNW of Malamig, Philippines",earthquake,10.44,1.864,0.058,90,reviewed,us,us
+2025-09-14T15:18:38.595Z,36.6327,75.4388,10,4.5,mb,29,158,1.956,0.93,us,us7000qw6a,2025-12-03T03:58:32.040Z,"75 km ENE of Barishal, Pakistan",earthquake,5.77,1.932,0.089,37,reviewed,us,us
+2025-09-14T14:56:44.808Z,20.9575,93.7795,59.107,4.6,mb,55,155,4.257,0.58,us,us7000qw66,2025-12-03T03:58:32.040Z,"108 km W of Chauk, Burma (Myanmar)",earthquake,5.38,7.183,0.081,45,reviewed,us,us
+2025-09-14T14:49:45.298Z,-2.809,101.0948,75.477,5.3,mb,116,57,2.413,0.76,us,us7000qw63,2025-12-03T03:58:32.040Z,"89 km SSW of Sungai Penuh, Indonesia",earthquake,8.77,5.059,0.045,163,reviewed,us,us
+2025-09-14T11:42:03.293Z,51.4602,159.6865,10,4.8,mb,154,121,1.69,0.98,us,us7000qw5f,2025-12-03T03:58:30.040Z,"185 km SSE of Vilyuchinsk, Russia",earthquake,8.43,1.869,0.042,178,reviewed,us,us
+2025-09-14T11:11:51.373Z,26.7097,92.2103,29,5.5,mww,215,20,3.132,0.81,us,us7000qw56,2025-12-03T03:58:30.040Z,"11 km ESE of Udalguri, India",earthquake,7.83,1.8,0.103,9,reviewed,us,us
+2025-09-14T08:12:23.609Z,69.734,-15.8382,10,4.5,mb,37,58,2.223,0.89,us,us6000rfe4,2025-12-03T03:58:29.040Z,"298 km WSW of Olonkinbyen, Svalbard and Jan Mayen",earthquake,7.84,1.734,0.1,29,reviewed,us,us
+2025-09-14T07:12:12.402Z,6.8248,-76.1391,10,5.4,mww,96,96,2.672,0.76,us,us7000qw4k,2025-12-03T03:58:29.040Z,"5 km N of Frontino, Colombia",earthquake,6.52,1.797,0.046,45,reviewed,us,us
+2025-09-14T05:18:08.479Z,-7.0885,155.8877,133.175,4.5,mb,47,98,4.647,0.93,us,us7000qw48,2025-12-03T03:58:29.040Z,"96 km SSE of Panguna, Papua New Guinea",earthquake,9.86,7.643,0.085,41,reviewed,us,us
+2025-09-14T05:15:15.093Z,51.1916,159.5628,10,4.6,mb,38,130,1.919,0.72,us,us7000qw47,2025-12-03T03:58:29.040Z,"209 km SSE of Vilyuchinsk, Russia",earthquake,7.99,1.907,0.09,37,reviewed,us,us
+2025-09-14T05:01:21.281Z,51.4621,159.733,10,4.7,mb,47,127,1.7,1.28,us,us7000qw44,2025-12-03T03:58:29.040Z,"186 km SSE of Vilyuchinsk, Russia",earthquake,9.34,1.887,0.072,59,reviewed,us,us
+2025-09-14T04:43:46.393Z,29.5759,51.466,10,4.6,mb,49,69,6.248,0.89,us,us7000qw42,2025-12-03T03:58:28.040Z,"18 km WSW of Kāzerūn, Iran",earthquake,8.99,1.871,0.061,81,reviewed,us,us
+2025-09-14T04:36:19.077Z,-6.2374,130.3775,121.844,4.5,mb,47,54,3.787,0.67,us,us7000qw40,2025-12-03T03:58:28.040Z,"271 km WSW of Tual, Indonesia",earthquake,7.73,8.461,0.093,34,reviewed,us,us
+2025-09-14T02:58:46.038Z,-22.893,-66.3295,226.514,4.7,mb,54,72,1.706,0.96,us,us7000qw2i,2025-12-03T03:58:27.040Z,"67 km WSW of Abra Pampa, Argentina",earthquake,8.35,7.063,0.033,276,reviewed,us,us
+2025-09-14T01:13:44.959Z,2.5539,95.6971,10,4.5,mb,38,178,2.251,0.94,us,us7000qw2b,2025-12-03T03:58:26.040Z,"76 km W of Sinabang, Indonesia",earthquake,9.44,1.926,0.108,27,reviewed,us,us
+2025-09-13T23:59:55.076Z,-1.732,-81.1699,10,4.8,mb,75,143,1.675,0.96,us,us7000qw23,2025-12-03T03:58:26.040Z,"58 km NNW of Salinas, Ecuador",earthquake,8.15,1.891,0.07,63,reviewed,us,us
+2025-09-13T22:45:47.436Z,12.9374,122.8587,10,4.7,mb,53,103,6.416,0.62,us,us7000qw1v,2025-12-03T03:58:25.040Z,"20 km SSW of San Rafael, Philippines",earthquake,10.79,1.879,0.086,42,reviewed,us,us
+2025-09-13T22:29:55.149Z,51.694,-170.6741,18.771,4.5,mb,90,138,1.193,1.26,us,us7000qw1s,2025-12-03T03:58:25.040Z,"185 km SW of Nikolski, Alaska",earthquake,5.87,5.06,0.037,211,reviewed,us,us
+2025-09-13T22:00:22.851Z,69.9642,-15.9072,10,4.5,mb,28,73,2.121,0.91,us,us6000rf4z,2025-12-03T03:58:25.040Z,"288 km WSW of Olonkinbyen, Svalbard and Jan Mayen",earthquake,8.17,1.922,0.128,19,reviewed,us,us
+2025-09-13T21:30:52.707Z,10.3303,123.3056,10,4.5,mb,32,98,3.943,0.72,us,us6000rf4u,2025-12-03T03:58:25.040Z,"1 km WSW of Malaiba, Philippines",earthquake,11.19,1.904,0.106,27,reviewed,us,us
+2025-09-13T17:17:16.634Z,53.6214,160.1364,62.434,4.5,mb,122,111,1.074,0.61,us,us7000qw0i,2025-12-03T03:58:23.040Z,"118 km ENE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.53,6.568,0.052,109,reviewed,us,us
+2025-09-13T16:08:26.844Z,5.1756,123.1806,561.143,4.8,mb,146,20,2.332,0.66,us,us7000qw0a,2025-12-03T03:58:23.040Z,"159 km SW of Palimbang, Philippines",earthquake,9.05,8.014,0.046,158,reviewed,us,us
+2025-09-13T15:05:42.859Z,-4.0331,141.992,109.001,4.8,mb,132,43,1.983,0.78,us,us7000qvzx,2025-12-03T03:58:22.040Z,"93 km WNW of Ambunti, Papua New Guinea",earthquake,6.8,6.786,0.041,188,reviewed,us,us
+2025-09-13T12:52:27.086Z,-24.1662,-66.8788,178.818,4.5,mb,87,70,1.698,1.2,us,us7000qvzk,2025-12-03T03:58:21.040Z,"57 km W of San Antonio de los Cobres, Argentina",earthquake,9.19,7.992,0.055,96,reviewed,us,us
+2025-09-13T12:37:27.583Z,29.5796,51.3509,10,4.6,mb,78,71,6.321,0.57,us,us7000qvzh,2025-12-03T03:58:21.040Z,"29 km W of Kāzerūn, Iran",earthquake,8.36,1.847,0.058,89,reviewed,us,us
+2025-09-13T11:49:35.535Z,-17.6271,-65.8958,10,4.5,mb,28,43,1.971,1.2,us,us7000qvzb,2025-12-03T03:58:20.040Z,"5 km SE of Cliza, Bolivia",earthquake,3.59,1.888,0.106,28,reviewed,us,us
+2025-09-13T11:08:25.605Z,-59.5656,-26.0415,35,4.9,mb,41,104,15.303,0.84,us,us7000qvz6,2025-12-03T03:58:20.040Z,"South Sandwich Islands region",earthquake,13.38,1.944,0.095,41,reviewed,us,us
+2025-09-13T08:44:38.605Z,34.3478,23.8015,11.464,4.7,mb,36,237,3.008,0.85,us,us7000qvyu,2025-12-03T03:58:19.040Z,"59 km SSW of Kastrí, Greece",earthquake,12.89,8.583,0.11,25,reviewed,us,us
+2025-09-13T07:30:06.921Z,-16.5625,176.9306,10,4.7,mb,18,72,1.592,0.22,us,us6000rf3u,2025-12-03T03:58:19.040Z,"129 km NNW of Lautoka, Fiji",earthquake,4.59,1.894,0.142,15,reviewed,us,us
+2025-09-13T07:03:50.140Z,51.2807,158.7094,35,5.2,mb,219,120,1.746,0.91,us,us7000qvyf,2025-12-03T03:58:19.040Z,"155 km E of Ozernovskiy, Russia",earthquake,8.25,1.889,0.025,511,reviewed,us,us
+2025-09-13T06:22:26.861Z,53.2245,160.3688,45.096,5.2,mb,154,108,1.055,0.68,us,us7000qvxp,2025-12-03T03:58:19.040Z,"117 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,9.38,6.757,0.029,396,reviewed,us,us
+2025-09-13T05:49:34.722Z,-48.6862,-10.1852,10,4.7,mb,19,73,17.255,0.21,us,us6000rf41,2025-12-03T03:58:18.040Z,"southern Mid-Atlantic Ridge",earthquake,13.94,1.931,0.13,18,reviewed,us,us
+2025-09-13T05:39:47.108Z,25.9678,96.9455,10,4.5,mb,23,133,5.253,0.74,us,us6000rf3n,2025-12-03T03:58:18.040Z,"29 km SSE of Sarupathar, India",earthquake,10.86,1.924,0.156,12,reviewed,us,us
+2025-09-13T04:46:12.864Z,23.9572,122.5406,10,4.5,mb,53,89,0.665,0.56,us,us7000qvxh,2025-12-03T03:58:18.040Z,"73 km SW of Yonakuni, Japan",earthquake,3.18,1.886,0.096,32,reviewed,us,us
+2025-09-13T04:32:06.790Z,-55.6948,-28.0794,34.514,5.4,mb,118,39,5.044,0.7,us,us7000qvx7,2025-12-03T03:58:18.040Z,"South Sandwich Islands region",earthquake,10.25,3.717,0.059,100,reviewed,us,us
+2025-09-13T03:57:57.423Z,-8.0643,-75.7757,19.437,4.9,mb,100,124,3.06,0.65,us,us7000qvwe,2025-12-03T03:58:17.040Z,"83 km E of Tocache, Peru",earthquake,7.4,4.318,0.051,121,reviewed,us,us
+2025-09-13T02:37:56.761Z,53.1969,160.1901,58,7.4,mww,298,25,0.945,0.74,us,us7000qvw5,2025-12-03T03:58:17.040Z,"105 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.75,1.868,0.033,89,reviewed,us,us
+2025-09-13T01:58:55.800Z,51.4762,179.634,72.5,4.5,mb,134,145,0.23,0.66,us,us7000qvw4,2025-12-03T03:58:17.040Z,"261 km W of Adak, Alaska",earthquake,5.58,5.548,0.049,121,reviewed,us,us
+2025-09-13T01:31:29.674Z,52.1943,159.7124,38.581,4.9,mb,83,131,1.053,0.75,us,us7000qvw1,2025-12-03T03:58:17.040Z,"120 km SE of Vilyuchinsk, Russia",earthquake,9.05,7.057,0.065,73,reviewed,us,us
+2025-09-13T01:30:50.944Z,52.1476,159.7059,36.363,4.7,mb,49,159,1.088,0.88,us,us6000rf3e,2025-12-03T03:58:16.040Z,"124 km SE of Vilyuchinsk, Russia",earthquake,11.5,8.564,0.078,49,reviewed,us,us
+2025-09-13T01:01:11.283Z,-6.3743,104.5726,61.31,4.5,mb,48,51,1.602,0.63,us,us7000qvvx,2025-12-03T03:58:16.040Z,"129 km SW of Bandar Lampung, Indonesia",earthquake,8.21,7.172,0.099,33,reviewed,us,us
+2025-09-13T00:17:55.018Z,32.8985,141.7533,10,4.9,mb,91,120,1.644,0.61,us,us7000qvvp,2025-12-03T03:58:16.040Z,"282 km SSE of Katsuura, Japan",earthquake,6.57,1.747,0.032,310,reviewed,us,us
+2025-09-12T23:49:37.989Z,-24.2635,-67.0219,186.192,4.5,mb,37,70,1.682,0.54,us,us7000qvvh,2025-12-03T03:58:16.040Z,"71 km W of San Antonio de los Cobres, Argentina",earthquake,8.72,8.333,0.094,33,reviewed,us,us
+2025-09-12T23:35:53.501Z,14.649,-94.2682,10,4.6,mb,65,156,2.021,0.82,us,us7000qvvg,2025-12-03T03:58:15.040Z,"147 km SW of El Palmarcito, Mexico",earthquake,7.09,1.923,0.041,177,reviewed,us,us
+2025-09-12T23:12:54.724Z,-56.1688,-143.0756,10,5.4,mww,37,88,27.62,0.78,us,us7000qvvb,2025-12-03T03:58:15.040Z,"Pacific-Antarctic Ridge",earthquake,15.25,1.833,0.11,8,reviewed,us,us
+2025-09-12T23:11:47.517Z,50.4745,157.713,40.941,4.5,mb,60,126,2.618,0.75,us,us7000qvva,2025-12-03T03:58:15.040Z,"114 km ESE of Severo-Kuril’sk, Russia",earthquake,7.52,6.941,0.051,114,reviewed,us,us
+2025-09-12T22:29:25.266Z,52.1377,159.7096,35,4.9,mb,81,123,1.098,0.99,us,us7000qvtx,2025-12-03T03:58:15.040Z,"125 km SE of Vilyuchinsk, Russia",earthquake,7.04,1.791,0.047,141,reviewed,us,us
+2025-09-12T21:50:27.047Z,52.1915,159.6795,35,4.7,mb,58,123,1.043,1.07,us,us7000qvts,2025-12-03T03:58:15.040Z,"119 km SE of Vilyuchinsk, Russia",earthquake,7.64,1.915,0.059,88,reviewed,us,us
+2025-09-12T21:42:10.839Z,29.1796,87.0157,10,5,mb,73,73,3.624,0.75,us,us7000qvtp,2025-12-03T03:58:15.040Z,"137 km N of Lobuche, Nepal",earthquake,7.3,1.476,0.044,165,reviewed,us,us
+2025-09-12T21:20:09.045Z,51.5212,160.458,10,4.5,mb,34,128,1.87,0.69,us,us7000qvtn,2025-12-03T03:58:14.040Z,"210 km SE of Vilyuchinsk, Russia",earthquake,4.33,1.907,0.111,24,reviewed,us,us
+2025-09-12T20:53:07.030Z,52.0634,159.8576,22.256,5.1,mww,171,99,1.212,1,us,us7000qvtg,2025-12-03T03:58:14.040Z,"138 km SE of Vilyuchinsk, Russia",earthquake,7.66,4.49,0.078,16,reviewed,us,us
+2025-09-12T20:33:25.966Z,42.4932,-28.8979,10,4.5,mb,18,81,5.385,0.9,us,us6000rem0,2025-12-03T03:58:14.040Z,"Azores Islands region",earthquake,5.41,1.924,0.145,14,reviewed,us,us
+2025-09-12T18:38:26.785Z,-10.3275,120.4323,54.204,4.6,mb,27,58,0.668,0.83,us,us7000qvrp,2025-12-03T03:58:13.040Z,"76 km SSE of Waingapu, Indonesia",earthquake,6.4,6.378,0.114,23,reviewed,us,us
+2025-09-12T18:35:39.486Z,-56.0224,-143.4819,10,5.1,mb,30,111,28.557,0.52,us,us6000relq,2025-12-03T03:58:13.040Z,"Pacific-Antarctic Ridge",earthquake,11.92,1.595,0.105,29,reviewed,us,us
+2025-09-12T17:46:45.860Z,-39.4342,-15.621,10,5.6,mww,147,55,3.514,0.53,us,us7000qvrf,2025-12-03T03:58:12.040Z,"Tristan da Cunha region",earthquake,7.66,1.373,0.089,12,reviewed,us,us
+2025-09-12T17:36:02.794Z,37.0475,75.4095,10,4.7,mb,144,45,2.642,0.63,us,us7000qvrb,2025-12-03T03:58:12.040Z,"102 km NE of Barishal, Pakistan",earthquake,7.18,1.808,0.049,129,reviewed,us,us
+2025-09-12T17:29:44.061Z,-10.7629,165.1071,61.329,5.1,mb,138,33,5.084,0.64,us,us7000qvra,2025-12-03T03:58:12.040Z,"75 km W of Lata, Solomon Islands",earthquake,8.06,4.158,0.035,265,reviewed,us,us
+2025-09-12T15:57:45.028Z,43.1447,146.5868,36.519,4.8,mb,71,132,2.773,0.59,us,us7000qvqw,2025-12-03T03:58:11.040Z,"73 km S of Shikotan, Russia",earthquake,8.15,7.233,0.051,118,reviewed,us,us
+2025-09-12T14:13:22.878Z,-52.9829,21.7342,10,4.6,mb,20,120,20.602,0.84,us,us7000qvpa,2025-12-03T03:58:11.040Z,"south of Africa",earthquake,13.39,1.916,0.122,20,reviewed,us,us
+2025-09-12T12:01:26.251Z,-52.9951,22.1673,10,4.6,mb,16,95,20.626,0.87,us,us6000rel5,2025-12-03T03:58:10.040Z,"south of Africa",earthquake,14.95,1.914,0.141,15,reviewed,us,us
+2025-09-12T08:58:01.154Z,-21.7192,170.8455,184.629,4.6,mb,37,78,3.274,0.83,us,us7000qvnd,2025-12-03T03:58:09.040Z,"290 km SE of Isangel, Vanuatu",earthquake,8.72,8.537,0.098,31,reviewed,us,us
+2025-09-12T07:21:57.735Z,-7.2049,125.917,10,4.7,mb,31,77,3.894,0.9,us,us7000qvn4,2025-12-03T03:58:09.040Z,"144 km N of Manatutu, Timor Leste",earthquake,10.51,1.894,0.099,31,reviewed,us,us
+2025-09-12T06:05:22.763Z,-16.3302,167.2356,19.584,4.9,mb,36,143,0.879,0.62,us,us7000qvmt,2025-12-03T03:58:08.040Z,"31 km SW of Lakatoro, Vanuatu",earthquake,9.87,5.202,0.096,34,reviewed,us,us
+2025-09-12T04:50:35.650Z,-16.3977,167.3376,10,5,mb,31,111,0.954,0.75,us,us7000qvmd,2025-12-03T03:58:08.040Z,"34 km SSW of Lakatoro, Vanuatu",earthquake,9.18,1.874,0.115,24,reviewed,us,us
+2025-09-12T04:38:06.475Z,-4.3339,153.042,27.36,4.6,mb,24,121,0.887,0.7,us,us6000rel0,2025-12-03T03:58:08.040Z,"85 km E of Kokopo, Papua New Guinea",earthquake,10.93,5.828,0.125,19,reviewed,us,us
+2025-09-12T04:30:06.465Z,-23.9499,-66.9871,173.069,4.5,mb,21,77,1.478,0.94,us,us7000qvm9,2025-12-03T03:58:07.040Z,"74 km WNW of San Antonio de los Cobres, Argentina",earthquake,7.69,8.482,0.14,15,reviewed,us,us
+2025-09-12T03:31:04.097Z,-56.3281,-27.833,10,5.3,mww,60,45,5.351,0.74,us,us7000qvly,2025-12-03T03:58:07.040Z,"South Sandwich Islands region",earthquake,6.77,1.767,0.089,12,reviewed,us,us
+2025-09-12T01:38:39.190Z,-22.9046,-66.6358,217.95,4.5,mb,51,70,1.423,0.89,us,us7000qvlg,2025-12-03T03:58:06.040Z,"98 km WSW of Abra Pampa, Argentina",earthquake,8.36,7.162,0.066,69,reviewed,us,us
+2025-09-12T00:42:09.654Z,51.4217,16.2483,5,4.5,mb,67,47,1.074,0.93,us,us7000qvl9,2025-12-03T03:58:06.040Z,"3 km NE of Lubin, Poland",earthquake,4.12,1.88,0.091,38,reviewed,us,us
+2025-09-11T23:26:05.324Z,-7.3399,156.1613,75.991,4.6,mb,32,98,4.287,0.63,us,us6000rekg,2025-12-03T03:58:05.040Z,"112 km NW of Gizo, Solomon Islands",earthquake,10.51,8.101,0.103,28,reviewed,us,us
+2025-09-11T18:27:12.092Z,51.3044,159.6645,10,4.6,mb,46,86,1.832,0.96,us,us7000qvit,2025-12-03T03:58:04.040Z,"200 km SSE of Vilyuchinsk, Russia",earthquake,8.23,1.873,0.084,43,reviewed,us,us
+2025-09-11T17:45:09.127Z,51.6573,159.1871,35.776,4.6,mb,65,134,1.407,0.74,us,us7000qvin,2025-12-03T03:58:04.040Z,"151 km SSE of Vilyuchinsk, Russia",earthquake,10.68,7.214,0.067,67,reviewed,us,us
+2025-09-11T15:43:53.812Z,-16.4743,167.3368,10,4.9,mww,29,183,1.029,0.54,us,us7000qvh1,2025-12-03T03:58:03.040Z,"42 km SSW of Lakatoro, Vanuatu",earthquake,8.51,1.944,0.083,14,reviewed,us,us
+2025-09-11T14:06:23.942Z,51.2353,159.9008,10,4.5,mb,35,138,1.95,0.98,us,us6000reju,2025-12-03T03:58:03.040Z,"214 km SSE of Vilyuchinsk, Russia",earthquake,10.49,1.909,0.108,25,reviewed,us,us
+2025-09-11T14:02:13.316Z,-63.0531,-63.8138,10,4.8,mb,20,146,1.731,0.78,us,us7000qvgp,2025-12-03T03:58:02.040Z,"South Shetland Islands",earthquake,12.63,1.925,0.127,19,reviewed,us,us
+2025-09-11T10:40:37.151Z,51.4261,159.6962,10,5,mb,66,121,1.724,0.88,us,us7000qves,2025-12-03T03:58:01.040Z,"189 km SSE of Vilyuchinsk, Russia",earthquake,8.22,1.869,0.049,135,reviewed,us,us
+2025-09-11T10:08:11.823Z,-3.677,-102.9953,10,4.9,mb,70,146,13.044,0.83,us,us7000qveq,2025-12-03T03:58:01.040Z,"central East Pacific Rise",earthquake,12.83,1.911,0.027,416,reviewed,us,us
+2025-09-11T09:43:37.569Z,49.8397,155.7456,80.711,4.5,mb,63,134,3.493,0.42,us,us7000qvem,2025-12-03T03:58:01.040Z,"96 km SSW of Severo-Kuril’sk, Russia",earthquake,10.79,7.544,0.05,120,reviewed,us,us
+2025-09-11T09:26:52.709Z,51.5039,159.5283,35,4.7,mb,52,124,1.615,1.09,us,us7000qvek,2025-12-03T03:58:01.040Z,"176 km SSE of Vilyuchinsk, Russia",earthquake,8.77,1.914,0.071,60,reviewed,us,us
+2025-09-11T09:06:26.217Z,-5.5707,131.691,35,4.9,mb,57,74,2.692,0.94,us,us7000qvei,2025-12-03T03:58:01.040Z,"117 km W of Tual, Indonesia",earthquake,8.12,1.905,0.084,51,reviewed,us,us
+2025-09-11T08:28:11.332Z,-15.0016,-173.3144,10,4.6,mb,22,139,1.839,0.22,us,us6000rejj,2025-12-03T03:58:00.040Z,"117 km NNE of Hihifo, Tonga",earthquake,9.93,1.485,0.141,15,reviewed,us,us
+2025-09-11T06:09:41.405Z,15.1935,120.0363,65.313,4.5,mb,33,91,7.647,0.92,us,us7000qve1,2025-12-03T03:58:00.040Z,"2 km SSE of Panan, Philippines",earthquake,5.25,8.414,0.098,31,reviewed,us,us
+2025-09-11T05:52:44.299Z,51.5942,159.7,35,4.8,mb,34,127,1.57,0.95,us,us7000qvdz,2025-12-03T03:58:00.040Z,"173 km SSE of Vilyuchinsk, Russia",earthquake,7.03,1.82,0.102,30,reviewed,us,us
+2025-09-11T05:05:54.920Z,51.6012,159.6582,34.798,4.7,mb,35,126,1.553,0.75,us,us7000qvdq,2025-12-03T03:57:59.040Z,"170 km SSE of Vilyuchinsk, Russia",earthquake,11.22,6.348,0.099,31,reviewed,us,us
+2025-09-11T04:54:22.035Z,51.5289,159.7602,10,5.3,mb,85,120,1.645,1.11,us,us7000qvdj,2025-12-03T03:57:59.040Z,"181 km SSE of Vilyuchinsk, Russia",earthquake,7.22,1.869,0.037,248,reviewed,us,us
+2025-09-11T04:53:55.973Z,51.5379,159.6606,10,5,mb,74,121,1.612,0.86,us,us7000qvdn,2025-12-03T03:57:59.040Z,"177 km SSE of Vilyuchinsk, Russia",earthquake,7.94,1.878,0.074,58,reviewed,us,us
+2025-09-11T04:15:57.702Z,8.1028,-38.3825,10,4.5,mb,14,134,14.474,0.36,us,us6000reja,2025-12-03T03:57:59.040Z,"central Mid-Atlantic Ridge",earthquake,15.63,1.971,0.157,12,reviewed,us,us
+2025-09-11T03:43:12.092Z,50.9747,159.6394,10,4.5,mb,24,223,2.141,0.78,us,us6000rekm,2025-12-03T03:57:58.040Z,"226 km ESE of Ozernovskiy, Russia",earthquake,7.72,1.937,0.14,15,reviewed,us,us
+2025-09-11T03:37:30.332Z,51.9818,158.6714,65.925,4.7,mb,28,138,1.043,0.58,us,us6000rekp,2025-12-03T03:57:58.040Z,"107 km S of Vilyuchinsk, Russia",earthquake,11.97,8.035,0.117,22,reviewed,us,us
+2025-09-11T03:37:02.341Z,51.4918,159.5325,35,4.7,mb,29,128,1.627,1.29,us,us6000rejg,2025-12-03T03:57:58.040Z,"177 km SSE of Vilyuchinsk, Russia",earthquake,8.63,1.934,0.123,20,reviewed,us,us
+2025-09-11T03:35:11.937Z,51.5535,159.7272,10,5.1,mww,97,121,1.614,1.21,us,us7000qvdb,2025-12-03T03:57:57.040Z,"177 km SSE of Vilyuchinsk, Russia",earthquake,4.61,1.806,0.075,17,reviewed,us,us
+2025-09-11T03:14:59.008Z,-9.623,112.8724,49.654,5,mb,60,60,1.706,0.6,us,us7000qvd6,2025-12-03T03:57:57.040Z,"156 km S of Dampit, Indonesia",earthquake,6.53,7.491,0.087,42,reviewed,us,us
+2025-09-10T21:46:04.545Z,51.9725,160.1045,48.566,4.8,mb,75,163,1.378,0.81,us,us7000qvcg,2025-12-03T03:57:56.040Z,"157 km SE of Vilyuchinsk, Russia",earthquake,11.29,7.752,0.071,62,reviewed,us,us
+2025-09-10T19:30:24.539Z,52.9664,159.7556,57.486,5,mb,116,107,0.671,0.96,us,us7000qvav,2025-12-03T03:57:56.040Z,"76 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,7.9,5.252,0.028,397,reviewed,us,us
+2025-09-10T18:52:45.056Z,-8.1718,-75.8205,10,4.9,mb,65,135,3.117,0.75,us,us7000qvan,2025-12-03T03:57:55.040Z,"77 km E of Tocache, Peru",earthquake,9.33,1.885,0.05,127,reviewed,us,us
+2025-09-10T18:36:29.912Z,15.0498,108.1553,10,4.5,mb,37,63,3.994,0.73,us,us7000qvah,2025-12-03T03:57:55.040Z,"32 km SSW of Trà My, Vietnam",earthquake,8.42,1.916,0.111,24,reviewed,us,us
+2025-09-10T18:03:51.804Z,51.3825,159.5233,10,5.2,mb,100,121,1.729,1.3,us,us7000qvae,2025-12-03T03:57:55.040Z,"188 km SSE of Vilyuchinsk, Russia",earthquake,8.86,1.852,0.041,199,reviewed,us,us
+2025-09-10T17:42:56.824Z,-60.1622,-61.6308,10,4.5,mb,22,124,4.763,0.94,us,us6000rej0,2025-12-03T03:57:54.040Z,"Drake Passage",earthquake,8.12,1.902,0.145,14,reviewed,us,us
+2025-09-10T16:16:01.986Z,22.4055,143.1202,174.318,4.7,mb,129,113,4.746,0.59,us,us7000qv9y,2025-12-03T03:57:54.040Z,"Volcano Islands, Japan region",earthquake,10.25,7.26,0.051,115,reviewed,us,us
+2025-09-10T10:31:56.628Z,52.5887,160.8157,35,4.5,mb,28,131,1.385,0.41,us,us7000qv6w,2025-12-03T03:57:53.040Z,"156 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,13.63,1.942,0.111,24,reviewed,us,us
+2025-09-10T08:30:33.659Z,30.463,140.3523,22.997,4.5,mb,31,122,2.684,0.79,us,us6000reit,2025-12-03T03:57:52.040Z,"Izu Islands, Japan region",earthquake,8.16,5.501,0.156,12,reviewed,us,us
+2025-09-10T06:51:26.692Z,50.7714,157.0498,69.999,4.8,mb,74,122,2.375,0.73,us,us7000qv69,2025-12-03T03:57:52.040Z,"66 km E of Severo-Kuril’sk, Russia",earthquake,9.44,6.71,0.03,342,reviewed,us,us
+2025-09-10T06:25:43.951Z,-0.7281,124.6327,58.426,4.5,mb,39,51,1.887,1.06,us,us7000qv67,2025-12-03T03:57:52.040Z,"132 km S of Modisi, Indonesia",earthquake,5.96,9.749,0.113,23,reviewed,us,us
+2025-09-10T05:14:20.710Z,19.2317,-108.6047,10,4.9,mww,85,107,2.241,1.08,us,us7000qv60,2025-12-03T03:57:51.040Z,"Revilla Gigedo Islands region",earthquake,6.41,1.847,0.045,48,reviewed,us,us
+2025-09-10T05:10:58.189Z,39.2316,144.806,10,4.6,mb,50,135,3.05,0.7,us,us6000reim,2025-12-03T03:57:51.040Z,"247 km E of Yamada, Japan",earthquake,8.26,1.89,0.073,68,reviewed,us,us
+2025-09-09T21:25:56.699Z,51.6608,159.7004,42.971,4.8,mww,84,113,1.509,0.56,us,us7000qv51,2025-11-30T23:41:13.040Z,"166 km SSE of Vilyuchinsk, Russia",earthquake,8.6,6.304,0.089,12,reviewed,us,us
+2025-09-09T20:56:17.457Z,29.504,130.5768,35,4.8,mb,119,106,2.002,0.67,us,us7000qv4u,2025-11-30T23:41:12.040Z,"81 km S of Koshima, Japan",earthquake,7.13,1.887,0.058,92,reviewed,us,us
+2025-09-09T20:36:57.656Z,19.0029,39.1078,10,4.5,mb,61,85,6.713,0.92,us,us7000qv4q,2025-11-30T23:41:12.040Z,"158 km ENE of Tokār, Sudan",earthquake,10.05,1.913,0.074,53,reviewed,us,us
+2025-09-09T20:01:35.994Z,53.1244,161.5648,24.129,4.6,mb,92,104,1.761,0.84,us,us7000qv4j,2025-11-30T23:41:12.040Z,"196 km E of Petropavlovsk-Kamchatsky, Russia",earthquake,8.71,5.149,0.063,75,reviewed,us,us
+2025-09-09T19:31:43.949Z,42.4522,-126.57,10,5.1,mww,52,171,1.652,0.71,us,us7000qv3g,2025-11-30T23:41:11.040Z,"173 km WSW of Port Orford, Oregon",earthquake,9.28,1.898,0.06,27,reviewed,us,us
+2025-09-09T19:02:04.606Z,42.4438,-126.5855,10,4.9,mww,52,186,1.662,1.25,us,us7000qv38,2025-11-30T23:41:10.040Z,"174 km WSW of Port Orford, Oregon",earthquake,6.55,1.905,0.058,29,reviewed,us,us
+2025-09-09T17:35:20.995Z,-24.2893,-67.1581,174.986,4.5,mb,28,72,1.627,0.98,us,us7000qv1g,2025-11-30T23:41:09.040Z,"85 km W of San Antonio de los Cobres, Argentina",earthquake,9.29,9.924,0.181,13,reviewed,us,us
+2025-09-09T17:02:45.122Z,-28.4916,-177.4295,10,4.6,mb,25,138,11.118,1,us,us6000reb4,2025-11-30T23:41:09.040Z,"Kermadec Islands region",earthquake,14.75,1.863,0.122,20,reviewed,us,us
+2025-09-09T16:32:08.973Z,42.4293,-126.2798,10,4.6,mww,155,159,1.436,0.71,us,us6000rc9k,2025-11-30T23:41:08.040Z,"150 km WSW of Port Orford, Oregon",earthquake,6.23,1.923,0.071,19,reviewed,us,us
+2025-09-09T15:46:04.085Z,-2.8837,129.3479,19.031,4.6,mb,41,41,2.771,0.87,us,us7000qv0p,2025-11-30T23:41:06.040Z,"62 km NE of Masohi, Indonesia",earthquake,6.07,4.652,0.092,35,reviewed,us,us
+2025-09-09T15:35:59.847Z,-6.4137,131.4916,23.241,4.8,mb,20,96,3.552,0.95,us,us6000reb1,2025-11-30T23:41:06.040Z,"164 km WSW of Tual, Indonesia",earthquake,8.49,6.433,0.144,15,reviewed,us,us
+2025-09-09T15:21:16.445Z,-37.4955,78.1132,10,5.3,mww,113,62,13.157,0.56,us,us7000qv0n,2025-11-30T23:41:06.040Z,"Mid-Indian Ridge",earthquake,10.89,1.782,0.11,8,reviewed,us,us
+2025-09-09T14:39:03.748Z,7.8807,-38.6405,10,4.6,mb,43,78,13.888,0.88,us,us6000reay,2025-11-30T23:41:04.040Z,"central Mid-Atlantic Ridge",earthquake,12.31,1.899,0.089,38,reviewed,us,us
+2025-09-09T13:12:11.047Z,26.6443,54.1759,15.34,4.5,mb,110,76,2.491,0.43,us,us7000quzy,2025-11-30T23:41:04.040Z,"18 km ENE of Kīsh, Iran",earthquake,8.03,4.336,0.055,102,reviewed,us,us
+2025-09-09T13:03:28.206Z,-21.4051,-66.6325,219.565,4.9,mww,174,20,2.103,0.96,us,us7000quzw,2025-11-30T23:41:03.040Z,"67 km SW of Atocha, Bolivia",earthquake,5.33,4.835,0.089,12,reviewed,us,us
+2025-09-09T10:53:29.439Z,-9.9186,121.7796,35,4.7,mb,33,78,1.352,0.99,us,us7000quzd,2025-11-30T23:41:02.040Z,"119 km S of Ende, Indonesia",earthquake,5.33,1.901,0.099,31,reviewed,us,us
+2025-09-09T10:35:22.460Z,55.4542,166.3641,10,4.7,mb,98,91,5.138,0.67,us,us7000quza,2025-11-30T23:41:01.040Z,"258 km ESE of Ust’-Kamchatsk Staryy, Russia",earthquake,8.6,1.874,0.034,266,reviewed,us,us
+2025-09-09T06:56:23.768Z,11.2144,125.476,83.937,4.7,mb,101,95,6.44,0.92,us,us7000quy7,2025-11-30T23:40:59.040Z,"7 km WSW of General MacArthur, Philippines",earthquake,9.89,7.049,0.048,133,reviewed,us,us
+2025-09-09T05:59:28.487Z,42.4867,-126.4601,10,5.1,mww,170,162,1.574,0.83,us,us6000reas,2026-09-09T06:09:34.927Z,"163 km W of Port Orford, Oregon",earthquake,7.55,1.882,0.052,36,reviewed,us,us
+2025-09-09T05:59:03.287Z,42.4523,-126.315,8.057,4.9,mb,72,162,1.463,1.3,us,us7000quxl,2026-09-09T06:09:17.610Z,"152 km WSW of Port Orford, Oregon",earthquake,7.38,5.166,0.048,135,reviewed,us,us
+2025-09-09T04:33:37.885Z,49.0112,156.1091,25.765,4.9,mb,108,135,4.223,0.68,us,us7000qux4,2025-11-30T23:40:56.040Z,"185 km S of Severo-Kuril’sk, Russia",earthquake,11.17,5.665,0.059,89,reviewed,us,us
+2025-09-09T04:08:01.584Z,42.36,-126.5618,10,5.7,mww,203,105,1.641,0.76,us,us7000quwy,2026-09-09T04:18:06.326Z,"174 km WSW of Port Orford, Oregon",earthquake,6.71,1.811,0.038,65,reviewed,us,us
+2025-09-09T02:13:07.310Z,51.2958,159.4283,28.491,4.5,mb,38,137,1.796,0.89,us,us7000quwj,2025-11-30T23:40:54.040Z,"194 km SSE of Vilyuchinsk, Russia",earthquake,13.46,6.337,0.101,29,reviewed,us,us
+2025-09-09T02:09:32.914Z,6.2494,-82.4704,10,4.9,mww,116,126,3.09,0.81,us,us7000quwh,2025-11-30T23:40:54.040Z,"202 km SSE of Burica, Panama",earthquake,8.04,1.898,0.066,22,reviewed,us,us
+2025-09-09T00:23:16.510Z,49.8334,155.8118,64.365,4.7,mb,77,132,3.485,0.59,us,us7000quwa,2025-11-30T23:40:53.040Z,"96 km SSW of Severo-Kuril’sk, Russia",earthquake,3.9,6.798,0.035,251,reviewed,us,us
+2025-09-08T22:49:07.269Z,4.0528,127.934,69.783,4.6,mb,18,114,2.539,0.52,us,us6000rea6,2025-11-30T23:40:52.040Z,"257 km N of Tobelo, Indonesia",earthquake,13.25,9.109,0.136,16,reviewed,us,us
+2025-09-08T22:33:19.764Z,16.2607,-98.1418,10,5.2,mb,95,126,0.991,0.77,us,us7000quvu,2025-11-30T23:40:52.040Z,"5 km ENE of Corralero, Mexico",earthquake,3.11,1.794,0.028,429,reviewed,us,us
+2025-09-08T21:47:48.117Z,-21.0025,173.7046,10,6.4,mww,84,48,5.229,0.61,us,us7000quvp,2025-11-30T23:40:51.040Z,"Vanuatu region",earthquake,7.64,1.753,0.036,76,reviewed,us,us
+2025-09-08T21:27:56.372Z,38.2551,24.1197,10,5,mww,95,39,1.592,0.3,us,us7000quvk,2025-11-30T23:40:51.040Z,"11 km NW of Néa Stíra, Greece",earthquake,4.55,1.753,0.06,27,reviewed,us,us
+2025-09-08T18:52:10.347Z,9.9133,125.5075,143.517,5.3,mww,113,32,2.826,0.9,us,us7000quup,2025-11-30T23:40:50.040Z,"10 km WSW of Dinagat, Philippines",earthquake,9.49,6.042,0.051,37,reviewed,us,us
+2025-09-08T16:58:21.931Z,-15.1079,-173.8465,10,4.6,mb,29,77,2.327,0.58,us,us6000re9y,2025-11-30T23:40:49.040Z,"93 km N of Hihifo, Tonga",earthquake,11.28,1.875,0.106,27,reviewed,us,us
+2025-09-08T14:04:15.192Z,37.066,141.966,44.433,4.5,mb,56,116,3.06,0.58,us,us7000qus5,2025-11-30T23:40:48.040Z,"89 km ESE of Tomioka, Japan",earthquake,9.7,5.902,0.083,42,reviewed,us,us
+2025-09-08T12:55:51.406Z,-56.1601,-25.0535,10,4.9,mb,46,69,6.807,0.9,us,us7000qurs,2025-11-30T23:40:48.040Z,"South Sandwich Islands region",earthquake,11.1,1.901,0.083,45,reviewed,us,us
+2025-09-08T12:51:26.407Z,5.747,125.9377,162.82,4.6,mb,90,64,1.106,0.93,us,us7000quqx,2025-11-30T23:40:48.040Z,"37 km ESE of Caburan, Philippines",earthquake,7.08,6.149,0.047,134,reviewed,us,us
+2025-09-08T11:39:52.168Z,7.7349,136.7563,10,4.6,mb,51,61,2.199,0.8,us,us7000quqp,2025-11-30T23:40:47.040Z,"228 km E of Kayangel, Palau",earthquake,9.13,1.887,0.083,44,reviewed,us,us
+2025-09-08T11:32:31.813Z,52.4795,160.8577,10,5,mww,134,97,1.448,0.7,us,us7000quqk,2025-11-30T23:40:47.040Z,"163 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.58,1.863,0.103,9,reviewed,us,us
+2025-09-08T10:24:30.038Z,32.1565,140.3549,96.348,4.5,mb,77,114,4.221,0.78,us,us7000quqa,2025-11-30T23:40:46.040Z,"Izu Islands, Japan region",earthquake,8.23,5.742,0.066,67,reviewed,us,us
+2025-09-08T08:26:11.322Z,52.3669,160.7748,10,5.1,mb,151,123,1.451,0.73,us,us7000qupw,2025-11-30T23:40:45.040Z,"164 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.2,1.864,0.028,410,reviewed,us,us
+2025-09-08T05:50:45.261Z,23.7537,122.5237,10,4.8,mb,85,74,0.838,0.74,us,us7000qunw,2025-11-30T23:40:42.040Z,"92 km SSW of Yonakuni, Japan",earthquake,1.94,1.842,0.05,123,reviewed,us,us
+2025-09-08T05:34:34.812Z,-6.5347,92.0678,10,4.5,mb,19,82,17.795,0.61,us,us6000re9g,2025-11-30T23:40:42.040Z,"South Indian Ocean",earthquake,14.79,1.898,0.156,12,reviewed,us,us
+2025-09-08T04:23:04.766Z,-0.9822,134.2512,32.556,4.6,mb,38,81,0.53,0.77,us,us7000qunk,2025-11-30T23:40:41.040Z,"24 km ESE of Manokwari, Indonesia",earthquake,6.43,5.673,0.107,26,reviewed,us,us
+2025-09-08T03:45:47.580Z,32.4076,141.7538,10,4.6,mb,63,124,1.78,0.62,us,us7000qunj,2025-11-30T23:40:40.040Z,"Izu Islands, Japan region",earthquake,8.24,1.881,0.079,48,reviewed,us,us
+2025-09-08T03:09:59.255Z,-58.1885,-15.9097,10,5.1,mb,84,56,12.081,0.51,us,us7000qunb,2025-11-30T23:40:40.040Z,"east of the South Sandwich Islands",earthquake,10.7,1.369,0.066,75,reviewed,us,us
+2025-09-08T02:13:21.657Z,-19.117,168.6541,35,4.5,mb,29,115,3.595,0.72,us,us6000re9b,2025-11-30T23:40:39.040Z,"80 km NW of Isangel, Vanuatu",earthquake,6.84,1.904,0.128,18,reviewed,us,us
+2025-09-08T01:27:24.660Z,-50.791,162.2552,10,5.2,mww,79,55,4.226,0.6,us,us7000qumy,2025-11-30T23:40:38.040Z,"Auckland Islands, New Zealand region",earthquake,6.25,1.76,0.098,10,reviewed,us,us
+2025-09-07T23:49:05.118Z,-20.9612,-69.0134,108.208,4.6,mb,47,48,0.45,0.79,us,us7000qumm,2025-11-30T23:40:37.040Z,"84 km WNW of Ollagüe, Chile",earthquake,5.07,4.448,0.055,99,reviewed,us,us
+2025-09-07T23:40:52.357Z,12.3193,142.4637,87.415,4.5,mb,19,111,2.662,0.8,us,us6000re1j,2025-11-30T23:40:37.040Z,"261 km WSW of Merizo Village, Guam",earthquake,13.12,10.178,0.204,7,reviewed,us,us
+2025-09-07T23:24:22.854Z,37.3791,137.0576,10.329,4.5,mb,30,82,1.239,0.54,us,us7000qump,2025-11-30T23:40:37.040Z,"21 km NE of Anamizu, Japan",earthquake,6.34,4.665,0.132,19,reviewed,us,us
+2025-09-07T23:05:09.998Z,1.2814,126.4633,49.04,4.7,mb,33,90,1.035,0.7,us,us6000re1i,2025-11-30T23:40:37.040Z,"115 km WNW of Ternate, Indonesia",earthquake,5.37,7.636,0.117,22,reviewed,us,us
+2025-09-07T22:58:38.738Z,-36.8899,106.5942,10,4.7,mb,30,51,9.592,0.58,us,us6000re1l,2025-11-30T23:40:37.040Z,"southwest of Australia",earthquake,10.26,1.828,0.112,24,reviewed,us,us
+2025-09-07T21:56:07.233Z,41.9173,81.9796,10,4.5,mb,59,100,2.318,0.55,us,us7000qum6,2025-11-30T23:40:35.040Z,"82 km WNW of Kuqa, China",earthquake,7.32,1.901,0.088,38,reviewed,us,us
+2025-09-07T21:24:59.658Z,50.8501,157.1112,79.757,5,mb,112,84,2.29,0.86,us,us7000qulz,2025-11-30T23:40:35.040Z,"72 km ENE of Severo-Kuril’sk, Russia",earthquake,8.51,5.038,0.022,641,reviewed,us,us
+2025-09-07T19:08:41.341Z,50.0813,155.8287,75.895,4.8,mb,84,135,3.248,0.51,us,us7000quli,2025-11-30T23:40:34.040Z,"69 km SSW of Severo-Kuril’sk, Russia",earthquake,9.68,6.932,0.031,316,reviewed,us,us
+2025-09-07T15:36:27.893Z,3.5477,126.7457,46.704,4.5,mb,56,105,1.727,0.77,us,us7000qukr,2025-11-30T23:40:33.040Z,"245 km NW of Tobelo, Indonesia",earthquake,6.71,7.496,0.075,52,reviewed,us,us
+2025-09-07T15:29:11.421Z,-6.4454,130.7902,89.641,4.9,mb,78,49,3.793,0.74,us,us7000qukq,2025-11-30T23:40:32.040Z,"235 km WSW of Tual, Indonesia",earthquake,7.66,7.31,0.062,82,reviewed,us,us
+2025-09-07T10:38:40.325Z,-7.0091,150.2701,10,4.8,mb,40,143,3.375,1.08,us,us7000qujp,2025-11-30T23:40:30.040Z,"119 km SE of Kandrian, Papua New Guinea",earthquake,9.71,1.886,0.088,40,reviewed,us,us
+2025-09-07T09:35:09.687Z,39.2065,28.1295,10,4.9,mww,142,38,0.961,0.75,us,us7000quja,2025-11-30T23:40:29.040Z,"5 km SW of Sındırgı, Turkey",earthquake,4.44,0.536,0.086,13,reviewed,us,us
+2025-09-07T08:47:57.246Z,52.2773,160.4729,10,4.9,mb,50,117,1.339,1.04,us,us7000quj3,2025-11-30T23:40:28.040Z,"152 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.26,1.879,0.057,96,reviewed,us,us
+2025-09-07T08:40:45.595Z,51.2443,157.5855,78.229,4.5,mb,61,126,1.868,0.68,us,us7000quj2,2025-11-30T23:40:28.040Z,"80 km ESE of Ozernovskiy, Russia",earthquake,9.66,7.218,0.041,172,reviewed,us,us
+2025-09-07T08:31:26.163Z,52.1658,160.4818,10,5,mb,62,118,1.409,1.38,us,us7000quj0,2025-11-30T23:40:28.040Z,"160 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.05,1.88,0.052,119,reviewed,us,us
+2025-09-07T07:29:07.651Z,9.2452,126.908,10,5.1,mww,53,126,2.53,0.72,us,us7000quir,2025-11-30T23:40:27.040Z,"76 km ENE of Bacolod, Philippines",earthquake,10.77,1.87,0.071,19,reviewed,us,us
+2025-09-07T06:51:08.246Z,26.2732,141.0657,117.054,4.5,mb,35,122,1.294,0.65,us,us7000quil,2025-11-30T23:40:26.040Z,"Bonin Islands, Japan region",earthquake,9.64,7.295,0.089,37,reviewed,us,us
+2025-09-07T05:08:49.716Z,-16.0342,-75.5304,10,4.6,mb,24,193,4.219,0.91,us,us7000quid,2025-11-30T23:40:25.040Z,"83 km SSW of San Juan, Peru",earthquake,12.11,1.974,0.125,19,reviewed,us,us
+2025-09-07T04:12:30.874Z,-24.32,-67.1008,167.076,4.5,mb,34,62,1.683,0.62,us,us7000qui5,2025-11-30T23:40:25.040Z,"80 km W of San Antonio de los Cobres, Argentina",earthquake,9.02,8.977,0.135,16,reviewed,us,us
+2025-09-07T03:17:06.030Z,19.0137,96.264,10,4.6,mb,69,58,1.634,0.57,us,us7000qui1,2025-11-30T23:40:25.040Z,"19 km WNW of Taungoo, Burma (Myanmar)",earthquake,6.06,1.867,0.074,54,reviewed,us,us
+2025-09-07T00:01:20.684Z,34.6792,70.6092,10,4.5,mb,71,104,1.227,1.02,us,us7000quh8,2025-11-30T23:40:23.040Z,"31 km NNE of Jalālābād, Afghanistan",earthquake,8.11,1.908,0.068,64,reviewed,us,us
+2025-09-06T21:14:01.851Z,52.3982,160.1575,43.492,4.6,mb,48,137,1.111,0.81,us,us7000qugk,2025-11-30T23:40:22.040Z,"127 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.57,5.673,0.079,50,reviewed,us,us
+2025-09-06T21:09:17.356Z,52.3174,160.1852,30.832,4.7,mb,47,134,1.172,0.92,us,us7000qugj,2025-11-30T23:40:22.040Z,"134 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.45,6.04,0.085,42,reviewed,us,us
+2025-09-06T20:40:42.434Z,52.3153,-169.4988,37.69,5.4,mww,109,69,0.491,0.72,us,us7000qug7,2026-09-06T20:50:50.220Z,"81 km SSW of Nikolski, Alaska",earthquake,3.76,4.965,0.045,48,reviewed,us,us
+2025-09-06T20:00:57.904Z,51.7562,158.1845,72.653,4.9,mb,87,121,1.301,0.77,us,us7000qufw,2025-11-30T23:40:20.040Z,"120 km ENE of Ozernovskiy, Russia",earthquake,8.7,5.986,0.028,388,reviewed,us,us
+2025-09-06T19:55:06.035Z,-37.4133,178.6202,43.92,5,mb,45,131,0.29,1.06,us,us7000qufv,2025-11-30T23:40:20.040Z,"35 km NE of Hicks Bay, New Zealand",earthquake,8.28,4.977,0.092,38,reviewed,us,us
+2025-09-06T18:51:29.988Z,-17.7485,-178.3923,558.289,4.7,mb,171,72,2.485,0.79,us,us7000qufp,2025-11-30T23:40:20.040Z,"245 km E of Levuka, Fiji",earthquake,12.04,6.167,0.035,252,reviewed,us,us
+2025-09-06T17:33:35.523Z,32.2667,142.0712,10,4.5,mb,41,101,2.083,0.55,us,us6000rdux,2025-11-30T23:40:19.040Z,"Izu Islands, Japan region",earthquake,8.8,1.887,0.106,29,reviewed,us,us
+2025-09-06T17:33:06.845Z,32.25,142.1296,10,4.6,mb,53,138,2.135,0.82,us,us7000qufd,2025-11-30T23:40:19.040Z,"Izu Islands, Japan region",earthquake,6.83,1.842,0.093,34,reviewed,us,us
+2025-09-06T16:08:28.166Z,51.454,159.518,10,4.8,mww,152,111,1.66,0.79,us,us7000quf4,2025-11-30T23:40:18.040Z,"181 km SSE of Vilyuchinsk, Russia",earthquake,7.58,1.804,0.089,12,reviewed,us,us
+2025-09-06T12:46:22.183Z,-11.312,165.8242,55.485,4.5,mb,42,115,4.324,0.58,us,us6000rdu7,2025-11-30T23:40:17.040Z,"64 km S of Lata, Solomon Islands",earthquake,10.12,7.452,0.089,37,reviewed,us,us
+2025-09-06T11:02:17.143Z,43.2761,-28.9956,10,4.7,mb,62,123,6.108,0.94,us,us7000qudy,2025-11-30T23:40:16.040Z,"northern Mid-Atlantic Ridge",earthquake,10.34,1.893,0.043,164,reviewed,us,us
+2025-09-06T06:25:25.833Z,54.1089,-159.9425,10,5.1,mww,232,155,0.752,1.2,us,us7000qucj,2025-11-30T23:40:14.040Z,"141 km SSE of Sand Point, Alaska",earthquake,4.51,1.836,0.053,34,reviewed,us,us
+2025-09-06T06:18:12.858Z,-22.5477,170.9152,35,4.7,mb,30,107,3.206,0.61,us,us7000quci,2025-11-30T23:40:14.040Z,"southeast of the Loyalty Islands",earthquake,7.44,1.945,0.115,23,reviewed,us,us
+2025-09-06T05:35:18.463Z,-18.7412,168.8691,167.308,4.5,mb,30,116,3.643,0.61,us,us7000quc9,2025-11-30T23:40:14.040Z,"98 km NNW of Isangel, Vanuatu",earthquake,9.31,8.551,0.109,25,reviewed,us,us
+2025-09-06T03:14:48.524Z,57.5867,119.7191,10,4.6,mb,110,69,6.712,0.76,us,us7000qubq,2025-11-30T23:40:13.040Z,"116 km NE of Chara, Russia",earthquake,8.54,1.863,0.058,91,reviewed,us,us
+2025-09-05T21:48:28.363Z,11.6148,-85.8245,195.012,4.5,mb,40,134,0.674,0.56,us,us7000quax,2025-11-30T23:40:11.040Z,"13 km NNE of Potosí, Nicaragua",earthquake,7.13,6.521,0.087,38,reviewed,us,us
+2025-09-05T21:05:28.061Z,49.0858,156.0926,30.416,4.6,mb,56,167,4.153,0.61,us,us7000quap,2025-11-30T23:40:11.040Z,"176 km S of Severo-Kuril’sk, Russia",earthquake,11.93,7.022,0.07,63,reviewed,us,us
+2025-09-05T20:55:10.484Z,49.1633,156.1058,39.687,5.2,mww,155,113,4.076,0.61,us,us7000quaj,2025-11-30T23:40:10.040Z,"168 km S of Severo-Kuril’sk, Russia",earthquake,10.43,5.733,0.071,19,reviewed,us,us
+2025-09-05T20:27:41.947Z,32.9882,102.963,10,4.5,mb,115,66,3.022,0.62,us,us7000quaf,2025-11-30T23:40:10.040Z,"90 km ESE of Cairima, China",earthquake,6.45,1.64,0.055,100,reviewed,us,us
+2025-09-05T19:28:27.677Z,-23.4533,-179.9944,536.206,4.5,mb,38,122,5.966,0.84,us,us6000rdlp,2025-11-30T23:40:10.040Z,"south of the Fiji Islands",earthquake,13.89,8.151,0.098,31,reviewed,us,us
+2025-09-05T17:43:39.971Z,72.6397,3.906,10,4.7,mww,110,54,4.227,0.49,us,us7000qu96,2025-11-30T23:40:09.040Z,"Norwegian Sea",earthquake,7.65,1.827,0.093,11,reviewed,us,us
+2025-09-05T17:42:32.285Z,-1.821,-81.0466,3.061,5.4,mww,177,39,1.533,0.86,us,us7000qu91,2025-11-30T23:40:09.040Z,"44 km NNW of Salinas, Ecuador",earthquake,5.95,1.103,0.051,37,reviewed,us,us
+2025-09-05T17:25:50.466Z,34.5525,70.6837,10,5.2,mb,165,20,1.279,0.97,us,us7000qu8p,2025-11-30T23:40:09.040Z,"25 km ENE of Jalālābād, Afghanistan",earthquake,3.97,2.766,0.035,264,reviewed,us,us
+2025-09-05T16:29:07.697Z,-9.6347,113.7339,52.334,4.6,mb,51,64,1.229,0.98,us,us7000qu5a,2025-11-30T23:40:08.040Z,"144 km SSW of Gambiran Satu, Indonesia",earthquake,7.33,7.256,0.086,40,reviewed,us,us
+2025-09-05T16:19:24.697Z,31.0108,143.0862,10,4.5,mb,40,129,3.481,0.91,us,us7000qu58,2025-11-30T23:40:08.040Z,"Izu Islands, Japan region",earthquake,9.45,1.883,0.096,32,reviewed,us,us
+2025-09-05T15:06:56.839Z,-60.3049,-62.8163,10,4.7,mb,29,130,4.522,0.88,us,us7000qu53,2025-11-30T23:40:07.040Z,"Drake Passage",earthquake,10.51,1.91,0.102,29,reviewed,us,us
+2025-09-05T14:27:58.835Z,-7.5618,-79.9607,53.72,4.5,mb,60,122,5.11,0.44,us,us6000rdli,2025-11-30T23:40:07.040Z,"46 km WSW of Pacasmayo, Peru",earthquake,10.66,9.006,0.069,63,reviewed,us,us
+2025-09-05T13:59:06.746Z,-25.4394,-177.1288,137.709,4.6,mb,65,75,8.871,1.09,us,us7000qu2p,2025-11-30T23:40:07.040Z,"south of the Fiji Islands",earthquake,12.9,6.873,0.063,75,reviewed,us,us
+2025-09-05T12:21:49.442Z,33.3622,139.1847,10,4.5,mb,41,70,0.582,1.05,us,us7000qu2d,2025-11-30T23:40:06.040Z,"147 km S of Shimoda, Japan",earthquake,5.63,1.897,0.113,23,reviewed,us,us
+2025-09-05T12:05:20.743Z,-7.2592,129.3381,154.863,4.5,mb,22,82,2.777,0.79,us,us7000qu29,2025-11-30T23:40:06.040Z,"293 km ENE of Lospalos, Timor Leste",earthquake,13.47,15.109,0.14,15,reviewed,us,us
+2025-09-05T09:29:15.851Z,-6.1202,146.4662,114.63,4.6,mb,54,96,3.335,0.6,us,us7000qu1p,2025-11-30T23:40:04.040Z,"69 km ENE of Kainantu, Papua New Guinea",earthquake,8.52,7.709,0.082,44,reviewed,us,us
+2025-09-05T06:58:36.996Z,-59.2055,-17.2326,10,4.7,mb,27,188,11.645,0.73,us,us6000rdld,2025-11-30T23:40:02.040Z,"east of the South Sandwich Islands",earthquake,15.36,1.986,0.113,24,reviewed,us,us
+2025-09-05T06:33:13.624Z,15.8388,-96.2319,33.717,4.7,mb,57,149,2.818,0.9,us,us7000qu0w,2025-11-30T23:40:02.040Z,"9 km ENE of Cuapinolito (Azulillo), Mexico",earthquake,9.06,5.658,0.028,373,reviewed,us,us
+2025-09-05T05:37:44.496Z,34.6969,70.789,10,4.5,mb,28,136,1.377,0.67,us,us7000qu0q,2025-11-30T23:40:02.040Z,"38 km WSW of Asadābād, Afghanistan",earthquake,10.65,2.313,0.089,37,reviewed,us,us
+2025-09-05T04:01:21.792Z,-17.4158,-178.7573,552.972,4.5,mb,31,163,2.02,1.05,us,us7000qu0f,2025-11-30T23:40:01.040Z,"216 km ENE of Levuka, Fiji",earthquake,13.92,9.532,0.104,27,reviewed,us,us
+2025-09-05T02:16:47.737Z,34.7254,70.6555,10,4.8,mb,71,99,1.272,0.69,us,us7000qu02,2025-11-30T23:40:00.040Z,"38 km NNE of Jalālābād, Afghanistan",earthquake,9.16,1.854,0.043,165,reviewed,us,us
+2025-09-05T01:32:01.544Z,34.5564,70.7886,10,4.7,mb,44,100,1.366,0.85,us,us6000rdl4,2025-11-30T23:39:59.040Z,"34 km ENE of Jalālābād, Afghanistan",earthquake,9.49,1.892,0.093,35,reviewed,us,us
+2025-09-05T01:30:02.494Z,34.8172,70.8104,8.988,5.3,mb,87,47,1.414,0.64,us,us7000qtzt,2025-11-30T23:39:59.040Z,"31 km WSW of Asadābād, Afghanistan",earthquake,8.52,3.76,0.036,264,reviewed,us,us
+2025-09-05T01:27:41.972Z,-23.3907,-175.4457,36.768,5,mb,52,108,6.254,0.94,us,us7000qtzu,2025-11-30T23:39:59.040Z,"232 km SSW of ‘Ohonua, Tonga",earthquake,9.79,5.818,0.063,80,reviewed,us,us
+2025-09-04T23:21:11.040Z,10.9916,138.592,10,4.5,mb,17,146,5.446,0.46,us,us6000rd81,2025-11-30T23:39:59.040Z,"171 km NNE of Colonia, Micronesia",earthquake,6.79,1.923,0.15,13,reviewed,us,us
+2025-09-04T22:38:37.778Z,52.3004,160.7564,10,5.2,mww,83,123,1.473,0.52,us,us7000qtxp,2025-11-30T23:39:58.040Z,"167 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.63,1.83,0.066,22,reviewed,us,us
+2025-09-04T21:46:40.248Z,34.7018,70.6667,10,4.9,mb,50,82,1.277,0.48,us,us7000qtxh,2025-11-30T23:39:58.040Z,"36 km NNE of Jalālābād, Afghanistan",earthquake,9.51,1.86,0.047,143,reviewed,us,us
+2025-09-04T20:03:03.698Z,11.7318,-87.459,39.674,4.9,mb,71,141,1.05,0.83,us,us7000qtwq,2025-11-30T23:39:57.040Z,"88 km SSW of Corinto, Nicaragua",earthquake,6.61,8.372,0.031,325,reviewed,us,us
+2025-09-04T19:54:26.248Z,52.1859,-169.4297,35,5.2,mww,103,142,0.628,0.88,us,us7000qtwh,2025-11-30T23:39:57.040Z,"92 km SSW of Nikolski, Alaska",earthquake,4.75,1.906,0.054,33,reviewed,us,us
+2025-09-04T19:48:03.314Z,-1.8147,137.3545,27.436,4.5,mb,25,69,0.838,0.49,us,us7000qtwe,2025-11-30T23:39:57.040Z,"158 km ESE of Biak, Indonesia",earthquake,5.26,5.36,0.11,24,reviewed,us,us
+2025-09-04T19:01:14.016Z,52.1866,-169.4951,35,5.2,mww,103,139,0.617,1.04,us,us7000qtvy,2025-11-30T23:39:56.040Z,"94 km SSW of Nikolski, Alaska",earthquake,4.86,1.902,0.05,38,reviewed,us,us
+2025-09-04T16:56:26.361Z,34.6972,70.758,16.505,5.6,mww,124,23,1.351,0.81,us,us7000qtst,2025-11-30T23:39:55.040Z,"40 km WSW of Asadābād, Afghanistan",earthquake,5.12,20.127,0.063,24,reviewed,us,us
+2025-09-04T12:55:46.994Z,51.9986,160.378,10,4.5,mb,65,124,1.473,1.37,us,us7000qtrq,2025-11-30T23:39:52.040Z,"167 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,9.5,1.888,0.069,62,reviewed,us,us
+2025-09-04T11:58:59.016Z,-19.4046,169.6941,35,4.5,mb,17,170,3.821,1.18,us,us7000qtrg,2025-11-30T23:39:51.040Z,"45 km ENE of Isangel, Vanuatu",earthquake,4.81,1.981,0.163,11,reviewed,us,us
+2025-09-04T11:10:15.301Z,-19.4817,169.7526,34.312,5.1,mb,56,89,3.787,0.94,us,us7000qtra,2025-11-30T23:39:51.040Z,"49 km E of Isangel, Vanuatu",earthquake,7.82,4.413,0.054,111,reviewed,us,us
+2025-09-04T11:08:01.286Z,-19.3256,169.7102,35,4.5,mb,18,112,3.895,0.63,us,us6000rd7g,2025-11-30T23:39:51.040Z,"50 km ENE of Isangel, Vanuatu",earthquake,8.74,1.628,0.171,11,reviewed,us,us
+2025-09-04T10:40:34.868Z,-19.3442,169.6929,35,4.5,mb,21,100,3.871,0.77,us,us6000rd7e,2025-11-30T23:39:51.040Z,"48 km ENE of Isangel, Vanuatu",earthquake,8.41,1.943,0.163,13,reviewed,us,us
+2025-09-04T10:23:57.484Z,39.1271,142.8068,35,4.5,mb,55,134,2.133,0.77,us,us7000qtr5,2025-11-30T23:39:50.040Z,"82 km ESE of Ōtsuchi, Japan",earthquake,8.17,1.927,0.065,69,reviewed,us,us
+2025-09-04T10:06:03.754Z,26.4927,140.471,385.072,4.7,mb,111,21,1.645,0.79,us,us7000qtr4,2025-11-30T23:39:50.040Z,"Bonin Islands, Japan region",earthquake,8.63,6.186,0.025,478,reviewed,us,us
+2025-09-04T09:38:40.579Z,-4.8633,153.4113,60.303,5.2,mb,80,59,1.412,1.21,us,us7000qtr2,2025-11-30T23:39:50.040Z,"139 km ESE of Kokopo, Papua New Guinea",earthquake,7.63,4.811,0.053,116,reviewed,us,us
+2025-09-04T07:15:06.232Z,41.8075,82.0929,10,4.7,mb,61,98,2.453,0.66,us,us7000qtqm,2025-11-30T23:39:49.040Z,"70 km W of Kuqa, China",earthquake,8.18,1.891,0.086,41,reviewed,us,us
+2025-09-04T06:34:23.299Z,51.9703,158.1461,83.176,4.5,mb,73,133,1.099,0.5,us,us7000qtqh,2025-11-30T23:39:48.040Z,"108 km S of Vilyuchinsk, Russia",earthquake,14.64,7.143,0.062,75,reviewed,us,us
+2025-09-04T05:10:52.494Z,34.624,70.7561,10,4.7,mb,75,87,1.342,0.53,us,us7000qtq5,2025-11-30T23:39:48.040Z,"35 km NE of Jalālābād, Afghanistan",earthquake,8.45,2.536,0.064,75,reviewed,us,us
+2025-09-04T04:37:49.099Z,11.6636,141.8368,10,5.2,mb,93,54,3.524,0.91,us,us7000qtpw,2026-09-04T04:48:00.675Z,"254 km NE of Fais, Micronesia",earthquake,8.23,1.846,0.031,341,reviewed,us,us
+2025-09-04T04:36:30.634Z,-9.2397,124.1181,101.893,4.5,mb,22,111,0.533,0.83,us,us7000qtpz,2025-11-30T23:39:47.040Z,"29 km W of Pante Makasar, Timor Leste",earthquake,8.17,2.855,0.156,12,reviewed,us,us
+2025-09-04T04:22:01.077Z,21.5879,95.5933,10,4.5,mb,37,179,3.17,1.34,us,us7000qtq7,2025-11-30T23:39:47.040Z,"25 km ENE of Myingyan, Burma (Myanmar)",earthquake,9.81,1.951,0.108,25,reviewed,us,us
+2025-09-04T04:10:19.917Z,-24.1304,-67.1572,182,5.9,mww,117,41,1.502,1.32,us,us7000qtpj,2025-11-30T23:39:47.040Z,"85 km W of San Antonio de los Cobres, Argentina",earthquake,6.86,1.874,0.037,71,reviewed,us,us
+2025-09-04T04:10:08.732Z,-24.3102,-67.0928,172.477,5,mb,89,41,1.679,1.35,us,us7000qtpi,2025-11-30T23:39:46.040Z,"79 km W of San Antonio de los Cobres, Argentina",earthquake,8.61,6.523,0.025,509,reviewed,us,us
+2025-09-04T02:40:32.948Z,4.6501,92.2411,10,4.5,mb,34,154,4.724,0.96,us,us6000rd77,2025-11-30T23:39:46.040Z,"off the west coast of northern Sumatra",earthquake,10.76,1.922,0.11,24,reviewed,us,us
+2025-09-04T01:09:57.926Z,-0.8989,120.3595,10,4.5,mb,40,78,1.628,0.98,us,us7000qtnu,2025-11-30T23:39:45.040Z,"54 km E of Palu, Indonesia",earthquake,5.23,1.87,0.111,24,reviewed,us,us
+2025-09-04T01:01:49.984Z,2.9189,125.8797,131.199,4.6,mb,58,93,1.796,0.88,us,us7000qtnt,2025-11-30T23:39:44.040Z,"183 km NNE of Bitung, Indonesia",earthquake,3.64,6.878,0.081,45,reviewed,us,us
+2025-09-04T00:29:46.098Z,52.488,-169.631,36.4,4.5,ml,29,207,0.3,1.2,ak,ak2025rjpoma,2026-10-29T18:20:40.016Z,"72 km SW of Nikolski, Alaska",earthquake,23.5,7.5183,0.1,23,reviewed,ak,ak
+2025-09-04T00:29:42.105Z,52.1171,-169.4631,35,4.6,mb,94,178,0.689,0.98,us,us7000qtnm,2025-11-30T23:39:44.040Z,"100 km SSW of Nikolski, Alaska",earthquake,5.23,1.93,0.062,76,reviewed,us,us
+2025-09-04T00:25:49.801Z,-2.7517,130.2049,10,4.5,mb,35,85,1.784,0.62,us,us7000qtnk,2025-11-30T23:39:44.040Z,"150 km ENE of Masohi, Indonesia",earthquake,5.41,1.876,0.102,28,reviewed,us,us
+2025-09-04T00:14:26.215Z,-2.7285,130.133,9.194,4.9,mww,103,43,1.796,0.8,us,us7000qtng,2025-11-30T23:39:43.040Z,"143 km ENE of Masohi, Indonesia",earthquake,4.98,3.359,0.098,10,reviewed,us,us
+2025-09-03T23:56:39.604Z,52.2025,159.0263,61.666,4.9,mb,186,125,0.854,0.53,us,us7000qtn8,2025-11-30T23:39:43.040Z,"91 km SSE of Vilyuchinsk, Russia",earthquake,8.5,6.307,0.044,165,reviewed,us,us
+2025-09-03T23:23:49.952Z,-9.5616,158.4298,10,4.7,mb,34,75,1.502,0.62,us,us6000rd5v,2025-11-30T23:39:43.040Z,"142 km W of Malango, Solomon Islands",earthquake,9.31,1.875,0.097,32,reviewed,us,us
+2025-09-03T23:07:11.585Z,-23.2002,172.4082,10,4.6,mb,14,260,4.612,0.36,us,us6000rd5s,2025-11-30T23:39:43.040Z,"southeast of the Loyalty Islands",earthquake,15.16,2.014,0.164,11,reviewed,us,us
+2025-09-03T23:04:25.454Z,9.6784,126.2416,32.153,4.5,mb,57,102,2.673,0.47,us,us7000qtmz,2025-11-30T23:39:43.040Z,"16 km ESE of Union, Philippines",earthquake,11.95,4.812,0.078,48,reviewed,us,us
+2025-09-03T22:56:11.878Z,-23.3892,-175.707,35,5,mb,42,131,6.176,0.64,us,us7000qtmy,2025-11-30T23:39:42.040Z,"239 km SSW of ‘Ohonua, Tonga",earthquake,11.7,1.549,0.094,36,reviewed,us,us
+2025-09-03T22:45:45.860Z,9.6436,126.3902,35,5,mb,165,74,2.68,0.65,us,us7000qtmw,2025-11-30T23:39:42.040Z,"33 km ESE of Union, Philippines",earthquake,9.95,1.821,0.047,145,reviewed,us,us
+2025-09-03T20:57:51.437Z,52.234,-169.544,19.7,5.8,ml,57,209,0.6,1.4,ak,ak2025rjiogy,2026-10-23T20:37:19.019Z,"91 km SSW of Nikolski, Alaska",earthquake,5.3,2.5893,0.1,38,reviewed,ak,ak
+2025-09-03T20:57:47.645Z,52.207,-169.5044,18,5.9,mww,192,43,0.596,0.7,us,us7000qtm0,2026-09-03T21:07:51.953Z,"92 km SSW of Nikolski, Alaska",earthquake,6.1,1.746,0.04,61,reviewed,us,us
+2025-09-03T20:31:16.568Z,27.3882,129.3926,23.212,4.6,mb,64,86,1.14,0.9,us,us7000qtlm,2025-11-30T23:39:40.040Z,"55 km SE of Isen, Japan",earthquake,6,5.154,0.077,50,reviewed,us,us
+2025-09-03T20:07:43.340Z,52.273,-170.106,25.9,4.5,ml,47,213,0.5,1.1,ak,ak2025rjgyli,2026-10-23T17:40:50.412Z,"112 km SW of Nikolski, Alaska",earthquake,12.6,3.9777,0.3,35,reviewed,ak,ak
+2025-09-03T18:39:33.267Z,-4.0111,142.9279,68.88,4.8,mb,55,76,2.673,1.09,us,us7000qtkm,2025-11-30T23:39:39.040Z,"25 km NNE of Ambunti, Papua New Guinea",earthquake,8.17,7.783,0.071,62,reviewed,us,us
+2025-09-03T17:02:52.607Z,52.4694,160.352,24.799,4.5,mb,29,150,1.174,0.85,us,us6000rd5f,2025-11-30T23:39:39.040Z,"133 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,8.57,6.529,0.127,18,reviewed,us,us
+2025-09-03T17:02:03.746Z,51.2292,158.1545,69.552,4.5,mb,86,111,1.823,0.74,us,us7000qtkb,2025-11-30T23:39:38.040Z,"118 km ESE of Ozernovskiy, Russia",earthquake,9.43,6.659,0.066,68,reviewed,us,us
+2025-09-03T16:41:13.564Z,-1.7993,139.1109,22.998,4.9,mb,91,82,1.185,0.83,us,us7000qtk7,2025-11-30T23:39:38.040Z,"190 km WNW of Abepura, Indonesia",earthquake,6.05,5.271,0.067,71,reviewed,us,us
+2025-09-03T14:56:45.140Z,-1.5015,-77.856,161.773,5.3,mww,377,25,0.169,0.69,us,us7000qthm,2025-11-30T23:39:38.040Z,"16 km E of Puyo, Ecuador",earthquake,8.91,4.134,0.063,24,reviewed,us,us
+2025-09-03T13:51:12.283Z,49.9923,158.7005,10,4.5,mb,25,119,3.036,0.41,us,us6000rd5b,2025-11-30T23:39:37.040Z,"198 km ESE of Severo-Kuril’sk, Russia",earthquake,10.47,1.898,0.15,15,reviewed,us,us
+2025-09-03T13:45:33.556Z,-20.5024,-177.8381,532.426,4.7,mb,81,69,7.582,0.58,us,us7000qth9,2025-11-30T23:39:37.040Z,"274 km WNW of Houma, Tonga",earthquake,12.6,7.902,0.061,86,reviewed,us,us
+2025-09-03T12:41:35.233Z,-12.1686,166.5046,93.295,4.6,mb,29,226,3.329,0.93,us,us7000qtgz,2025-11-30T23:39:36.040Z,"177 km SSE of Lata, Solomon Islands",earthquake,15.44,12.597,0.107,26,reviewed,us,us
+2025-09-03T12:26:31.180Z,-5.4566,153.7616,35,4.5,mb,26,122,2.029,0.46,us,us6000rd59,2025-11-30T23:39:36.040Z,"206 km SE of Kokopo, Papua New Guinea",earthquake,10.22,1.919,0.113,23,reviewed,us,us
+2025-09-03T10:18:41.752Z,-1.92,139.1436,25.027,4.7,mb,37,83,1.17,0.5,us,us7000qtgg,2025-11-30T23:39:34.040Z,"181 km WNW of Abepura, Indonesia",earthquake,7.3,5.61,0.106,27,reviewed,us,us
+2025-09-03T07:34:26.070Z,-60.4174,-62.4535,10,4.9,mb,29,128,4.435,0.94,us,us7000qtfv,2025-11-30T23:39:33.040Z,"Drake Passage",earthquake,7.95,1.765,0.116,23,reviewed,us,us
+2025-09-03T04:02:19.793Z,51.877,160.1195,35,4.9,mww,102,134,1.458,0.77,us,us7000qteu,2025-11-30T23:39:31.040Z,"165 km SE of Vilyuchinsk, Russia",earthquake,8.66,1.918,0.093,11,reviewed,us,us
+2025-09-03T03:38:18.866Z,51.4122,159.4654,10,5.2,mww,109,99,1.69,0.97,us,us7000qteq,2025-11-30T23:39:30.040Z,"183 km SSE of Vilyuchinsk, Russia",earthquake,9.86,1.844,0.06,27,reviewed,us,us
+2025-09-03T03:25:59.350Z,31.0111,-8.2571,9.076,4.5,mb,36,156,0.874,0.72,us,us7000qtep,2025-11-30T23:39:30.040Z,"43 km WSW of Oukaïmedene, Morocco",earthquake,6.85,5.4,0.104,27,reviewed,us,us
+2025-09-03T03:20:21.859Z,51.436,159.5406,35,4.7,mb,47,138,1.682,1.11,us,us7000qten,2025-11-30T23:39:30.040Z,"183 km SSE of Vilyuchinsk, Russia",earthquake,6.93,1.796,0.081,46,reviewed,us,us
+2025-09-03T00:37:56.691Z,-23.7317,170.4312,10,5,mww,38,117,2.964,0.77,us,us7000qte0,2025-11-30T23:39:29.040Z,"southeast of the Loyalty Islands",earthquake,10.44,1.9,0.103,9,reviewed,us,us
+2025-09-03T00:21:29.895Z,-6.0279,150.2339,35,4.7,mb,24,90,2.467,0.5,us,us7000qtdy,2025-11-30T23:39:28.040Z,"53 km SSE of Kimbe, Papua New Guinea",earthquake,10.35,1.933,0.138,16,reviewed,us,us
+2025-09-03T00:15:24.816Z,-11.4393,165.5204,10,5,mb,31,137,4.307,0.79,us,us7000qtdv,2025-11-30T23:39:28.040Z,"84 km SSW of Lata, Solomon Islands",earthquake,10.23,1.909,0.107,28,reviewed,us,us
+2025-09-02T23:53:12.343Z,-0.93,120.3686,10,5,mww,62,68,1.597,0.8,us,us7000qtdt,2026-07-28T10:35:59.487Z,"55 km E of Palu, Indonesia",earthquake,6.14,1.815,0.11,8,reviewed,us,us
+2025-09-02T22:12:58.829Z,-20.3625,-177.6239,469.676,4.7,mb,51,53,7.362,0.83,us,us7000qtdh,2025-11-19T21:59:51.040Z,"257 km WNW of Houma, Tonga",earthquake,13.12,7.53,0.08,48,reviewed,us,us
+2025-09-02T20:14:28.907Z,-23.3474,170.7457,10,5,mb,45,208,3.127,0.78,us,us7000qtcu,2025-11-19T21:59:51.040Z,"southeast of the Loyalty Islands",earthquake,11.3,1.92,0.085,44,reviewed,us,us
+2025-09-02T20:04:46.982Z,-7.024,150.1524,10,4.8,mb,45,99,3.281,0.78,us,us7000qtcp,2025-11-19T21:59:51.040Z,"112 km SE of Kandrian, Papua New Guinea",earthquake,10.47,1.878,0.079,49,reviewed,us,us
+2025-09-02T17:40:49.844Z,51.542,159.5575,36.094,4.5,mb,66,120,1.585,0.74,us,us7000qtc3,2025-11-19T21:59:51.040Z,"173 km SSE of Vilyuchinsk, Russia",earthquake,9.01,6.941,0.074,53,reviewed,us,us
+2025-09-02T17:10:35.602Z,-33.1049,-178.567,10,4.9,mb,31,133,5.129,1.03,us,us7000qtbw,2025-11-19T21:59:51.040Z,"south of the Kermadec Islands",earthquake,13.84,1.936,0.105,28,reviewed,us,us
+2025-09-02T16:02:55.015Z,-30.8782,-178.1211,35,4.7,mb,21,239,7.293,0.54,us,us6000rd37,2025-11-19T21:59:37.040Z,"Kermadec Islands, New Zealand",earthquake,11.72,1.985,0.11,27,reviewed,us,us
+2025-09-02T15:50:17.406Z,-20.8579,-178.7333,548.336,4.5,mb,103,111,4.336,0.61,us,us7000qtbk,2025-11-19T21:59:51.040Z,"Fiji region",earthquake,12.87,6.836,0.044,157,reviewed,us,us
+2025-09-02T14:39:26.944Z,51.3747,158.4227,53.255,4.7,mb,213,57,1.657,0.67,us,us7000qt9s,2025-11-19T21:59:50.040Z,"134 km E of Ozernovskiy, Russia",earthquake,9.1,6.678,0.031,308,reviewed,us,us
+2025-09-02T13:10:21.943Z,-3.4265,129.2662,10,4.7,mb,70,77,1.261,0.93,us,us7000qt93,2025-11-19T21:59:50.040Z,"35 km ESE of Masohi, Indonesia",earthquake,3.83,1.777,0.074,61,reviewed,us,us
+2025-09-02T13:04:59.476Z,51.553,159.4942,42.741,4.5,mb,40,164,1.561,0.56,us,us7000qt95,2025-11-19T21:59:50.040Z,"170 km SSE of Vilyuchinsk, Russia",earthquake,10.55,8.064,0.09,36,reviewed,us,us
+2025-09-02T12:38:35.754Z,-3.5108,68.4291,10,4.6,mb,23,168,5.573,0.7,us,us6000rd34,2025-11-19T21:59:37.040Z,"Chagos Archipelago region",earthquake,12.64,1.935,0.157,12,reviewed,us,us
+2025-09-02T12:29:38.946Z,34.6057,70.763,10,5.2,mb,168,39,1.347,0.88,us,us7000qt8u,2025-11-19T21:59:50.040Z,"34 km NE of Jalālābād, Afghanistan",earthquake,7.59,1.763,0.032,315,reviewed,us,us
+2025-09-02T12:18:46.311Z,48.2049,157.1677,10,4.6,mb,78,136,4.916,0.75,us,us7000qt8s,2025-11-19T21:59:50.040Z,"284 km SSE of Severo-Kuril’sk, Russia",earthquake,8.02,1.886,0.048,128,reviewed,us,us
+2025-09-02T11:56:34.539Z,49.5277,157.461,10,4.7,mb,105,134,3.579,0.66,us,us7000qt8p,2025-11-19T21:59:50.040Z,"159 km SE of Severo-Kuril’sk, Russia",earthquake,9.33,1.881,0.041,177,reviewed,us,us
+2025-09-02T11:25:04.025Z,52.6415,160.5051,35,5.1,mb,204,103,1.189,0.96,us,us7000qt8g,2025-11-19T21:59:50.040Z,"134 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,7.9,1.886,0.022,642,reviewed,us,us
+2025-09-02T08:21:28.102Z,2.4029,128.4917,230.487,4.5,mb,82,77,1.972,0.78,us,us7000qt82,2025-11-19T21:59:50.040Z,"91 km NE of Tobelo, Indonesia",earthquake,8.45,7.24,0.067,65,reviewed,us,us
+2025-09-02T07:58:49.958Z,40.6139,78.8172,10,4.9,mb,92,50,1.351,0.79,us,us7000qt80,2025-11-19T21:59:50.040Z,"85 km NNW of Tumxuk, China",earthquake,6.5,1.128,0.051,122,reviewed,us,us
+2025-09-02T07:09:19.254Z,9.6602,122.2503,10,4.6,mb,35,132,5.803,0.88,us,us7000qt7w,2025-11-19T21:59:50.040Z,"19 km WSW of Maricalom, Philippines",earthquake,9.99,1.696,0.11,25,reviewed,us,us
+2025-09-02T05:12:42.921Z,13.0953,144.6742,52.351,4.5,mb,33,71,0.526,0.72,us,us7000qt9d,2025-11-19T21:59:50.040Z,"18 km S of Merizo Village, Guam",earthquake,11.81,5.67,0.078,48,reviewed,us,us
+2025-09-02T04:00:48.049Z,49.2905,157.7345,10,4.5,mb,52,138,3.782,0.52,us,us6000rd2h,2025-11-19T21:59:37.040Z,"192 km SE of Severo-Kuril’sk, Russia",earthquake,9.15,1.744,0.088,38,reviewed,us,us
+2025-09-02T03:37:29.792Z,51.2454,-173.9464,13.369,4.7,mb,122,182,0.97,0.59,us,us7000qt6l,2025-11-19T21:59:49.040Z,"107 km S of Atka, Alaska",earthquake,5.57,4.739,0.052,113,reviewed,us,us
+2025-09-02T03:32:31.323Z,30.6722,140.1285,10,5.3,mww,220,36,2.45,0.72,us,us7000qt6k,2025-11-19T21:59:49.040Z,"Izu Islands, Japan region",earthquake,7.5,1.755,0.066,22,reviewed,us,us
+2025-09-02T02:29:29.010Z,18.8533,120.5426,10,4.7,mb,108,73,3.976,0.48,us,us7000qt69,2025-11-19T21:59:49.040Z,"41 km NW of Pagudpud, Philippines",earthquake,10.1,1.882,0.058,90,reviewed,us,us
+2025-09-02T02:02:00.348Z,-4.1792,128.6891,9.651,4.6,mb,54,75,1.259,0.52,us,us7000qt66,2025-11-19T21:59:49.040Z,"77 km SE of Ambon, Indonesia",earthquake,7.27,4.259,0.087,40,reviewed,us,us
+2025-09-01T21:38:20.472Z,22.9779,-109.6979,10,4.8,mww,230,61,4.269,0.73,us,us7000qt5b,2025-11-19T21:59:49.040Z,"8 km S of San José del Cabo, Mexico",earthquake,7.53,1.834,0.075,17,reviewed,us,us
+2025-09-01T21:35:18.014Z,0.495,126.5682,52.799,4.5,mb,25,75,0.844,0.43,us,us6000rcv1,2025-11-19T21:59:37.040Z,"96 km WSW of Ternate, Indonesia",earthquake,6.35,6.594,0.131,17,reviewed,us,us
+2025-09-01T19:19:10.795Z,56.2682,-152.1728,11.1,4.6,ml,,,,0.84,ak,ak025b7uk0fb,2025-11-19T21:59:49.040Z,"125 km SSE of Old Harbor, Alaska",earthquake,,2,,,reviewed,ak,ak
+2025-09-01T19:09:50.920Z,56.1701,-152.0818,11.9,4.5,mww,,,,0.71,ak,ak025b7uhxlr,2025-11-19T21:59:49.040Z,"137 km SSE of Old Harbor, Alaska",earthquake,,3.1,,,reviewed,ak,ak
+2025-09-01T16:12:08.858Z,52.159,160.2778,44.436,4.5,mb,50,162,1.317,0.52,us,us7000qt71,2025-11-19T21:59:49.040Z,"150 km SE of Petropavlovsk-Kamchatsky, Russia",earthquake,10.53,7.134,0.086,40,reviewed,us,us
+2025-09-01T15:35:45.250Z,51.7899,159.3228,35,4.5,mb,35,134,1.302,0.48,us,us7000qt16,2025-11-19T21:59:49.040Z,"141 km SSE of Vilyuchinsk, Russia",earthquake,11.54,1.942,0.11,24,reviewed,us,us
+2025-09-01T15:06:11.116Z,50.9647,160.1123,10,4.6,mb,34,138,2.251,0.6,us,us7000qt11,2025-11-19T21:59:48.040Z,"248 km SSE of Vilyuchinsk, Russia",earthquake,10.09,1.894,0.116,22,reviewed,us,us
+2025-09-01T13:48:01.348Z,-30.654,-71.2748,56.106,4.6,mb,53,78,0.311,0.64,us,us7000qt0p,2025-11-19T21:59:48.040Z,"9 km SW of Ovalle, Chile",earthquake,4.95,5.684,0.107,26,reviewed,us,us
+2025-09-01T11:58:43.016Z,51.727,159.6954,31.565,4.9,mb,56,126,1.448,1.04,us,us7000qt0j,2025-11-19T21:59:48.040Z,"160 km SSE of Vilyuchinsk, Russia",earthquake,9.69,5.666,0.082,46,reviewed,us,us
+2025-09-01T11:45:47.630Z,56.2886,-152.0314,10.5,4.9,mww,,,,0.62,ak,ak025b7py6gc,2025-11-19T21:59:48.040Z,"128 km SE of Old Harbor, Alaska",earthquake,,2.8,,,reviewed,ak,ak
+2025-09-01T11:08:50.285Z,56.3683,-152.1691,11.6,4.6,mb,,,,0.93,ak,ak025b7pqg2m,2025-11-19T21:59:48.040Z,"116 km SE of Old Harbor, Alaska",earthquake,,3.2,,,reviewed,ak,ak
+2025-09-01T11:07:24.770Z,56.1959,-152.0801,11.6,4.7,mb,,,,0.85,ak,ak025b7pq04v,2025-11-19T21:59:48.040Z,"134 km SSE of Old Harbor, Alaska",earthquake,,3.5,,,reviewed,ak,ak
+2025-09-01T11:02:09.766Z,56.2482,-151.9738,12,5.6,mww,,,,0.57,ak,ak025b7povrc,2026-09-01T11:12:19.457Z,"133 km SE of Old Harbor, Alaska",earthquake,,2.6,,,reviewed,ak,ak
+2025-09-01T08:58:24.362Z,-6.3743,149.3391,32.99,5,mb,108,29,3.366,0.7,us,us7000qszd,2025-11-19T21:59:48.040Z,"29 km SW of Kandrian, Papua New Guinea",earthquake,6.85,5.124,0.049,133,reviewed,us,us
+2025-09-01T07:38:33.874Z,-24.1923,-66.9878,176.971,4.8,mb,99,46,1.649,0.73,us,us7000qsyz,2025-11-19T21:59:48.040Z,"68 km W of San Antonio de los Cobres, Argentina",earthquake,8.19,6.646,0.025,481,reviewed,us,us
+2025-09-01T06:47:55.918Z,51.698,159.7912,33.141,4.7,mb,66,126,1.501,0.86,us,us7000qsyr,2025-11-19T21:59:48.040Z,"166 km SE of Vilyuchinsk, Russia",earthquake,9.48,5.71,0.074,55,reviewed,us,us
+2025-09-01T05:01:47.478Z,34.6356,70.6623,10,4.6,mb,91,80,1.266,0.65,us,us7000qsya,2025-11-19T21:59:48.040Z,"30 km NE of Jalālābād, Afghanistan",earthquake,7.5,1.853,0.057,90,reviewed,us,us
+2025-09-01T04:26:03.574Z,51.7948,159.5325,35,4.6,mb,41,163,19.064,0.87,us,us7000qsy7,2025-11-19T21:59:48.040Z,"147 km SSE of Vilyuchinsk, Russia",earthquake,11.43,1.922,0.095,33,reviewed,us,us
+2025-09-01T03:59:14.014Z,51.457,159.4595,35,4.8,mb,95,135,1.646,0.81,us,us7000qsy5,2025-11-19T21:59:48.040Z,"179 km SSE of Vilyuchinsk, Russia",earthquake,9.71,1.91,0.064,75,reviewed,us,us
+2025-09-01T03:53:25.627Z,51.5596,159.7074,29.499,4.6,mb,68,165,1.604,0.86,us,us6000rcty,2025-11-19T21:59:36.040Z,"176 km SSE of Vilyuchinsk, Russia",earthquake,10.5,6.616,0.078,49,reviewed,us,us
+2025-09-01T02:43:45.617Z,34.705,70.7777,10,4.7,mb,124,79,1.368,0.58,us,us7000qsxx,2025-11-19T21:59:47.040Z,"38 km WSW of Asadābād, Afghanistan",earthquake,7.84,1.845,0.053,108,reviewed,us,us
+2025-09-01T01:59:18.438Z,50.5248,157.8161,28.78,4.7,mb,143,134,2.555,0.58,us,us7000qsxt,2025-11-19T21:59:47.040Z,"120 km E of Severo-Kuril’sk, Russia",earthquake,9.87,4.512,0.049,127,reviewed,us,us
+2025-09-01T01:43:56.110Z,51.137,157.3056,83.788,4.5,mb,18,168,1.989,0.98,us,us6000rctv,2025-11-19T21:59:36.040Z,"68 km SE of Ozernovskiy, Russia",earthquake,12.3,9.064,0.171,10,reviewed,us,us
