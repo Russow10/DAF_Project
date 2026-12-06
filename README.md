@@ -79,4 +79,4 @@ Run notebooks sequentially from `notebooks/01_Data_Collection_and_Audit.ipynb` t
 
 ## License
 
-This project is released under the [MIT License](https://www.google.com/search?q=LICENSE).
+This project is released under the [MIT License](LICENSE).
