@@ -73,8 +73,8 @@ Because major mainshocks trigger dense aftershock sequences within the same syno
 | mag_m60_plus | 3874 | 2.39855 | 0.49391 | 0.02488 | 1.17660 |
 | shallow_depth_le_70km | 143587 | 28.83923 | 0.00000 | 0.01417 | 3.79155 |
 | deep_depth_gt_70km | 38013 | 4.84043 | 0.18386 | 0.01128 | 1.65920 |
-| declustered_3d | 3699 | 1.15244 | 0.76443 | 0.01765 | 0.83503 |
-| declustered_7d | 3223 | 1.66270 | 0.64526 | 0.02271 | 1.11403 |
+| declustered_3d | 111127 | 3.26736 | 0.35221 | 0.00542 | 1.36783 |
+| declustered_7d | 95626 | 4.44995 | 0.21680 | 0.00682 | 1.66789 |
 
 ![Sensitivity Cohen's w](figures/fig05_sensitivity_cohens_w.png)
 
@@ -119,7 +119,7 @@ Because major mainshocks trigger dense aftershock sequences within the same syno
 | test_name | sample_unit | statistic | p_value | effect_or_magnitude |
 | --- | --- | --- | --- | --- |
 | Exposure-Weighted Chi-Square (Baseline M4.5+) | N = 181,600 earthquakes | chi2 = 27.6607 (df=3) | 0.0000 | Cohen's w = 0.01234 |
-| Exposure-Weighted Chi-Square (7-Day, 100 km Declustered) | N = 3,223 mainshocks | chi2 = 1.6627 (df=3) | 0.6453 | Cohen's w = 0.02271 |
+| Exposure-Weighted Chi-Square (7-Day, 100 km Declustered) | N = 95,626 mainshocks | chi2 = 4.4499 (df=3) | 0.2168 | Cohen's w = 0.00682 |
 | Syzygy Proportion vs. Exposure Share (95% CI) | N = 181,600 earthquakes | z = -3.4305 | 0.0006 | diff = -0.00403 (95% CI: [0.49368, 0.49827]) |
 | Paired Sign Test (Syzygy vs. Quadrature Rate) | 321 complete synodic cycles | k+ = 157 / 321 | 0.7378 | median diff = -0.0721 events/day |
 | Kruskal-Wallis Test (Interval Daily Rates) | 1,288 phase intervals | H = 0.5844 (df=3) | 0.9000 | Nonparametric median rate equality across 4 phases |
