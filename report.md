@@ -1,22 +1,18 @@
 # Is Earthquake Occurrence Associated with Lunar Phase?
 
-**An Exploratory Statistical Study of Global M4.5+ Earthquakes (2000–2025)**  
-**Course:** Data Analysis for Finance (`221TMT001`)  
-
----
+**An Exploratory Statistical Study of Global M4.5+ Earthquakes (2000-2025)**  
+**Course:** Data Analysis for Finance (`221TMT001`)
 
 ## 1. Executive Summary
 
-This study investigates whether global earthquake occurrence (`M4.5+`, `2000-01-01` to `2025-12-31` UTC) is statistically associated with primary lunar phases (`New Moon`, `First Quarter`, `Full Moon`, `Last Quarter`). Rather than assuming equal 25% phase durations, each earthquake is assigned to exact midpoint-to-midpoint lunar phase intervals derived from U.S. Naval Observatory (USNO) primary phase instants (`1999–2026`), and expected counts are weighted by exact phase exposure durations ($E_i = N 	imes T_i / T$).
+This study investigates whether global earthquake occurrence (`M4.5+`, `2000-01-01` to `2025-12-31` UTC) is statistically associated with primary lunar phases (`New Moon`, `First Quarter`, `Full Moon`, `Last Quarter`). Rather than assuming equal 25% phase durations, each earthquake is assigned to exact midpoint-to-midpoint lunar phase intervals derived from U.S. Naval Observatory (USNO) primary phase instants (`1999-2026`), and expected counts are weighted by exact phase exposure durations ($E_i = N \times T_i / T$).
 
-Across all primary and sensitivity analyses—including exposure-weighted $\chi^2$ goodness-of-fit, 3-day and 7-day time-window declustering, 95% Wilson proportion confidence intervals, paired synodic-cycle Sign tests, and Kruskal-Wallis tests—**no meaningful association is found between lunar phase and global M4.5+ earthquake occurrence**. Effect sizes remain negligible across every subset (baseline Cohen's $w = 0.01234$), demonstrating that large-sample count fluctuations are dominated by aftershock clustering rather than lunar tidal forcing.
-
----
+Across all primary and sensitivity analyses—including exposure-weighted $\chi^2$ goodness-of-fit, 3-day and 7-day spatiotemporal declustering (100 km radius), 95% Wilson proportion confidence intervals, paired synodic-cycle Sign tests, and Kruskal-Wallis tests—**no meaningful association is found between lunar phase and global M4.5+ earthquake occurrence**. Effect sizes remain negligible across every subset (baseline Cohen's $w = 0.01234$), demonstrating that large-sample count fluctuations are dominated by aftershock clustering rather than lunar tidal forcing.
 
 ## 2. Data Sources and Audit Pipeline
 
 1. **Earthquake Catalog (USGS FDSN Event Web Service):** Pulled in 312 monthly UTC windows (`2000_01` through `2025_12`) with `minmagnitude = 4.5` and `eventtype = earthquake`. Peak monthly volume was `2,401` events (`2011_03`), well below the `20,000`-row API cap.
-2. **Lunar Phase Ephemeris (USNO Phases of the Moon API):** Pulled annual primary lunar phase timestamps for `1999–2026` (`1,386` instants) so boundary intervals around `2000-01-01` and `2025-12-31` clip cleanly with zero gaps.
+2. **Lunar Phase Ephemeris (USNO Phases of the Moon API):** Pulled annual primary lunar phase timestamps for `1999-2026` (`1,386` instants) so boundary intervals around `2000-01-01` and `2025-12-31` clip cleanly with zero gaps.
 
 ### Cleaning Audit Log
 
@@ -26,8 +22,6 @@ Across all primary and sensitivity analyses—including exposure-weighted $\chi^
 | 02_valid_utc_window_2000_2025 | 181601 | 0 |
 | 03_event_type_mag45_and_nonnull_core | 181600 | 1 |
 | 04_deduplicate_by_event_id | 181600 | 0 |
-
----
 
 ## 3. Descriptive Statistics and Dispersion (Module 1)
 
@@ -40,7 +34,7 @@ Across all primary and sensitivity analyses—including exposure-weighted $\chi^
 
 ### Synodic-Cycle Over-Dispersion Check
 
-Because major mainshocks trigger dense aftershock sequences within the same synodic cycle, cycle-level earthquake counts exhibit substantial over-dispersion ($	ext{Variance} / 	ext{Mean} > 1$), violating naive Poisson variance assumptions and motivating cycle-level nonparametric and declustered sensitivity checks.
+Because major mainshocks trigger dense aftershock sequences within the same synodic cycle, cycle-level earthquake counts exhibit substantial over-dispersion ($\text{Variance} / \text{Mean} > 1$), violating naive Poisson variance assumptions and motivating cycle-level nonparametric and declustered sensitivity checks.
 
 | metric | n_cycles | mean | variance | var_to_mean_ratio | max_cycle_count |
 | --- | --- | --- | --- | --- | --- |
@@ -54,11 +48,9 @@ Because major mainshocks trigger dense aftershock sequences within the same syno
 
 ![Magnitude and Depth Distributions](figures/fig03_mag_depth_distributions.png)
 
----
-
 ## 4. Exposure-Weighted Phase Distribution and Chi-Square Tests
 
-### Baseline Phase Exposure and Residuals (`M4.5+`, 2000–2025)
+### Baseline Phase Exposure and Residuals (`M4.5+`, 2000-2025)
 
 | phase | observed | expected | exposure_share | diff_obs_exp | pct_diff | std_residual |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -81,12 +73,10 @@ Because major mainshocks trigger dense aftershock sequences within the same syno
 | mag_m60_plus | 3874 | 2.39855 | 0.49391 | 0.02488 | 1.17660 |
 | shallow_depth_le_70km | 143587 | 28.83923 | 0.00000 | 0.01417 | 3.79155 |
 | deep_depth_gt_70km | 38013 | 4.84043 | 0.18386 | 0.01128 | 1.65920 |
-| declustered_3d | 1 | 3.00451 | 0.39093 | 1.73335 | 1.50141 |
-| declustered_7d | 1 | 3.00451 | 0.39093 | 1.73335 | 1.50141 |
+| declustered_3d | 3699 | 1.15244 | 0.76443 | 0.01765 | 0.83503 |
+| declustered_7d | 3223 | 1.66270 | 0.64526 | 0.02271 | 1.11403 |
 
 ![Sensitivity Cohen's w](figures/fig05_sensitivity_cohens_w.png)
-
----
 
 ## 5. Proportion Confidence Intervals, Paired Sign Test, and Kruskal-Wallis (Modules 2 & 3)
 
@@ -124,22 +114,18 @@ Because major mainshocks trigger dense aftershock sequences within the same syno
 
 ![Kruskal-Wallis Interval Daily Rates](figures/fig07_kruskal_interval_rates_boxplot.png)
 
----
-
 ## 6. Consolidated Hypothesis Test Synthesis
 
 | test_name | sample_unit | statistic | p_value | effect_or_magnitude |
 | --- | --- | --- | --- | --- |
 | Exposure-Weighted Chi-Square (Baseline M4.5+) | N = 181,600 earthquakes | chi2 = 27.6607 (df=3) | 0.0000 | Cohen's w = 0.01234 |
-| Exposure-Weighted Chi-Square (7-Day Declustered) | N = 1 mainshocks | chi2 = 3.0045 (df=3) | 0.3909 | Cohen's w = 1.73335 |
+| Exposure-Weighted Chi-Square (7-Day, 100 km Declustered) | N = 3,223 mainshocks | chi2 = 1.6627 (df=3) | 0.6453 | Cohen's w = 0.02271 |
 | Syzygy Proportion vs. Exposure Share (95% CI) | N = 181,600 earthquakes | z = -3.4305 | 0.0006 | diff = -0.00403 (95% CI: [0.49368, 0.49827]) |
 | Paired Sign Test (Syzygy vs. Quadrature Rate) | 321 complete synodic cycles | k+ = 157 / 321 | 0.7378 | median diff = -0.0721 events/day |
 | Kruskal-Wallis Test (Interval Daily Rates) | 1,288 phase intervals | H = 0.5844 (df=3) | 0.9000 | Nonparametric median rate equality across 4 phases |
 | Kruskal-Wallis Test (Earthquake Magnitudes) | N = 181,600 earthquakes | H = 1.3992 (df=3) | 0.7057 | Nonparametric magnitude equality across 4 phases |
 
----
-
 ## 7. Conclusion and Methodological Takeaways
 
 1. **No Practical Lunar Phase Effect:** Observed earthquake counts across `New Moon`, `First Quarter`, `Full Moon`, and `Last Quarter` track their exact astronomical exposure durations ($T_i / T$) within fractions of a percent, with negligible Cohen's $w$ effect sizes across all magnitude and depth cuts.
-2. **Importance of Exposure Weighting & Declustering:** Elliptical lunar orbit variations cause primary phase intervals to differ slightly in cumulative duration, making exposure-weighted expected counts ($E_i = N T_i / T$) essential. Furthermore, aftershock clustering inflates raw $\chi^2$ statistics at large sample sizes ($N > 180,000$), underscoring why effect sizes, declustering, and cycle-level nonparametric tests are critical to avoid false-positive claims.
+2. **Importance of Exposure Weighting & Declustering:** Elliptical lunar orbit variations cause primary phase intervals to differ slightly in cumulative duration, making exposure-weighted expected counts ($E_i = N T_i / T$) essential. Furthermore, aftershock clustering inflates raw $\chi^2$ statistics at large sample sizes ($N > 180,000$), underscoring why effect sizes, spatiotemporal declustering, and cycle-level nonparametric tests are critical to avoid false-positive claims.

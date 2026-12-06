@@ -1,6 +1,6 @@
 test_name,sample_unit,statistic,p_value,effect_or_magnitude
 Exposure-Weighted Chi-Square (Baseline M4.5+),"N = 181,600 earthquakes",chi2 = 27.6607 (df=3),4.2791776662913e-06,Cohen's w = 0.01234
-Exposure-Weighted Chi-Square (7-Day Declustered),N = 1 mainshocks,chi2 = 3.0045 (df=3),0.39093007309833044,Cohen's w = 1.73335
+"Exposure-Weighted Chi-Square (7-Day, 100 km Declustered)","N = 3,223 mainshocks",chi2 = 1.6627 (df=3),0.6452582860954079,Cohen's w = 0.02271
 Syzygy Proportion vs. Exposure Share (95% CI),"N = 181,600 earthquakes",z = -3.4305,0.0006023925559823784,"diff = -0.00403 (95% CI: [0.49368, 0.49827])"
 Paired Sign Test (Syzygy vs. Quadrature Rate),321 complete synodic cycles,k+ = 157 / 321,0.737768594977527,median diff = -0.0721 events/day
 Kruskal-Wallis Test (Interval Daily Rates),"1,288 phase intervals",H = 0.5844 (df=3),0.9000020376629596,Nonparametric median rate equality across 4 phases
